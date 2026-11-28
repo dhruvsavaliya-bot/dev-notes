@@ -2250,6 +2250,7 @@
     "https://martinfowler.com/bliki/LLM-Voice.html",
     "https://martypc.net/",
     "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
+    "https://masondata.ai/",
     "https://mastodon.sdf.org/@netbsd/117518160563539748",
     "https://mastodon.social/@pervognsen/117668394962974183",
     "https://matduggan.com/otel-isnt-going-well-and-i-made-a-spreadsheet-about-it/",
@@ -3019,6 +3020,7 @@
     "https://news.ycombinator.com/item?id=50604355",
     "https://news.ycombinator.com/item?id=50611593",
     "https://news.ycombinator.com/item?id=50626413",
+    "https://news.ycombinator.com/item?id=50630294",
     "https://news.ycombinator.com/item?id=50630809",
     "https://news.ycombinator.com/item?id=50633159",
     "https://news.ycombinator.com/item?id=50634658",
@@ -3478,12 +3480,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: An agent skill that optimizes code with...",
-      "url": "https://news.ycombinator.com/item?id=50611593"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Other Cool Projects",
       "title": "Gambekears/tableauERP",
       "url": "https://github.com/Gambekears/tableauERP"
@@ -3535,6 +3531,12 @@
       "subcat": "Lobsters Picks",
       "title": "Solaris Turnstiles",
       "url": "https://lobste.rs/s/wrt9wm/solaris_turnstiles"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "SQL & Databases",
+      "title": "Show HN: Mason  A lightweight Postgres read-replica...",
+      "url": "https://news.ycombinator.com/item?id=50630294"
     }
   ]
 }

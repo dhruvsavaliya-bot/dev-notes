@@ -612,3 +612,14 @@ Top community posts, organized by programming language.
 - **Tags:** ai, llm, api, python
 - **Summary:** If someone compromised one of your project's dependencies today, would they be able to steal your...
 - **Link:** https://dev.to/hadil/where-do-your-llm-api-keys-actually-live-2cjm
+
+## SQL & Databases
+
+**Added 2026-11-29**
+
+### [Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage](https://masondata.ai/)
+- **Source:** masondata.ai | **Posted:** 2026-11-24 | **By:** tagspace
+- **Community:** 111 points, 22 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50630294
+- **Link:** https://masondata.ai/
