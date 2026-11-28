@@ -914,6 +914,7 @@
     "https://github.com/Socialpranker/deepdive",
     "https://github.com/SonicloudTech/sonicloud_opensdk",
     "https://github.com/Star-Pie/StarPie",
+    "https://github.com/Supermedo/uncharted_pc",
     "https://github.com/Swayingleaves/novanova-studio",
     "https://github.com/SynkraAI/aiox-core",
     "https://github.com/TIGER-AI-Lab/WebsiteBench",
@@ -3474,12 +3475,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Models & Datasets",
-      "title": "google/multimodal-knowledge-agent",
-      "url": "https://huggingface.co/datasets/google/multimodal-knowledge-agent"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Other Cool Projects",
       "title": "akitaonrails/ai-book-2026",
       "url": "https://github.com/akitaonrails/ai-book-2026"
@@ -3531,6 +3526,12 @@
       "subcat": "Lobsters Picks",
       "title": "Searching for pedagogical materials on memory models",
       "url": "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Other Cool Projects",
+      "title": "Supermedo/uncharted_pc",
+      "url": "https://github.com/Supermedo/uncharted_pc"
     }
   ]
 }

@@ -747,6 +747,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/Gambekears/tableauERP
 
+**Added 2026-11-28**
+
+### [Supermedo/uncharted_pc](https://github.com/Supermedo/uncharted_pc)
+- **Stats:** 2,389 stars | 146 forks | 500 open issues
+- **Language:** C++ | **Created:** 2026-10-15 | **License:** GPL-2.0
+- **Topics:** none listed
+- **What it is:** Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo
+- **Growth:** averaging ~54 stars/day since launch.
+- **Link:** https://github.com/Supermedo/uncharted_pc
+
 
 ## Web & Frontend
 
