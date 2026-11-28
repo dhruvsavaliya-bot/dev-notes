@@ -2188,6 +2188,7 @@
     "https://lobste.rs/s/wno4h3/understanding_nix_flakes",
     "https://lobste.rs/s/wq1csk/elixir_v1_20_released_now_gradually_typed",
     "https://lobste.rs/s/wqml56/someone_s_impersonating_this_blog",
+    "https://lobste.rs/s/wrt9wm/solaris_turnstiles",
     "https://lobste.rs/s/wtthju/a5_v1_0",
     "https://lobste.rs/s/wuiaba/deterministic_concurrency",
     "https://lobste.rs/s/wyxufm/wild_west_polyglot_docs_sites",
@@ -3133,6 +3134,7 @@
     "https://raphaelkabo.com/blog/social-network-ideas",
     "https://ratfactor.com/cards/git-commit-size",
     "https://ratfactor.com/cards/hello-baochip",
+    "https://rdmsr.github.io/writing/turnstiles/",
     "https://refactoringenglish.com/blog/anti-patterns-software-blogging/",
     "https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/",
     "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
@@ -3476,12 +3478,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Lobsters Picks",
-      "title": "The State of Allocators in 2026 - Finally Stabilised",
-      "url": "https://lobste.rs/s/u746hs/state_allocators_2026_finally"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Show & Ask HN",
       "title": "Show HN: An agent skill that optimizes code with...",
       "url": "https://news.ycombinator.com/item?id=50611593"
@@ -3533,6 +3529,12 @@
       "subcat": "Models & Datasets",
       "title": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Lobsters Picks",
+      "title": "Solaris Turnstiles",
+      "url": "https://lobste.rs/s/wrt9wm/solaris_turnstiles"
     }
   ]
 }

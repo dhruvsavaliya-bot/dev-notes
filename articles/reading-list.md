@@ -905,6 +905,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on
 - **Link:** https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on
 
+**Added 2026-11-28**
+
+### [Solaris Turnstiles](https://rdmsr.github.io/writing/turnstiles/)
+- **Source:** rdmsr.github.io | **Posted:** 2026-09-09 | **By:** smb
+- **Community:** 45 score, 7 comments on Lobsters
+- **Tags:** osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/wrt9wm/solaris_turnstiles
+- **Link:** https://rdmsr.github.io/writing/turnstiles/
+
 
 ## Security
 
