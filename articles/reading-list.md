@@ -881,6 +881,18 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://lobste.rs/s/u746hs/state_allocators_2026_finally
 - **Link:** https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/
 
+**Added 2026-11-28**
+
+### [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
+- **Source:** progrium.github.io | **Posted:** 2026-11-24 | **By:** lproven
+- **Community:** 21 score, 7 comments on Lobsters
+- **Tags:** ai, osdev
+- **Summary:** I have written a story about this on the Register, but of course I can't post that here.
+
+I think this is a quite astonishing effort and could make 9front _considerably_ more usable... but it's bot-assisted, so I don't think they'll take it.
+- **Discussion:** https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for
+- **Link:** https://progrium.github.io/9ux/
+
 
 ## Security
 

@@ -2162,6 +2162,7 @@
     "https://lobste.rs/s/uzn2t6/mutex_poisoning_is_not_for_everyone",
     "https://lobste.rs/s/v3uidx/lock_your_github_actions",
     "https://lobste.rs/s/vbx0g4/look_at_datastar",
+    "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for",
     "https://lobste.rs/s/vghqe8/terminal2shell_critical_flaw_grants",
     "https://lobste.rs/s/vjmn84/decoherence_trap_when_ai_slop_drowns_out",
     "https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your",
@@ -3111,6 +3112,7 @@
     "https://posthog.com/blog/moving-off-duckdb",
     "https://pranitha.dev/posts/rwlock-vs-lockfree/",
     "https://precastreinforced.co.uk/2026/08/16/new-worlds/",
+    "https://progrium.github.io/9ux/",
     "https://projectzero.google/2026/10/fuzzing-v-AI.html",
     "https://proofcraft.systems/news-2026/#2026-08-21",
     "https://pudding.cool/2026/07/essential-words/",
@@ -3469,12 +3471,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Black Ops II statically recompiled to native...",
-      "url": "https://news.ycombinator.com/item?id=50449891"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Research Papers",
       "title": "Training-Free Interventions for Hallucination in...",
       "url": "http://arxiv.org/abs/2611.29909v1"
@@ -3526,6 +3522,12 @@
       "subcat": "Models & Datasets",
       "title": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
       "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Lobsters Picks",
+      "title": "9/UX: a Macintosh-inspired desktop for 9front",
+      "url": "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for"
     }
   ]
 }
