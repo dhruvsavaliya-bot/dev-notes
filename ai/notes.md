@@ -892,6 +892,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
 
+**Added 2026-11-29**
+
+### [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m)
+- **Stats:** 852 likes | 84,125 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-06
+- **Tags:** pixel-art, sprites, synthetic, ai-generated
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
+
 
 ## LLMs
 

@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2463 entries and counting** · Last updated: 2026-11-29
+**2464 entries and counting** · Last updated: 2026-11-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 501 |
-| [AI / LLM Notes](ai/notes.md) | 499 |
+| [AI / LLM Notes](ai/notes.md) | 500 |
 | [Reading List](articles/reading-list.md) | 502 |
 | [Coding Tips](coding-tips/tips.md) | 500 |
 | [Language Notes](languages/notes.md) | 461 |
 
 ## Latest additions
 
+- **2026-11-29** · *Models & Datasets* — [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m)
 - **2026-11-29** · *SQL & Databases* — [Show HN: Mason  A lightweight Postgres read-replica...](https://news.ycombinator.com/item?id=50630294)
 - **2026-11-28** · *Lobsters Picks* — [Solaris Turnstiles](https://lobste.rs/s/wrt9wm/solaris_turnstiles)
 - **2026-11-28** · *Models & Datasets* — [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)
 - **2026-11-28** · *Other Cool Projects* — [Supermedo/uncharted_pc](https://github.com/Supermedo/uncharted_pc)
-- **2026-11-28** · *Lobsters Picks* — [Searching for pedagogical materials on memory models](https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on)
 
 ## How it works
 

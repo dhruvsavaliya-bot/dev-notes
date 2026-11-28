@@ -1594,6 +1594,7 @@
     "https://huggingface.co/datalab-to/surya-ocr-2",
     "https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m",
     "https://huggingface.co/datasets/ACERobotics/ACE-Data-0",
+    "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
     "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
     "https://huggingface.co/datasets/BodyMaps/CancerVerse",
     "https://huggingface.co/datasets/CMRobot/MotionDecode",
@@ -3480,12 +3481,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Other Cool Projects",
-      "title": "Gambekears/tableauERP",
-      "url": "https://github.com/Gambekears/tableauERP"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Models & Datasets",
       "title": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
       "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF"
@@ -3537,6 +3532,12 @@
       "subcat": "SQL & Databases",
       "title": "Show HN: Mason  A lightweight Postgres read-replica...",
       "url": "https://news.ycombinator.com/item?id=50630294"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Models & Datasets",
+      "title": "Angais/pixel-art-atlas-1.4m",
+      "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m"
     }
   ]
 }
