@@ -874,6 +874,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF
 
+**Added 2026-11-28**
+
+### [unsloth/MiniMax-H3-GGUF](https://huggingface.co/unsloth/MiniMax-H3-GGUF)
+- **Stats:** 461 likes | 3,774,406 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-video | **Created:** 2026-08-07
+- **Tags:** gguf, text-to-video, image-to-video, video-generation, stable-diffusion.cpp, unsloth
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/unsloth/MiniMax-H3-GGUF
+
 
 ## LLMs
 

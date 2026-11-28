@@ -1773,6 +1773,7 @@
     "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "https://huggingface.co/thinkingmachines/Inkling-Small",
     "https://huggingface.co/unsloth/LFM2.5-24B-A2B-GGUF",
+    "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
     "https://huggingface.co/unsloth/Qwen-Image-2.1-GGUF",
     "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
     "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
@@ -3472,12 +3473,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Hacker News Picks",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://news.ycombinator.com/item?id=50643158"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Happy Thanksgiving",
       "url": "https://news.ycombinator.com/item?id=50655664"
@@ -3529,6 +3524,12 @@
       "subcat": "AI & Machine Learning",
       "title": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Models & Datasets",
+      "title": "unsloth/MiniMax-H3-GGUF",
+      "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF"
     }
   ]
 }
