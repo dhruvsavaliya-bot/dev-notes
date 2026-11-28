@@ -800,6 +800,7 @@
     "https://github.com/HolyArrs/HolyArrs",
     "https://github.com/Human-Agent-Society/reef",
     "https://github.com/IBM/mcp-context-forge",
+    "https://github.com/INK-Q/agy-fast",
     "https://github.com/Ikaleio/lm-detector",
     "https://github.com/IntegralPilot/rustc_codegen_jvm",
     "https://github.com/Intrect-io/OpenSwarm",
@@ -3471,12 +3472,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Research Papers",
-      "title": "Training-Free Interventions for Hallucination in...",
-      "url": "http://arxiv.org/abs/2611.29909v1"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Hacker News Picks",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
       "url": "https://news.ycombinator.com/item?id=50643158"
@@ -3528,6 +3523,12 @@
       "subcat": "Lobsters Picks",
       "title": "9/UX: a Macintosh-inspired desktop for 9front",
       "url": "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "AI & Machine Learning",
+      "title": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast"
     }
   ]
 }

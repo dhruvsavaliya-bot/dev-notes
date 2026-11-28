@@ -444,6 +444,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~208 stars/day since launch.
 - **Link:** https://github.com/qybaihe/bla
 
+**Added 2026-11-28**
+
+### [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)
+- **Stats:** 2,309 stars | 126 forks | 30 open issues
+- **Language:** TypeScript | **Created:** 2026-11-19 | **License:** MIT
+- **Topics:** ai-agent, ai-coding, antigravity, antigravity-cli, antigravity-ide, antigravity-plugins
+- **What it is:** Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.
+- **Growth:** averaging ~256 stars/day since launch.
+- **Link:** https://github.com/INK-Q/agy-fast
+
 
 ## Other Cool Projects
 
