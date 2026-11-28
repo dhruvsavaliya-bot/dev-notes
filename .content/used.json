@@ -2091,6 +2091,7 @@
     "https://lobste.rs/s/o5to4p/faster_way_compute_signed_64_bit_floor",
     "https://lobste.rs/s/o8xo9z/importance_communities_around_software",
     "https://lobste.rs/s/ocrjck/disregard_attacks",
+    "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on",
     "https://lobste.rs/s/odrfgk/how_speed_up_rust_compiler_september_2026",
     "https://lobste.rs/s/ogp1wf/inline_rendering_with_document",
     "https://lobste.rs/s/okk4bg/async_rust_where_does_scheduler_live",
@@ -3473,12 +3474,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Happy Thanksgiving",
-      "url": "https://news.ycombinator.com/item?id=50655664"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Models & Datasets",
       "title": "google/multimodal-knowledge-agent",
       "url": "https://huggingface.co/datasets/google/multimodal-knowledge-agent"
@@ -3530,6 +3525,12 @@
       "subcat": "Models & Datasets",
       "title": "unsloth/MiniMax-H3-GGUF",
       "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Lobsters Picks",
+      "title": "Searching for pedagogical materials on memory models",
+      "url": "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on"
     }
   ]
 }

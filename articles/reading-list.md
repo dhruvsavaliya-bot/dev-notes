@@ -893,6 +893,18 @@ I think this is a quite astonishing effort and could make 9front _considerably_ 
 - **Discussion:** https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for
 - **Link:** https://progrium.github.io/9ux/
 
+**Added 2026-11-28**
+
+### [Searching for pedagogical materials on memory models](https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on)
+- **Source:** lobste.rs | **Posted:** 2026-11-10 | **By:** spoonmilk
+- **Community:** 17 score, 9 comments on Lobsters
+- **Tags:** ask, osdev
+- **Summary:** Hi folks,
+
+I'm working on some supplementary materials for a course I'm TAing, my university's version of operating systems, that involves students developing an OS targeting a Raspberry Pi 3B+. One of the topics I'm trying to get at is strong and weak memory models (and why ARM has so many weird data/instruction buffer synchronization things students have to do when writing an MMU), so if you h...
+- **Discussion:** https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on
+- **Link:** https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on
+
 
 ## Security
 
