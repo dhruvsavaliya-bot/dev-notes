@@ -454,6 +454,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~256 stars/day since launch.
 - **Link:** https://github.com/INK-Q/agy-fast
 
+**Added 2026-11-29**
+
+### [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
+- **Stats:** 11,122 stars | 911 forks | 44 open issues
+- **Language:** Rust | **Created:** 2026-11-16 | **License:** Apache-2.0
+- **Topics:** agent-skills, claude-code, cli, code-migration, codex, ffi
+- **What it is:** Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+- **Growth:** averaging ~855 stars/day since launch.
+- **Link:** https://github.com/erkamyaman/rust-anything
+
 
 ## Other Cool Projects
 

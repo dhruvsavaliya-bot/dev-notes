@@ -1110,6 +1110,7 @@
     "https://github.com/elysia395/dsh-wallpaper-engine",
     "https://github.com/emmilco/us-tax-model",
     "https://github.com/enesozturk/dimensional-drawing",
+    "https://github.com/erkamyaman/rust-anything",
     "https://github.com/eternity4719/HowToLiveBetter",
     "https://github.com/eternityspring/shuohao-skills",
     "https://github.com/expo/exact",
@@ -3483,12 +3484,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Lobsters Picks",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "url": "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "AI & Machine Learning",
       "title": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast"
@@ -3540,6 +3535,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: An ASCII cell aquarium for your terminal",
       "url": "https://news.ycombinator.com/item?id=50541047"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "AI & Machine Learning",
+      "title": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything"
     }
   ]
 }
