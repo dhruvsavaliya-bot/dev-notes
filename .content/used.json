@@ -1757,6 +1757,7 @@
     "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-MLX",
     "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
     "https://huggingface.co/ornith-ai/Ornith-1.0-35B",
+    "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF",
     "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
     "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF",
     "https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
@@ -3468,12 +3469,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Other Cool Projects",
-      "title": "jhaizhou-ops/S2Arm",
-      "url": "https://github.com/jhaizhou-ops/S2Arm"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Black Ops II statically recompiled to native...",
       "url": "https://news.ycombinator.com/item?id=50449891"
@@ -3525,6 +3520,12 @@
       "subcat": "Other Cool Projects",
       "title": "Gambekears/tableauERP",
       "url": "https://github.com/Gambekears/tableauERP"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Models & Datasets",
+      "title": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
+      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF"
     }
   ]
 }
