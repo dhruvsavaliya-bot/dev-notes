@@ -1189,6 +1189,7 @@
     "https://github.com/kaishi00/hermes-conduit",
     "https://github.com/karatektus/pl_mail",
     "https://github.com/kasothaphie/GenRecon",
+    "https://github.com/kborer/cells/",
     "https://github.com/kelos-dev/kelos",
     "https://github.com/kerlenton/bootgpt",
     "https://github.com/kirodotdev/KiroCrew",
@@ -2999,6 +3000,7 @@
     "https://news.ycombinator.com/item?id=50532515",
     "https://news.ycombinator.com/item?id=50536565",
     "https://news.ycombinator.com/item?id=50538303",
+    "https://news.ycombinator.com/item?id=50541047",
     "https://news.ycombinator.com/item?id=50541568",
     "https://news.ycombinator.com/item?id=50544821",
     "https://news.ycombinator.com/item?id=50547583",
@@ -3481,12 +3483,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Models & Datasets",
-      "title": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
-      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Lobsters Picks",
       "title": "9/UX: a Macintosh-inspired desktop for 9front",
       "url": "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for"
@@ -3538,6 +3534,12 @@
       "subcat": "Models & Datasets",
       "title": "Angais/pixel-art-atlas-1.4m",
       "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: An ASCII cell aquarium for your terminal",
+      "url": "https://news.ycombinator.com/item?id=50541047"
     }
   ]
 }

@@ -797,6 +797,15 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Discussion:** https://news.ycombinator.com/item?id=50611593
 - **Link:** https://chszlab.github.io/AgenticAlgorithmEngineering/
 
+**Added 2026-11-29**
+
+### [Show HN: An ASCII cell aquarium for your terminal](https://github.com/kborer/cells/)
+- **Source:** github.com | **Posted:** 2026-11-18 | **By:** kborer
+- **Community:** 70 points, 24 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50541047
+- **Link:** https://github.com/kborer/cells/
+
 
 ## Productivity
 
