@@ -883,6 +883,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/unsloth/MiniMax-H3-GGUF
 
+**Added 2026-11-28**
+
+### [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)
+- **Stats:** 1,643 likes | 3,621,301 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-11-20
+- **Tags:** gguf, conversational, image-text-to-text, moe, unsloth, endpoints_compatible
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
+
 
 ## LLMs
 

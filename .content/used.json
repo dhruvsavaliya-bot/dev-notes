@@ -1773,6 +1773,7 @@
     "https://huggingface.co/thejagstudio/tessera-small",
     "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "https://huggingface.co/thinkingmachines/Inkling-Small",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/LFM2.5-24B-A2B-GGUF",
     "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
     "https://huggingface.co/unsloth/Qwen-Image-2.1-GGUF",
@@ -3475,12 +3476,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Other Cool Projects",
-      "title": "akitaonrails/ai-book-2026",
-      "url": "https://github.com/akitaonrails/ai-book-2026"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Lobsters Picks",
       "title": "The State of Allocators in 2026 - Finally Stabilised",
       "url": "https://lobste.rs/s/u746hs/state_allocators_2026_finally"
@@ -3532,6 +3527,12 @@
       "subcat": "Other Cool Projects",
       "title": "Supermedo/uncharted_pc",
       "url": "https://github.com/Supermedo/uncharted_pc"
+    },
+    {
+      "date": "2026-11-28",
+      "subcat": "Models & Datasets",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     }
   ]
 }
