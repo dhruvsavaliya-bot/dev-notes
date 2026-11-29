@@ -1471,6 +1471,7 @@
     "https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer",
     "https://github.com/xerj-org/xerj",
     "https://github.com/xiaobright/dsh-anchored-standard",
+    "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
     "https://github.com/xm486/YukiHub",
     "https://github.com/xuchonglang/investing-for-beginners",
     "https://github.com/xweiba/location-spoofer",
@@ -3514,12 +3515,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Clean Code & Best Practices",
-      "title": "Common Mistakes Laravel Developers Make (And How to...",
-      "url": "https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Hacker News Picks",
       "title": "Inkling 2 Mini",
       "url": "https://news.ycombinator.com/item?id=50581260"
@@ -3571,6 +3566,12 @@
       "subcat": "Models & Datasets",
       "title": "nvidia/PhysicalAI-Human-1M-100K",
       "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Other Cool Projects",
+      "title": "xiaoerofficial021-collab/FlowHMR-Windows",
+      "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows"
     }
   ]
 }

@@ -807,6 +807,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~84 stars/day since launch.
 - **Link:** https://github.com/DhvanilPatel/swarm-cursors
 
+**Added 2026-11-30**
+
+### [xiaoerofficial021-collab/FlowHMR-Windows](https://github.com/xiaoerofficial021-collab/FlowHMR-Windows)
+- **Stats:** 848 stars | 81 forks | 6 open issues
+- **Language:** Python | **Created:** 2026-11-09 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** FlowHMR for Windows: video-based motion capture, 3D preview, and motion export.
+- **Growth:** averaging ~40 stars/day since launch.
+- **Link:** https://github.com/xiaoerofficial021-collab/FlowHMR-Windows
+
 
 ## Web & Frontend
 
