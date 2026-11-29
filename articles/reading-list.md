@@ -516,6 +516,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50581260
 - **Link:** https://thinkingmachines.ai/news/inkling-2-mini/
 
+**Added 2026-11-29**
+
+### [Italy fines Meta $887M over Android users' data access](https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/)
+- **Source:** www.reuters.com | **Posted:** 2026-11-14 | **By:** giuliomagnifico
+- **Community:** 408 points, 313 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50497009
+- **Link:** https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/
+
 
 ## Lobsters Picks
 

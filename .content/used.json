@@ -2995,6 +2995,7 @@
     "https://news.ycombinator.com/item?id=50493251",
     "https://news.ycombinator.com/item?id=50494696",
     "https://news.ycombinator.com/item?id=50496787",
+    "https://news.ycombinator.com/item?id=50497009",
     "https://news.ycombinator.com/item?id=50497132",
     "https://news.ycombinator.com/item?id=50497589",
     "https://news.ycombinator.com/item?id=50499038",
@@ -3418,6 +3419,7 @@
     "https://www.redox-os.org/news/this-month-261031/",
     "https://www.redox-os.org/news/virtualized-redox/",
     "https://www.reuters.com/world/how-texas-student-blew-whistle-rogue-ai-hacking-attempt-2026-08-20/",
+    "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
     "https://www.rickmanelius.com/p/aidr-ai-didnt-read",
     "https://www.righto.com/2026/09/8087-microcode-reverse-engineering-fscale.html",
     "https://www.righto.com/2026/10/8087-addition-subtraction-microcode.html",
@@ -3506,12 +3508,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Models & Datasets",
-      "title": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-here...",
-      "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Other Cool Projects",
       "title": "DhvanilPatel/swarm-cursors",
       "url": "https://github.com/DhvanilPatel/swarm-cursors"
@@ -3563,6 +3559,12 @@
       "subcat": "AI & Machine Learning",
       "title": "t8y2/motty",
       "url": "https://github.com/t8y2/motty"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Hacker News Picks",
+      "title": "Italy fines Meta $887M over Android users' data access",
+      "url": "https://news.ycombinator.com/item?id=50497009"
     }
   ]
 }
