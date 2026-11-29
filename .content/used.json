@@ -1670,6 +1670,7 @@
     "https://huggingface.co/datasets/huggingface/badges",
     "https://huggingface.co/datasets/inclusionAI/ConceptEdit-12M",
     "https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h",
+    "https://huggingface.co/datasets/laion/laion-audio-xl",
     "https://huggingface.co/datasets/lmsys/chatbot_arena_conversations",
     "https://huggingface.co/datasets/m-a-p/Matrix",
     "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
@@ -3484,12 +3485,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "AI & Machine Learning",
-      "title": "INK-Q/agy-fast",
-      "url": "https://github.com/INK-Q/agy-fast"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Models & Datasets",
       "title": "unsloth/MiniMax-H3-GGUF",
       "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF"
@@ -3541,6 +3536,12 @@
       "subcat": "AI & Machine Learning",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Models & Datasets",
+      "title": "laion/laion-audio-xl",
+      "url": "https://huggingface.co/datasets/laion/laion-audio-xl"
     }
   ]
 }

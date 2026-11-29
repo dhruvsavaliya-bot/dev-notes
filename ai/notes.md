@@ -901,6 +901,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
 
+**Added 2026-11-29**
+
+### [laion/laion-audio-xl](https://huggingface.co/datasets/laion/laion-audio-xl)
+- **Stats:** 184 likes | 28,860 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-06
+- **Tags:** audio, audio-text, clap
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/laion/laion-audio-xl
+
 
 ## LLMs
 
