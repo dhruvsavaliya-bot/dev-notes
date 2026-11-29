@@ -519,6 +519,7 @@
     "https://dev.to/kernelpryanic/are-we-using-ai-at-the-wrong-scale-2klo",
     "https://dev.to/khalisollis/dependency-injection-how-some-people-quietly-program-themselves-into-your-identity-51j8",
     "https://dev.to/khalisollis/the-attention-trap-when-good-software-design-works-against-the-people-using-it-kbk",
+    "https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci",
     "https://dev.to/konark_13/vibe-coding-endgame-3bbn",
     "https://dev.to/kumuda/marigold-router-a-private-ofrenda-for-the-memories-we-refuse-to-lose-2e68",
     "https://dev.to/limonada/8-formas-de-fazer-networking-em-tecnologia-2ane",
@@ -3512,12 +3513,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: A decent text-to-image model trained for...",
-      "url": "https://news.ycombinator.com/item?id=50368208"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Hacker News Picks",
       "title": "Ubuntu still has not released patch for Linux 0day...",
       "url": "https://news.ycombinator.com/item?id=50341462"
@@ -3569,6 +3564,12 @@
       "subcat": "Hacker News Picks",
       "title": "Images 2.6",
       "url": "https://news.ycombinator.com/item?id=50372945"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Career & Craft",
+      "title": "Your Best Code Might Be Written While Youre Not Coding",
+      "url": "https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci"
     }
   ]
 }

@@ -920,6 +920,15 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Summary:** A Little Room to Breathe     I was polishing a few coffee cups behind the counter when the bell above...
 - **Link:** https://dev.to/thethirdcup/the-third-cup-you-dont-have-to-fly-that-high-3ehd
 
+**Added 2026-11-30**
+
+### [Your Best Code Might Be Written While You’re Not Coding](https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci)
+- **Author:** Khali Sollis | **Published:** Nov 12 | **Read time:** 9 min
+- **Community:** 87 reactions, 27 comments -- a top post in #career
+- **Tags:** programming, productivity, career, discuss
+- **Summary:** What neuroscience reveals about movement, creative thinking, and why stepping away from your screen...
+- **Link:** https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci
+
 
 ## Testing
 
