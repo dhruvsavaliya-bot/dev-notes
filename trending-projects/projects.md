@@ -464,6 +464,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~855 stars/day since launch.
 - **Link:** https://github.com/erkamyaman/rust-anything
 
+**Added 2026-11-29**
+
+### [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+- **Stats:** 24,675 stars | 9,114 forks | 56 open issues
+- **Language:** Go | **Created:** 2026-10-08 | **License:** AGPL-3.0
+- **Topics:** ai, ai-agents, artex, autonomous-agents, bug-bounty, docker
+- **What it is:** Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- **Growth:** averaging ~474 stars/day since launch.
+- **Link:** https://github.com/BaaRai/ARTEX
+
 
 ## Other Cool Projects
 

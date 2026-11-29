@@ -744,6 +744,7 @@
     "https://github.com/AprilNEA/OpenLogi",
     "https://github.com/AstrBotDevs/AstrBot-desktop",
     "https://github.com/Axolotl-Launcher/Axolotl",
+    "https://github.com/BaaRai/ARTEX",
     "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
     "https://github.com/BenMakesEverything/Pocket-Lab-Power-Supply",
     "https://github.com/BlackLabelHQ/SymphonyRecomp",
@@ -3487,12 +3488,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Lobsters Picks",
-      "title": "Searching for pedagogical materials on memory models",
-      "url": "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Other Cool Projects",
       "title": "Supermedo/uncharted_pc",
       "url": "https://github.com/Supermedo/uncharted_pc"
@@ -3544,6 +3539,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Luciole Mono  terminal font designed for...",
       "url": "https://news.ycombinator.com/item?id=50677091"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "AI & Machine Learning",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX"
     }
   ]
 }
