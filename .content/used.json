@@ -396,6 +396,7 @@
     "https://dev.to/adamthedeveloper/greatness-is-forged-by-limitation-e20",
     "https://dev.to/adamthedeveloper/understanding-over-origin-4685",
     "https://dev.to/adamthedeveloper/understanding-over-origin-the-missing-friction-55ag",
+    "https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem",
     "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
     "https://dev.to/ale3oula/what-do-you-build-when-you-can-build-anything-4eg0",
     "https://dev.to/anchildress1/i-asked-for-a-portfolio-but-got-a-filing-cabinet-4ef8",
@@ -3501,12 +3502,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Machine Learning",
-      "title": "A Two-Line Function Caught AI Collusion Better Than...",
-      "url": "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Lobsters Picks",
       "title": "Optimistic Update vs. Immediate Intent",
       "url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"
@@ -3558,6 +3553,12 @@
       "subcat": "Hacker News Picks",
       "title": "Ubuntu still has not released patch for Linux 0day...",
       "url": "https://news.ycombinator.com/item?id=50341462"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Clean Code & Best Practices",
+      "title": "Common Mistakes Laravel Developers Make (And How to...",
+      "url": "https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem"
     }
   ]
 }

@@ -972,3 +972,12 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Tags:** dotnet, csharp, architecture, cleancode
 - **Summary:** A practical guide to Clean Architecture folder structure, project organization, and dependency...
 - **Link:** https://dev.to/mashrulhaque/how-to-design-a-maintainable-net-solution-structure-for-growing-teams-284n
+
+**Added 2026-11-29**
+
+### [Common Mistakes Laravel Developers Make (And How to Avoid Them)](https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem)
+- **Author:** Lakashya Upadhyay | **Published:** Mar 27 | **Read time:** 9 min
+- **Community:** 76 reactions, 0 comments -- a top post in #cleancode
+- **Tags:** laravelbestpractices, laravelmistakes, phpdevelopment, cleancode
+- **Summary:** “Controllers should coordinate, not decide.”   Every Laravel developer, from juniors to seasoned...
+- **Link:** https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem
