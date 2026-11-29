@@ -1036,6 +1036,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/Flaminis/Dalaran
 
+**Added 2026-11-29**
+
+### [meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT)
+- **Stats:** 748 stars | 59 forks | 31 open issues
+- **Language:** Rust | **Created:** 2026-11-10 | **License:** MIT
+- **Topics:** game-engine, global-illumination, graphics, metal, path-tracing, ray-tracing
+- **What it is:** Hardware ray-traced three.js: a real-time path tracer behind a three.js-style API. Rust + wgpu engine, TypeScript scene and gameplay packages.
+- **Growth:** averaging ~39 stars/day since launch.
+- **Link:** https://github.com/meshy-dev/ThreeRT
+
 
 ## Security
 

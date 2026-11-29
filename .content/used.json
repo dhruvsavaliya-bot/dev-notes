@@ -1236,6 +1236,7 @@
     "https://github.com/mcncarl/jianying-headless",
     "https://github.com/mekos2772/ios-location-spoofer",
     "https://github.com/mesamirh/MovieBox-Tui",
+    "https://github.com/meshy-dev/ThreeRT",
     "https://github.com/microsoft/intelligent-terminal",
     "https://github.com/microsoft/skill-recorder",
     "https://github.com/midesoft/rankGap",
@@ -3490,12 +3491,6 @@
   ],
   "recent": [
     {
-      "date": "2026-11-28",
-      "subcat": "Lobsters Picks",
-      "title": "Solaris Turnstiles",
-      "url": "https://lobste.rs/s/wrt9wm/solaris_turnstiles"
-    },
-    {
       "date": "2026-11-29",
       "subcat": "SQL & Databases",
       "title": "Show HN: Mason  A lightweight Postgres read-replica...",
@@ -3548,6 +3543,12 @@
       "subcat": "Lobsters Picks",
       "title": "Optimistic Update vs. Immediate Intent",
       "url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Backend & Infrastructure",
+      "title": "meshy-dev/ThreeRT",
+      "url": "https://github.com/meshy-dev/ThreeRT"
     }
   ]
 }
