@@ -910,6 +910,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/laion/laion-audio-xl
 
+**Added 2026-11-29**
+
+### [mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF](https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF)
+- **Stats:** 356 likes | 1,289,206 downloads
+- **Kind:** Hugging Face model | **Task:** n/a | **Created:** 2026-11-12
+- **Tags:** transformers, gguf, text-generation-inference, unsloth, qwen3_5, reasoning
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF
+
 
 ## LLMs
 
