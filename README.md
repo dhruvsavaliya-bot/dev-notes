@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2486 entries and counting** · Last updated: 2026-11-29
+**2487 entries and counting** · Last updated: 2026-11-29
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 507 |
 | [AI / LLM Notes](ai/notes.md) | 504 |
-| [Reading List](articles/reading-list.md) | 506 |
+| [Reading List](articles/reading-list.md) | 507 |
 | [Coding Tips](coding-tips/tips.md) | 504 |
 | [Language Notes](languages/notes.md) | 465 |
 
 ## Latest additions
 
+- **2026-11-29** · *Hacker News Picks* — [Images 2.6](https://news.ycombinator.com/item?id=50372945)
 - **2026-11-29** · *AI & Machine Learning* — [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
 - **2026-11-29** · *Rust* — [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)
 - **2026-11-29** · *Hacker News Picks* — [Italy fines Meta $887M over Android users' data access](https://news.ycombinator.com/item?id=50497009)
 - **2026-11-29** · *AI & Machine Learning* — [t8y2/motty](https://github.com/t8y2/motty)
-- **2026-11-29** · *Rust* — [aws/aws-emulator](https://github.com/aws/aws-emulator)
 
 ## How it works
 

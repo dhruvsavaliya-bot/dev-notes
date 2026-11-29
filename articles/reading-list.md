@@ -525,6 +525,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50497009
 - **Link:** https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/
 
+**Added 2026-11-29**
+
+### [Images 2.6](https://openai.com/index/introducing-images-2-6/)
+- **Source:** openai.com | **Posted:** 2026-11-04 | **By:** davidbarker
+- **Community:** 384 points, 238 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50372945
+- **Link:** https://openai.com/index/introducing-images-2-6/
+
 
 ## Lobsters Picks
 

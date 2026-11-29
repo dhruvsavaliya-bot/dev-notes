@@ -2927,6 +2927,7 @@
     "https://news.ycombinator.com/item?id=50366929",
     "https://news.ycombinator.com/item?id=50368208",
     "https://news.ycombinator.com/item?id=50369895",
+    "https://news.ycombinator.com/item?id=50372945",
     "https://news.ycombinator.com/item?id=50375354",
     "https://news.ycombinator.com/item?id=50377613",
     "https://news.ycombinator.com/item?id=50377661",
@@ -3098,6 +3099,7 @@
     "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
     "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+    "https://openai.com/index/introducing-images-2-6/",
     "https://openai.com/index/navier-stokes-solution/",
     "https://openai.com/index/openai-models-google-cloud/",
     "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
@@ -3510,12 +3512,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Models & Datasets",
-      "title": "Comfy-Org/MiniMax-Music-3",
-      "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Show & Ask HN",
       "title": "Show HN: A decent text-to-image model trained for...",
       "url": "https://news.ycombinator.com/item?id=50368208"
@@ -3567,6 +3563,12 @@
       "subcat": "AI & Machine Learning",
       "title": "google/elephant-goldfish-model",
       "url": "https://github.com/google/elephant-goldfish-model"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Hacker News Picks",
+      "title": "Images 2.6",
+      "url": "https://news.ycombinator.com/item?id=50372945"
     }
   ]
 }
