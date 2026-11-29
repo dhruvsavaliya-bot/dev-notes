@@ -2918,6 +2918,7 @@
     "https://news.ycombinator.com/item?id=50366117",
     "https://news.ycombinator.com/item?id=50366821",
     "https://news.ycombinator.com/item?id=50366929",
+    "https://news.ycombinator.com/item?id=50368208",
     "https://news.ycombinator.com/item?id=50369895",
     "https://news.ycombinator.com/item?id=50375354",
     "https://news.ycombinator.com/item?id=50377613",
@@ -3369,6 +3370,7 @@
     "https://www.kqed.org/news/12101534/california-farmers-are-struggling-to-sell-grapes-as-demand-for-wine-drops",
     "https://www.library.hbs.edu/working-knowledge/how-credit-card-rewards-became-multibillion-dollar-wealth-transfer",
     "https://www.linkedin.com/posts/robertseacord_balloting-has-completed-for-c26-unfortunately-activity-7519795140887035918-5PWL",
+    "https://www.linum.ai/field-notes/pjit-21k",
     "https://www.marginalia.nu/log/a_141_marginalia_update/",
     "https://www.meta.com/vr-glasses/",
     "https://www.minimax.io/blog/minimax-m31f",
@@ -3497,12 +3499,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Luciole Mono  terminal font designed for...",
-      "url": "https://news.ycombinator.com/item?id=50677091"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "AI & Machine Learning",
       "title": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX"
@@ -3554,6 +3550,12 @@
       "subcat": "Models & Datasets",
       "title": "Comfy-Org/MiniMax-Music-3",
       "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: A decent text-to-image model trained for...",
+      "url": "https://news.ycombinator.com/item?id=50368208"
     }
   ]
 }

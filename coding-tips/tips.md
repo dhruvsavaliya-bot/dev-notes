@@ -815,6 +815,15 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Discussion:** https://news.ycombinator.com/item?id=50677091
 - **Link:** https://scriptor-pro.github.io/luciole-mono/
 
+**Added 2026-11-29**
+
+### [Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)](https://www.linum.ai/field-notes/pjit-21k)
+- **Source:** www.linum.ai | **Posted:** 2026-11-04 | **By:** schopra909
+- **Community:** 287 points, 30 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50368208
+- **Link:** https://www.linum.ai/field-notes/pjit-21k
+
 
 ## Productivity
 
