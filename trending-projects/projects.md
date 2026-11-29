@@ -494,6 +494,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~310 stars/day since launch.
 - **Link:** https://github.com/google/elephant-goldfish-model
 
+**Added 2026-11-30**
+
+### [nexu-io/opengame](https://github.com/nexu-io/opengame)
+- **Stats:** 3,479 stars | 535 forks | 83 open issues
+- **Language:** TypeScript | **Created:** 2026-11-25 | **License:** Apache-2.0
+- **Topics:** agent-skills, ai-agents, ai-game-generator, claude-code, codex, deepseek
+- **What it is:** The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
+- **Growth:** averaging ~695 stars/day since launch.
+- **Link:** https://github.com/nexu-io/opengame
+
 
 ## Other Cool Projects
 
