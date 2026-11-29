@@ -257,6 +257,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~27 stars/day since launch.
 - **Link:** https://github.com/aoci-spec/aoci-code
 
+**Added 2026-11-29**
+
+### [agentnativeinc/v2](https://github.com/agentnativeinc/v2)
+- **Stats:** 403 stars | 35 forks | 5 open issues
+- **Language:** Go | **Created:** 2026-11-23 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Version control for video projects made with coding agents
+- **Growth:** averaging ~67 stars/day since launch.
+- **Link:** https://github.com/agentnativeinc/v2
+
 
 ## PHP
 

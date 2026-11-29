@@ -973,6 +973,7 @@
     "https://github.com/adonis-singh/re4",
     "https://github.com/adrbn/bo2-mac",
     "https://github.com/agent-substrate/substrate",
+    "https://github.com/agentnativeinc/v2",
     "https://github.com/agno-agi/agno",
     "https://github.com/agupta07505/SmartIsland",
     "https://github.com/ahmetomerv/photoc",
@@ -3495,12 +3496,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "AI & Machine Learning",
-      "title": "erkamyaman/rust-anything",
-      "url": "https://github.com/erkamyaman/rust-anything"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Models & Datasets",
       "title": "laion/laion-audio-xl",
       "url": "https://huggingface.co/datasets/laion/laion-audio-xl"
@@ -3552,6 +3547,12 @@
       "subcat": "Other Cool Projects",
       "title": "DhvanilPatel/swarm-cursors",
       "url": "https://github.com/DhvanilPatel/swarm-cursors"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Go",
+      "title": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2"
     }
   ]
 }
