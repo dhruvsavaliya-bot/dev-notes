@@ -484,6 +484,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~66 stars/day since launch.
 - **Link:** https://github.com/t8y2/motty
 
+**Added 2026-11-29**
+
+### [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
+- **Stats:** 23,919 stars | 1,768 forks | 167 open issues
+- **Language:** Python | **Created:** 2026-09-13 | **License:** Apache-2.0
+- **Topics:** agent-skills, ai-agents, antigravity, claude-code, claude-code-plugin, claude-skills
+- **What it is:** Open-source plugin for designing and reviewing software with agents
+- **Growth:** averaging ~310 stars/day since launch.
+- **Link:** https://github.com/google/elephant-goldfish-model
+
 
 ## Other Cool Projects
 

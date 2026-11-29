@@ -1138,6 +1138,7 @@
     "https://github.com/golang/go/issues/45624",
     "https://github.com/golang/go/issues/82345",
     "https://github.com/google-research/tabfm",
+    "https://github.com/google/elephant-goldfish-model",
     "https://github.com/gufo-org/gufo",
     "https://github.com/guillaumemeyer/watermarks-remover",
     "https://github.com/gulivan/worker755",
@@ -3509,12 +3510,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Go",
-      "title": "agentnativeinc/v2",
-      "url": "https://github.com/agentnativeinc/v2"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Models & Datasets",
       "title": "Comfy-Org/MiniMax-Music-3",
       "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3"
@@ -3566,6 +3561,12 @@
       "subcat": "Rust",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "AI & Machine Learning",
+      "title": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model"
     }
   ]
 }
