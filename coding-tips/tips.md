@@ -806,6 +806,15 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Discussion:** https://news.ycombinator.com/item?id=50541047
 - **Link:** https://github.com/kborer/cells/
 
+**Added 2026-11-29**
+
+### [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)
+- **Source:** scriptor-pro.github.io | **Posted:** 2026-11-28 | **By:** BaudouinVH
+- **Community:** 156 points, 58 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50677091
+- **Link:** https://scriptor-pro.github.io/luciole-mono/
+
 
 ## Productivity
 

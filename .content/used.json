@@ -3043,6 +3043,7 @@
     "https://news.ycombinator.com/item?id=50659841",
     "https://news.ycombinator.com/item?id=50663261",
     "https://news.ycombinator.com/item?id=50663595",
+    "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3162,6 +3163,7 @@
     "https://scottaaronson.blog/?p=10169",
     "https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds/",
     "https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/",
+    "https://scriptor-pro.github.io/luciole-mono/",
     "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
     "https://sebsite.pw/w/20260728-cow.html",
     "https://sebsite.pw/w/20260925-errno.html",
@@ -3485,12 +3487,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Models & Datasets",
-      "title": "unsloth/MiniMax-H3-GGUF",
-      "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Lobsters Picks",
       "title": "Searching for pedagogical materials on memory models",
       "url": "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on"
@@ -3542,6 +3538,12 @@
       "subcat": "Models & Datasets",
       "title": "laion/laion-audio-xl",
       "url": "https://huggingface.co/datasets/laion/laion-audio-xl"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Luciole Mono  terminal font designed for...",
+      "url": "https://news.ycombinator.com/item?id=50677091"
     }
   ]
 }
