@@ -411,6 +411,7 @@
     "https://dev.to/aws-builders/from-fresher-to-cloud-architect-how-to-start-your-aws-cloud-journey-1l3i",
     "https://dev.to/aws-builders/per-agent-cost-tracking-for-multi-agent-ai-on-aws-10eg",
     "https://dev.to/aws/lost-in-the-ai-hype-i-started-small-2a72",
+    "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd",
     "https://dev.to/ayush_singh321/i-made-my-rag-safer-it-got-worse-under-load-3olm",
     "https://dev.to/ayush_singh_9b0d83152be5b/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd",
     "https://dev.to/ben/long-live-rails-3p21",
@@ -3488,12 +3489,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Other Cool Projects",
-      "title": "Supermedo/uncharted_pc",
-      "url": "https://github.com/Supermedo/uncharted_pc"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Models & Datasets",
       "title": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
@@ -3545,6 +3540,12 @@
       "subcat": "AI & Machine Learning",
       "title": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Machine Learning",
+      "title": "A Two-Line Function Caught AI Collusion Better Than...",
+      "url": "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd"
     }
   ]
 }
