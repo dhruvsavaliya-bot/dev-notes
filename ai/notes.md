@@ -937,6 +937,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K
 
+**Added 2026-11-30**
+
+### [Digitaluz/uzbek-language-corpus](https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus)
+- **Stats:** 277 likes | 4,295 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-18
+- **Tags:** uzbek, pretraining, latin, cyrillic
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus
+
 
 ## LLMs
 

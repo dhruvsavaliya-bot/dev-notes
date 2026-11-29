@@ -1617,6 +1617,7 @@
     "https://huggingface.co/datasets/CMRobot/MotionDecode",
     "https://huggingface.co/datasets/CodeDevX/Vibe-Coding-Instruct",
     "https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces",
+    "https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus",
     "https://huggingface.co/datasets/Einsia/RoboUniverse-10K",
     "https://huggingface.co/datasets/FineEnvs/SmolDataEnvs",
     "https://huggingface.co/datasets/FlyRank/internship-warehouse",
@@ -3515,12 +3516,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Hacker News Picks",
-      "title": "Inkling 2 Mini",
-      "url": "https://news.ycombinator.com/item?id=50581260"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Rust",
       "title": "aws/aws-emulator",
       "url": "https://github.com/aws/aws-emulator"
@@ -3572,6 +3567,12 @@
       "subcat": "Other Cool Projects",
       "title": "xiaoerofficial021-collab/FlowHMR-Windows",
       "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Models & Datasets",
+      "title": "Digitaluz/uzbek-language-corpus",
+      "url": "https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus"
     }
   ]
 }
