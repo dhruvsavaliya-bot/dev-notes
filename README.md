@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2488 entries and counting** · Last updated: 2026-11-30
+**2489 entries and counting** · Last updated: 2026-11-30
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 507 |
-| [AI / LLM Notes](ai/notes.md) | 504 |
+| [AI / LLM Notes](ai/notes.md) | 505 |
 | [Reading List](articles/reading-list.md) | 507 |
 | [Coding Tips](coding-tips/tips.md) | 505 |
 | [Language Notes](languages/notes.md) | 465 |
 
 ## Latest additions
 
+- **2026-11-30** · *Models & Datasets* — [nvidia/PhysicalAI-Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K)
 - **2026-11-30** · *Career & Craft* — [Your Best Code Might Be Written While Youre Not Coding](https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci)
 - **2026-11-29** · *Hacker News Picks* — [Images 2.6](https://news.ycombinator.com/item?id=50372945)
 - **2026-11-29** · *AI & Machine Learning* — [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
 - **2026-11-29** · *Rust* — [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)
-- **2026-11-29** · *Hacker News Picks* — [Italy fines Meta $887M over Android users' data access](https://news.ycombinator.com/item?id=50497009)
 
 ## How it works
 

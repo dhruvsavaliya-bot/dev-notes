@@ -1702,6 +1702,7 @@
     "https://huggingface.co/datasets/nvidia/Open-SWE-Traces",
     "https://huggingface.co/datasets/nvidia/OpenH-RF",
     "https://huggingface.co/datasets/nvidia/OpenMathInstruct-2",
+    "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
     "https://huggingface.co/datasets/nvidia/simready-assets",
     "https://huggingface.co/datasets/nvidia/simready-central-library",
     "https://huggingface.co/datasets/open-r1/codeforces-cots",
@@ -3513,12 +3514,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Hacker News Picks",
-      "title": "Ubuntu still has not released patch for Linux 0day...",
-      "url": "https://news.ycombinator.com/item?id=50341462"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Clean Code & Best Practices",
       "title": "Common Mistakes Laravel Developers Make (And How to...",
       "url": "https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem"
@@ -3570,6 +3565,12 @@
       "subcat": "Career & Craft",
       "title": "Your Best Code Might Be Written While Youre Not Coding",
       "url": "https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Models & Datasets",
+      "title": "nvidia/PhysicalAI-Human-1M-100K",
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K"
     }
   ]
 }

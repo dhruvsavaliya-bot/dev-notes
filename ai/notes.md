@@ -928,6 +928,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Comfy-Org/MiniMax-Music-3
 
+**Added 2026-11-30**
+
+### [nvidia/PhysicalAI-Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K)
+- **Stats:** 292 likes | 45,507 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-04
+- **Tags:** robotics, physical-ai, egocentric-video, human-demonstrations, stereo, hand-tracking
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K
+
 
 ## LLMs
 
