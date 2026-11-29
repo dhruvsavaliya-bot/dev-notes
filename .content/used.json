@@ -1006,6 +1006,7 @@
     "https://github.com/anubhavmalhotra/r2d2-tv",
     "https://github.com/anywhere-labs/deepseek-harness-desktop",
     "https://github.com/anywhere-labs/dsh-desktop",
+    "https://github.com/aoci-spec/aoci-code",
     "https://github.com/apache/ossie",
     "https://github.com/ardatan/graphql-tools",
     "https://github.com/arjunskumar/Robotics_CPP_Notes",
@@ -3492,12 +3493,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "SQL & Databases",
-      "title": "Show HN: Mason  A lightweight Postgres read-replica...",
-      "url": "https://news.ycombinator.com/item?id=50630294"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Models & Datasets",
       "title": "Angais/pixel-art-atlas-1.4m",
       "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m"
@@ -3549,6 +3544,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "meshy-dev/ThreeRT",
       "url": "https://github.com/meshy-dev/ThreeRT"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Go",
+      "title": "aoci-spec/aoci-code",
+      "url": "https://github.com/aoci-spec/aoci-code"
     }
   ]
 }

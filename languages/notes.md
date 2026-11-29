@@ -247,6 +247,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/hcofqi/probabilistic_data_structures_go_part_2
 - **Link:** https://antonz.org/probabilistic-data-structures-2/
 
+**Added 2026-11-29**
+
+### [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)
+- **Stats:** 3,109 stars | 282 forks | 26 open issues
+- **Language:** Go | **Created:** 2026-08-08 | **License:** NOASSERTION
+- **Topics:** agent-memory, agents-md, ai-coding, ai-context, claude-code, code-indexing
+- **What it is:** A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
+- **Growth:** averaging ~27 stars/day since launch.
+- **Link:** https://github.com/aoci-spec/aoci-code
+
 
 ## PHP
 
