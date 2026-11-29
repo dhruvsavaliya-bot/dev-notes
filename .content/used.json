@@ -1023,6 +1023,7 @@
     "https://github.com/astroautomata/PySR",
     "https://github.com/atlas-vtt/atlas-vtt",
     "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+    "https://github.com/aws/aws-emulator",
     "https://github.com/ayghri/i-have-adhd",
     "https://github.com/azerioid/azerioid-stack-manager",
     "https://github.com/b-nnett/grok-bot-0.18-reconstructed",
@@ -3504,12 +3505,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Backend & Infrastructure",
-      "title": "meshy-dev/ThreeRT",
-      "url": "https://github.com/meshy-dev/ThreeRT"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Go",
       "title": "aoci-spec/aoci-code",
       "url": "https://github.com/aoci-spec/aoci-code"
@@ -3561,6 +3556,12 @@
       "subcat": "Hacker News Picks",
       "title": "Inkling 2 Mini",
       "url": "https://news.ycombinator.com/item?id=50581260"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Rust",
+      "title": "aws/aws-emulator",
+      "url": "https://github.com/aws/aws-emulator"
     }
   ]
 }

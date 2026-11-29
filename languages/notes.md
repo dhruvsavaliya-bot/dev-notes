@@ -214,6 +214,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50397017
 - **Link:** https://www.infohawk.com/news/2026-11-05-scamwich-restaurant-skimming
 
+**Added 2026-11-29**
+
+### [aws/aws-emulator](https://github.com/aws/aws-emulator)
+- **Stats:** 10,254 stars | 523 forks | 633 open issues
+- **Language:** Rust | **Created:** 2026-09-11 | **License:** CC0-1.0
+- **Topics:** none listed
+- **What it is:** AWS Emulator is a local emulator of the AWS APIs.
+- **Growth:** averaging ~129 stars/day since launch.
+- **Link:** https://github.com/aws/aws-emulator
+
 
 ## Go
 
