@@ -700,6 +700,7 @@
     "https://frankwiles.com/posts/i-got-targeted/",
     "https://frantic.im/mirage/",
     "https://freedns.afraid.org/",
+    "https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432",
     "https://furifont.antfu.me/",
     "https://futhark-lang.org/blog/2026-10-14-defining-division.html",
     "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
@@ -2894,6 +2895,7 @@
     "https://news.ycombinator.com/item?id=50339913",
     "https://news.ycombinator.com/item?id=50340088",
     "https://news.ycombinator.com/item?id=50341174",
+    "https://news.ycombinator.com/item?id=50341462",
     "https://news.ycombinator.com/item?id=50344861",
     "https://news.ycombinator.com/item?id=50345712",
     "https://news.ycombinator.com/item?id=50346153",
@@ -3499,12 +3501,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "AI & Machine Learning",
-      "title": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Machine Learning",
       "title": "A Two-Line Function Caught AI Collusion Better Than...",
       "url": "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd"
@@ -3556,6 +3552,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: A decent text-to-image model trained for...",
       "url": "https://news.ycombinator.com/item?id=50368208"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Hacker News Picks",
+      "title": "Ubuntu still has not released patch for Linux 0day...",
+      "url": "https://news.ycombinator.com/item?id=50341462"
     }
   ]
 }

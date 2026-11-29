@@ -498,6 +498,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50643158
 - **Link:** https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
 
+**Added 2026-11-29**
+
+### [Ubuntu still has not released patch for Linux 0day RCE in almost 3 weeks](https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432)
+- **Source:** freenode.net | **Posted:** 2026-11-02 | **By:** majorchord
+- **Community:** 629 points, 223 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50341462
+- **Link:** https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432
+
 
 ## Lobsters Picks
 
