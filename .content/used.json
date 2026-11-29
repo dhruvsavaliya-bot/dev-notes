@@ -1421,6 +1421,7 @@
     "https://github.com/trailofbits/CoBRA",
     "https://github.com/triglav-os/gem",
     "https://github.com/trinodb/trino",
+    "https://github.com/trustno1-coder/VIctory-NVIDIA",
     "https://github.com/trycompai/crm",
     "https://github.com/trypostit/trypost",
     "https://github.com/typesafe-ai/skills",
@@ -3508,12 +3509,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Other Cool Projects",
-      "title": "DhvanilPatel/swarm-cursors",
-      "url": "https://github.com/DhvanilPatel/swarm-cursors"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Go",
       "title": "agentnativeinc/v2",
       "url": "https://github.com/agentnativeinc/v2"
@@ -3565,6 +3560,12 @@
       "subcat": "Hacker News Picks",
       "title": "Italy fines Meta $887M over Android users' data access",
       "url": "https://news.ycombinator.com/item?id=50497009"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Rust",
+      "title": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     }
   ]
 }
