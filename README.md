@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2482 entries and counting** · Last updated: 2026-11-29
+**2483 entries and counting** · Last updated: 2026-11-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 505 |
+| [Trending Projects](trending-projects/projects.md) | 506 |
 | [AI / LLM Notes](ai/notes.md) | 504 |
 | [Reading List](articles/reading-list.md) | 505 |
 | [Coding Tips](coding-tips/tips.md) | 504 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-11-29** · *AI & Machine Learning* — [t8y2/motty](https://github.com/t8y2/motty)
 - **2026-11-29** · *Rust* — [aws/aws-emulator](https://github.com/aws/aws-emulator)
 - **2026-11-29** · *Hacker News Picks* — [Inkling 2 Mini](https://news.ycombinator.com/item?id=50581260)
 - **2026-11-29** · *Clean Code & Best Practices* — [Common Mistakes Laravel Developers Make (And How to...](https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem)
 - **2026-11-29** · *Hacker News Picks* — [Ubuntu still has not released patch for Linux 0day...](https://news.ycombinator.com/item?id=50341462)
-- **2026-11-29** · *Show & Ask HN* — [Show HN: A decent text-to-image model trained for...](https://news.ycombinator.com/item?id=50368208)
 
 ## How it works
 

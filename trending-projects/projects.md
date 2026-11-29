@@ -474,6 +474,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~474 stars/day since launch.
 - **Link:** https://github.com/BaaRai/ARTEX
 
+**Added 2026-11-29**
+
+### [t8y2/motty](https://github.com/t8y2/motty)
+- **Stats:** 2,532 stars | 215 forks | 326 open issues
+- **Language:** Go | **Created:** 2026-10-22 | **License:** Apache-2.0
+- **Topics:** ai-assistant, golang, native, port-forwarding, rdp, sftp
+- **What it is:** SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.
+- **Growth:** averaging ~66 stars/day since launch.
+- **Link:** https://github.com/t8y2/motty
+
 
 ## Other Cool Projects
 
