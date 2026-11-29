@@ -3027,6 +3027,7 @@
     "https://news.ycombinator.com/item?id=50559719",
     "https://news.ycombinator.com/item?id=50563148",
     "https://news.ycombinator.com/item?id=50577613",
+    "https://news.ycombinator.com/item?id=50581260",
     "https://news.ycombinator.com/item?id=50583761",
     "https://news.ycombinator.com/item?id=50585962",
     "https://news.ycombinator.com/item?id=50588982",
@@ -3254,6 +3255,7 @@
     "https://thenumb.at/Syl-Intro/",
     "https://theremin.bizibah.com/",
     "https://thill.me/2026/09/11/what-i-did-at-rc.html",
+    "https://thinkingmachines.ai/news/inkling-2-mini/",
     "https://thomasdullien.github.io/posts/2026-08-21-three-important-steps-in-my-maturation-process/",
     "https://tildeweb.nl/~michiel/python-on-my-wrist.html",
     "https://tinygo.org/blog/2026/tinygo-0.42-recover-is-real/",
@@ -3502,12 +3504,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Lobsters Picks",
-      "title": "Optimistic Update vs. Immediate Intent",
-      "url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Backend & Infrastructure",
       "title": "meshy-dev/ThreeRT",
       "url": "https://github.com/meshy-dev/ThreeRT"
@@ -3559,6 +3555,12 @@
       "subcat": "Clean Code & Best Practices",
       "title": "Common Mistakes Laravel Developers Make (And How to...",
       "url": "https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Hacker News Picks",
+      "title": "Inkling 2 Mini",
+      "url": "https://news.ycombinator.com/item?id=50581260"
     }
   ]
 }

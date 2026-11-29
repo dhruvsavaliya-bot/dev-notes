@@ -507,6 +507,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50341462
 - **Link:** https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432
 
+**Added 2026-11-29**
+
+### [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/)
+- **Source:** thinkingmachines.ai | **Posted:** 2026-11-20 | **By:** jasondavies
+- **Community:** 1488 points, 297 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50581260
+- **Link:** https://thinkingmachines.ai/news/inkling-2-mini/
+
 
 ## Lobsters Picks
 
