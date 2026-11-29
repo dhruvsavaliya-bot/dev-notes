@@ -1539,6 +1539,7 @@
     "https://huggingface.co/Comfy-Org/Idol",
     "https://huggingface.co/Comfy-Org/MOSS-Image",
     "https://huggingface.co/Comfy-Org/MiniMax-H3",
+    "https://huggingface.co/Comfy-Org/MiniMax-Music-3",
     "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged",
     "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B",
     "https://huggingface.co/DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
@@ -3496,12 +3497,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Models & Datasets",
-      "title": "laion/laion-audio-xl",
-      "url": "https://huggingface.co/datasets/laion/laion-audio-xl"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Luciole Mono  terminal font designed for...",
       "url": "https://news.ycombinator.com/item?id=50677091"
@@ -3553,6 +3548,12 @@
       "subcat": "Go",
       "title": "agentnativeinc/v2",
       "url": "https://github.com/agentnativeinc/v2"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Models & Datasets",
+      "title": "Comfy-Org/MiniMax-Music-3",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3"
     }
   ]
 }
