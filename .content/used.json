@@ -766,6 +766,7 @@
     "https://github.com/Dataherald/dataherald",
     "https://github.com/DavidHDev/canvas-ui",
     "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+    "https://github.com/DhvanilPatel/swarm-cursors",
     "https://github.com/Dingo-Shenanigans/ReSkate",
     "https://github.com/Dodaios/ste80-humanizer",
     "https://github.com/Draculabo/AntigravityManager",
@@ -3494,12 +3495,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: An ASCII cell aquarium for your terminal",
-      "url": "https://news.ycombinator.com/item?id=50541047"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "AI & Machine Learning",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything"
@@ -3551,6 +3546,12 @@
       "subcat": "Models & Datasets",
       "title": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-here...",
       "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Other Cool Projects",
+      "title": "DhvanilPatel/swarm-cursors",
+      "url": "https://github.com/DhvanilPatel/swarm-cursors"
     }
   ]
 }

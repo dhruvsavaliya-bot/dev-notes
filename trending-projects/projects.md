@@ -777,6 +777,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~54 stars/day since launch.
 - **Link:** https://github.com/Supermedo/uncharted_pc
 
+**Added 2026-11-29**
+
+### [DhvanilPatel/swarm-cursors](https://github.com/DhvanilPatel/swarm-cursors)
+- **Stats:** 3,890 stars | 430 forks | 20 open issues
+- **Language:** JavaScript | **Created:** 2026-10-14 | **License:** None
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~84 stars/day since launch.
+- **Link:** https://github.com/DhvanilPatel/swarm-cursors
+
 
 ## Web & Frontend
 
