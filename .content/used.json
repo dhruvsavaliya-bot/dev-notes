@@ -1946,6 +1946,7 @@
     "https://lobste.rs/s/bk5nfs/distributed_high_performance_blob",
     "https://lobste.rs/s/bmmj1e/let_s_build_brain",
     "https://lobste.rs/s/bqllfe/your_cryptography_conspiracy_theory_is",
+    "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent",
     "https://lobste.rs/s/brdwr2/redox_ring_buffers_project_summary",
     "https://lobste.rs/s/brrnpm/outside_scope_our_support",
     "https://lobste.rs/s/c0xw18/atomvm_2025_year_review",
@@ -3152,6 +3153,7 @@
     "https://research.meta.ai/blog/muse-wonder",
     "https://rikiyat.github.io/blog/weight-space-programming/",
     "https://robert.ocallahan.org/2026/09/goodbye-google.html",
+    "https://romshark.github.io/ux-immediate-intent/",
     "https://root.cern.ch/cling",
     "https://rtfeldman.com/fp-vs-c",
     "https://runarcn.no/android-to-linux/",
@@ -3489,12 +3491,6 @@
   "recent": [
     {
       "date": "2026-11-28",
-      "subcat": "Models & Datasets",
-      "title": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-    },
-    {
-      "date": "2026-11-28",
       "subcat": "Lobsters Picks",
       "title": "Solaris Turnstiles",
       "url": "https://lobste.rs/s/wrt9wm/solaris_turnstiles"
@@ -3546,6 +3542,12 @@
       "subcat": "Machine Learning",
       "title": "A Two-Line Function Caught AI Collusion Better Than...",
       "url": "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd"
+    },
+    {
+      "date": "2026-11-29",
+      "subcat": "Lobsters Picks",
+      "title": "Optimistic Update vs. Immediate Intent",
+      "url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"
     }
   ]
 }

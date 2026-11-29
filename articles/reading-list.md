@@ -915,6 +915,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/wrt9wm/solaris_turnstiles
 - **Link:** https://rdmsr.github.io/writing/turnstiles/
 
+**Added 2026-11-29**
+
+### [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
+- **Source:** romshark.github.io | **Posted:** 2026-11-28 | **By:** henvic
+- **Community:** 21 score, 3 comments on Lobsters
+- **Tags:** web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent
+- **Link:** https://romshark.github.io/ux-immediate-intent/
+
 
 ## Security
 
