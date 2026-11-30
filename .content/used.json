@@ -1278,6 +1278,7 @@
     "https://github.com/modelflare-ai/AnyModelBot",
     "https://github.com/morganlinton/BeautifulRust",
     "https://github.com/mottopanikeiku/doomformer",
+    "https://github.com/mromidev/claude-animated-shorts",
     "https://github.com/mshumer/Claude-of-Duty",
     "https://github.com/n4ze3m/tiny-voca",
     "https://github.com/n8n-io/nod",
@@ -3557,12 +3558,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Lobsters Picks",
-      "title": "I wrote a (free) book on Quantum Computing for...",
-      "url": "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Research Papers",
       "title": "FRESCO: A Novel Consistency Control for Asynchronous...",
       "url": "http://arxiv.org/abs/2611.11238v1"
@@ -3614,6 +3609,12 @@
       "subcat": "Lobsters Picks",
       "title": "Roc version 0.1.0, eight years in the making",
       "url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Other Cool Projects",
+      "title": "mromidev/claude-animated-shorts",
+      "url": "https://github.com/mromidev/claude-animated-shorts"
     }
   ]
 }

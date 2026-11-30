@@ -887,6 +887,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~309 stars/day since launch.
 - **Link:** https://github.com/deepseek-ai/chat-demo
 
+**Added 2026-11-30**
+
+### [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts)
+- **Stats:** 5,665 stars | 1,138 forks | 26 open issues
+- **Language:** TypeScript | **Created:** 2026-11-01 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion
+- **Growth:** averaging ~195 stars/day since launch.
+- **Link:** https://github.com/mromidev/claude-animated-shorts
+
 
 ## Web & Frontend
 
