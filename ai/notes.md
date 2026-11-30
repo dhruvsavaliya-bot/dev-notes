@@ -966,6 +966,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus
 
+**Added 2026-11-30**
+
+### [prism-ml/Ternary-Bonsai-27B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf)
+- **Stats:** 1,458 likes | 26,736 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-07-04
+- **Tags:** llama.cpp, gguf, conversational, ternary, 2-bit, llama-cpp
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf
+
 
 ## LLMs
 
