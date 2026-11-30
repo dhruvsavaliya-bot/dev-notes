@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2501 entries and counting** · Last updated: 2026-11-30
+**2502 entries and counting** · Last updated: 2026-11-30
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 508 |
 | [Reading List](articles/reading-list.md) | 510 |
 | [Coding Tips](coding-tips/tips.md) | 505 |
-| [Language Notes](languages/notes.md) | 466 |
+| [Language Notes](languages/notes.md) | 467 |
 
 ## Latest additions
 
+- **2026-11-30** · *JavaScript* — [sebattfg/ZeroScript-Free](https://github.com/sebattfg/ZeroScript-Free)
 - **2026-11-30** · *AI & Machine Learning* — [n8n-io/nod](https://github.com/n8n-io/nod)
 - **2026-11-30** · *Lobsters Picks* — [BugStage - Git web server and discussions board for...](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions)
 - **2026-11-30** · *JavaScript* — [BOMWiki/partmode](https://github.com/BOMWiki/partmode)
 - **2026-11-30** · *Other Cool Projects* — [Leviidev/Henge](https://github.com/Leviidev/Henge)
-- **2026-11-30** · *Hacker News Picks* — [Borland's DOS compilers, rebuilt from their own...](https://news.ycombinator.com/item?id=50687448)
 
 ## How it works
 

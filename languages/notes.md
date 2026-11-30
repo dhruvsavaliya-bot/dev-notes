@@ -117,6 +117,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/BOMWiki/partmode
 
+**Added 2026-11-30**
+
+### [sebattfg/ZeroScript-Free](https://github.com/sebattfg/ZeroScript-Free)
+- **Stats:** 464 stars | 71 forks | 114 open issues
+- **Language:** JavaScript | **Created:** 2026-06-06 | **License:** GPL-3.0
+- **Topics:** ai-agent, browser-extension, deepseek, luau, mcp, roblox
+- **What it is:** ZeroScript Free: Turn ChatGPT, DeepSeek, Gemini, Kimi, GLM, Qwen, Arena or Meta AI into a Roblox Studio agent. Browser extension + local bridge. Read/edit scripts, run Luau, generate assets, all from chat. Robust agentic loop. No terminal needed.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/sebattfg/ZeroScript-Free
+
 
 ## Rust
 
