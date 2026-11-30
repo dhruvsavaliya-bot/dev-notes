@@ -1060,6 +1060,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~25 stars/day since launch.
 - **Link:** https://github.com/justrach/nanoui
 
+**Added 2026-12-01**
+
+### [seanhowarthdev/Roam-Control](https://github.com/seanhowarthdev/Roam-Control)
+- **Stats:** 2,221 stars | 356 forks | 19 open issues
+- **Language:** N/A | **Created:** 2026-09-04 | **License:** NOASSERTION
+- **Topics:** developer-tools, ios, iphone, location-simulation, mapkit, swiftui
+- **What it is:** Choose, test and move an iPhone’s reported location. Available for independent sideloading.
+- **Growth:** averaging ~25 stars/day since launch.
+- **Link:** https://github.com/seanhowarthdev/Roam-Control
+
 
 ## Developer Tools
 
