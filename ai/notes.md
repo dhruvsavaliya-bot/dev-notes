@@ -454,6 +454,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.29909v1
 
+**Added 2026-11-30**
+
+### [HookEvo: A Framework for Coordinated Plugin Evolution on Hook-Enabled Agent Runtimes](http://arxiv.org/abs/2611.27294v1)
+- **Authors:** Shengze Huang, Yanyu Mao, Xiaofei Yu, Baoshen Guo et al.
+- **Published:** 2026-11-20 | **Primary category:** cs.SE
+- **Categories:** cs.AI, cs.SE
+- **Abstract:** Repairing failures in tool-using agents can require coordinated changes to how the harness interprets tool receipts, assembles context, and checks actions. We introduce HookEvo, a framework that uses an existing agent runtime's lifecycle hooks to evolve task-specific harnesses. We instantiate HookEvo on DeepSeek Harness. In each round, a separate improver diagnoses failures from execution traces and proposes a candidate. HookEvo evaluates the candidate against the current harness on matched task...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.27294v1
+
 
 ## Models & Datasets
 

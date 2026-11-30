@@ -160,6 +160,7 @@
     "http://arxiv.org/abs/2611.26824v1",
     "http://arxiv.org/abs/2611.27056v1",
     "http://arxiv.org/abs/2611.27077v1",
+    "http://arxiv.org/abs/2611.27294v1",
     "http://arxiv.org/abs/2611.27567v1",
     "http://arxiv.org/abs/2611.29354v1",
     "http://arxiv.org/abs/2611.29909v1",
@@ -3517,12 +3518,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "AI & Machine Learning",
-      "title": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "Hacker News Picks",
       "title": "Italy fines Meta $887M over Android users' data access",
       "url": "https://news.ycombinator.com/item?id=50497009"
@@ -3574,6 +3569,12 @@
       "subcat": "AI & Machine Learning",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Research Papers",
+      "title": "HookEvo: A Framework for Coordinated Plugin Evolution...",
+      "url": "http://arxiv.org/abs/2611.27294v1"
     }
   ]
 }

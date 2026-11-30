@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2492 entries and counting** · Last updated: 2026-11-30
+**2493 entries and counting** · Last updated: 2026-11-30
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 509 |
-| [AI / LLM Notes](ai/notes.md) | 506 |
+| [AI / LLM Notes](ai/notes.md) | 507 |
 | [Reading List](articles/reading-list.md) | 507 |
 | [Coding Tips](coding-tips/tips.md) | 505 |
 | [Language Notes](languages/notes.md) | 465 |
 
 ## Latest additions
 
+- **2026-11-30** · *Research Papers* — [HookEvo: A Framework for Coordinated Plugin Evolution...](http://arxiv.org/abs/2611.27294v1)
 - **2026-11-30** · *AI & Machine Learning* — [nexu-io/opengame](https://github.com/nexu-io/opengame)
 - **2026-11-30** · *Models & Datasets* — [Digitaluz/uzbek-language-corpus](https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus)
 - **2026-11-30** · *Other Cool Projects* — [xiaoerofficial021-collab/FlowHMR-Windows](https://github.com/xiaoerofficial021-collab/FlowHMR-Windows)
 - **2026-11-30** · *Models & Datasets* — [nvidia/PhysicalAI-Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K)
-- **2026-11-30** · *Career & Craft* — [Your Best Code Might Be Written While Youre Not Coding](https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci)
 
 ## How it works
 
