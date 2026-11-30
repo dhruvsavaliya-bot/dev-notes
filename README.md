@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2498 entries and counting** · Last updated: 2026-11-30
+**2499 entries and counting** · Last updated: 2026-11-30
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 508 |
 | [Reading List](articles/reading-list.md) | 509 |
 | [Coding Tips](coding-tips/tips.md) | 505 |
-| [Language Notes](languages/notes.md) | 465 |
+| [Language Notes](languages/notes.md) | 466 |
 
 ## Latest additions
 
+- **2026-11-30** · *JavaScript* — [BOMWiki/partmode](https://github.com/BOMWiki/partmode)
 - **2026-11-30** · *Other Cool Projects* — [Leviidev/Henge](https://github.com/Leviidev/Henge)
 - **2026-11-30** · *Hacker News Picks* — [Borland's DOS compilers, rebuilt from their own...](https://news.ycombinator.com/item?id=50687448)
 - **2026-11-30** · *Research Papers* — [Backtracking Agent Applications Security Incidents](http://arxiv.org/abs/2611.26525v1)
 - **2026-11-30** · *Other Cool Projects* — [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0)
-- **2026-11-30** · *Hacker News Picks* — [Google Antigravity ACP using "custom-agent" consumes...](https://news.ycombinator.com/item?id=50686688)
 
 ## How it works
 

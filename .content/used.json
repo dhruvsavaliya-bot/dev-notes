@@ -750,6 +750,7 @@
     "https://github.com/AprilNEA/OpenLogi",
     "https://github.com/AstrBotDevs/AstrBot-desktop",
     "https://github.com/Axolotl-Launcher/Axolotl",
+    "https://github.com/BOMWiki/partmode",
     "https://github.com/BaaRai/ARTEX",
     "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
     "https://github.com/BenMakesEverything/Pocket-Lab-Power-Supply",
@@ -3525,12 +3526,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Models & Datasets",
-      "title": "nvidia/PhysicalAI-Human-1M-100K",
-      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Other Cool Projects",
       "title": "xiaoerofficial021-collab/FlowHMR-Windows",
       "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows"
@@ -3582,6 +3577,12 @@
       "subcat": "Other Cool Projects",
       "title": "Leviidev/Henge",
       "url": "https://github.com/Leviidev/Henge"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "JavaScript",
+      "title": "BOMWiki/partmode",
+      "url": "https://github.com/BOMWiki/partmode"
     }
   ]
 }

@@ -107,6 +107,16 @@ Top community posts, organized by programming language.
 - **Summary:** ...
 - **Link:** https://dev.to/thebitforge/10-javascript-console-methods-you-didnt-know-existed-and-how-theyll-save-you-hours-of-debugging-4a7c
 
+**Added 2026-11-30**
+
+### [BOMWiki/partmode](https://github.com/BOMWiki/partmode)
+- **Stats:** 434 stars | 28 forks | 11 open issues
+- **Language:** JavaScript | **Created:** 2026-08-06 | **License:** AGPL-3.0
+- **Topics:** 3d, 3d-cad, 3d-modeling, ai-agents, brep, browser-cad
+- **What it is:** Open-source, local-first 3D parametric CAD that runs in the browser for people and permissioned typed agents, powered by OpenCascade WASM.
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/BOMWiki/partmode
+
 
 ## Rust
 
