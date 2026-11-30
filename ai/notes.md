@@ -474,6 +474,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.26525v1
 
+**Added 2026-11-30**
+
+### [FRESCO: A Novel Consistency Control for Asynchronous Pipeline Parallel Training](http://arxiv.org/abs/2611.11238v1)
+- **Authors:** Dongyeop Lee, Namhoon Lee
+- **Published:** 2026-11-08 | **Primary category:** cs.DC
+- **Categories:** cs.LG, cs.AI, cs.DC
+- **Abstract:** Asynchronous pipeline parallelism can accelerate distributed model training, but suffers from instability caused by inconsistent gradient computations. We identify a fundamental source of this inconsistency: error signals are coupled to forward-time features, not just parameter states. This means that parameters may evolve as long as they preserve forward-equivalence. Leveraging this insight, we introduce FRESCO, which frames asynchronous updates as a constrained optimization problem: it finds t...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.11238v1
+
 
 ## Models & Datasets
 
