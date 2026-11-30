@@ -504,6 +504,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~695 stars/day since launch.
 - **Link:** https://github.com/nexu-io/opengame
 
+**Added 2026-11-30**
+
+### [n8n-io/nod](https://github.com/n8n-io/nod)
+- **Stats:** 5,286 stars | 773 forks | 121 open issues
+- **Language:** TypeScript | **Created:** 2026-09-25 | **License:** Apache-2.0
+- **Topics:** agents, ai-agent, ai-assistant, anthropic, automation, browser-automation
+- **What it is:** Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+- **Growth:** averaging ~80 stars/day since launch.
+- **Link:** https://github.com/n8n-io/nod
+
 
 ## Other Cool Projects
 
