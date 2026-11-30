@@ -1654,6 +1654,7 @@
     "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train",
     "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
     "https://huggingface.co/datasets/HumynLabs/airline-customersupport-Hinglish-audio",
+    "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill",
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
     "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
@@ -3569,12 +3570,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Productivity",
-      "title": "How do you truly stand out in Tech?",
-      "url": "https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Lobsters Picks",
       "title": "Roc version 0.1.0, eight years in the making",
       "url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making"
@@ -3626,6 +3621,12 @@
       "subcat": "Lobsters Picks",
       "title": "My website is now its own social media account",
       "url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Models & Datasets",
+      "title": "Jackrong/Qwen3.8-2.4T-A95B-Distill",
+      "url": "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill"
     }
   ]
 }

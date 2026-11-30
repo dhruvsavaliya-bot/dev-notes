@@ -1021,6 +1021,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark
 
+**Added 2026-12-01**
+
+### [Jackrong/Qwen3.8-2.4T-A95B-Distill](https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill)
+- **Stats:** 163 likes | 362 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-21
+- **Tags:** reasoning, distillation, code, chain-of-thought, qwen3.8-max, qwen
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill
+
 
 ## LLMs
 
