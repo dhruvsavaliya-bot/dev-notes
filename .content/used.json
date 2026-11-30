@@ -326,6 +326,7 @@
     "https://bsandro.tech/posts/simple-netbsd-webserver/",
     "https://buf.build/blog/protobuf-lsp",
     "https://bugs.chromium.org/p/chromium/issues/detail?id=896897&desc=2#c23",
+    "https://bugstage.dev",
     "https://bui.preetham.top/charts/",
     "https://bun.com/blog/bun-v1.4",
     "https://burntsushi.net/jiff/",
@@ -2018,6 +2019,7 @@
     "https://lobste.rs/s/elmy67/15_million_web_servers_on_one_vm_smoltcp",
     "https://lobste.rs/s/eoibah/iroh_global_content_discovery",
     "https://lobste.rs/s/ep5vsq/beating_compiler_at_signed_32_bit",
+    "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions",
     "https://lobste.rs/s/erkjnx/gist_go_concurrency",
     "https://lobste.rs/s/ezl1sa/running_law_firm_on_free_software_2026",
     "https://lobste.rs/s/f1nsnm/hacking_t_mobile_sidekick_20_years_too",
@@ -3526,12 +3528,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Other Cool Projects",
-      "title": "xiaoerofficial021-collab/FlowHMR-Windows",
-      "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Models & Datasets",
       "title": "Digitaluz/uzbek-language-corpus",
       "url": "https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus"
@@ -3583,6 +3579,12 @@
       "subcat": "JavaScript",
       "title": "BOMWiki/partmode",
       "url": "https://github.com/BOMWiki/partmode"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Lobsters Picks",
+      "title": "BugStage - Git web server and discussions board for...",
+      "url": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"
     }
   ]
 }

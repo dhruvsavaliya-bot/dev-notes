@@ -979,6 +979,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent
 - **Link:** https://romshark.github.io/ux-immediate-intent/
 
+**Added 2026-11-30**
+
+### [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
+- **Source:** bugstage.dev | **Posted:** 2026-11-28 | **By:** telemachus
+- **Community:** 49 score, 7 comments on Lobsters
+- **Tags:** vcs
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions
+- **Link:** https://bugstage.dev
+
 
 ## Security
 
