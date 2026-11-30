@@ -322,6 +322,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer
 - **Link:** https://www.cs.cmu.edu/learn/index
 
+**Added 2026-12-01**
+
+### [My website is now its own social media account](https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account)
+- **Source:** stephanhagemann.com | **Posted:** 2026-11-30 | **By:** hongminhee
+- **Community:** 20 score, 8 comments on Lobsters
+- **Tags:** web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media
+- **Link:** https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account
+
 
 ## Show & Ask HN
 

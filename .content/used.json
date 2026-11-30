@@ -2174,6 +2174,7 @@
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
     "https://lobste.rs/s/qcgjpu/kolibri_sovereign_open_weight_model",
     "https://lobste.rs/s/qi1bxu/tinygo_0_42_recover_is_real",
+    "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
     "https://lobste.rs/s/qn61ip/open_source_clean_room_reimplementation",
     "https://lobste.rs/s/qsvspv/pidgin_3_0_alpha_4_2_98_0_has_been_released",
     "https://lobste.rs/s/qvbkpa/ruby_central_s_destructive_legacy",
@@ -3278,6 +3279,7 @@
     "https://stackoverflow.com/questions/50966676/why-do-arm-chips-have-an-instruction-with-javascript-in-the-name-fjcvtzs",
     "https://stalw.art/blog/stalwart-1-0/",
     "https://stealmybitcoin.com/",
+    "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account",
     "https://stillwet.art/",
     "https://stitcher.io/blog/new-in-php-85",
     "https://stitcher.io/blog/php-in-2021",
@@ -3567,12 +3569,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Other Cool Projects",
-      "title": "deepseek-ai/chat-demo",
-      "url": "https://github.com/deepseek-ai/chat-demo"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Productivity",
       "title": "How do you truly stand out in Tech?",
       "url": "https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a"
@@ -3624,6 +3620,12 @@
       "subcat": "Other Cool Projects",
       "title": "LukasNiessen/ArchUnitPython",
       "url": "https://github.com/LukasNiessen/ArchUnitPython"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Lobsters Picks",
+      "title": "My website is now its own social media account",
+      "url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media"
     }
   ]
 }
