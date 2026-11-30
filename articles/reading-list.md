@@ -1019,6 +1019,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/6eokxr/gram_3_6_1_released
 - **Link:** https://gram-editor.com/posts/release-3.6.1/
 
+**Added 2026-11-30**
+
+### [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
+- **Source:** rtfeldman.com | **Posted:** 2026-11-30 | **By:** rtfeldman
+- **Community:** 28 score, 6 comments on Lobsters
+- **Tags:** release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making
+- **Link:** https://rtfeldman.com/roc-0.1.0
+
 
 ## Security
 

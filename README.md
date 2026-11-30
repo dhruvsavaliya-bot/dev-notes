@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2521 entries and counting** · Last updated: 2026-11-30
+**2522 entries and counting** · Last updated: 2026-11-30
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 515 |
 | [AI / LLM Notes](ai/notes.md) | 513 |
-| [Reading List](articles/reading-list.md) | 515 |
+| [Reading List](articles/reading-list.md) | 516 |
 | [Coding Tips](coding-tips/tips.md) | 511 |
 | [Language Notes](languages/notes.md) | 467 |
 
 ## Latest additions
 
+- **2026-11-30** · *Lobsters Picks* — [Roc version 0.1.0, eight years in the making](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making)
 - **2026-11-30** · *Productivity* — [How do you truly stand out in Tech?](https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a)
 - **2026-11-30** · *Other Cool Projects* — [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo)
 - **2026-11-30** · *Lobsters Picks* — [Gram 3.6.1 released](https://lobste.rs/s/6eokxr/gram_3_6_1_released)
 - **2026-11-30** · *Productivity* — [The Great Claude Code Leak of 2026: Accident...](https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm)
-- **2026-11-30** · *Show & Ask HN* — [Ask HN: Apple suspended my dev account 69 days ago...](https://news.ycombinator.com/item?id=50697631)
 
 ## How it works
 
