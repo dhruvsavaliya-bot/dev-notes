@@ -278,6 +278,16 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Discussion:** https://lobste.rs/s/hge0sd/browser_tabs_as_container_runtime
 - **Link:** https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime
 
+**Added 2026-11-30**
+
+### [Go proposal tracker](https://antonz.org/go-proposals/)
+- **Source:** antonz.org | **Posted:** 2026-11-29 | **By:** cgrinds
+- **Community:** 26 score, 3 comments on Lobsters
+- **Tags:** go
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/rrfyeb/go_proposal_tracker
+- **Link:** https://antonz.org/go-proposals/
+
 
 ## Show & Ask HN
 
