@@ -1902,6 +1902,7 @@
     "https://lightbulbcomputer.com/",
     "https://lilianweng.github.io/posts/2026-07-04-harness/",
     "https://lineageos.org/Changelog-32/",
+    "https://linebender.org/blog/next-100-guis/",
     "https://linus.dev/posts/kiesel-devlog-15/",
     "https://llama.app",
     "https://lobste.rs/s/05xrj8/we_have_traits_at_home",
@@ -2076,6 +2077,7 @@
     "https://lobste.rs/s/iii8sl/micro_language_implementation_calcium",
     "https://lobste.rs/s/ily7as/programming_isn_t_special",
     "https://lobste.rs/s/imdwmj/pandas_should_go_extinct",
+    "https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis",
     "https://lobste.rs/s/iotaty/state_simd_rust_2026",
     "https://lobste.rs/s/ipplhe/how_are_you_dealing_with_all_negative_side",
     "https://lobste.rs/s/iqhxz6/i_was_wrong_about_dark_mode",
@@ -3545,12 +3547,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Lobsters Picks",
-      "title": "the normalization of inexplicable failures",
-      "url": "https://lobste.rs/s/wzli60/normalization_inexplicable_failures"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Models & Datasets",
       "title": "KeremTT/FABLE-5.2-MAX-DATABASE",
       "url": "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE"
@@ -3602,6 +3598,12 @@
       "subcat": "Research Papers",
       "title": "FRESCO: A Novel Consistency Control for Asynchronous...",
       "url": "http://arxiv.org/abs/2611.11238v1"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Lobsters Picks",
+      "title": "Advice for the next 100 Rust GUIs",
+      "url": "https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis"
     }
   ]
 }
