@@ -1667,6 +1667,7 @@
     "https://huggingface.co/datasets/OpenGVLab/ShareGPT-4o",
     "https://huggingface.co/datasets/PentesterFlow/OffsecCyber",
     "https://huggingface.co/datasets/Qwen/BlenderWorld",
+    "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark",
     "https://huggingface.co/datasets/ShadenA/MathNet",
     "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
     "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
@@ -3565,12 +3566,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Productivity",
-      "title": "The Great Claude Code Leak of 2026: Accident...",
-      "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Lobsters Picks",
       "title": "Gram 3.6.1 released",
       "url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released"
@@ -3622,6 +3617,12 @@
       "subcat": "Lobsters Picks",
       "title": "Carnegie Mellon's School of Computer Science is...",
       "url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Models & Datasets",
+      "title": "Rapidata/image-to-video-robot-manipulation-human-feedba...",
+      "url": "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark"
     }
   ]
 }

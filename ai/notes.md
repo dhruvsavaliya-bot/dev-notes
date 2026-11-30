@@ -1012,6 +1012,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/basis-ai/basis-conversations-1500
 
+**Added 2026-12-01**
+
+### [Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark](https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark)
+- **Stats:** 136 likes | 1,029 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-25
+- **Tags:** rapidata, benchmark, benchmark.ai, dreamgen, robotics, robot-manipulation
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark
+
 
 ## LLMs
 
