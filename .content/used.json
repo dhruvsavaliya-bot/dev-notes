@@ -775,6 +775,7 @@
     "https://github.com/Dodaios/ste80-humanizer",
     "https://github.com/Draculabo/AntigravityManager",
     "https://github.com/Droid-Deck/DroidDeck",
+    "https://github.com/Edge0-AI/Edge0",
     "https://github.com/EpicGames/lore",
     "https://github.com/EverMind-AI/Raven",
     "https://github.com/EvoMap/AutoResearch",
@@ -3520,12 +3521,6 @@
   "recent": [
     {
       "date": "2026-11-29",
-      "subcat": "Rust",
-      "title": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
-    },
-    {
-      "date": "2026-11-29",
       "subcat": "AI & Machine Learning",
       "title": "google/elephant-goldfish-model",
       "url": "https://github.com/google/elephant-goldfish-model"
@@ -3577,6 +3572,12 @@
       "subcat": "Hacker News Picks",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes...",
       "url": "https://news.ycombinator.com/item?id=50686688"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Other Cool Projects",
+      "title": "Edge0-AI/Edge0",
+      "url": "https://github.com/Edge0-AI/Edge0"
     }
   ]
 }

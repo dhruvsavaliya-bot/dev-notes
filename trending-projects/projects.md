@@ -827,6 +827,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~40 stars/day since launch.
 - **Link:** https://github.com/xiaoerofficial021-collab/FlowHMR-Windows
 
+**Added 2026-11-30**
+
+### [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0)
+- **Stats:** 11,013 stars | 1,676 forks | 15 open issues
+- **Language:** C++ | **Created:** 2026-09-08 | **License:** Apache-2.0
+- **Topics:** edge-ai, foundation-model, on-device-ai
+- **What it is:** Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.
+- **Growth:** averaging ~132 stars/day since launch.
+- **Link:** https://github.com/Edge0-AI/Edge0
+
 
 ## Web & Frontend
 
