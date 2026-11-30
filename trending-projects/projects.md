@@ -897,6 +897,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~195 stars/day since launch.
 - **Link:** https://github.com/mromidev/claude-animated-shorts
 
+**Added 2026-12-01**
+
+### [LukasNiessen/ArchUnitPython](https://github.com/LukasNiessen/ArchUnitPython)
+- **Stats:** 485 stars | 8 forks | 19 open issues
+- **Language:** Python | **Created:** 2026-04-01 | **License:** MIT
+- **Topics:** architecture, architecture-rules, architecture-test, architecture-tests, archunit, claude-code
+- **What it is:** ArchUnitPython is an architecture testing library. Specify and ensure architecture rules in your Python app. Easy setup and pipeline integration.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/LukasNiessen/ArchUnitPython
+
 
 ## Web & Frontend
 
