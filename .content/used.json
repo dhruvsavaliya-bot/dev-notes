@@ -1100,6 +1100,7 @@
     "https://github.com/deeplethe/utopia",
     "https://github.com/deepseek-ai/DeepInfer",
     "https://github.com/deepseek-ai/DeepSpec",
+    "https://github.com/deepseek-ai/chat-demo",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/deepseek-ai/dsh-superagent-prototype",
     "https://github.com/denoland/celld",
@@ -3553,12 +3554,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Backend",
-      "title": "Which OpenAPI Codegen Should You Choose in 2026?...",
-      "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "AI & Machine Learning",
       "title": "SourceWeft/SourceWeft",
       "url": "https://github.com/SourceWeft/SourceWeft"
@@ -3610,6 +3605,12 @@
       "subcat": "Lobsters Picks",
       "title": "Gram 3.6.1 released",
       "url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Other Cool Projects",
+      "title": "deepseek-ai/chat-demo",
+      "url": "https://github.com/deepseek-ai/chat-demo"
     }
   ]
 }

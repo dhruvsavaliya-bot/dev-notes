@@ -877,6 +877,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~97 stars/day since launch.
 - **Link:** https://github.com/Leviidev/Henge
 
+**Added 2026-11-30**
+
+### [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo)
+- **Stats:** 5,572 stars | 1,345 forks | 1 open issues
+- **Language:** TypeScript | **Created:** 2026-11-12 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Chat Demo
+- **Growth:** averaging ~309 stars/day since launch.
+- **Link:** https://github.com/deepseek-ai/chat-demo
+
 
 ## Web & Frontend
 
