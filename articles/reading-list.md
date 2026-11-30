@@ -534,6 +534,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50372945
 - **Link:** https://openai.com/index/introducing-images-2-6/
 
+**Added 2026-11-30**
+
+### [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- **Source:** github.com | **Posted:** 2026-11-29 | **By:** bloopernova
+- **Community:** 584 points, 291 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50686688
+- **Link:** https://github.com/google-antigravity/antigravity-cli/issues/1890
+
 
 ## Lobsters Picks
 
