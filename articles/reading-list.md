@@ -1051,6 +1051,15 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Summary:** Two cafés, both completely full at 8:15 on a Monday. Both are about to turn away the next person...
 - **Link:** https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh
 
+**Added 2026-11-30**
+
+### [Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥](https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c)
+- **Author:** nyaomaru | **Published:** Nov 25 | **Read time:** 9 min
+- **Community:** 99 reactions, 45 comments -- a top post in #backend
+- **Tags:** typescript, frontend, backend, webdev
+- **Summary:** Hoi hoi!  I'm @nyaomaru, a frontend engineer who loves TypeScript, OSS, and getting lost in forests...
+- **Link:** https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c
+
 
 ## DevOps & Cloud
 

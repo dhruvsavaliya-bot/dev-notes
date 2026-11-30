@@ -559,6 +559,7 @@
     "https://dev.to/nazar-boyko/the-junior-developer-pipeline-is-broken-and-ai-broke-it-1aai",
     "https://dev.to/nazar-boyko/typescript-7-went-native-what-actually-changes-and-what-doesnt-6b3",
     "https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l",
+    "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
     "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
     "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0",
     "https://dev.to/nikolas_dimitroulakis_d23/we-described-our-api-twice-once-for-humans-once-for-agents-4e4g",
@@ -3539,12 +3540,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Lobsters Picks",
-      "title": "BugStage - Git web server and discussions board for...",
-      "url": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "AI & Machine Learning",
       "title": "n8n-io/nod",
       "url": "https://github.com/n8n-io/nod"
@@ -3596,6 +3591,12 @@
       "subcat": "Models & Datasets",
       "title": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
       "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Backend",
+      "title": "Which OpenAPI Codegen Should You Choose in 2026?...",
+      "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c"
     }
   ]
 }
