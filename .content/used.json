@@ -1719,6 +1719,7 @@
     "https://huggingface.co/datasets/nvidia/Open-SWE-Traces",
     "https://huggingface.co/datasets/nvidia/OpenH-RF",
     "https://huggingface.co/datasets/nvidia/OpenMathInstruct-2",
+    "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
     "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
     "https://huggingface.co/datasets/nvidia/simready-assets",
     "https://huggingface.co/datasets/nvidia/simready-central-library",
@@ -3538,12 +3539,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "JavaScript",
-      "title": "BOMWiki/partmode",
-      "url": "https://github.com/BOMWiki/partmode"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Lobsters Picks",
       "title": "BugStage - Git web server and discussions board for...",
       "url": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"
@@ -3595,6 +3590,12 @@
       "subcat": "AI & Machine Learning",
       "title": "himovo/movo",
       "url": "https://github.com/himovo/movo"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Models & Datasets",
+      "title": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D"
     }
   ]
 }

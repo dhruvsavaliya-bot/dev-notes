@@ -984,6 +984,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE
 
+**Added 2026-11-30**
+
+### [nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D)
+- **Stats:** 64 likes | 7,079 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-15
+- **Tags:** foundation4d
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D
+
 
 ## LLMs
 
