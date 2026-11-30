@@ -1009,6 +1009,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis
 - **Link:** https://linebender.org/blog/next-100-guis/
 
+**Added 2026-11-30**
+
+### [Gram 3.6.1 released](https://gram-editor.com/posts/release-3.6.1/)
+- **Source:** gram-editor.com | **Posted:** 2026-11-29 | **By:** FedericoSchonborn
+- **Community:** 29 score, 3 comments on Lobsters
+- **Tags:** editors, release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/6eokxr/gram_3_6_1_released
+- **Link:** https://gram-editor.com/posts/release-3.6.1/
+
 
 ## Security
 

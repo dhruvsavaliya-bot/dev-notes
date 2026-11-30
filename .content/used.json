@@ -1532,6 +1532,7 @@
     "https://google.github.io/styleguide/rustguide.html",
     "https://gpuopen.com/learn/ray-tracing-massive-amounts-animated-geometry/",
     "https://grafana.com/grafana/download",
+    "https://gram-editor.com/posts/release-3.6.1/",
     "https://gregoire.dev/writing/gus/",
     "https://groups.google.com/g/golang-announce/c/PCoQcdxoScw",
     "https://hackerbooks.org",
@@ -1941,6 +1942,7 @@
     "https://lobste.rs/s/5yga7r/gem_for_linux_provides_classic_graphical",
     "https://lobste.rs/s/62loik/systemd_loves_rust",
     "https://lobste.rs/s/67ygvv/new_go_json_api_twice_as_fast_1_5x_slower",
+    "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
     "https://lobste.rs/s/6laoto/road_iroh_1_0",
     "https://lobste.rs/s/6ntoqr/css_tricks_has_new_owner",
     "https://lobste.rs/s/6ole9g/if_you_love_website_back_it_up",
@@ -3551,12 +3553,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Models & Datasets",
-      "title": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
-      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Backend",
       "title": "Which OpenAPI Codegen Should You Choose in 2026?...",
       "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c"
@@ -3608,6 +3604,12 @@
       "subcat": "Productivity",
       "title": "The Great Claude Code Leak of 2026: Accident...",
       "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Lobsters Picks",
+      "title": "Gram 3.6.1 released",
+      "url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released"
     }
   ]
 }
