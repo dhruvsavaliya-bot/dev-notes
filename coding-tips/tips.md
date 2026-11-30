@@ -933,6 +933,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** If you've ever pasted ten files into ChatGPT, asked for a fix, then manually copied the result back...
 - **Link:** https://dev.to/effessdev/a-vs-code-extension-to-turn-any-free-chatbot-website-into-an-ai-agent-kind-of-1n21
 
+**Added 2026-11-30**
+
+### [The Great Claude Code Leak of 2026: Accident, Incompetence, or the Best PR Stunt in AI History?](https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm)
+- **Author:** Varshith V Hegde | **Published:** Apr 1 | **Read time:** 14 min
+- **Community:** 206 reactions, 58 comments -- a top post in #productivity
+- **Tags:** webdev, ai, programming, productivity
+- **Summary:** TL;DR: On March 31, 2026, Anthropic accidentally shipped the entire source code of Claude Code to the...
+- **Link:** https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm
+
 
 ## Career & Craft
 

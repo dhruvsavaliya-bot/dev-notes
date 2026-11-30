@@ -629,6 +629,7 @@
     "https://dev.to/valyuai/how-to-use-jev-a-practical-guide-to-typesafes-system-one-model-g5e",
     "https://dev.to/varshithvhegde/i-built-a-chat-app-that-rewrites-its-own-ui-in-real-time-21m5",
     "https://dev.to/varshithvhegde/i-built-a-notebook-for-sharing-notes-that-doesnt-ask-you-to-sign-up-first-2ldd",
+    "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
     "https://dev.to/varshithvhegde/the-most-embarrassing-private-key-in-web-pki-history-f9b",
     "https://dev.to/wasp/after-5-years-wasp-10-is-coming-a-6-month-plan-for-our-full-stack-js-framework-4hlf",
     "https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2",
@@ -3550,12 +3551,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "AI & Machine Learning",
-      "title": "himovo/movo",
-      "url": "https://github.com/himovo/movo"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Models & Datasets",
       "title": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
       "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D"
@@ -3607,6 +3602,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Apple suspended my dev account 69 days ago...",
       "url": "https://news.ycombinator.com/item?id=50697631"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Productivity",
+      "title": "The Great Claude Code Leak of 2026: Accident...",
+      "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm"
     }
   ]
 }
