@@ -942,6 +942,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** TL;DR: On March 31, 2026, Anthropic accidentally shipped the entire source code of Claude Code to the...
 - **Link:** https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm
 
+**Added 2026-11-30**
+
+### [How do you truly stand out in Tech?](https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a)
+- **Author:** FrancisTRᴅᴇᴠ | **Published:** Nov 9 | **Read time:** 8 min
+- **Community:** 220 reactions, 115 comments -- a top post in #productivity
+- **Tags:** discuss, community, productivity, career
+- **Summary:** I am not going to lie to you, the market has been rough out there. There are layoffs across different...
+- **Link:** https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a
+
 
 ## Career & Craft
 
