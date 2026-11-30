@@ -719,6 +719,7 @@
     "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
     "https://gabrieloc.com/2026/09/15/perspective.html",
     "https://gamesbymason.com/blog/2024/6-years-in-rust-ama/#what-made-you-decide-to-use-rust",
+    "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
     "https://gatezh.com/posts/macos-secure-enclave-ssh-keys/",
     "https://gaultier.github.io/blog/you_inherited_a_legacy_cpp_codebase_now_what.html",
     "https://gegell.github.io/posts/factorio-rng/",
@@ -2175,6 +2176,7 @@
     "https://lobste.rs/s/qzfohf/how_run_city_builder_on_16_mhz",
     "https://lobste.rs/s/r8xecf/roku_launches_open_source_roku_lt_os_for",
     "https://lobste.rs/s/rb2ulg/oh_apparently_it_s_not_possible_portably",
+    "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
     "https://lobste.rs/s/rfcgkx/security_incident_on_hex_pm",
     "https://lobste.rs/s/rhoopo/migrating_from_github_codeberg",
     "https://lobste.rs/s/rlrfew/balloting_has_completed_for_c_26",
@@ -3560,12 +3562,6 @@
     {
       "date": "2026-11-30",
       "subcat": "Lobsters Picks",
-      "title": "Advice for the next 100 Rust GUIs",
-      "url": "https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis"
-    },
-    {
-      "date": "2026-11-30",
-      "subcat": "Lobsters Picks",
       "title": "Why I can't sell you a 1 email inbox",
       "url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"
     },
@@ -3616,6 +3612,12 @@
       "subcat": "Productivity",
       "title": "Who Are We Still Writing Technical Articles For?",
       "url": "https://dev.to/pascal_cescato_692b7a8a20/who-are-we-still-writing-technical-articles-for-i64"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Lobsters Picks",
+      "title": "I ported my Vulkan game engine to macOS in one day",
+      "url": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one"
     }
   ]
 }

@@ -1029,6 +1029,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making
 - **Link:** https://rtfeldman.com/roc-0.1.0
 
+**Added 2026-11-30**
+
+### [I ported my Vulkan game engine to macOS in one day](https://gamesbymason.com/blog/2026/porting-nyc-to-macos/)
+- **Source:** gamesbymason.com | **Posted:** 2026-11-29 | **By:** Miaourt
+- **Community:** 23 score, 7 comments on Lobsters
+- **Tags:** games, zig
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one
+- **Link:** https://gamesbymason.com/blog/2026/porting-nyc-to-macos/
+
 
 ## Security
 
