@@ -951,6 +951,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** I am not going to lie to you, the market has been rough out there. There are layoffs across different...
 - **Link:** https://dev.to/francistrdev/how-do-you-truly-stand-out-in-tech-478a
 
+**Added 2026-11-30**
+
+### [Who Are We Still Writing Technical Articles For?](https://dev.to/pascal_cescato_692b7a8a20/who-are-we-still-writing-technical-articles-for-i64)
+- **Author:** Pascal CESCATO | **Published:** Feb 17 | **Read time:** 6 min
+- **Community:** 73 reactions, 37 comments -- a top post in #productivity
+- **Tags:** career, discuss, productivity, writing
+- **Summary:** I recently read an article by @miracool asking the question: do people still genuinely care about technical articles? My answer is nuanced: yes, but not
+- **Link:** https://dev.to/pascal_cescato_692b7a8a20/who-are-we-still-writing-technical-articles-for-i64
+
 
 ## Career & Craft
 
