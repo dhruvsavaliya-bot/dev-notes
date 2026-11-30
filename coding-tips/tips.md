@@ -332,6 +332,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media
 - **Link:** https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account
 
+**Added 2026-12-01**
+
+### [Advent of Code 2026](https://adventofcode.com/2026/)
+- **Source:** adventofcode.com | **Posted:** 2026-11-30 | **By:** makishimu
+- **Community:** 72 score, 25 comments on Lobsters
+- **Tags:** event, programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ckfcg1/advent_code_2026
+- **Link:** https://adventofcode.com/2026/
+
 
 ## Show & Ask HN
 

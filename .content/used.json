@@ -204,6 +204,7 @@
     "https://acid.vegas/blog/pushing-the-limits-with-getaddrinfo/",
     "https://actualbudget.org/",
     "https://adrs.systems",
+    "https://adventofcode.com/2026/",
     "https://aerogramme.deuxfleurs.fr/blog/2026-quality-imap-part-1/",
     "https://aerogramme.deuxfleurs.fr/blog/2026-quality-imap-part-2/",
     "https://againstallodds.games/blog/2026/10/03/our-risc-v-emulator-pasriscv/",
@@ -2014,6 +2015,7 @@
     "https://lobste.rs/s/cezfqe/my_emacs_31_contributions",
     "https://lobste.rs/s/cf8mdy/openldk_bringing_java_world_into_common",
     "https://lobste.rs/s/chypzr/death_comes_for_xslt",
+    "https://lobste.rs/s/ckfcg1/advent_code_2026",
     "https://lobste.rs/s/cpf8w6/rust_for_cpython_python_language_summit",
     "https://lobste.rs/s/cquwex/flow_typing_new_lens_on_linearity",
     "https://lobste.rs/s/cqzwwg/london_meetup_nov_2026",
@@ -3571,12 +3573,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Other Cool Projects",
-      "title": "mromidev/claude-animated-shorts",
-      "url": "https://github.com/mromidev/claude-animated-shorts"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Productivity",
       "title": "Who Are We Still Writing Technical Articles For?",
       "url": "https://dev.to/pascal_cescato_692b7a8a20/who-are-we-still-writing-technical-articles-for-i64"
@@ -3628,6 +3624,12 @@
       "subcat": "Web & Frontend",
       "title": "seanhowarthdev/Roam-Control",
       "url": "https://github.com/seanhowarthdev/Roam-Control"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Lobsters Picks",
+      "title": "Advent of Code 2026",
+      "url": "https://lobste.rs/s/ckfcg1/advent_code_2026"
     }
   ]
 }
