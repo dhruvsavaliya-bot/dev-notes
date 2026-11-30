@@ -975,6 +975,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf
 
+**Added 2026-11-30**
+
+### [KeremTT/FABLE-5.2-MAX-DATABASE](https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE)
+- **Stats:** 117 likes | 1,349 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-09
+- **Tags:** instruction-tuning, chat, function-calling, structured-output, code, math
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE
+
 
 ## LLMs
 

@@ -1642,6 +1642,7 @@
     "https://huggingface.co/datasets/HumynLabs/airline-customersupport-Hinglish-audio",
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
+    "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
     "https://huggingface.co/datasets/LightwheelAI/EgoDemo",
     "https://huggingface.co/datasets/LightwheelAI/EgoPro",
     "https://huggingface.co/datasets/LightwheelAI/EgoStandard",
@@ -3535,12 +3536,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Research Papers",
-      "title": "Backtracking Agent Applications Security Incidents",
-      "url": "http://arxiv.org/abs/2611.26525v1"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Hacker News Picks",
       "title": "Borland's DOS compilers, rebuilt from their own...",
       "url": "https://news.ycombinator.com/item?id=50687448"
@@ -3592,6 +3587,12 @@
       "subcat": "Lobsters Picks",
       "title": "the normalization of inexplicable failures",
       "url": "https://lobste.rs/s/wzli60/normalization_inexplicable_failures"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Models & Datasets",
+      "title": "KeremTT/FABLE-5.2-MAX-DATABASE",
+      "url": "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE"
     }
   ]
 }
