@@ -989,6 +989,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions
 - **Link:** https://bugstage.dev
 
+**Added 2026-11-30**
+
+### [the normalization of inexplicable failures](https://www.ihatethefuture.com/2026/09/the-normalization-of-inexplicable.html)
+- **Source:** www.ihatethefuture.com | **Posted:** 2026-09-28 | **By:** untitaker
+- **Community:** 22 score, 5 comments on Lobsters
+- **Tags:** testing, vibecoding
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/wzli60/normalization_inexplicable_failures
+- **Link:** https://www.ihatethefuture.com/2026/09/the-normalization-of-inexplicable.html
+
 
 ## Security
 
