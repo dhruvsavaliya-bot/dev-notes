@@ -312,6 +312,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox
 - **Link:** https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
 
+**Added 2026-12-01**
+
+### [Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free](https://www.cs.cmu.edu/learn/index)
+- **Source:** www.cs.cmu.edu | **Posted:** 2026-11-30 | **By:** asteroid
+- **Community:** 19 score, 0 comments on Lobsters
+- **Tags:** compsci, education
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer
+- **Link:** https://www.cs.cmu.edu/learn/index
+
 
 ## Show & Ask HN
 

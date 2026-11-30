@@ -2141,6 +2141,7 @@
     "https://lobste.rs/s/mpytbn/one_hash_bloom_filters",
     "https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling",
     "https://lobste.rs/s/n8reli/building_networking_switch_asic_chip",
+    "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer",
     "https://lobste.rs/s/nbjo0i/creepy_crawlies",
     "https://lobste.rs/s/nbxnh7/inside_intel_8087_chip_floating_point",
     "https://lobste.rs/s/ncclwy/switch_lowering_gcc",
@@ -3394,6 +3395,7 @@
     "https://www.cppstories.com/2026/cpp26_contracts/",
     "https://www.cringebot3000.com/",
     "https://www.cs.cmu.edu/learn/",
+    "https://www.cs.cmu.edu/learn/index",
     "https://www.da.vidbuchanan.co.uk/blog/android-c2pa.html",
     "https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html",
     "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript",
@@ -3563,12 +3565,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Apple suspended my dev account 69 days ago...",
-      "url": "https://news.ycombinator.com/item?id=50697631"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Productivity",
       "title": "The Great Claude Code Leak of 2026: Accident...",
       "url": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm"
@@ -3620,6 +3616,12 @@
       "subcat": "Ruby",
       "title": "GPT-6.2 Astra is the first model to beat Googlers'...",
       "url": "https://news.ycombinator.com/item?id=50601280"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Lobsters Picks",
+      "title": "Carnegie Mellon's School of Computer Science is...",
+      "url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"
     }
   ]
 }
