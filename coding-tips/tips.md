@@ -294,11 +294,23 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Source:** leanpub.com | **Posted:** 2026-11-29 | **By:** freetonik
 - **Community:** 27 score, 6 comments on Lobsters
 - **Tags:** compsci
-- **Summary:** Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book "Quantum Computing for Software Engineers".
-
+- **Summary:** Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book "Quantum Computing for Software Engineers".
+
+
+
 I'm not a physicist; my background is software engineering, but I've been working in the quantum computing industry for the las...
 - **Discussion:** https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for
 - **Link:** https://leanpub.com/quantum-computing-for-software-engineers
+
+**Added 2026-11-30**
+
+### [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+- **Source:** www.jannis.io | **Posted:** 2026-11-29 | **By:** ahobson
+- **Community:** 84 score, 11 comments on Lobsters
+- **Tags:** email, law
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox
+- **Link:** https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
 
 
 ## Show & Ask HN

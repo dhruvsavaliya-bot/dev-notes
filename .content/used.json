@@ -2042,6 +2042,7 @@
     "https://lobste.rs/s/fgucra/observations_from_running",
     "https://lobste.rs/s/fllb0m/let_me_let_you_own_your_data",
     "https://lobste.rs/s/fmawla/enlightenment_0_28_0_release",
+    "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
     "https://lobste.rs/s/fygpme/release_roto_v0_14_0",
     "https://lobste.rs/s/g0bf9i/java4shell_write_once_rce_everywhere",
     "https://lobste.rs/s/g2ktrq/chasing_o2_pessimization_antcc",
@@ -3411,6 +3412,7 @@
     "https://www.iroh.computer/blog/the-road-to-iroh-1-0",
     "https://www.ischool.berkeley.edu/sites/default/files/vinton_report_5.pdf",
     "https://www.iwm.org.uk/history/iwm/cwr/telephone",
+    "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
     "https://www.joshwcomeau.com/css/interop-2027/",
     "https://www.kimi.ai/blog/kimi-k3-1-pro",
     "https://www.kotlinvsjava.com",
@@ -3547,12 +3549,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Models & Datasets",
-      "title": "KeremTT/FABLE-5.2-MAX-DATABASE",
-      "url": "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Backend",
       "title": "The Best Caf in Town Turns People Away. Your System...",
       "url": "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh"
@@ -3604,6 +3600,12 @@
       "subcat": "Lobsters Picks",
       "title": "Advice for the next 100 Rust GUIs",
       "url": "https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Lobsters Picks",
+      "title": "Why I can't sell you a 1 email inbox",
+      "url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"
     }
   ]
 }
