@@ -464,6 +464,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.27294v1
 
+**Added 2026-11-30**
+
+### [Backtracking Agent Applications Security Incidents](http://arxiv.org/abs/2611.26525v1)
+- **Authors:** Yicheng Cai, Taegyu Kim, Peng Liu
+- **Published:** 2026-11-19 | **Primary category:** cs.SE
+- **Categories:** cs.CR, cs.AI, cs.SE
+- **Abstract:** Agent applications are increasingly deployed, yet agent-specific attacks pose real threats to them. Upon a security incident, organizations backtrack to identify the CEP (compromise entry point), remediate the damage, and prevent its recurrence. The main artifacts available for backtracking are trajectory logs, which record agent functionalities, and source code; app(lication)-specific function call logs are often fairly limited. However, trajectory logs are at the agent functionality abstractio...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.26525v1
+
 
 ## Models & Datasets
 
