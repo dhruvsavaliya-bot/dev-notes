@@ -836,6 +836,7 @@
     "https://github.com/Lee-xeo/Claude-Cage",
     "https://github.com/LegadoTeam/legado",
     "https://github.com/Leonxlnx/unlazy",
+    "https://github.com/Leviidev/Henge",
     "https://github.com/Leviidev/Husk",
     "https://github.com/LiamGvchi/gc-minimal-zine-poster",
     "https://github.com/LightningRAG/LightningRAG",
@@ -3524,12 +3525,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Career & Craft",
-      "title": "Your Best Code Might Be Written While Youre Not Coding",
-      "url": "https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Models & Datasets",
       "title": "nvidia/PhysicalAI-Human-1M-100K",
       "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K"
@@ -3581,6 +3576,12 @@
       "subcat": "Hacker News Picks",
       "title": "Borland's DOS compilers, rebuilt from their own...",
       "url": "https://news.ycombinator.com/item?id=50687448"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Other Cool Projects",
+      "title": "Leviidev/Henge",
+      "url": "https://github.com/Leviidev/Henge"
     }
   ]
 }

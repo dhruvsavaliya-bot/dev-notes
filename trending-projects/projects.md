@@ -837,6 +837,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~132 stars/day since launch.
 - **Link:** https://github.com/Edge0-AI/Edge0
 
+**Added 2026-11-30**
+
+### [Leviidev/Henge](https://github.com/Leviidev/Henge)
+- **Stats:** 2,721 stars | 250 forks | 148 open issues
+- **Language:** C | **Created:** 2026-11-02 | **License:** GPL-2.0
+- **Topics:** none listed
+- **What it is:** Emulate macOS on iOS and iPadOS
+- **Growth:** averaging ~97 stars/day since launch.
+- **Link:** https://github.com/Leviidev/Henge
+
 
 ## Web & Frontend
 
