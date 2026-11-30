@@ -618,6 +618,7 @@
     "https://dev.to/thebitforge/the-architecture-nobody-talks-about-how-i-built-systems-that-actually-scale-and-why-most-dont-3fk5",
     "https://dev.to/thebitforge/top-10-productivity-hacks-every-developer-should-know-151h",
     "https://dev.to/therealmrmumba/7-best-ai-project-management-tools-for-software-development-teams-in-2026-fik",
+    "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
     "https://dev.to/thethirdcup/the-third-cup-you-dont-have-to-fly-that-high-3ehd",
     "https://dev.to/thomasbnt/passkeys-explained-simply-52jk",
     "https://dev.to/thuangf45/i-got-tired-of-maintaining-frontend-code-so-i-built-a-declarative-ui-runtime-5dbl",
@@ -3536,12 +3537,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Hacker News Picks",
-      "title": "Borland's DOS compilers, rebuilt from their own...",
-      "url": "https://news.ycombinator.com/item?id=50687448"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Other Cool Projects",
       "title": "Leviidev/Henge",
       "url": "https://github.com/Leviidev/Henge"
@@ -3593,6 +3588,12 @@
       "subcat": "Models & Datasets",
       "title": "KeremTT/FABLE-5.2-MAX-DATABASE",
       "url": "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Backend",
+      "title": "The Best Caf in Town Turns People Away. Your System...",
+      "url": "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh"
     }
   ]
 }

@@ -1042,6 +1042,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Summary:** The promise: Microservices make your system scalable, maintainable, and fast.  The reality: For most...
 - **Link:** https://dev.to/polliog/microservices-are-killing-your-performance-and-heres-the-math-21op
 
+**Added 2026-11-30**
+
+### [The Best Café in Town Turns People Away. Your System Should Too](https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh)
+- **Author:** Shubhra Pokhariya | **Published:** Nov 27 | **Read time:** 7 min
+- **Community:** 53 reactions, 21 comments -- a top post in #backend
+- **Tags:** discuss, api, backend, webdev
+- **Summary:** Two cafés, both completely full at 8:15 on a Monday. Both are about to turn away the next person...
+- **Link:** https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh
+
+
 ## DevOps & Cloud
 
 **Added 2026-11-26**

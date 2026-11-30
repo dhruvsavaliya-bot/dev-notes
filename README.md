@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2506 entries and counting** · Last updated: 2026-11-30
+**2507 entries and counting** · Last updated: 2026-11-30
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 512 |
 | [AI / LLM Notes](ai/notes.md) | 510 |
-| [Reading List](articles/reading-list.md) | 511 |
+| [Reading List](articles/reading-list.md) | 512 |
 | [Coding Tips](coding-tips/tips.md) | 506 |
 | [Language Notes](languages/notes.md) | 467 |
 
 ## Latest additions
 
+- **2026-11-30** · *Backend* — [The Best Caf in Town Turns People Away. Your System...](https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh)
 - **2026-11-30** · *Models & Datasets* — [KeremTT/FABLE-5.2-MAX-DATABASE](https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE)
 - **2026-11-30** · *Lobsters Picks* — [the normalization of inexplicable failures](https://lobste.rs/s/wzli60/normalization_inexplicable_failures)
 - **2026-11-30** · *Models & Datasets* — [prism-ml/Ternary-Bonsai-27B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf)
 - **2026-11-30** · *Lobsters Picks* — [Go proposal tracker](https://lobste.rs/s/rrfyeb/go_proposal_tracker)
-- **2026-11-30** · *JavaScript* — [sebattfg/ZeroScript-Free](https://github.com/sebattfg/ZeroScript-Free)
 
 ## How it works
 
