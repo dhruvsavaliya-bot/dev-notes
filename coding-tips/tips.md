@@ -858,6 +858,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50368208
 - **Link:** https://www.linum.ai/field-notes/pjit-21k
 
+**Added 2026-11-30**
+
+### [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
+- **Source:** news.ycombinator.com | **Posted:** 2026-11-30 | **By:** spichakovda
+- **Community:** 203 points, 82 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50697631
+- **Link:** https://news.ycombinator.com/item?id=50697631
+
 
 ## Productivity
 
