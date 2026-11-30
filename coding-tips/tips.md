@@ -288,6 +288,18 @@ Github repo: https://github.com/lsernau/grh-lean
 - **Discussion:** https://lobste.rs/s/rrfyeb/go_proposal_tracker
 - **Link:** https://antonz.org/go-proposals/
 
+**Added 2026-11-30**
+
+### [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
+- **Source:** leanpub.com | **Posted:** 2026-11-29 | **By:** freetonik
+- **Community:** 27 score, 6 comments on Lobsters
+- **Tags:** compsci
+- **Summary:** Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book "Quantum Computing for Software Engineers".
+
+I'm not a physicist; my background is software engineering, but I've been working in the quantum computing industry for the las...
+- **Discussion:** https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for
+- **Link:** https://leanpub.com/quantum-computing-for-software-engineers
+
 
 ## Show & Ask HN
 

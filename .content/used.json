@@ -1885,6 +1885,7 @@
     "https://lastcomplication.com/",
     "https://layer3intel.com/blog/residential-proxies-white-house-network",
     "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
+    "https://leanpub.com/quantum-computing-for-software-engineers",
     "https://leanrada.com/notes/inline-rendering-currentscript/",
     "https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/runtime",
     "https://ledge.sh",
@@ -1967,6 +1968,7 @@
     "https://lobste.rs/s/a1uff5/java4shell_is_reason_use_java",
     "https://lobste.rs/s/a9f6z1/making_all_divisions_slower_fix_bug_0",
     "https://lobste.rs/s/aasanp/reverts_will_continue_until_morale",
+    "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
     "https://lobste.rs/s/ad5vwg/radicle_disclosure_vulnerability",
     "https://lobste.rs/s/al3yyf/this_week_s_node2shell_brotli",
     "https://lobste.rs/s/and6ld/freebsd_status_report_2023_q2",
@@ -3542,12 +3544,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Lobsters Picks",
-      "title": "Go proposal tracker",
-      "url": "https://lobste.rs/s/rrfyeb/go_proposal_tracker"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Models & Datasets",
       "title": "prism-ml/Ternary-Bonsai-27B-gguf",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf"
@@ -3599,6 +3595,12 @@
       "subcat": "Models & Datasets",
       "title": "basis-ai/basis-conversations-1500",
       "url": "https://huggingface.co/datasets/basis-ai/basis-conversations-1500"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Lobsters Picks",
+      "title": "I wrote a (free) book on Quantum Computing for...",
+      "url": "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for"
     }
   ]
 }
