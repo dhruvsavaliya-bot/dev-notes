@@ -524,6 +524,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/himovo/movo
 
+**Added 2026-11-30**
+
+### [SourceWeft/SourceWeft](https://github.com/SourceWeft/SourceWeft)
+- **Stats:** 634 stars | 61 forks | 55 open issues
+- **Language:** TypeScript | **Created:** 2026-05-09 | **License:** NOASSERTION
+- **Topics:** agentic-ai, agentic-rag, agents, ai, ai-agents, chatbot
+- **What it is:** Open-source, self-hostable alternative to ChatGPT and NotebookLM — agents, skills, MCP, and cited knowledge in one AI workstation. Your models, your infrastructure. Includes public MCP server and agent skills directories.
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/SourceWeft/SourceWeft
+
 
 ## Other Cool Projects
 
