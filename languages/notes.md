@@ -451,6 +451,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/hsmtyg/security_advisories_multiple
 - **Link:** https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/
 
+**Added 2026-12-01**
+
+### [GPT-6.2 Astra is the first model to beat Googlers' code golf records](https://bjin.github.io/go-codegolf-benchmark/#leaderboard)
+- **Source:** bjin.github.io | **Posted:** 2026-11-22 | **By:** bjin
+- **Community:** 469 points, 136 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50601280
+- **Link:** https://bjin.github.io/go-codegolf-benchmark/#leaderboard
+
 
 ## Kotlin
 
