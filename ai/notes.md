@@ -993,6 +993,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D
 
+**Added 2026-11-30**
+
+### [basis-ai/basis-conversations-1500](https://huggingface.co/datasets/basis-ai/basis-conversations-1500)
+- **Stats:** 67 likes | 16,531 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-09-15
+- **Tags:** audio, conversational, multi-speaker, full-duplex, turn-taking, speaker-tracks
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/basis-ai/basis-conversations-1500
+
 
 ## LLMs
 

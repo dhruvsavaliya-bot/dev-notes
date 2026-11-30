@@ -1676,6 +1676,7 @@
     "https://huggingface.co/datasets/armand0e/claude-fable-5-claude-code",
     "https://huggingface.co/datasets/atomscott/soccertrack-v2",
     "https://huggingface.co/datasets/bakrianoo/jabarti-llm-dataset",
+    "https://huggingface.co/datasets/basis-ai/basis-conversations-1500",
     "https://huggingface.co/datasets/bigcode/the-stack-v2",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
@@ -3541,12 +3542,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "JavaScript",
-      "title": "sebattfg/ZeroScript-Free",
-      "url": "https://github.com/sebattfg/ZeroScript-Free"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Lobsters Picks",
       "title": "Go proposal tracker",
       "url": "https://lobste.rs/s/rrfyeb/go_proposal_tracker"
@@ -3598,6 +3593,12 @@
       "subcat": "AI & Machine Learning",
       "title": "SourceWeft/SourceWeft",
       "url": "https://github.com/SourceWeft/SourceWeft"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "Models & Datasets",
+      "title": "basis-ai/basis-conversations-1500",
+      "url": "https://huggingface.co/datasets/basis-ai/basis-conversations-1500"
     }
   ]
 }
