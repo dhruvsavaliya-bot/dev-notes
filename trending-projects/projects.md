@@ -514,6 +514,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~80 stars/day since launch.
 - **Link:** https://github.com/n8n-io/nod
 
+**Added 2026-11-30**
+
+### [himovo/movo](https://github.com/himovo/movo)
+- **Stats:** 799 stars | 160 forks | 63 open issues
+- **Language:** Python | **Created:** 2026-09-01 | **License:** NOASSERTION
+- **Topics:** agent, ai-agents, brower-automation, dsh-plugin, enterprise-agents, mcp
+- **What it is:** Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/himovo/movo
+
 
 ## Other Cool Projects
 

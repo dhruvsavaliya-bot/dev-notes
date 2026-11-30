@@ -1160,6 +1160,7 @@
     "https://github.com/hedgerow-dev/coldframe",
     "https://github.com/herdrdev/herdr",
     "https://github.com/heydamir/unslop",
+    "https://github.com/himovo/movo",
     "https://github.com/hoainho/img2threejs",
     "https://github.com/horizon-rust/horizon",
     "https://github.com/huaotem-bot/gezi-quark-downloader",
@@ -3537,12 +3538,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Other Cool Projects",
-      "title": "Leviidev/Henge",
-      "url": "https://github.com/Leviidev/Henge"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "JavaScript",
       "title": "BOMWiki/partmode",
       "url": "https://github.com/BOMWiki/partmode"
@@ -3594,6 +3589,12 @@
       "subcat": "Backend",
       "title": "The Best Caf in Town Turns People Away. Your System...",
       "url": "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh"
+    },
+    {
+      "date": "2026-11-30",
+      "subcat": "AI & Machine Learning",
+      "title": "himovo/movo",
+      "url": "https://github.com/himovo/movo"
     }
   ]
 }
