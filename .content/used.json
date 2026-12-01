@@ -1663,6 +1663,7 @@
     "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
     "https://huggingface.co/datasets/HumynLabs/airline-customersupport-Hinglish-audio",
     "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill",
+    "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1",
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
     "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
@@ -3588,12 +3589,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Lobsters Picks",
-      "title": "Advent of Code 2026",
-      "url": "https://lobste.rs/s/ckfcg1/advent_code_2026"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Research Papers",
       "title": "Replanning in Planar Pushing with Learned Dynamics...",
       "url": "http://arxiv.org/abs/2611.38568v1"
@@ -3645,6 +3640,12 @@
       "subcat": "Python",
       "title": "Muru  AI-assisted Rust server for Python apps by...",
       "url": "https://news.ycombinator.com/item?id=50597959"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Models & Datasets",
+      "title": "JaimeMaLangue/JML-fon-speech-v1",
+      "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1"
     }
   ]
 }

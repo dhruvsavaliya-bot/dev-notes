@@ -1060,6 +1060,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill
 
+**Added 2026-12-01**
+
+### [JaimeMaLangue/JML-fon-speech-v1](https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1)
+- **Stats:** 211 likes | 1,429 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-16
+- **Tags:** fon, fongbe, benin, tonal, speech, jaime-ma-langue
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1
+
 
 ## LLMs
 
