@@ -2182,6 +2182,7 @@
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
     "https://lobste.rs/s/qcgjpu/kolibri_sovereign_open_weight_model",
     "https://lobste.rs/s/qi1bxu/tinygo_0_42_recover_is_real",
+    "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort",
     "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
     "https://lobste.rs/s/qn61ip/open_source_clean_room_reimplementation",
     "https://lobste.rs/s/qsvspv/pidgin_3_0_alpha_4_2_98_0_has_been_released",
@@ -3330,6 +3331,7 @@
     "https://thill.me/2026/09/11/what-i-did-at-rc.html",
     "https://thinkingmachines.ai/news/inkling-2-mini/",
     "https://thomasdullien.github.io/posts/2026-08-21-three-important-steps-in-my-maturation-process/",
+    "https://tiki.li/blog/about_blqsort",
     "https://tildeweb.nl/~michiel/python-on-my-wrist.html",
     "https://tinygo.org/blog/2026/tinygo-0.42-recover-is-real/",
     "https://tinyvalencia.com/",
@@ -3581,12 +3583,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Other Cool Projects",
-      "title": "LukasNiessen/ArchUnitPython",
-      "url": "https://github.com/LukasNiessen/ArchUnitPython"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Lobsters Picks",
       "title": "My website is now its own social media account",
       "url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media"
@@ -3638,6 +3634,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: OpenComputer  an open source alternative to...",
       "url": "https://news.ycombinator.com/item?id=50581403"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Lobsters Picks",
+      "title": "A C++ Quicksort Faster Than std::sort",
+      "url": "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort"
     }
   ]
 }

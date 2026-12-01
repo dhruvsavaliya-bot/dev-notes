@@ -1048,6 +1048,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one
 - **Link:** https://gamesbymason.com/blog/2026/porting-nyc-to-macos/
 
+**Added 2026-12-01**
+
+### [A C++ Quicksort Faster Than std::sort](https://tiki.li/blog/about_blqsort)
+- **Source:** tiki.li | **Posted:** 2026-11-09 | **By:** chkas
+- **Community:** 24 score, 2 comments on Lobsters
+- **Tags:** c, c++, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort
+- **Link:** https://tiki.li/blog/about_blqsort
+
 
 ## Security
 
