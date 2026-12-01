@@ -3123,6 +3123,7 @@
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
     "https://news.ycombinator.com/item?id=50697631",
+    "https://news.ycombinator.com/item?id=50702171",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3133,6 +3134,7 @@
     "https://news.ycombinator.com/item?id=8665820",
     "https://news.ycombinator.com/item?id=8870361",
     "https://news.ycombinator.com/item?id=9962185",
+    "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
     "https://nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html",
     "https://nicholascharriere.com/blog/being-ambitious-and-being-a-dad/",
     "https://niklasroy.com/gtc/",
@@ -3576,12 +3578,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Ruby",
-      "title": "GPT-6.2 Astra is the first model to beat Googlers'...",
-      "url": "https://news.ycombinator.com/item?id=50601280"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Lobsters Picks",
       "title": "Carnegie Mellon's School of Computer Science is...",
       "url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"
@@ -3633,6 +3629,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Fursoy  Out-of-order RV64IMAFDV core in...",
       "url": "https://news.ycombinator.com/item?id=50497137"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Hacker News Picks",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://news.ycombinator.com/item?id=50702171"
     }
   ]
 }

@@ -552,6 +552,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50687448
 - **Link:** https://github.com/abedegno/borland-reborn
 
+**Added 2026-12-01**
+
+### [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
+- **Source:** newsletter.maartengrootendorst.com | **Posted:** 2026-11-30 | **By:** mariuz
+- **Community:** 198 points, 31 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50702171
+- **Link:** https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
+
 
 ## Lobsters Picks
 
