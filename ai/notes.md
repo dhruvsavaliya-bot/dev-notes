@@ -494,6 +494,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.38568v1
 
+**Added 2026-12-01**
+
+### [Interpretable EEG Microstates: Improving Modified K-Means Temporal Dynamics with a Recurrent, Person-Specific Variational Deep Embedding](http://arxiv.org/abs/2611.38379v1)
+- **Authors:** Saheed Faremi, Andrea Visentin, Luca Longo
+- **Published:** 2026-11-27 | **Primary category:** cs.AI
+- **Categories:** cs.AI, cs.LG
+- **Abstract:** Electroencephalographic (EEG) microstates are the elemen- tary units of large-scale cortical dynamics, but the standard method, Modified K-Means, returns only a hard label per frame and offers no representation to inspect. A generative deep embedding, the Convolu- tional Variational Deep Embedding model (Conv-VADE), learns mi- crostate templates jointly with a continuous latent space. The current study asks whether Conv-VADE reproduces the established temporal dynamics of microstate sequences wh...
+- **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.38379v1
+
 
 ## Models & Datasets
 

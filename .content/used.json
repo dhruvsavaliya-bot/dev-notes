@@ -167,6 +167,7 @@
     "http://arxiv.org/abs/2611.29354v1",
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
+    "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38568v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -3578,12 +3579,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Lobsters Picks",
-      "title": "Carnegie Mellon's School of Computer Science is...",
-      "url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Models & Datasets",
       "title": "Rapidata/image-to-video-robot-manipulation-human-feedba...",
       "url": "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark"
@@ -3635,6 +3630,12 @@
       "subcat": "Hacker News Picks",
       "title": "A Visual Guide to Agent Harnesses",
       "url": "https://news.ycombinator.com/item?id=50702171"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Research Papers",
+      "title": "Interpretable EEG Microstates: Improving Modified...",
+      "url": "http://arxiv.org/abs/2611.38379v1"
     }
   ]
 }
