@@ -933,6 +933,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50525052
 - **Link:** https://github.com/0nelight/sutra-os
 
+**Added 2026-12-01**
+
+### [Show HN: Firenook – Firebase emulators in Rust: 40× faster writes, 10× less RAM](https://firenook.dev/)
+- **Source:** firenook.dev | **Posted:** 2026-11-05 | **By:** sanjevirau
+- **Community:** 178 points, 30 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50378643
+- **Link:** https://firenook.dev/
+
 
 ## Productivity
 

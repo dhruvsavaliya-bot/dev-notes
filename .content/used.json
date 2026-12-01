@@ -707,6 +707,7 @@
     "https://finance.yahoo.com/markets/article/the-intel-stock-collapse-is-getting-worse--and-the-37-trillion-chip-rout-is-spreading-212154947.html",
     "https://fireborn.mataroa.blog/blog/outside-the-scope-of-our-support/",
     "https://fireflyk64.github.io/wcmulti/",
+    "https://firenook.dev/",
     "https://fireworks.ai/blog/ember-1",
     "https://flattensf.com/",
     "https://flet.dev/",
@@ -2999,6 +3000,7 @@
     "https://news.ycombinator.com/item?id=50377661",
     "https://news.ycombinator.com/item?id=50378228",
     "https://news.ycombinator.com/item?id=50378508",
+    "https://news.ycombinator.com/item?id=50378643",
     "https://news.ycombinator.com/item?id=50378942",
     "https://news.ycombinator.com/item?id=50379221",
     "https://news.ycombinator.com/item?id=50380704",
@@ -3597,12 +3599,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Research Papers",
-      "title": "When Experience Helps or Hinders: Sharing and Policy...",
-      "url": "http://arxiv.org/abs/2611.38411v1"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Old Nvidia and ATI tech demos, running again...",
       "url": "https://news.ycombinator.com/item?id=50638503"
@@ -3654,6 +3650,12 @@
       "subcat": "Models & Datasets",
       "title": "ccore/ThreeJS-3D-Scenes-v2",
       "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Firenook  Firebase emulators in Rust: 40...",
+      "url": "https://news.ycombinator.com/item?id=50378643"
     }
   ]
 }
