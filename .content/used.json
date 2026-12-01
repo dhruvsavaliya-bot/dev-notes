@@ -168,6 +168,7 @@
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
     "http://arxiv.org/abs/2611.38379v1",
+    "http://arxiv.org/abs/2611.38411v1",
     "http://arxiv.org/abs/2611.38568v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -3583,12 +3584,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Lobsters Picks",
-      "title": "My website is now its own social media account",
-      "url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Models & Datasets",
       "title": "Jackrong/Qwen3.8-2.4T-A95B-Distill",
       "url": "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill"
@@ -3640,6 +3635,12 @@
       "subcat": "Lobsters Picks",
       "title": "A C++ Quicksort Faster Than std::sort",
       "url": "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Research Papers",
+      "title": "When Experience Helps or Hinders: Sharing and Policy...",
+      "url": "http://arxiv.org/abs/2611.38411v1"
     }
   ]
 }

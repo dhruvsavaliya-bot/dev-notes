@@ -504,6 +504,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.38379v1
 
+**Added 2026-12-01**
+
+### [When Experience Helps or Hinders: Sharing and Policy Reuse in Robot Learning](http://arxiv.org/abs/2611.38411v1)
+- **Authors:** Chongwen Dong, Mithun Paul Saint-Germain, Carlo daCunha
+- **Published:** 2026-11-28 | **Primary category:** cs.AI
+- **Categories:** cs.RO, cs.AI
+- **Abstract:** Robots can improve through practice, reuse strategies that worked before, and learn from other robots. Combining these sources of experience seems a natural way to improve performance, but can they sometimes work against one another? We investigate this question in simulated navigation, where a language model revises movement strategies from task reports while each robot learns through trial and error. Five connected experiments examine how experience contributes to improvement. We compare all e...
+- **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.38411v1
+
 
 ## Models & Datasets
 
