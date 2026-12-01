@@ -544,6 +544,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~24 stars/day since launch.
 - **Link:** https://github.com/0xsline/OpenChatCut
 
+**Added 2026-12-01**
+
+### [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
+- **Stats:** 9,385 stars | 1,590 forks | 5 open issues
+- **Language:** JavaScript | **Created:** 2026-08-03 | **License:** MIT
+- **Topics:** agent-skills, ai-animation-generator, ai-video-production, animation, claude-code, claude-skills
+- **What it is:** AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
+- **Growth:** averaging ~78 stars/day since launch.
+- **Link:** https://github.com/kaomei/stickman-video-director
+
 
 ## Other Cool Projects
 

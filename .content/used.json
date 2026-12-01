@@ -1231,6 +1231,7 @@
     "https://github.com/kaankiziltug/logo-design-skill",
     "https://github.com/kacperkapusciak/goldie",
     "https://github.com/kaishi00/hermes-conduit",
+    "https://github.com/kaomei/stickman-video-director",
     "https://github.com/karatektus/pl_mail",
     "https://github.com/kasothaphie/GenRecon",
     "https://github.com/kborer/cells/",
@@ -3603,12 +3604,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Backend & Infrastructure",
-      "title": "3441293738/creatorhub",
-      "url": "https://github.com/3441293738/creatorhub"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Hacker News Picks",
       "title": "87% of the Anthropic power will come from gas and 11%...",
       "url": "https://news.ycombinator.com/item?id=50597612"
@@ -3660,6 +3655,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in...",
       "url": "https://news.ycombinator.com/item?id=50670443"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "AI & Machine Learning",
+      "title": "kaomei/stickman-video-director",
+      "url": "https://github.com/kaomei/stickman-video-director"
     }
   ]
 }

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2553 entries and counting** · Last updated: 2026-12-01
+**2554 entries and counting** · Last updated: 2026-12-01
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 521 |
+| [Trending Projects](trending-projects/projects.md) | 522 |
 | [AI / LLM Notes](ai/notes.md) | 522 |
 | [Reading List](articles/reading-list.md) | 520 |
 | [Coding Tips](coding-tips/tips.md) | 521 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-01** · *AI & Machine Learning* — [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Getting 101 tok/s from Inkling 2 Mini in...](https://news.ycombinator.com/item?id=50670443)
 - **2026-12-01** · *Models & Datasets* — [HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
 - **2026-12-01** · *AI & Machine Learning* — [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Firenook  Firebase emulators in Rust: 40...](https://news.ycombinator.com/item?id=50378643)
-- **2026-12-01** · *Models & Datasets* — [ccore/ThreeJS-3D-Scenes-v2](https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2)
 
 ## How it works
 
