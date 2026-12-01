@@ -3140,6 +3140,7 @@
     "https://news.ycombinator.com/item?id=50659841",
     "https://news.ycombinator.com/item?id=50663261",
     "https://news.ycombinator.com/item?id=50663595",
+    "https://news.ycombinator.com/item?id=50670443",
     "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
@@ -3259,6 +3260,7 @@
     "https://rtfeldman.com/roc-0.1.0",
     "https://runarcn.no/android-to-linux/",
     "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
+    "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
     "https://sable.moe/en/blog/link-previews-and-you/",
     "https://sael.net/flatpack/",
     "https://sam.gov/workspace/contract/opp/8948e8601e964c6aba9c801eee16b1be/view",
@@ -3601,12 +3603,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Models & Datasets",
-      "title": "JaimeMaLangue/JML-fon-speech-v1",
-      "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Backend & Infrastructure",
       "title": "3441293738/creatorhub",
       "url": "https://github.com/3441293738/creatorhub"
@@ -3658,6 +3654,12 @@
       "subcat": "Models & Datasets",
       "title": "HubLabs/HubEgo-100K",
       "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in...",
+      "url": "https://news.ycombinator.com/item?id=50670443"
     }
   ]
 }

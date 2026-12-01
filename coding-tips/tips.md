@@ -942,6 +942,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50378643
 - **Link:** https://firenook.dev/
 
+**Added 2026-12-01**
+
+### [Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10](https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/)
+- **Source:** runtimenotes.com | **Posted:** 2026-11-27 | **By:** runtimenotes
+- **Community:** 64 points, 15 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50670443
+- **Link:** https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/
+
 
 ## Productivity
 
