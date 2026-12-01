@@ -561,6 +561,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50702171
 - **Link:** https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
 
+**Added 2026-12-01**
+
+### [87% of the Anthropic power will come from gas and 11% from coal in 2028](https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/)
+- **Source:** betterdatacenterproject.com | **Posted:** 2026-11-22 | **By:** happosai
+- **Community:** 1044 points, 1013 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50597612
+- **Link:** https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/
+
 
 ## Lobsters Picks
 

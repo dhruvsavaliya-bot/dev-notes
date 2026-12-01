@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2544 entries and counting** · Last updated: 2026-12-01
+**2545 entries and counting** · Last updated: 2026-12-01
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 519 |
 | [AI / LLM Notes](ai/notes.md) | 519 |
-| [Reading List](articles/reading-list.md) | 519 |
+| [Reading List](articles/reading-list.md) | 520 |
 | [Coding Tips](coding-tips/tips.md) | 518 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-01** · *Hacker News Picks* — [87% of the Anthropic power will come from gas and 11%...](https://news.ycombinator.com/item?id=50597612)
 - **2026-12-01** · *Backend & Infrastructure* — [3441293738/creatorhub](https://github.com/3441293738/creatorhub)
 - **2026-12-01** · *Models & Datasets* — [JaimeMaLangue/JML-fon-speech-v1](https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1)
 - **2026-12-01** · *Python* — [Muru  AI-assisted Rust server for Python apps by...](https://news.ycombinator.com/item?id=50597959)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Old Nvidia and ATI tech demos, running again...](https://news.ycombinator.com/item?id=50638503)
-- **2026-12-01** · *Research Papers* — [When Experience Helps or Hinders: Sharing and Policy...](http://arxiv.org/abs/2611.38411v1)
 
 ## How it works
 

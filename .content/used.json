@@ -270,6 +270,7 @@
     "https://benwinding.github.io/encarta_95_web/#/article/Art",
     "https://bernsteinbear.com/blog/object-shapes/",
     "https://bertptrs.nl/2026/11/16/mutex-poisoning-is-not-for-everyone.html",
+    "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
     "https://betterwispr.com/",
     "https://bevy.org/news/bevy-0-20/",
     "https://beyondloom.com/blog/postscript.html",
@@ -3101,6 +3102,7 @@
     "https://news.ycombinator.com/item?id=50585962",
     "https://news.ycombinator.com/item?id=50588982",
     "https://news.ycombinator.com/item?id=50596664",
+    "https://news.ycombinator.com/item?id=50597612",
     "https://news.ycombinator.com/item?id=50597959",
     "https://news.ycombinator.com/item?id=50598441",
     "https://news.ycombinator.com/item?id=50599762",
@@ -3590,12 +3592,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Fursoy  Out-of-order RV64IMAFDV core in...",
-      "url": "https://news.ycombinator.com/item?id=50497137"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Hacker News Picks",
       "title": "A Visual Guide to Agent Harnesses",
       "url": "https://news.ycombinator.com/item?id=50702171"
@@ -3647,6 +3643,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "3441293738/creatorhub",
       "url": "https://github.com/3441293738/creatorhub"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Hacker News Picks",
+      "title": "87% of the Anthropic power will come from gas and 11%...",
+      "url": "https://news.ycombinator.com/item?id=50597612"
     }
   ]
 }
