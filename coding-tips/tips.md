@@ -924,6 +924,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50638503
 - **Link:** https://gpu-demo-gallery.pages.dev/
 
+**Added 2026-12-01**
+
+### [Show HN: Sutra-OS – A self-hosted ontology platform](https://github.com/0nelight/sutra-os)
+- **Source:** github.com | **Posted:** 2026-11-16 | **By:** 0nelight
+- **Community:** 72 points, 38 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50525052
+- **Link:** https://github.com/0nelight/sutra-os
+
 
 ## Productivity
 

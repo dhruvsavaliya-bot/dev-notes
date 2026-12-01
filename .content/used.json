@@ -737,6 +737,7 @@
     "https://git.btxx.org/grubby",
     "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
     "https://github.com/0din-ai/ai-scanner",
+    "https://github.com/0nelight/sutra-os",
     "https://github.com/0xShug0/audio.cpp",
     "https://github.com/0xnyn/airship",
     "https://github.com/1337isnot1337/DOPPLERGEIST",
@@ -3076,6 +3077,7 @@
     "https://news.ycombinator.com/item?id=50520076",
     "https://news.ycombinator.com/item?id=50522980",
     "https://news.ycombinator.com/item?id=50524767",
+    "https://news.ycombinator.com/item?id=50525052",
     "https://news.ycombinator.com/item?id=50527444",
     "https://news.ycombinator.com/item?id=50528119",
     "https://news.ycombinator.com/item?id=50529612",
@@ -3593,12 +3595,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Research Papers",
-      "title": "Interpretable EEG Microstates: Improving Modified...",
-      "url": "http://arxiv.org/abs/2611.38379v1"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Show & Ask HN",
       "title": "Show HN: OpenComputer  an open source alternative to...",
       "url": "https://news.ycombinator.com/item?id=50581403"
@@ -3650,6 +3646,12 @@
       "subcat": "Models & Datasets",
       "title": "Rapidata/multi-step-image-edit-identity-drift-human-fee...",
       "url": "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Sutra-OS  A self-hosted ontology platform",
+      "url": "https://news.ycombinator.com/item?id=50525052"
     }
   ]
 }
