@@ -1069,6 +1069,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1
 
+**Added 2026-12-01**
+
+### [Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark](https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark)
+- **Stats:** 93 likes | 2,372 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-06
+- **Tags:** image-editing, human-preference, benchmark, identity
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark
+
 
 ## LLMs
 

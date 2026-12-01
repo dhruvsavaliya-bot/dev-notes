@@ -1681,6 +1681,7 @@
     "https://huggingface.co/datasets/PentesterFlow/OffsecCyber",
     "https://huggingface.co/datasets/Qwen/BlenderWorld",
     "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark",
+    "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark",
     "https://huggingface.co/datasets/ShadenA/MathNet",
     "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
     "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
@@ -3592,12 +3593,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Hacker News Picks",
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://news.ycombinator.com/item?id=50702171"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Research Papers",
       "title": "Interpretable EEG Microstates: Improving Modified...",
       "url": "http://arxiv.org/abs/2611.38379v1"
@@ -3649,6 +3644,12 @@
       "subcat": "Hacker News Picks",
       "title": "87% of the Anthropic power will come from gas and 11%...",
       "url": "https://news.ycombinator.com/item?id=50597612"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Models & Datasets",
+      "title": "Rapidata/multi-step-image-edit-identity-drift-human-fee...",
+      "url": "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark"
     }
   ]
 }
