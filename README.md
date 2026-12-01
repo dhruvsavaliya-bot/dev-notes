@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2543 entries and counting** · Last updated: 2026-12-01
+**2544 entries and counting** · Last updated: 2026-12-01
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 518 |
+| [Trending Projects](trending-projects/projects.md) | 519 |
 | [AI / LLM Notes](ai/notes.md) | 519 |
 | [Reading List](articles/reading-list.md) | 519 |
 | [Coding Tips](coding-tips/tips.md) | 518 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-01** · *Backend & Infrastructure* — [3441293738/creatorhub](https://github.com/3441293738/creatorhub)
 - **2026-12-01** · *Models & Datasets* — [JaimeMaLangue/JML-fon-speech-v1](https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1)
 - **2026-12-01** · *Python* — [Muru  AI-assisted Rust server for Python apps by...](https://news.ycombinator.com/item?id=50597959)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Old Nvidia and ATI tech demos, running again...](https://news.ycombinator.com/item?id=50638503)
 - **2026-12-01** · *Research Papers* — [When Experience Helps or Hinders: Sharing and Policy...](http://arxiv.org/abs/2611.38411v1)
-- **2026-12-01** · *Lobsters Picks* — [A C++ Quicksort Faster Than std::sort](https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort)
 
 ## How it works
 

@@ -1186,6 +1186,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~39 stars/day since launch.
 - **Link:** https://github.com/meshy-dev/ThreeRT
 
+**Added 2026-12-01**
+
+### [3441293738/creatorhub](https://github.com/3441293738/creatorhub)
+- **Stats:** 4,345 stars | 865 forks | 33 open issues
+- **Language:** Python | **Created:** 2026-07-03 | **License:** NOASSERTION
+- **Topics:** automation, bilibili, content-monitoring, crawler, douyin, facebook
+- **What it is:** 多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) / X(Twitter) / Facebook / YouTube
+- **Growth:** averaging ~28 stars/day since launch.
+- **Link:** https://github.com/3441293738/creatorhub
+
 
 ## Security
 
