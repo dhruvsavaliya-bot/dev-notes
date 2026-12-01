@@ -906,6 +906,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50497137
 - **Link:** https://github.com/FURSOY/fursoy-cpu
 
+**Added 2026-12-01**
+
+### [Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer)
+- **Source:** github.com | **Posted:** 2026-11-20 | **By:** iacguy
+- **Community:** 131 points, 36 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50581403
+- **Link:** https://github.com/diggerhq/opencomputer
+
 
 ## Productivity
 

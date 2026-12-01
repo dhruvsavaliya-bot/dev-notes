@@ -1118,6 +1118,7 @@
     "https://github.com/devmikets/hyperliquid-sdk",
     "https://github.com/didriksg/Crisp",
     "https://github.com/diffusionstudio/editor",
+    "https://github.com/diggerhq/opencomputer",
     "https://github.com/digimata/quill",
     "https://github.com/diudiu-tech/delivery-harness",
     "https://github.com/dmmulroy/anti-slop",
@@ -3090,6 +3091,7 @@
     "https://news.ycombinator.com/item?id=50563148",
     "https://news.ycombinator.com/item?id=50577613",
     "https://news.ycombinator.com/item?id=50581260",
+    "https://news.ycombinator.com/item?id=50581403",
     "https://news.ycombinator.com/item?id=50583761",
     "https://news.ycombinator.com/item?id=50585962",
     "https://news.ycombinator.com/item?id=50588982",
@@ -3579,12 +3581,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Models & Datasets",
-      "title": "Rapidata/image-to-video-robot-manipulation-human-feedba...",
-      "url": "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Other Cool Projects",
       "title": "LukasNiessen/ArchUnitPython",
       "url": "https://github.com/LukasNiessen/ArchUnitPython"
@@ -3636,6 +3632,12 @@
       "subcat": "Research Papers",
       "title": "Interpretable EEG Microstates: Improving Modified...",
       "url": "http://arxiv.org/abs/2611.38379v1"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: OpenComputer  an open source alternative to...",
+      "url": "https://news.ycombinator.com/item?id=50581403"
     }
   ]
 }

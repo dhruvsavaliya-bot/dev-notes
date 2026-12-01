@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2537 entries and counting** · Last updated: 2026-12-01
+**2538 entries and counting** · Last updated: 2026-12-01
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 518 |
 | [AI / LLM Notes](ai/notes.md) | 517 |
 | [Reading List](articles/reading-list.md) | 518 |
-| [Coding Tips](coding-tips/tips.md) | 516 |
+| [Coding Tips](coding-tips/tips.md) | 517 |
 | [Language Notes](languages/notes.md) | 468 |
 
 ## Latest additions
 
+- **2026-12-01** · *Show & Ask HN* — [Show HN: OpenComputer  an open source alternative to...](https://news.ycombinator.com/item?id=50581403)
 - **2026-12-01** · *Research Papers* — [Interpretable EEG Microstates: Improving Modified...](http://arxiv.org/abs/2611.38379v1)
 - **2026-12-01** · *Hacker News Picks* — [A Visual Guide to Agent Harnesses](https://news.ycombinator.com/item?id=50702171)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Fursoy  Out-of-order RV64IMAFDV core in...](https://news.ycombinator.com/item?id=50497137)
 - **2026-12-01** · *Research Papers* — [Replanning in Planar Pushing with Learned Dynamics...](http://arxiv.org/abs/2611.38568v1)
-- **2026-12-01** · *Lobsters Picks* — [Advent of Code 2026](https://lobste.rs/s/ckfcg1/advent_code_2026)
 
 ## How it works
 
