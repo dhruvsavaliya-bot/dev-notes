@@ -1706,6 +1706,7 @@
     "https://huggingface.co/datasets/bigcode/the-stack-v2",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
+    "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
     "https://huggingface.co/datasets/codepawl/abo-glb",
     "https://huggingface.co/datasets/codepawl/simready-glb",
     "https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity",
@@ -3596,12 +3597,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Lobsters Picks",
-      "title": "A C++ Quicksort Faster Than std::sort",
-      "url": "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Research Papers",
       "title": "When Experience Helps or Hinders: Sharing and Policy...",
       "url": "http://arxiv.org/abs/2611.38411v1"
@@ -3653,6 +3648,12 @@
       "subcat": "Web & Frontend",
       "title": "Saffsanity/sill",
       "url": "https://github.com/Saffsanity/sill"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Models & Datasets",
+      "title": "ccore/ThreeJS-3D-Scenes-v2",
+      "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2"
     }
   ]
 }

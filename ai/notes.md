@@ -1078,6 +1078,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark
 
+**Added 2026-12-01**
+
+### [ccore/ThreeJS-3D-Scenes-v2](https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2)
+- **Stats:** 253 likes | 6,495 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-17
+- **Tags:** 3d, threejs, code, reasoning, conversational, html
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2
+
 
 ## LLMs
 
