@@ -931,6 +931,7 @@
     "https://github.com/SFG5453/Orchard",
     "https://github.com/SWE-agent/SWE-agent",
     "https://github.com/SaarthurR/atticus-mac",
+    "https://github.com/Saffsanity/sill",
     "https://github.com/Sahir619/fable-method",
     "https://github.com/ScottPlot/ScottPlot",
     "https://github.com/SenteLabsAI/OpenExecutive",
@@ -3595,12 +3596,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: OpenComputer  an open source alternative to...",
-      "url": "https://news.ycombinator.com/item?id=50581403"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Lobsters Picks",
       "title": "A C++ Quicksort Faster Than std::sort",
       "url": "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort"
@@ -3652,6 +3647,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Sutra-OS  A self-hosted ontology platform",
       "url": "https://news.ycombinator.com/item?id=50525052"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Web & Frontend",
+      "title": "Saffsanity/sill",
+      "url": "https://github.com/Saffsanity/sill"
     }
   ]
 }

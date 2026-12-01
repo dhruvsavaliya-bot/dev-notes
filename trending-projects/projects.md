@@ -1070,6 +1070,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~25 stars/day since launch.
 - **Link:** https://github.com/seanhowarthdev/Roam-Control
 
+**Added 2026-12-01**
+
+### [Saffsanity/sill](https://github.com/Saffsanity/sill)
+- **Stats:** 5,229 stars | 331 forks | 208 open issues
+- **Language:** Swift | **Created:** 2026-09-22 | **License:** Apache-2.0
+- **Topics:** apple-pencil, hevc, ios, ipad, ipados, iphone
+- **What it is:** Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.
+- **Growth:** averaging ~74 stars/day since launch.
+- **Link:** https://github.com/Saffsanity/sill
+
 
 ## Developer Tools
 
