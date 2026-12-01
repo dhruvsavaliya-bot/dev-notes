@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2540 entries and counting** · Last updated: 2026-12-01
+**2541 entries and counting** · Last updated: 2026-12-01
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 518 |
 | [AI / LLM Notes](ai/notes.md) | 518 |
 | [Reading List](articles/reading-list.md) | 519 |
-| [Coding Tips](coding-tips/tips.md) | 517 |
+| [Coding Tips](coding-tips/tips.md) | 518 |
 | [Language Notes](languages/notes.md) | 468 |
 
 ## Latest additions
 
+- **2026-12-01** · *Show & Ask HN* — [Show HN: Old Nvidia and ATI tech demos, running again...](https://news.ycombinator.com/item?id=50638503)
 - **2026-12-01** · *Research Papers* — [When Experience Helps or Hinders: Sharing and Policy...](http://arxiv.org/abs/2611.38411v1)
 - **2026-12-01** · *Lobsters Picks* — [A C++ Quicksort Faster Than std::sort](https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: OpenComputer  an open source alternative to...](https://news.ycombinator.com/item?id=50581403)
 - **2026-12-01** · *Research Papers* — [Interpretable EEG Microstates: Improving Modified...](http://arxiv.org/abs/2611.38379v1)
-- **2026-12-01** · *Hacker News Picks* — [A Visual Guide to Agent Harnesses](https://news.ycombinator.com/item?id=50702171)
 
 ## How it works
 

@@ -1544,6 +1544,7 @@
     "https://go.dev/doc/asm",
     "https://goliath32.com/blog/z80.html",
     "https://google.github.io/styleguide/rustguide.html",
+    "https://gpu-demo-gallery.pages.dev/",
     "https://gpuopen.com/learn/ray-tracing-massive-amounts-animated-geometry/",
     "https://grafana.com/grafana/download",
     "https://gram-editor.com/posts/release-3.6.1/",
@@ -3110,6 +3111,7 @@
     "https://news.ycombinator.com/item?id=50630809",
     "https://news.ycombinator.com/item?id=50633159",
     "https://news.ycombinator.com/item?id=50634658",
+    "https://news.ycombinator.com/item?id=50638503",
     "https://news.ycombinator.com/item?id=50643129",
     "https://news.ycombinator.com/item?id=50643158",
     "https://news.ycombinator.com/item?id=50643199",
@@ -3584,12 +3586,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Models & Datasets",
-      "title": "Jackrong/Qwen3.8-2.4T-A95B-Distill",
-      "url": "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Web & Frontend",
       "title": "seanhowarthdev/Roam-Control",
       "url": "https://github.com/seanhowarthdev/Roam-Control"
@@ -3641,6 +3637,12 @@
       "subcat": "Research Papers",
       "title": "When Experience Helps or Hinders: Sharing and Policy...",
       "url": "http://arxiv.org/abs/2611.38411v1"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Old Nvidia and ATI tech demos, running again...",
+      "url": "https://news.ycombinator.com/item?id=50638503"
     }
   ]
 }
