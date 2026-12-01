@@ -1664,6 +1664,7 @@
     "https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets",
     "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
     "https://huggingface.co/datasets/HoneyDataV2/Honey-Data-V2",
+    "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
     "https://huggingface.co/datasets/HuggingFaceBio/FineDNA",
     "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train",
     "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
@@ -3600,12 +3601,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Python",
-      "title": "Muru  AI-assisted Rust server for Python apps by...",
-      "url": "https://news.ycombinator.com/item?id=50597959"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Models & Datasets",
       "title": "JaimeMaLangue/JML-fon-speech-v1",
       "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1"
@@ -3657,6 +3652,12 @@
       "subcat": "AI & Machine Learning",
       "title": "0xsline/OpenChatCut",
       "url": "https://github.com/0xsline/OpenChatCut"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Models & Datasets",
+      "title": "HubLabs/HubEgo-100K",
+      "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K"
     }
   ]
 }

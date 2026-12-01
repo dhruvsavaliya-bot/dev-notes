@@ -1087,6 +1087,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2
 
+**Added 2026-12-01**
+
+### [HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K)
+- **Stats:** 258 likes | 653,830 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-12
+- **Tags:** LeRobot, robotics, egocentric, manipulation, dexterous-manipulation, imitation-learning
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/HubLabs/HubEgo-100K
+
 
 ## LLMs
 
