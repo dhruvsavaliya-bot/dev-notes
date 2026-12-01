@@ -3099,6 +3099,7 @@
     "https://news.ycombinator.com/item?id=50585962",
     "https://news.ycombinator.com/item?id=50588982",
     "https://news.ycombinator.com/item?id=50596664",
+    "https://news.ycombinator.com/item?id=50597959",
     "https://news.ycombinator.com/item?id=50598441",
     "https://news.ycombinator.com/item?id=50599762",
     "https://news.ycombinator.com/item?id=50600511",
@@ -3273,6 +3274,7 @@
     "https://signoregalilei.com/2026/09/13/the-mystery-animal-on-an-ancient-gods-head/",
     "https://simonkoeck.com/writeups/google-devsite-flask-session-pickle-rce",
     "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
+    "https://simonwillison.net/2026/Nov/21/muru/",
     "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
     "https://sjer.red/blog/2024-12-21/",
     "https://slate.com/life/2026/11/cento-san-marzano-tomato-sauce-recipes-lawsuit.html",
@@ -3586,12 +3588,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Web & Frontend",
-      "title": "seanhowarthdev/Roam-Control",
-      "url": "https://github.com/seanhowarthdev/Roam-Control"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Lobsters Picks",
       "title": "Advent of Code 2026",
       "url": "https://lobste.rs/s/ckfcg1/advent_code_2026"
@@ -3643,6 +3639,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Old Nvidia and ATI tech demos, running again...",
       "url": "https://news.ycombinator.com/item?id=50638503"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Python",
+      "title": "Muru  AI-assisted Rust server for Python apps by...",
+      "url": "https://news.ycombinator.com/item?id=50597959"
     }
   ]
 }

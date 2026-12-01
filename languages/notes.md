@@ -682,6 +682,16 @@ Top community posts, organized by programming language.
 - **Summary:** If someone compromised one of your project's dependencies today, would they be able to steal your...
 - **Link:** https://dev.to/hadil/where-do-your-llm-api-keys-actually-live-2cjm
 
+**Added 2026-12-01**
+
+### [Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator](https://simonwillison.net/2026/Nov/21/muru/)
+- **Source:** simonwillison.net | **Posted:** 2026-11-22 | **By:** joshcsimmons
+- **Community:** 81 points, 12 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50597959
+- **Link:** https://simonwillison.net/2026/Nov/21/muru/
+
+
 ## SQL & Databases
 
 **Added 2026-11-29**
