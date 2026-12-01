@@ -167,6 +167,7 @@
     "http://arxiv.org/abs/2611.29354v1",
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
+    "http://arxiv.org/abs/2611.38568v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -3573,12 +3574,6 @@
   "recent": [
     {
       "date": "2026-11-30",
-      "subcat": "Productivity",
-      "title": "Who Are We Still Writing Technical Articles For?",
-      "url": "https://dev.to/pascal_cescato_692b7a8a20/who-are-we-still-writing-technical-articles-for-i64"
-    },
-    {
-      "date": "2026-11-30",
       "subcat": "Lobsters Picks",
       "title": "I ported my Vulkan game engine to macOS in one day",
       "url": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one"
@@ -3630,6 +3625,12 @@
       "subcat": "Lobsters Picks",
       "title": "Advent of Code 2026",
       "url": "https://lobste.rs/s/ckfcg1/advent_code_2026"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Research Papers",
+      "title": "Replanning in Planar Pushing with Learned Dynamics...",
+      "url": "http://arxiv.org/abs/2611.38568v1"
     }
   ]
 }

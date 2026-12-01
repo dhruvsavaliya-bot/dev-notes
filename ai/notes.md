@@ -484,6 +484,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.11238v1
 
+**Added 2026-12-01**
+
+### [Replanning in Planar Pushing with Learned Dynamics: Frequency, Timing, and Search Effort](http://arxiv.org/abs/2611.38568v1)
+- **Authors:** Shengwei Zhang, Haohua Liu, Shenkang Qian, Mo Shi
+- **Published:** 2026-11-28 | **Primary category:** cs.AI
+- **Categories:** cs.RO, cs.AI
+- **Abstract:** Choosing when to replan trades off access to new observations against search cost. We compare four signal-triggered rules on simulated planar pushing (PushT) using a curve of fixed periods and two controls: random replans matched to each rule's overall rate, and schedules shuffled across tasks to preserve the rule's replan frequency at each episode step. Across 10 state-input training seeds and 64 tasks, replanning every step succeeded on 33.7 tasks on average versus 16.8 for every four steps (d...
+- **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.38568v1
+
 
 ## Models & Datasets
 
