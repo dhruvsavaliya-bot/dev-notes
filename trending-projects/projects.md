@@ -534,6 +534,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/SourceWeft/SourceWeft
 
+**Added 2026-12-01**
+
+### [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut)
+- **Stats:** 3,435 stars | 524 forks | 22 open issues
+- **Language:** TypeScript | **Created:** 2026-07-15 | **License:** AGPL-3.0
+- **Topics:** agent-skills, agentic-ai, ai-agent, ai-video-editor, capcut, chatcut
+- **What it is:** Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.
+- **Growth:** averaging ~24 stars/day since launch.
+- **Link:** https://github.com/0xsline/OpenChatCut
+
 
 ## Other Cool Projects
 

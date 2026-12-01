@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2550 entries and counting** · Last updated: 2026-12-01
+**2551 entries and counting** · Last updated: 2026-12-01
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 520 |
+| [Trending Projects](trending-projects/projects.md) | 521 |
 | [AI / LLM Notes](ai/notes.md) | 521 |
 | [Reading List](articles/reading-list.md) | 520 |
 | [Coding Tips](coding-tips/tips.md) | 520 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-01** · *AI & Machine Learning* — [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Firenook  Firebase emulators in Rust: 40...](https://news.ycombinator.com/item?id=50378643)
 - **2026-12-01** · *Models & Datasets* — [ccore/ThreeJS-3D-Scenes-v2](https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2)
 - **2026-12-01** · *Web & Frontend* — [Saffsanity/sill](https://github.com/Saffsanity/sill)
 - **2026-12-01** · *Show & Ask HN* — [Show HN: Sutra-OS  A self-hosted ontology platform](https://news.ycombinator.com/item?id=50525052)
-- **2026-12-01** · *Models & Datasets* — [Rapidata/multi-step-image-edit-identity-drift-human-fee...](https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark)
 
 ## How it works
 

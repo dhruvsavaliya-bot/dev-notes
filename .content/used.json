@@ -741,6 +741,7 @@
     "https://github.com/0nelight/sutra-os",
     "https://github.com/0xShug0/audio.cpp",
     "https://github.com/0xnyn/airship",
+    "https://github.com/0xsline/OpenChatCut",
     "https://github.com/1337isnot1337/DOPPLERGEIST",
     "https://github.com/1812z/HyperIsland",
     "https://github.com/1lck/Lithe-IDEA",
@@ -3599,12 +3600,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again...",
-      "url": "https://news.ycombinator.com/item?id=50638503"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Python",
       "title": "Muru  AI-assisted Rust server for Python apps by...",
       "url": "https://news.ycombinator.com/item?id=50597959"
@@ -3656,6 +3651,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Firenook  Firebase emulators in Rust: 40...",
       "url": "https://news.ycombinator.com/item?id=50378643"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "AI & Machine Learning",
+      "title": "0xsline/OpenChatCut",
+      "url": "https://github.com/0xsline/OpenChatCut"
     }
   ]
 }
