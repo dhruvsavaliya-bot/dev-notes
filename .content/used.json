@@ -794,6 +794,7 @@
     "https://github.com/EverMind-AI/Raven",
     "https://github.com/EvoMap/AutoResearch",
     "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+    "https://github.com/FURSOY/fursoy-cpu",
     "https://github.com/Faizpi/bank-sampah",
     "https://github.com/FalkorDB/FalkorDB",
     "https://github.com/FareedKhan-dev/kimi-k3-in-c",
@@ -3053,6 +3054,7 @@
     "https://news.ycombinator.com/item?id=50496787",
     "https://news.ycombinator.com/item?id=50497009",
     "https://news.ycombinator.com/item?id=50497132",
+    "https://news.ycombinator.com/item?id=50497137",
     "https://news.ycombinator.com/item?id=50497589",
     "https://news.ycombinator.com/item?id=50499038",
     "https://news.ycombinator.com/item?id=50500963",
@@ -3573,12 +3575,6 @@
   ],
   "recent": [
     {
-      "date": "2026-11-30",
-      "subcat": "Lobsters Picks",
-      "title": "I ported my Vulkan game engine to macOS in one day",
-      "url": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one"
-    },
-    {
       "date": "2026-12-01",
       "subcat": "Ruby",
       "title": "GPT-6.2 Astra is the first model to beat Googlers'...",
@@ -3631,6 +3627,12 @@
       "subcat": "Research Papers",
       "title": "Replanning in Planar Pushing with Learned Dynamics...",
       "url": "http://arxiv.org/abs/2611.38568v1"
+    },
+    {
+      "date": "2026-12-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Fursoy  Out-of-order RV64IMAFDV core in...",
+      "url": "https://news.ycombinator.com/item?id=50497137"
     }
   ]
 }

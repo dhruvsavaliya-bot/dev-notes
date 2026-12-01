@@ -897,6 +897,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50697631
 - **Link:** https://news.ycombinator.com/item?id=50697631
 
+**Added 2026-12-01**
+
+### [Show HN: Fursoy – Out-of-order RV64IMAFDV core in SystemVerilog (Linux 6.6)](https://github.com/FURSOY/fursoy-cpu)
+- **Source:** github.com | **Posted:** 2026-11-14 | **By:** fursoy
+- **Community:** 86 points, 40 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50497137
+- **Link:** https://github.com/FURSOY/fursoy-cpu
+
 
 ## Productivity
 
