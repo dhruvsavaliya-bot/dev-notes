@@ -570,6 +570,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50597612
 - **Link:** https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/
 
+**Added 2026-12-02**
+
+### [Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
+- **Source:** www.quantamagazine.org | **Posted:** 2026-12-01 | **By:** ivell
+- **Community:** 148 points, 82 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50718594
+- **Link:** https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
+
 
 ## Lobsters Picks
 
