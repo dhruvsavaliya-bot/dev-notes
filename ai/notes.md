@@ -1141,6 +1141,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Amazon-FMR/Ergo
 
+**Added 2026-12-02**
+
+### [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)
+- **Stats:** 1,119 likes | 5,610 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-11-25
+- **Tags:** transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/baidu/Unlimited-SVG
+
 
 ## LLMs
 

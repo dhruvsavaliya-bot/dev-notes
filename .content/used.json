@@ -1658,6 +1658,7 @@
     "https://huggingface.co/autotrust/GEV-26B-Decide",
     "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base",
     "https://huggingface.co/baidu/Unlimited-OCR",
+    "https://huggingface.co/baidu/Unlimited-SVG",
     "https://huggingface.co/black-forest-labs/flux-3-image-klein",
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
     "https://huggingface.co/blog/agent-intrusion-technical-timeline",
@@ -3649,12 +3650,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Web & Frontend",
-      "title": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "AI Engineering",
       "title": "Nostalgia and the AI Productivity Paradox",
       "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33"
@@ -3706,6 +3701,12 @@
       "subcat": "Hacker News Picks",
       "title": "Silently degrading the model's capabilities is sabotage",
       "url": "https://news.ycombinator.com/item?id=50678901"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Models & Datasets",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     }
   ]
 }
