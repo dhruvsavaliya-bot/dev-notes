@@ -2333,6 +2333,7 @@
     "https://lobste.rs/s/yomksa/reflections_on_rust_llm_age",
     "https://lobste.rs/s/yoywed/software_line_specialist",
     "https://lobste.rs/s/yrpo2q/paths_pieces",
+    "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post",
     "https://lobste.rs/s/ysyqnt/small_web_is_huge",
     "https://lobste.rs/s/yxnovw/end_end_encrypted_relays_for_ocapn",
     "https://lobste.rs/s/yxuvie/alpinebsd",
@@ -3539,6 +3540,7 @@
     "https://www.nobelprize.org/prizes/peace/2026/press-release/",
     "https://www.not-ship.com/how-amazon-pushes-up-prices-all-across-the-internet/",
     "https://www.notion.com/blog/how-notion-handles-concurrent-editing-with-crdts",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
     "https://www.ntik.me/posts/voice-agent",
     "https://www.nytimes.com/2019/02/20/us/politics/civil-asset-forfeiture-supreme-court.html",
     "https://www.nytimes.com/2026/07/29/business/economy/data-center-electricians-training.html",
@@ -3655,12 +3657,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "AI Engineering",
-      "title": "On reviewing AI-generated code",
-      "url": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: GoModel  an open-source AI gateway  LiteLLM...",
       "url": "https://news.ycombinator.com/item?id=50715415"
@@ -3712,6 +3708,12 @@
       "subcat": "Web & Frontend",
       "title": "Koimsurai/Arke",
       "url": "https://github.com/Koimsurai/Arke"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Lobsters Picks",
+      "title": "NSA Advises Immediate Transition to Post-Quantum...",
+      "url": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"
     }
   ]
 }

@@ -342,6 +342,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/ckfcg1/advent_code_2026
 - **Link:** https://adventofcode.com/2026/
 
+**Added 2026-12-03**
+
+### [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- **Source:** www.nsa.gov | **Posted:** 2026-12-02 | **By:** boramalper
+- **Community:** 57 score, 16 comments on Lobsters
+- **Tags:** cryptography, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post
+- **Link:** https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+
 
 ## Show & Ask HN
 

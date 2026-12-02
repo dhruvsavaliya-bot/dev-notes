@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2588 entries and counting** · Last updated: 2026-12-03
+**2589 entries and counting** · Last updated: 2026-12-03
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 528 |
 | [AI / LLM Notes](ai/notes.md) | 531 |
 | [Reading List](articles/reading-list.md) | 531 |
-| [Coding Tips](coding-tips/tips.md) | 529 |
+| [Coding Tips](coding-tips/tips.md) | 530 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-03** · *Lobsters Picks* — [NSA Advises Immediate Transition to Post-Quantum...](https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post)
 - **2026-12-03** · *Web & Frontend* — [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
 - **2026-12-02** · *Hacker News Picks* — [Holy shit holy shit holy shit holy shit: The...](https://news.ycombinator.com/item?id=50646108)
 - **2026-12-02** · *Show & Ask HN* — [Show HN: A GUI for polishing the text your coding...](https://news.ycombinator.com/item?id=50713581)
 - **2026-12-02** · *Models & Datasets* — [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)
-- **2026-12-02** · *Hacker News Picks* — [Silently degrading the model's capabilities is sabotage](https://news.ycombinator.com/item?id=50678901)
 
 ## How it works
 
