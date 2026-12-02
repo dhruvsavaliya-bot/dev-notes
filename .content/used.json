@@ -1563,6 +1563,7 @@
     "https://go.dev/blog/simd-experiment",
     "https://go.dev/doc/asm",
     "https://goliath32.com/blog/z80.html",
+    "https://gomodel.enterpilot.io/",
     "https://google.github.io/styleguide/rustguide.html",
     "https://gpu-demo-gallery.pages.dev/",
     "https://gpuopen.com/learn/ray-tracing-massive-amounts-animated-geometry/",
@@ -3176,6 +3177,7 @@
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
     "https://news.ycombinator.com/item?id=50702171",
+    "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3640,12 +3642,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: bouncemarket  a live prediction market game...",
-      "url": "https://news.ycombinator.com/item?id=50667726"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Hacker News Picks",
       "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to...",
       "url": "https://news.ycombinator.com/item?id=50718594"
@@ -3697,6 +3693,12 @@
       "subcat": "AI Engineering",
       "title": "On reviewing AI-generated code",
       "url": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: GoModel  an open-source AI gateway  LiteLLM...",
+      "url": "https://news.ycombinator.com/item?id=50715415"
     }
   ]
 }

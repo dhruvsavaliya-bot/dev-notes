@@ -996,6 +996,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50667726
 - **Link:** https://bouncemarket.minhanhday.com/
 
+**Added 2026-12-02**
+
+### [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/)
+- **Source:** gomodel.enterpilot.io | **Posted:** 2026-12-01 | **By:** santiago-pl
+- **Community:** 63 points, 35 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50715415
+- **Link:** https://gomodel.enterpilot.io/
+
 
 ## Productivity
 
