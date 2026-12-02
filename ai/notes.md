@@ -524,6 +524,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.41554v1
 
+**Added 2026-12-03**
+
+### [PathoInvariant-PD: Mechanism-Guided, Domain-Invariant Learning for Early Parkinson's Disease Detection from Blood Transcriptomes](http://arxiv.org/abs/2612.00417v1)
+- **Authors:** Yassine Himeur, Khadija Slimani, Mohammad Abbadi, Shadi Atalla
+- **Published:** 2026-11-30 | **Primary category:** cs.LG
+- **Categories:** q-bio.GN, cs.AI, cs.LG
+- **Abstract:** Blood gene-expression signatures of Parkinson's disease (PD) rarely reproduce across laboratories: effects are small, batches are diagnosis-unbalanced, whole blood is a cell mixture, and gene lists are unstable. We propose PathoInvariant-PD, a biologically constrained, domain-invariant neural network whose hidden layer is restricted to Reactome pathways (64,572 weights instead of $1.2\times10^7$), with a gradient-reversal domain discriminator removing batch and site information, a cross-cohort c...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.00417v1
+
 
 ## Models & Datasets
 
