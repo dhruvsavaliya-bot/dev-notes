@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2577 entries and counting** · Last updated: 2026-12-02
+**2578 entries and counting** · Last updated: 2026-12-02
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 526 |
+| [Trending Projects](trending-projects/projects.md) | 527 |
 | [AI / LLM Notes](ai/notes.md) | 528 |
 | [Reading List](articles/reading-list.md) | 528 |
 | [Coding Tips](coding-tips/tips.md) | 526 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-02** · *Backend & Infrastructure* — [dofastted/vm2api](https://github.com/dofastted/vm2api)
 - **2026-12-02** · *Lobsters Picks* — [A faster Easter date function](https://lobste.rs/s/alijyg/faster_easter_date_function)
 - **2026-12-02** · *AI Engineering* — [Nostalgia and the AI Productivity Paradox](https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33)
 - **2026-12-02** · *Web & Frontend* — [longbridge/nsh](https://github.com/longbridge/nsh)
 - **2026-12-02** · *Lobsters Picks* — [JIT bitmap text rendering for microcontrollers](https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for)
-- **2026-12-02** · *AI Engineering* — [The Third Cup: Still Unfinished Things](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia)
 
 ## How it works
 

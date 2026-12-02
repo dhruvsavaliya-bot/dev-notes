@@ -1266,6 +1266,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~28 stars/day since launch.
 - **Link:** https://github.com/3441293738/creatorhub
 
+**Added 2026-12-02**
+
+### [dofastted/vm2api](https://github.com/dofastted/vm2api)
+- **Stats:** 2,157 stars | 550 forks | 34 open issues
+- **Language:** JavaScript | **Created:** 2026-09-16 | **License:** NOASSERTION
+- **Topics:** none listed
+- **What it is:** vm2api 使用虚拟机完全拟真方案的订阅转api
+- **Growth:** averaging ~28 stars/day since launch.
+- **Link:** https://github.com/dofastted/vm2api
+
 
 ## Security
 

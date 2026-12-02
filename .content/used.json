@@ -1137,6 +1137,7 @@
     "https://github.com/digimata/quill",
     "https://github.com/diudiu-tech/delivery-harness",
     "https://github.com/dmmulroy/anti-slop",
+    "https://github.com/dofastted/vm2api",
     "https://github.com/dominikmartn/harp",
     "https://github.com/dqev/reicon",
     "https://github.com/driceroland/Search",
@@ -3638,12 +3639,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Models & Datasets",
-      "title": "AgentCyberRange/WebExploitBench-v1.2",
-      "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Lobsters Picks",
       "title": "Advent of Proof 2026 Edition",
       "url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition"
@@ -3695,6 +3690,12 @@
       "subcat": "Lobsters Picks",
       "title": "A faster Easter date function",
       "url": "https://lobste.rs/s/alijyg/faster_easter_date_function"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Backend & Infrastructure",
+      "title": "dofastted/vm2api",
+      "url": "https://github.com/dofastted/vm2api"
     }
   ]
 }
