@@ -3175,6 +3175,7 @@
     "https://news.ycombinator.com/item?id=50667726",
     "https://news.ycombinator.com/item?id=50670443",
     "https://news.ycombinator.com/item?id=50677091",
+    "https://news.ycombinator.com/item?id=50678901",
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
     "https://news.ycombinator.com/item?id=50693390",
@@ -3401,6 +3402,7 @@
     "https://tucker.wales/writing/bias-towards-action/",
     "https://tweedegolf.nl/en/blog/242/finding-panics-with-call-graph-analyzer/",
     "https://twitchinstalls.com",
+    "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
     "https://twitter.com/lemire/status/2091894299289874926",
     "https://twitter.com/moxie/status/2091218652133732491",
     "https://twitter.com/paulg/status/2091544343589060625",
@@ -3647,12 +3649,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Lobsters Picks",
-      "title": "JIT bitmap text rendering for microcontrollers",
-      "url": "https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Web & Frontend",
       "title": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh"
@@ -3704,6 +3700,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Zero C#  C# without a runtime or GC",
       "url": "https://news.ycombinator.com/item?id=50590279"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Hacker News Picks",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://news.ycombinator.com/item?id=50678901"
     }
   ]
 }

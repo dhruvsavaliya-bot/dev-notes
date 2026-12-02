@@ -588,6 +588,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50445401
 - **Link:** https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/
 
+**Added 2026-12-02**
+
+### [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+- **Source:** twitter.com | **Posted:** 2026-11-28 | **By:** tosh
+- **Community:** 1054 points, 404 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50678901
+- **Link:** https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+
 
 ## Lobsters Picks
 
