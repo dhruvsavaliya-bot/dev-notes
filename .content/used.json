@@ -1946,6 +1946,7 @@
     "https://lightbulbcomputer.com/",
     "https://lilianweng.github.io/posts/2026-07-04-harness/",
     "https://lineageos.org/Changelog-32/",
+    "https://linebender.org/blog/jit-bitmap-text/",
     "https://linebender.org/blog/next-100-guis/",
     "https://linus.dev/posts/kiesel-devlog-15/",
     "https://llama.app",
@@ -2014,6 +2015,7 @@
     "https://lobste.rs/s/9yyxpk/let_s_make_worst_htmx_ever",
     "https://lobste.rs/s/9zcxev/3_2_1_backup_strategy_with_restic",
     "https://lobste.rs/s/a1uff5/java4shell_is_reason_use_java",
+    "https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for",
     "https://lobste.rs/s/a9f6z1/making_all_divisions_slower_fix_bug_0",
     "https://lobste.rs/s/aasanp/reverts_will_continue_until_morale",
     "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
@@ -3632,12 +3634,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: A 300k-line Zig desktop environment with its...",
-      "url": "https://news.ycombinator.com/item?id=50693390"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Models & Datasets",
       "title": "Sandflow/sand3d-nature",
       "url": "https://huggingface.co/datasets/Sandflow/sand3d-nature"
@@ -3689,6 +3685,12 @@
       "subcat": "AI Engineering",
       "title": "The Third Cup: Still Unfinished Things",
       "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Lobsters Picks",
+      "title": "JIT bitmap text rendering for microcontrollers",
+      "url": "https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for"
     }
   ]
 }

@@ -1106,6 +1106,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/k2tzvi/advent_proof_2026_edition
 - **Link:** https://typesig.pl/2026/11/21/advent-of-proof-2026.html
 
+**Added 2026-12-02**
+
+### [JIT bitmap text rendering for microcontrollers](https://linebender.org/blog/jit-bitmap-text/)
+- **Source:** linebender.org | **Posted:** 2026-11-12 | **By:** wezm
+- **Community:** 18 score, 1 comments on Lobsters
+- **Tags:** graphics, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for
+- **Link:** https://linebender.org/blog/jit-bitmap-text/
+
 
 ## Security
 
