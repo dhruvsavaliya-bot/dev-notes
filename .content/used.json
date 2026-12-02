@@ -523,6 +523,7 @@
     "https://dev.to/javz/ai-is-getting-better-here-is-my-plan-to-stay-ahead-2822",
     "https://dev.to/javz/thank-you-dev-community-the-thinking-engineer-toolkit-is-live-3762",
     "https://dev.to/jenlooper/surviving-as-a-human-in-the-age-of-ai-1p1b",
+    "https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n",
     "https://dev.to/katcosgrove/when-projects-fail-why-companies-should-treat-open-source-as-infrastructure-32c0",
     "https://dev.to/kenielzep97/tell-me-about-you-1hi4",
     "https://dev.to/kenwalger/four-ways-a-test-can-lie-to-you-2ibf",
@@ -3609,12 +3610,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Models & Datasets",
-      "title": "ccore/ThreeJS-3D-Scenes-v2",
-      "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Firenook  Firebase emulators in Rust: 40...",
       "url": "https://news.ycombinator.com/item?id=50378643"
@@ -3666,6 +3661,12 @@
       "subcat": "Models & Datasets",
       "title": "speechcolab/gigaspeech3",
       "url": "https://huggingface.co/datasets/speechcolab/gigaspeech3"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Security",
+      "title": "One Markdown File Can Hijack Your AI Coding Agent...",
+      "url": "https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n"
     }
   ]
 }

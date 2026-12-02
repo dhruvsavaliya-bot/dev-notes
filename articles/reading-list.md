@@ -1097,6 +1097,15 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Summary:** Intro   AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its...
 - **Link:** https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i
 
+**Added 2026-12-02**
+
+### [One Markdown File Can Hijack Your AI Coding Agent: The Hidden Cost of Blindly Trusting AGENTS.md](https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n)
+- **Author:** 𝗝𝗼𝗵𝗻 | **Published:** Nov 5 | **Read time:** 8 min
+- **Community:** 54 reactions, 38 comments -- a top post in #security
+- **Tags:** ai, webdev, programming, security
+- **Summary:** How a single AGENTS.md or CLAUDE.md file in your Downloads folder or a pull request can silently hijack your AI coding agent, steal OAuth tokens, and execute shell commands—plus how to lock down your local workflow.
+- **Link:** https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n
+
 
 ## Web Development
 
