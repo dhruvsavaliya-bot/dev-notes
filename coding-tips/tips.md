@@ -1005,6 +1005,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50715415
 - **Link:** https://gomodel.enterpilot.io/
 
+**Added 2026-12-02**
+
+### [Show HN: Zero C# – C# without a runtime or GC](https://onurgumus.github.io/zero-csharp/index.html)
+- **Source:** onurgumus.github.io | **Posted:** 2026-11-21 | **By:** reverseblade2
+- **Community:** 182 points, 138 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50590279
+- **Link:** https://onurgumus.github.io/zero-csharp/index.html
+
 
 ## Productivity
 

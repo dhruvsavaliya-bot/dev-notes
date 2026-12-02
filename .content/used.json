@@ -3141,6 +3141,7 @@
     "https://news.ycombinator.com/item?id=50583761",
     "https://news.ycombinator.com/item?id=50585962",
     "https://news.ycombinator.com/item?id=50588982",
+    "https://news.ycombinator.com/item?id=50590279",
     "https://news.ycombinator.com/item?id=50596664",
     "https://news.ycombinator.com/item?id=50597612",
     "https://news.ycombinator.com/item?id=50597959",
@@ -3214,6 +3215,7 @@
     "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
     "https://ohhfishal.net/Posts/claude",
     "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/",
+    "https://onurgumus.github.io/zero-csharp/index.html",
     "https://op.tngl.io/meridian/",
     "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
     "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
@@ -3645,12 +3647,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "AI Engineering",
-      "title": "The Third Cup: Still Unfinished Things",
-      "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Lobsters Picks",
       "title": "JIT bitmap text rendering for microcontrollers",
       "url": "https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for"
@@ -3702,6 +3698,12 @@
       "subcat": "Models & Datasets",
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Zero C#  C# without a runtime or GC",
+      "url": "https://news.ycombinator.com/item?id=50590279"
     }
   ]
 }

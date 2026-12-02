@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2582 entries and counting** · Last updated: 2026-12-02
+**2583 entries and counting** · Last updated: 2026-12-02
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 527 |
 | [AI / LLM Notes](ai/notes.md) | 530 |
 | [Reading List](articles/reading-list.md) | 529 |
-| [Coding Tips](coding-tips/tips.md) | 527 |
+| [Coding Tips](coding-tips/tips.md) | 528 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-02** · *Show & Ask HN* — [Show HN: Zero C#  C# without a runtime or GC](https://news.ycombinator.com/item?id=50590279)
 - **2026-12-02** · *Models & Datasets* — [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)
 - **2026-12-02** · *Hacker News Picks* — [Scion is back and is going to sell a kei truck in...](https://news.ycombinator.com/item?id=50445401)
 - **2026-12-02** · *Show & Ask HN* — [Show HN: GoModel  an open-source AI gateway  LiteLLM...](https://news.ycombinator.com/item?id=50715415)
 - **2026-12-02** · *AI Engineering* — [On reviewing AI-generated code](https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj)
-- **2026-12-02** · *Backend & Infrastructure* — [dofastted/vm2api](https://github.com/dofastted/vm2api)
 
 ## How it works
 
