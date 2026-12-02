@@ -1775,6 +1775,7 @@
     "https://huggingface.co/datasets/secemp9/arxiv-complete",
     "https://huggingface.co/datasets/shibing624/medical",
     "https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K",
+    "https://huggingface.co/datasets/speechcolab/gigaspeech3",
     "https://huggingface.co/datasets/stanford-vision-lab/gpic",
     "https://huggingface.co/datasets/tau/commonsense_qa",
     "https://huggingface.co/datasets/tencent/TailorRig",
@@ -3608,12 +3609,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Web & Frontend",
-      "title": "Saffsanity/sill",
-      "url": "https://github.com/Saffsanity/sill"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Models & Datasets",
       "title": "ccore/ThreeJS-3D-Scenes-v2",
       "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2"
@@ -3665,6 +3660,12 @@
       "subcat": "Developer Tools",
       "title": "LUC4N3X/Levyra-deepsound",
       "url": "https://github.com/LUC4N3X/Levyra-deepsound"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Models & Datasets",
+      "title": "speechcolab/gigaspeech3",
+      "url": "https://huggingface.co/datasets/speechcolab/gigaspeech3"
     }
   ]
 }

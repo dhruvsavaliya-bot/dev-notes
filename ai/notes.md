@@ -1096,6 +1096,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/HubLabs/HubEgo-100K
 
+**Added 2026-12-02**
+
+### [speechcolab/gigaspeech3](https://huggingface.co/datasets/speechcolab/gigaspeech3)
+- **Stats:** 133 likes | 26,131 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-25
+- **Tags:** audio, speech, arabic, dialectal-arabic, weak-supervision, noisy-student-training
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/speechcolab/gigaspeech3
+
 
 ## LLMs
 

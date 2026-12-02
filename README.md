@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2557 entries and counting** · Last updated: 2026-12-02
+**2558 entries and counting** · Last updated: 2026-12-02
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 523 |
-| [AI / LLM Notes](ai/notes.md) | 522 |
+| [AI / LLM Notes](ai/notes.md) | 523 |
 | [Reading List](articles/reading-list.md) | 521 |
 | [Coding Tips](coding-tips/tips.md) | 522 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-02** · *Models & Datasets* — [speechcolab/gigaspeech3](https://huggingface.co/datasets/speechcolab/gigaspeech3)
 - **2026-12-02** · *Developer Tools* — [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
 - **2026-12-02** · *Show & Ask HN* — [Show HN: Live map of U.S. flights during tonight's...](https://news.ycombinator.com/item?id=50491545)
 - **2026-12-02** · *Security* — [AI Avatar v28 (Security Support, Voxel Avatar)](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
 - **2026-12-01** · *AI & Machine Learning* — [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
-- **2026-12-01** · *Show & Ask HN* — [Show HN: Getting 101 tok/s from Inkling 2 Mini in...](https://news.ycombinator.com/item?id=50670443)
 
 ## How it works
 
