@@ -1597,6 +1597,7 @@
     "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
+    "https://huggingface.co/Amazon-FMR/Ergo",
     "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
     "https://huggingface.co/Cloudflare/clairic",
     "https://huggingface.co/Cloudflare/clef",
@@ -3644,12 +3645,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "AI & Machine Learning",
-      "title": "EthanYoQ/Pagekin",
-      "url": "https://github.com/EthanYoQ/Pagekin"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "AI Engineering",
       "title": "The Third Cup: Still Unfinished Things",
       "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia"
@@ -3701,6 +3696,12 @@
       "subcat": "Hacker News Picks",
       "title": "Scion is back and is going to sell a kei truck in...",
       "url": "https://news.ycombinator.com/item?id=50445401"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Models & Datasets",
+      "title": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     }
   ]
 }

@@ -1132,6 +1132,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2
 
+**Added 2026-12-02**
+
+### [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- **Stats:** 1,208 likes | 3,035 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-11-23
+- **Tags:** transformers, safetensors, ergo, text-generation, conversational, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Amazon-FMR/Ergo
+
 
 ## LLMs
 
