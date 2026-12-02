@@ -3164,6 +3164,7 @@
     "https://news.ycombinator.com/item?id=50643158",
     "https://news.ycombinator.com/item?id=50643199",
     "https://news.ycombinator.com/item?id=50644980",
+    "https://news.ycombinator.com/item?id=50646108",
     "https://news.ycombinator.com/item?id=50647181",
     "https://news.ycombinator.com/item?id=50649864",
     "https://news.ycombinator.com/item?id=50652184",
@@ -3310,6 +3311,7 @@
     "https://savedotorg.org/",
     "https://science.nasa.gov/mission/roman-space-telescope/",
     "https://scottaaronson.blog/?p=10169",
+    "https://scottaaronson.blog/?p=10379",
     "https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds/",
     "https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/",
     "https://scriptor-pro.github.io/luciole-mono/",
@@ -3652,12 +3654,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Lobsters Picks",
-      "title": "A faster Easter date function",
-      "url": "https://lobste.rs/s/alijyg/faster_easter_date_function"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Backend & Infrastructure",
       "title": "dofastted/vm2api",
       "url": "https://github.com/dofastted/vm2api"
@@ -3709,6 +3705,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: A GUI for polishing the text your coding...",
       "url": "https://news.ycombinator.com/item?id=50713581"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Hacker News Picks",
+      "title": "Holy shit holy shit holy shit holy shit: The...",
+      "url": "https://news.ycombinator.com/item?id=50646108"
     }
   ]
 }

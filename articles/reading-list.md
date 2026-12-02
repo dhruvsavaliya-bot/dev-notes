@@ -597,6 +597,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50678901
 - **Link:** https://twitter.com/TimSweeneyEpic/status/2126682647862862063
 
+**Added 2026-12-02**
+
+### [Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening](https://scottaaronson.blog/?p=10379)
+- **Source:** scottaaronson.blog | **Posted:** 2026-11-25 | **By:** Kotlopou
+- **Community:** 2056 points, 1900 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50646108
+- **Link:** https://scottaaronson.blog/?p=10379
+
 
 ## Lobsters Picks
 
