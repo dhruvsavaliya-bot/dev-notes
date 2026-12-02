@@ -1088,6 +1088,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Summary:** Keycloak audit logs help SaaS teams understand who did what, when an action happened, and which...
 - **Link:** https://dev.to/hadil/your-login-works-now-prove-who-did-what-26p5
 
+**Added 2026-12-02**
+
+### [AI Avatar v28 (Security Support, Voxel Avatar)🛡️](https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i)
+- **Author:** Web Developer Hyper | **Published:** Nov 16 | **Read time:** 5 min
+- **Community:** 91 reactions, 36 comments -- a top post in #security
+- **Tags:** ai, webdev, productivity, security
+- **Summary:** Intro   AI Avatar is a free app where your VRoid (VRM) avatar cheers you with all its...
+- **Link:** https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i
+
+
 ## Web Development
 
 **Added 2026-11-18**

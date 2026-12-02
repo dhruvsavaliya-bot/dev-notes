@@ -641,6 +641,7 @@
     "https://dev.to/varshithvhegde/the-most-embarrassing-private-key-in-web-pki-history-f9b",
     "https://dev.to/wasp/after-5-years-wasp-10-is-coming-a-6-month-plan-for-our-full-stack-js-framework-4hlf",
     "https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2",
+    "https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i",
     "https://dev.to/webdeveloperhyper/cool-effects-tts-and-fun-animations-ai-avatar-v15-vs-code-and-chrome-extension-3oec",
     "https://dev.to/webdeveloperhyper/let-superheroes-cheer-you-up-ai-avatar-v6-chrome-extension-vs-code-extension-2ak7",
     "https://dev.to/wiseai/i-built-a-version-bump-tool-in-rust-that-is-10000x-faster-than-its-python-counterparts-i6b",
@@ -3604,12 +3605,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Hacker News Picks",
-      "title": "87% of the Anthropic power will come from gas and 11%...",
-      "url": "https://news.ycombinator.com/item?id=50597612"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Models & Datasets",
       "title": "Rapidata/multi-step-image-edit-identity-drift-human-fee...",
       "url": "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark"
@@ -3661,6 +3656,12 @@
       "subcat": "AI & Machine Learning",
       "title": "kaomei/stickman-video-director",
       "url": "https://github.com/kaomei/stickman-video-director"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Security",
+      "title": "AI Avatar v28 (Security Support, Voxel Avatar)",
+      "url": "https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i"
     }
   ]
 }
