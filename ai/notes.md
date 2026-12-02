@@ -1114,6 +1114,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/agentic-search-review-team/agentic-search
 
+**Added 2026-12-02**
+
+### [Sandflow/sand3d-nature](https://huggingface.co/datasets/Sandflow/sand3d-nature)
+- **Stats:** 183 likes | 5,654 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-24
+- **Tags:** 3d, code, openusd, organic-shapes, procedural-generation, program-synthesis
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Sandflow/sand3d-nature
+
 
 ## LLMs
 

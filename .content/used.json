@@ -1695,6 +1695,7 @@
     "https://huggingface.co/datasets/Qwen/BlenderWorld",
     "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark",
     "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark",
+    "https://huggingface.co/datasets/Sandflow/sand3d-nature",
     "https://huggingface.co/datasets/ShadenA/MathNet",
     "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
     "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
@@ -3618,12 +3619,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Security",
-      "title": "AI Avatar v28 (Security Support, Voxel Avatar)",
-      "url": "https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Live map of U.S. flights during tonight's...",
       "url": "https://news.ycombinator.com/item?id=50491545"
@@ -3675,6 +3670,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: A 300k-line Zig desktop environment with its...",
       "url": "https://news.ycombinator.com/item?id=50693390"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Models & Datasets",
+      "title": "Sandflow/sand3d-nature",
+      "url": "https://huggingface.co/datasets/Sandflow/sand3d-nature"
     }
   ]
 }
