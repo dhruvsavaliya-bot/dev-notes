@@ -514,6 +514,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.38411v1
 
+**Added 2026-12-03**
+
+### [What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings](http://arxiv.org/abs/2611.41554v1)
+- **Authors:** Tatsuki Okada, Toru Sugimoto, Yusuke Sakai, Taro Watanabe
+- **Published:** 2026-11-30 | **Primary category:** cs.CL
+- **Categories:** cs.CL, cs.AI, cs.LG
+- **Abstract:** It is known that adapting large pre-trained decoder models for sentence embeddings achieves strong performance. However, it remains unclear whether this advantage comes from the decoder itself or from substantially larger pre-training. In this study, we systematically align encoder and decoder pairs with identical parameter counts, tokenizers, training data, and training procedures, and evaluate them in Japanese and English at 0.5B and 1B parameters. Under these controlled settings, the randomly...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.41554v1
+
 
 ## Models & Datasets
 

@@ -170,6 +170,7 @@
     "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38411v1",
     "http://arxiv.org/abs/2611.38568v1",
+    "http://arxiv.org/abs/2611.41554v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -3657,12 +3658,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: GoModel  an open-source AI gateway  LiteLLM...",
-      "url": "https://news.ycombinator.com/item?id=50715415"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Hacker News Picks",
       "title": "Scion is back and is going to sell a kei truck in...",
       "url": "https://news.ycombinator.com/item?id=50445401"
@@ -3714,6 +3709,12 @@
       "subcat": "Lobsters Picks",
       "title": "NSA Advises Immediate Transition to Post-Quantum...",
       "url": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Research Papers",
+      "title": "What Makes Decoder-Based Sentence Embeddings Strong?...",
+      "url": "http://arxiv.org/abs/2611.41554v1"
     }
   ]
 }
