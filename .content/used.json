@@ -801,6 +801,7 @@
     "https://github.com/Droid-Deck/DroidDeck",
     "https://github.com/Edge0-AI/Edge0",
     "https://github.com/EpicGames/lore",
+    "https://github.com/EthanYoQ/Pagekin",
     "https://github.com/EverMind-AI/Raven",
     "https://github.com/EvoMap/AutoResearch",
     "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
@@ -3630,12 +3631,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Models & Datasets",
-      "title": "agentic-search-review-team/agentic-search",
-      "url": "https://huggingface.co/datasets/agentic-search-review-team/agentic-search"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Lobsters Picks",
       "title": "The Big List of Slop",
       "url": "https://lobste.rs/s/5kmyma/big_list_slop"
@@ -3687,6 +3682,12 @@
       "subcat": "Hacker News Picks",
       "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to...",
       "url": "https://news.ycombinator.com/item?id=50718594"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "AI & Machine Learning",
+      "title": "EthanYoQ/Pagekin",
+      "url": "https://github.com/EthanYoQ/Pagekin"
     }
   ]
 }

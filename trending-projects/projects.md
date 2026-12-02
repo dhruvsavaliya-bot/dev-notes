@@ -554,6 +554,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~78 stars/day since launch.
 - **Link:** https://github.com/kaomei/stickman-video-director
 
+**Added 2026-12-02**
+
+### [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin)
+- **Stats:** 3,028 stars | 373 forks | 55 open issues
+- **Language:** TypeScript | **Created:** 2026-06-20 | **License:** GPL-3.0
+- **Topics:** ai-novel, ai-writing, ai-writing-assistant, chinese, creative-writing, deepseek
+- **What it is:** 书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.
+- **Growth:** averaging ~18 stars/day since launch.
+- **Link:** https://github.com/EthanYoQ/Pagekin
+
 
 ## Other Cool Projects
 
