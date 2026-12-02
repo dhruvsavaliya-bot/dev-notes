@@ -352,6 +352,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post
 - **Link:** https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 
+**Added 2026-12-03**
+
+### [Hare 0.26.3 released](https://harelang.org/blog/2026-12-01-hare-0.26.3-released/)
+- **Source:** harelang.org | **Posted:** 2026-12-01 | **By:** seb
+- **Community:** 45 score, 1 comments on Lobsters
+- **Tags:** programming, release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ilslmt/hare_0_26_3_released
+- **Link:** https://harelang.org/blog/2026-12-01-hare-0.26.3-released/
+
 
 ## Show & Ask HN
 

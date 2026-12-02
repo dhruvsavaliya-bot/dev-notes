@@ -1580,6 +1580,7 @@
     "https://hackertimes.ca/",
     "https://handwritten.blog/",
     "https://happihacking.com/blog/posts/2025/why_I_wrote_theBEAMBook/",
+    "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
     "https://hauleth.dev/post/guards-guards/",
     "https://hauleth.dev/post/writing-tests/",
     "https://help.duckduckgo.com/duckduckgo-help-pages/features/non-javascript/",
@@ -2139,6 +2140,7 @@
     "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
     "https://lobste.rs/s/idktfu/go_turns_17",
     "https://lobste.rs/s/iii8sl/micro_language_implementation_calcium",
+    "https://lobste.rs/s/ilslmt/hare_0_26_3_released",
     "https://lobste.rs/s/ily7as/programming_isn_t_special",
     "https://lobste.rs/s/imdwmj/pandas_should_go_extinct",
     "https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis",
@@ -3659,12 +3661,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Models & Datasets",
-      "title": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Zero C#  C# without a runtime or GC",
       "url": "https://news.ycombinator.com/item?id=50590279"
@@ -3716,6 +3712,12 @@
       "subcat": "Developer Tools",
       "title": "indexable-inc/blaze",
       "url": "https://github.com/indexable-inc/blaze"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Lobsters Picks",
+      "title": "Hare 0.26.3 released",
+      "url": "https://lobste.rs/s/ilslmt/hare_0_26_3_released"
     }
   ]
 }
