@@ -3070,6 +3070,7 @@
     "https://news.ycombinator.com/item?id=50440709",
     "https://news.ycombinator.com/item?id=50441518",
     "https://news.ycombinator.com/item?id=50443812",
+    "https://news.ycombinator.com/item?id=50445401",
     "https://news.ycombinator.com/item?id=50446246",
     "https://news.ycombinator.com/item?id=50449748",
     "https://news.ycombinator.com/item?id=50449891",
@@ -3584,6 +3585,7 @@
     "https://www.tesla.com/roadster",
     "https://www.theatlantic.com/magazine/archive/2017/06/lolas-story/524490/?single_page=true",
     "https://www.theatlantic.com/technology/2026/05/ai-wearable-surveillance-countermeasures/687203/",
+    "https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/",
     "https://www.theguardian.com/music/2026/aug/25/dolly-parton-country-singer-dead",
     "https://www.theranos.world/",
     "https://www.theregister.com/networks/2026/11/01/landline-phones-will-switch-off-across-britland-in-100-days-no-extensions-openreach/5306673",
@@ -3642,12 +3644,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Hacker News Picks",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to...",
-      "url": "https://news.ycombinator.com/item?id=50718594"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "AI & Machine Learning",
       "title": "EthanYoQ/Pagekin",
       "url": "https://github.com/EthanYoQ/Pagekin"
@@ -3699,6 +3695,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: GoModel  an open-source AI gateway  LiteLLM...",
       "url": "https://news.ycombinator.com/item?id=50715415"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Hacker News Picks",
+      "title": "Scion is back and is going to sell a kei truck in...",
+      "url": "https://news.ycombinator.com/item?id=50445401"
     }
   ]
 }

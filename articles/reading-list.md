@@ -579,6 +579,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50718594
 - **Link:** https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/
 
+**Added 2026-12-02**
+
+### [Scion is back and is going to sell a kei truck in America](https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/)
+- **Source:** www.theautopian.com | **Posted:** 2026-11-10 | **By:** NaOH
+- **Community:** 565 points, 413 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50445401
+- **Link:** https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/
+
 
 ## Lobsters Picks
 
