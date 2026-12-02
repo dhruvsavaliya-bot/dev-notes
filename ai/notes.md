@@ -1191,6 +1191,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...
 - **Link:** https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33
 
+**Added 2026-12-02**
+
+### [On reviewing AI-generated code](https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj)
+- **Author:** Nicolas Fränkel | **Published:** Nov 26 | **Read time:** 5 min
+- **Community:** 53 reactions, 47 comments -- a top post in #ai
+- **Tags:** ai, codereview, opinion, codingassistants
+- **Summary:** I see a lot of posts from developers who insist on reviewing every single line of code that AI agents...
+- **Link:** https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj
+
 
 ## Machine Learning
 

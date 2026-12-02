@@ -573,6 +573,7 @@
     "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
     "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
     "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0",
+    "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj",
     "https://dev.to/nikolas_dimitroulakis_d23/we-described-our-api-twice-once-for-humans-once-for-agents-4e4g",
     "https://dev.to/nyaomaru/how-do-we-extract-the-why-from-a-pr-into-a-changelog-with-jev-52pk",
     "https://dev.to/nyaomaru/how-do-you-validate-unknown-in-typescript-without-a-schema-library-1a11",
@@ -3639,12 +3640,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Lobsters Picks",
-      "title": "Advent of Proof 2026 Edition",
-      "url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: bouncemarket  a live prediction market game...",
       "url": "https://news.ycombinator.com/item?id=50667726"
@@ -3696,6 +3691,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "dofastted/vm2api",
       "url": "https://github.com/dofastted/vm2api"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "AI Engineering",
+      "title": "On reviewing AI-generated code",
+      "url": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj"
     }
   ]
 }
