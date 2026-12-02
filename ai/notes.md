@@ -1173,6 +1173,16 @@ The best recent AI engineering content, organized by area.
 - **Summary:** A story about knowledge extraction, Kafka consumer rebalance, and what happens when a company...
 - **Link:** https://dev.to/xulingfeng/my-company-packaged-12-years-of-my-experience-into-an-ai-skill-then-laid-me-off-when-it-crashed-4b3e
 
+**Added 2026-12-02**
+
+### [The Third Cup: Still Unfinished Things](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia)
+- **Author:** xulingfeng | **Published:** Nov 30 | **Read time:** 6 min
+- **Community:** 101 reactions, 52 comments -- a top post in #ai
+- **Tags:** discuss, career, programming, ai
+- **Summary:** A Young Visitor, an Old Story, and a Conversation That Continues.     It was a quiet Monday afternoon...
+- **Link:** https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia
+
+
 ## Machine Learning
 
 **Added 2026-11-24**
