@@ -1704,6 +1704,7 @@
     "https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss",
     "https://huggingface.co/datasets/ZefanCai/Open-Jev",
     "https://huggingface.co/datasets/a686d380/h-corpus-2023",
+    "https://huggingface.co/datasets/agentic-search-review-team/agentic-search",
     "https://huggingface.co/datasets/agents-last-exam/agents-last-exam",
     "https://huggingface.co/datasets/aidigestorg/ai-village",
     "https://huggingface.co/datasets/allenai/c4",
@@ -3613,12 +3614,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Models & Datasets",
-      "title": "HubLabs/HubEgo-100K",
-      "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in...",
       "url": "https://news.ycombinator.com/item?id=50670443"
@@ -3670,6 +3665,12 @@
       "subcat": "Other Cool Projects",
       "title": "ybblab/Jiumi",
       "url": "https://github.com/ybblab/Jiumi"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Models & Datasets",
+      "title": "agentic-search-review-team/agentic-search",
+      "url": "https://huggingface.co/datasets/agentic-search-review-team/agentic-search"
     }
   ]
 }

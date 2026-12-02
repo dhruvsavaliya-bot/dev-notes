@@ -1105,6 +1105,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/speechcolab/gigaspeech3
 
+**Added 2026-12-02**
+
+### [agentic-search-review-team/agentic-search](https://huggingface.co/datasets/agentic-search-review-team/agentic-search)
+- **Stats:** 74 likes | 2,366 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-15
+- **Tags:** none listed
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/agentic-search-review-team/agentic-search
+
 
 ## LLMs
 
