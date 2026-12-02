@@ -1123,6 +1123,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Sandflow/sand3d-nature
 
+**Added 2026-12-02**
+
+### [AgentCyberRange/WebExploitBench-v1.2](https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2)
+- **Stats:** 89 likes | 12,598 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-21
+- **Tags:** none listed
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2
+
 
 ## LLMs
 

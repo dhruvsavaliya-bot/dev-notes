@@ -1659,6 +1659,7 @@
     "https://huggingface.co/datalab-to/surya-ocr-2",
     "https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m",
     "https://huggingface.co/datasets/ACERobotics/ACE-Data-0",
+    "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2",
     "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
     "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
     "https://huggingface.co/datasets/BodyMaps/CancerVerse",
@@ -3623,12 +3624,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Models & Datasets",
-      "title": "speechcolab/gigaspeech3",
-      "url": "https://huggingface.co/datasets/speechcolab/gigaspeech3"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Security",
       "title": "One Markdown File Can Hijack Your AI Coding Agent...",
       "url": "https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n"
@@ -3680,6 +3675,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Uncracked City, detective game where you...",
       "url": "https://news.ycombinator.com/item?id=50358352"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Models & Datasets",
+      "title": "AgentCyberRange/WebExploitBench-v1.2",
+      "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2"
     }
   ]
 }
