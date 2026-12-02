@@ -1975,6 +1975,7 @@
     "https://lobste.rs/s/4zmka2/kiesel_devlog_15_release_0_4_0",
     "https://lobste.rs/s/54xwm8/novellas_with_groff",
     "https://lobste.rs/s/5cwnpu/pushing_limits_with_getaddrinfo",
+    "https://lobste.rs/s/5kmyma/big_list_slop",
     "https://lobste.rs/s/5yga7r/gem_for_linux_provides_classic_graphical",
     "https://lobste.rs/s/62loik/systemd_loves_rust",
     "https://lobste.rs/s/67ygvv/new_go_json_api_twice_as_fast_1_5x_slower",
@@ -3187,6 +3188,7 @@
     "https://nypost.com/2026/10/24/business/google-illegally-tore-down-250k-trees-for-finland-data-center-infuriating-locals-report/",
     "https://obscura.com/#faq-technical",
     "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/",
+    "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
     "https://ohhfishal.net/Posts/claude",
     "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/",
     "https://op.tngl.io/meridian/",
@@ -3614,12 +3616,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in...",
-      "url": "https://news.ycombinator.com/item?id=50670443"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "AI & Machine Learning",
       "title": "kaomei/stickman-video-director",
       "url": "https://github.com/kaomei/stickman-video-director"
@@ -3671,6 +3667,12 @@
       "subcat": "Models & Datasets",
       "title": "agentic-search-review-team/agentic-search",
       "url": "https://huggingface.co/datasets/agentic-search-review-team/agentic-search"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Lobsters Picks",
+      "title": "The Big List of Slop",
+      "url": "https://lobste.rs/s/5kmyma/big_list_slop"
     }
   ]
 }

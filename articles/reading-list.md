@@ -1067,6 +1067,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort
 - **Link:** https://tiki.li/blog/about_blqsort
 
+**Added 2026-12-02**
+
+### [The Big List of Slop](https://ohadravid.github.io/posts/2026-11-list-of-slop/)
+- **Source:** ohadravid.github.io | **Posted:** 2026-12-01 | **By:** ohrv
+- **Community:** 103 score, 20 comments on Lobsters
+- **Tags:** practices
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/5kmyma/big_list_slop
+- **Link:** https://ohadravid.github.io/posts/2026-11-list-of-slop/
+
 
 ## Security
 
