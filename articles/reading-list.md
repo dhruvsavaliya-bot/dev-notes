@@ -1116,6 +1116,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for
 - **Link:** https://linebender.org/blog/jit-bitmap-text/
 
+**Added 2026-12-02**
+
+### [A faster Easter date function](https://www.benjoffe.com/fast-easter)
+- **Source:** www.benjoffe.com | **Posted:** 2026-11-10 | **By:** eatonphil
+- **Community:** 23 score, 5 comments on Lobsters
+- **Tags:** c++, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/alijyg/faster_easter_date_function
+- **Link:** https://www.benjoffe.com/fast-easter
+
 
 ## Security
 

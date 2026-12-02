@@ -2023,6 +2023,7 @@
     "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
     "https://lobste.rs/s/ad5vwg/radicle_disclosure_vulnerability",
     "https://lobste.rs/s/al3yyf/this_week_s_node2shell_brotli",
+    "https://lobste.rs/s/alijyg/faster_easter_date_function",
     "https://lobste.rs/s/and6ld/freebsd_status_report_2023_q2",
     "https://lobste.rs/s/ansfvi/forging_microsoft_edge_full_chain_with",
     "https://lobste.rs/s/ap9w8i/when_str_lower_is_security_vulnerability",
@@ -3447,6 +3448,7 @@
     "https://www.bbc.com/news/articles/c1l1r1zne1ro",
     "https://www.bbc.com/news/articles/c8ly49w9g1edo",
     "https://www.bbc.com/news/articles/c8xnwqe00v1o",
+    "https://www.benjoffe.com/fast-easter",
     "https://www.benjoffe.com/fast-floordiv",
     "https://www.blackmagicdesign.com/media/release/20260908-03",
     "https://www.bloomberg.com/news/articles/2026-09-18/to-quit-vaping-some-are-starting-to-smoke",
@@ -3636,12 +3638,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Uncracked City, detective game where you...",
-      "url": "https://news.ycombinator.com/item?id=50358352"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Models & Datasets",
       "title": "AgentCyberRange/WebExploitBench-v1.2",
       "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2"
@@ -3693,6 +3689,12 @@
       "subcat": "AI Engineering",
       "title": "Nostalgia and the AI Productivity Paradox",
       "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Lobsters Picks",
+      "title": "A faster Easter date function",
+      "url": "https://lobste.rs/s/alijyg/faster_easter_date_function"
     }
   ]
 }
