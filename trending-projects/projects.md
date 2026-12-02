@@ -1203,6 +1203,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~15 stars/day since launch.
 - **Link:** https://github.com/LUC4N3X/Levyra-deepsound
 
+**Added 2026-12-03**
+
+### [indexable-inc/blaze](https://github.com/indexable-inc/blaze)
+- **Stats:** 3,101 stars | 111 forks | 415 open issues
+- **Language:** Rust | **Created:** 2026-10-19 | **License:** Apache-2.0
+- **Topics:** cargo, compiler, developer-tools, hot-reload, incremental-compilation, jit
+- **What it is:** Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).
+- **Growth:** averaging ~68 stars/day since launch.
+- **Link:** https://github.com/indexable-inc/blaze
+
 
 ## Backend & Infrastructure
 

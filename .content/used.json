@@ -1211,6 +1211,7 @@
     "https://github.com/illegalstudio/elephc",
     "https://github.com/img2threejs/img2threejs",
     "https://github.com/imsai-sh/zhuzhiliao",
+    "https://github.com/indexable-inc/blaze",
     "https://github.com/inkeep/open-knowledge",
     "https://github.com/internet-court/internet-court-skill",
     "https://github.com/isjiamu/gzh-design-skill",
@@ -3658,12 +3659,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Hacker News Picks",
-      "title": "Scion is back and is going to sell a kei truck in...",
-      "url": "https://news.ycombinator.com/item?id=50445401"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Models & Datasets",
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo"
@@ -3715,6 +3710,12 @@
       "subcat": "Research Papers",
       "title": "What Makes Decoder-Based Sentence Embeddings Strong?...",
       "url": "http://arxiv.org/abs/2611.41554v1"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Developer Tools",
+      "title": "indexable-inc/blaze",
+      "url": "https://github.com/indexable-inc/blaze"
     }
   ]
 }
