@@ -326,6 +326,7 @@
     "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
     "https://borretti.me/article/no-man-is-an-island",
     "https://borretti.me/article/we-wont-just-hang-out",
+    "https://bouncemarket.minhanhday.com/",
     "https://boydkane.com/essays/llms-could-control-their-host-machines-by-exploiting-inference-engines",
     "https://breezepdf.com",
     "https://brennenputh.me/blog/printable-websites/",
@@ -3158,6 +3159,7 @@
     "https://news.ycombinator.com/item?id=50659841",
     "https://news.ycombinator.com/item?id=50663261",
     "https://news.ycombinator.com/item?id=50663595",
+    "https://news.ycombinator.com/item?id=50667726",
     "https://news.ycombinator.com/item?id=50670443",
     "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=50686688",
@@ -3626,12 +3628,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Open-source, real-time object tracking for...",
-      "url": "https://news.ycombinator.com/item?id=50523377"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Other Cool Projects",
       "title": "ybblab/Jiumi",
       "url": "https://github.com/ybblab/Jiumi"
@@ -3683,6 +3679,12 @@
       "subcat": "Lobsters Picks",
       "title": "Advent of Proof 2026 Edition",
       "url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: bouncemarket  a live prediction market game...",
+      "url": "https://news.ycombinator.com/item?id=50667726"
     }
   ]
 }
