@@ -1557,6 +1557,7 @@
     "https://grafana.com/grafana/download",
     "https://gram-editor.com/posts/release-3.6.1/",
     "https://gregoire.dev/writing/gus/",
+    "https://grounds.top/",
     "https://groups.google.com/g/golang-announce/c/PCoQcdxoScw",
     "https://hackerbooks.org",
     "https://hackertimes.ca/",
@@ -3065,6 +3066,7 @@
     "https://news.ycombinator.com/item?id=50484007",
     "https://news.ycombinator.com/item?id=50484421",
     "https://news.ycombinator.com/item?id=50487228",
+    "https://news.ycombinator.com/item?id=50491545",
     "https://news.ycombinator.com/item?id=50492456",
     "https://news.ycombinator.com/item?id=50492860",
     "https://news.ycombinator.com/item?id=50493251",
@@ -3605,12 +3607,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Models & Datasets",
-      "title": "Rapidata/multi-step-image-edit-identity-drift-human-fee...",
-      "url": "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Sutra-OS  A self-hosted ontology platform",
       "url": "https://news.ycombinator.com/item?id=50525052"
@@ -3662,6 +3658,12 @@
       "subcat": "Security",
       "title": "AI Avatar v28 (Security Support, Voxel Avatar)",
       "url": "https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Live map of U.S. flights during tonight's...",
+      "url": "https://news.ycombinator.com/item?id=50491545"
     }
   ]
 }

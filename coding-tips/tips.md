@@ -951,6 +951,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50670443
 - **Link:** https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/
 
+**Added 2026-12-02**
+
+### [Show HN: Live map of U.S. flights during tonight's FAA nationwide ground stop](https://grounds.top/)
+- **Source:** grounds.top | **Posted:** 2026-11-13 | **By:** gvsi
+- **Community:** 220 points, 27 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50491545
+- **Link:** https://grounds.top/
+
 
 ## Productivity
 
