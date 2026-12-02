@@ -1077,6 +1077,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/5kmyma/big_list_slop
 - **Link:** https://ohadravid.github.io/posts/2026-11-list-of-slop/
 
+**Added 2026-12-02**
+
+### [“…and the proof is checked in Lean”](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+- **Source:** xenaproject.wordpress.com | **Posted:** 2026-12-01 | **By:** freddyb
+- **Community:** 60 score, 20 comments on Lobsters
+- **Tags:** formalmethods
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bmrool/proof_is_checked_lean
+- **Link:** https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
+
 
 ## Security
 
