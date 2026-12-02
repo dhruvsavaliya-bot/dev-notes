@@ -1087,6 +1087,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/bmrool/proof_is_checked_lean
 - **Link:** https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/
 
+**Added 2026-12-02**
+
+### [Advent of Proof 2026 Edition](https://typesig.pl/2026/11/21/advent-of-proof-2026.html)
+- **Source:** typesig.pl | **Posted:** 2026-11-30 | **By:** lorenzleutgeb
+- **Community:** 20 score, 9 comments on Lobsters
+- **Tags:** formalmethods
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/k2tzvi/advent_proof_2026_edition
+- **Link:** https://typesig.pl/2026/11/21/advent-of-proof-2026.html
+
 
 ## Security
 

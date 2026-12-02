@@ -2140,6 +2140,7 @@
     "https://lobste.rs/s/jxhi2i/sustainable_web_career_for_when_all_this",
     "https://lobste.rs/s/jz8fmz/systemio_conflicts_are_not_firmware_bugs",
     "https://lobste.rs/s/k2natg/i_m_sorry_you_still_have_think",
+    "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition",
     "https://lobste.rs/s/k508we/avoid_public_functions_calling_other",
     "https://lobste.rs/s/k5omum/brain_sandwich",
     "https://lobste.rs/s/kaqsr5/i_built_non_autoregressive_decision",
@@ -3387,6 +3388,7 @@
     "https://twitter.com/paulg/status/2091544343589060625",
     "https://typefighter2.com/",
     "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
     "https://uncracked.city",
     "https://undeadly.org/cgi?action=article;sid=20261106104957",
     "https://unim.press/#dataisbeautiful",
@@ -3624,12 +3626,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Security",
-      "title": "One Markdown File Can Hijack Your AI Coding Agent...",
-      "url": "https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Open-source, real-time object tracking for...",
       "url": "https://news.ycombinator.com/item?id=50523377"
@@ -3681,6 +3677,12 @@
       "subcat": "Models & Datasets",
       "title": "AgentCyberRange/WebExploitBench-v1.2",
       "url": "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Lobsters Picks",
+      "title": "Advent of Proof 2026 Edition",
+      "url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition"
     }
   ]
 }
