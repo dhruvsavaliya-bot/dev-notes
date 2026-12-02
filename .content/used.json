@@ -3000,6 +3000,7 @@
     "https://news.ycombinator.com/item?id=50355251",
     "https://news.ycombinator.com/item?id=50355959",
     "https://news.ycombinator.com/item?id=50358314",
+    "https://news.ycombinator.com/item?id=50358352",
     "https://news.ycombinator.com/item?id=50360947",
     "https://news.ycombinator.com/item?id=50361268",
     "https://news.ycombinator.com/item?id=50362963",
@@ -3385,6 +3386,7 @@
     "https://twitter.com/paulg/status/2091544343589060625",
     "https://typefighter2.com/",
     "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "https://uncracked.city",
     "https://undeadly.org/cgi?action=article;sid=20261106104957",
     "https://unim.press/#dataisbeautiful",
     "https://unlisted.careers/ghost-jobs/report/2026-09",
@@ -3621,12 +3623,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Developer Tools",
-      "title": "LUC4N3X/Levyra-deepsound",
-      "url": "https://github.com/LUC4N3X/Levyra-deepsound"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Models & Datasets",
       "title": "speechcolab/gigaspeech3",
       "url": "https://huggingface.co/datasets/speechcolab/gigaspeech3"
@@ -3678,6 +3674,12 @@
       "subcat": "Lobsters Picks",
       "title": "and the proof is checked in Lean",
       "url": "https://lobste.rs/s/bmrool/proof_is_checked_lean"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Uncracked City, detective game where you...",
+      "url": "https://news.ycombinator.com/item?id=50358352"
     }
   ]
 }
