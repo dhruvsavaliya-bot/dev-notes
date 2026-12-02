@@ -960,6 +960,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50491545
 - **Link:** https://grounds.top/
 
+**Added 2026-12-02**
+
+### [Show HN: Open-source, real-time object tracking for live video feeds](https://github.com/aryamandarda/tamserve)
+- **Source:** github.com | **Posted:** 2026-11-16 | **By:** aryaman_darda
+- **Community:** 124 points, 17 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50523377
+- **Link:** https://github.com/aryamandarda/tamserve
+
 
 ## Productivity
 

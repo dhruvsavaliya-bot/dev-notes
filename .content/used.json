@@ -1050,6 +1050,7 @@
     "https://github.com/arnegiacomo/fugleramme",
     "https://github.com/aru-labs/lossless-memory",
     "https://github.com/arvids-unavailable/openGym",
+    "https://github.com/aryamandarda/tamserve",
     "https://github.com/aschmelyun/print-my-profile-pic",
     "https://github.com/ashemag/human-atlas",
     "https://github.com/ashhart/TensorFold",
@@ -3089,6 +3090,7 @@
     "https://news.ycombinator.com/item?id=50513451",
     "https://news.ycombinator.com/item?id=50520076",
     "https://news.ycombinator.com/item?id=50522980",
+    "https://news.ycombinator.com/item?id=50523377",
     "https://news.ycombinator.com/item?id=50524767",
     "https://news.ycombinator.com/item?id=50525052",
     "https://news.ycombinator.com/item?id=50527444",
@@ -3610,12 +3612,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Firenook  Firebase emulators in Rust: 40...",
-      "url": "https://news.ycombinator.com/item?id=50378643"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "AI & Machine Learning",
       "title": "0xsline/OpenChatCut",
       "url": "https://github.com/0xsline/OpenChatCut"
@@ -3667,6 +3663,12 @@
       "subcat": "Security",
       "title": "One Markdown File Can Hijack Your AI Coding Agent...",
       "url": "https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Open-source, real-time object tracking for...",
+      "url": "https://news.ycombinator.com/item?id=50523377"
     }
   ]
 }
