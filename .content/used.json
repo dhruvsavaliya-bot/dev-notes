@@ -855,6 +855,7 @@
     "https://github.com/KatrielMoses/voidaccess",
     "https://github.com/KittenML/KittenTTS",
     "https://github.com/KnifeLemon/Filee",
+    "https://github.com/Koimsurai/Arke",
     "https://github.com/Koppar-AI/koppar-lte-modem",
     "https://github.com/Krishnagangwal/CS-Fundamentals",
     "https://github.com/Kuberwastaken/claurst",
@@ -3654,12 +3655,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Backend & Infrastructure",
-      "title": "dofastted/vm2api",
-      "url": "https://github.com/dofastted/vm2api"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "AI Engineering",
       "title": "On reviewing AI-generated code",
       "url": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj"
@@ -3711,6 +3706,12 @@
       "subcat": "Hacker News Picks",
       "title": "Holy shit holy shit holy shit holy shit: The...",
       "url": "https://news.ycombinator.com/item?id=50646108"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Web & Frontend",
+      "title": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke"
     }
   ]
 }

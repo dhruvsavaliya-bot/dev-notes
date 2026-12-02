@@ -1130,6 +1130,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~77 stars/day since launch.
 - **Link:** https://github.com/longbridge/nsh
 
+**Added 2026-12-03**
+
+### [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
+- **Stats:** 3,184 stars | 164 forks | 211 open issues
+- **Language:** Rust | **Created:** 2026-11-08 | **License:** AGPL-3.0
+- **Topics:** file-explorer, file-manager, gpui, rust, windows, windows-11
+- **What it is:** A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
+- **Growth:** averaging ~127 stars/day since launch.
+- **Link:** https://github.com/Koimsurai/Arke
+
 
 ## Developer Tools
 
