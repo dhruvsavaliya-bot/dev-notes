@@ -483,6 +483,7 @@
     "https://dev.to/gramli/ghost-in-the-shell-can-a-log-file-hijack-an-ai-3gk",
     "https://dev.to/gramli/how-ai-endpoints-change-the-traditional-api-flow-3773",
     "https://dev.to/gramli/how-i-smashed-a-bug-in-a-shared-authentication-library-33fm",
+    "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
     "https://dev.to/gramli/to-retry-or-not-to-retry-that-is-the-question-1j2l",
     "https://dev.to/gramli/webmcp-attack-lab-can-an-e-shop-hijack-your-ai-agent-4oe5",
     "https://dev.to/hadil/6-lessons-every-developer-should-learn-3d5l",
@@ -3635,12 +3636,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Lobsters Picks",
-      "title": "and the proof is checked in Lean",
-      "url": "https://lobste.rs/s/bmrool/proof_is_checked_lean"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Uncracked City, detective game where you...",
       "url": "https://news.ycombinator.com/item?id=50358352"
@@ -3692,6 +3687,12 @@
       "subcat": "Web & Frontend",
       "title": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "AI Engineering",
+      "title": "Nostalgia and the AI Productivity Paradox",
+      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33"
     }
   ]
 }

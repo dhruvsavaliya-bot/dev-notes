@@ -1182,6 +1182,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** A Young Visitor, an Old Story, and a Conversation That Continues.     It was a quiet Monday afternoon...
 - **Link:** https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia
 
+**Added 2026-12-02**
+
+### [Nostalgia and the AI Productivity Paradox](https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33)
+- **Author:** Daniel Balcarek | **Published:** Nov 26 | **Read time:** 3 min
+- **Community:** 137 reactions, 107 comments -- a top post in #ai
+- **Tags:** ai, productivity, watercooler, discuss
+- **Summary:** There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...
+- **Link:** https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33
+
 
 ## Machine Learning
 
