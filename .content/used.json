@@ -1270,6 +1270,7 @@
     "https://github.com/lllucccian/Deekseep",
     "https://github.com/lnkiai/m3e-canvas",
     "https://github.com/lonewolf-im/lonewolf/releases/tag/v0.3.0",
+    "https://github.com/longbridge/nsh",
     "https://github.com/looplj/reveric",
     "https://github.com/loopx-project/loopx",
     "https://github.com/lopopolo/harness-engineering",
@@ -3634,12 +3635,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Models & Datasets",
-      "title": "Sandflow/sand3d-nature",
-      "url": "https://huggingface.co/datasets/Sandflow/sand3d-nature"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Lobsters Picks",
       "title": "and the proof is checked in Lean",
       "url": "https://lobste.rs/s/bmrool/proof_is_checked_lean"
@@ -3691,6 +3686,12 @@
       "subcat": "Lobsters Picks",
       "title": "JIT bitmap text rendering for microcontrollers",
       "url": "https://lobste.rs/s/a3elxr/jit_bitmap_text_rendering_for"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Web & Frontend",
+      "title": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh"
     }
   ]
 }

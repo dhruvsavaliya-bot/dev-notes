@@ -1120,6 +1120,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~74 stars/day since launch.
 - **Link:** https://github.com/Saffsanity/sill
 
+**Added 2026-12-02**
+
+### [longbridge/nsh](https://github.com/longbridge/nsh)
+- **Stats:** 3,780 stars | 290 forks | 100 open issues
+- **Language:** Rust | **Created:** 2026-10-14 | **License:** NOASSERTION
+- **Topics:** cross-platform, gui, native, nsh
+- **What it is:** Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+- **Growth:** averaging ~77 stars/day since launch.
+- **Link:** https://github.com/longbridge/nsh
+
 
 ## Developer Tools
 
