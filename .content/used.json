@@ -684,6 +684,7 @@
     "https://dontwordle.com/",
     "https://dosdays.co.uk/topics/Software/borland_turbo_basic.php",
     "https://doug.sh/posts/gpu-bars-behind-a-pcie-switch/",
+    "https://draftmux.raine.dev/",
     "https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers",
     "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/",
     "https://dvratil.cz/2026/11/hijacking-samsung-tv-smart-hub-ads/",
@@ -3182,6 +3183,7 @@
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
     "https://news.ycombinator.com/item?id=50702171",
+    "https://news.ycombinator.com/item?id=50713581",
     "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=5673032",
@@ -3650,12 +3652,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "AI Engineering",
-      "title": "Nostalgia and the AI Productivity Paradox",
-      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Lobsters Picks",
       "title": "A faster Easter date function",
       "url": "https://lobste.rs/s/alijyg/faster_easter_date_function"
@@ -3707,6 +3703,12 @@
       "subcat": "Models & Datasets",
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: A GUI for polishing the text your coding...",
+      "url": "https://news.ycombinator.com/item?id=50713581"
     }
   ]
 }

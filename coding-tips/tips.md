@@ -1014,6 +1014,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50590279
 - **Link:** https://onurgumus.github.io/zero-csharp/index.html
 
+**Added 2026-12-02**
+
+### [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
+- **Source:** draftmux.raine.dev | **Posted:** 2026-12-01 | **By:** rane
+- **Community:** 216 points, 97 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50713581
+- **Link:** https://draftmux.raine.dev/
+
 
 ## Productivity
 

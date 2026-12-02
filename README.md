@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2585 entries and counting** · Last updated: 2026-12-02
+**2586 entries and counting** · Last updated: 2026-12-02
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 527 |
 | [AI / LLM Notes](ai/notes.md) | 531 |
 | [Reading List](articles/reading-list.md) | 530 |
-| [Coding Tips](coding-tips/tips.md) | 528 |
+| [Coding Tips](coding-tips/tips.md) | 529 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-02** · *Show & Ask HN* — [Show HN: A GUI for polishing the text your coding...](https://news.ycombinator.com/item?id=50713581)
 - **2026-12-02** · *Models & Datasets* — [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)
 - **2026-12-02** · *Hacker News Picks* — [Silently degrading the model's capabilities is sabotage](https://news.ycombinator.com/item?id=50678901)
 - **2026-12-02** · *Show & Ask HN* — [Show HN: Zero C#  C# without a runtime or GC](https://news.ycombinator.com/item?id=50590279)
 - **2026-12-02** · *Models & Datasets* — [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)
-- **2026-12-02** · *Hacker News Picks* — [Scion is back and is going to sell a kei truck in...](https://news.ycombinator.com/item?id=50445401)
 
 ## How it works
 
