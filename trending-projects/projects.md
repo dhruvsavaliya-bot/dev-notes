@@ -1153,6 +1153,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/columnar-tech/databow
 
+**Added 2026-12-02**
+
+### [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
+- **Stats:** 2,450 stars | 84 forks | 3 open issues
+- **Language:** Kotlin | **Created:** 2026-06-28 | **License:** GPL-3.0
+- **Topics:** ad-free-music, android, android-music-player, apple-music, audio-player, foss
+- **What it is:** Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫
+- **Growth:** averaging ~15 stars/day since launch.
+- **Link:** https://github.com/LUC4N3X/Levyra-deepsound
+
 
 ## Backend & Infrastructure
 

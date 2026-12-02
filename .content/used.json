@@ -854,6 +854,7 @@
     "https://github.com/Kuddev/pebrel",
     "https://github.com/KytyPS5/KytyPS5",
     "https://github.com/LAMDA-NeSy/Research-Starter-Kit",
+    "https://github.com/LUC4N3X/Levyra-deepsound",
     "https://github.com/LaoFeng-mouse/flyingmouse-format",
     "https://github.com/Lee-xeo/Claude-Cage",
     "https://github.com/LegadoTeam/legado",
@@ -3607,12 +3608,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Sutra-OS  A self-hosted ontology platform",
-      "url": "https://news.ycombinator.com/item?id=50525052"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Web & Frontend",
       "title": "Saffsanity/sill",
       "url": "https://github.com/Saffsanity/sill"
@@ -3664,6 +3659,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Live map of U.S. flights during tonight's...",
       "url": "https://news.ycombinator.com/item?id=50491545"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Developer Tools",
+      "title": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound"
     }
   ]
 }
