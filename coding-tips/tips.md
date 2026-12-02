@@ -969,6 +969,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50523377
 - **Link:** https://github.com/aryamandarda/tamserve
 
+**Added 2026-12-02**
+
+### [Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm)
+- **Source:** github.com | **Posted:** 2026-11-29 | **By:** oxydizer
+- **Community:** 65 points, 29 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50693390
+- **Link:** https://github.com/oxydizer/rediwm
+
 
 ## Productivity
 
