@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2560 entries and counting** · Last updated: 2026-12-02
+**2561 entries and counting** · Last updated: 2026-12-02
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 523 |
+| [Trending Projects](trending-projects/projects.md) | 524 |
 | [AI / LLM Notes](ai/notes.md) | 523 |
 | [Reading List](articles/reading-list.md) | 522 |
 | [Coding Tips](coding-tips/tips.md) | 523 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-02** · *Other Cool Projects* — [ybblab/Jiumi](https://github.com/ybblab/Jiumi)
 - **2026-12-02** · *Show & Ask HN* — [Show HN: Open-source, real-time object tracking for...](https://news.ycombinator.com/item?id=50523377)
 - **2026-12-02** · *Security* — [One Markdown File Can Hijack Your AI Coding Agent...](https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n)
 - **2026-12-02** · *Models & Datasets* — [speechcolab/gigaspeech3](https://huggingface.co/datasets/speechcolab/gigaspeech3)
 - **2026-12-02** · *Developer Tools* — [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
-- **2026-12-02** · *Show & Ask HN* — [Show HN: Live map of U.S. flights during tonight's...](https://news.ycombinator.com/item?id=50491545)
 
 ## How it works
 

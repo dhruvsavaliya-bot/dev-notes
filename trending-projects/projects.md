@@ -927,6 +927,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/LukasNiessen/ArchUnitPython
 
+**Added 2026-12-02**
+
+### [ybblab/Jiumi](https://github.com/ybblab/Jiumi)
+- **Stats:** 1,988 stars | 92 forks | 1 open issues
+- **Language:** Kotlin | **Created:** 2026-11-13 | **License:** Apache-2.0
+- **Topics:** android, android-app, app-management, app-monitoring, appops, kotlin
+- **What it is:** 揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.
+- **Growth:** averaging ~104 stars/day since launch.
+- **Link:** https://github.com/ybblab/Jiumi
+
 
 ## Web & Frontend
 

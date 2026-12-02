@@ -1521,6 +1521,7 @@
     "https://github.com/yang0/handraw-style",
     "https://github.com/yanliudesign/mono-color-skill",
     "https://github.com/yappologistic/Spun",
+    "https://github.com/ybblab/Jiumi",
     "https://github.com/yc-software/qm",
     "https://github.com/yetone/alma-relay",
     "https://github.com/yetone/cumora",
@@ -3612,12 +3613,6 @@
   "recent": [
     {
       "date": "2026-12-01",
-      "subcat": "AI & Machine Learning",
-      "title": "0xsline/OpenChatCut",
-      "url": "https://github.com/0xsline/OpenChatCut"
-    },
-    {
-      "date": "2026-12-01",
       "subcat": "Models & Datasets",
       "title": "HubLabs/HubEgo-100K",
       "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K"
@@ -3669,6 +3664,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Open-source, real-time object tracking for...",
       "url": "https://news.ycombinator.com/item?id=50523377"
+    },
+    {
+      "date": "2026-12-02",
+      "subcat": "Other Cool Projects",
+      "title": "ybblab/Jiumi",
+      "url": "https://github.com/ybblab/Jiumi"
     }
   ]
 }
