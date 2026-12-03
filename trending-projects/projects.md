@@ -947,6 +947,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~104 stars/day since launch.
 - **Link:** https://github.com/ybblab/Jiumi
 
+**Added 2026-12-03**
+
+### [ItsNotRexed/Hookshot](https://github.com/ItsNotRexed/Hookshot)
+- **Stats:** 845 stars | 52 forks | 25 open issues
+- **Language:** C++ | **Created:** 2026-11-20 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake
+- **Growth:** averaging ~65 stars/day since launch.
+- **Link:** https://github.com/ItsNotRexed/Hookshot
+
 
 ## Web & Frontend
 

@@ -854,6 +854,7 @@
     "https://github.com/Ikaleio/lm-detector",
     "https://github.com/IntegralPilot/rustc_codegen_jvm",
     "https://github.com/Intrect-io/OpenSwarm",
+    "https://github.com/ItsNotRexed/Hookshot",
     "https://github.com/Javis603/token-monitor",
     "https://github.com/Jestions-dev/BlueFatFish",
     "https://github.com/JetBrains/kotlin-toolchain",
@@ -3690,12 +3691,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Lobsters Picks",
-      "title": "Canonical announces Zephyr 26.04 LTS",
-      "url": "https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I have trained 15 blood glucose forecasting...",
       "url": "https://news.ycombinator.com/item?id=50444761"
@@ -3747,6 +3742,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Drive around my village in 3D",
       "url": "https://news.ycombinator.com/item?id=50574412"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Other Cool Projects",
+      "title": "ItsNotRexed/Hookshot",
+      "url": "https://github.com/ItsNotRexed/Hookshot"
     }
   ]
 }
