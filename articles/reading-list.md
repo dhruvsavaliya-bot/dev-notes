@@ -1172,6 +1172,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/vxkb8z/gefs_file_shredder_future
 - **Link:** https://exquisite.tube/w/3QQimMdswWJxrsPaJtak2u
 
+**Added 2026-12-03**
+
+### [Canonical announces Zephyr 26.04 LTS](https://canonical.com/blog/zephyr-lts-announcement)
+- **Source:** canonical.com | **Posted:** 2026-09-21 | **By:** doyougnu
+- **Community:** 15 score, 2 comments on Lobsters
+- **Tags:** hardware, osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts
+- **Link:** https://canonical.com/blog/zephyr-lts-announcement
+
 
 ## Security
 

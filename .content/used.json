@@ -351,6 +351,7 @@
     "https://calif.io/java4shell/",
     "https://calnewport.com/its-time-to-investigate-the-ai-labs/",
     "https://calpaterson.com/disregard.html",
+    "https://canonical.com/blog/zephyr-lts-announcement",
     "https://carette.xyz/posts/minimal_swift_kernel_on_qemu/",
     "https://carrierexplode.com/",
     "https://cartographers-nk.wonyoung.so/",
@@ -2189,6 +2190,7 @@
     "https://lobste.rs/s/lrpb0m/for_first_time_c_standard_failed_pass",
     "https://lobste.rs/s/lxo74i/introducing_microlighter",
     "https://lobste.rs/s/lyyksp/optimizing_rustc_s_next_trait_solver",
+    "https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts",
     "https://lobste.rs/s/lzxb0m/magic_link_pitfalls",
     "https://lobste.rs/s/m43bas/how_do_you_actually_self_host_securely",
     "https://lobste.rs/s/m6fw0x/netbsd_adds_new_emacs_like_text_editor",
@@ -3672,12 +3674,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Research Papers",
-      "title": "What Makes Decoder-Based Sentence Embeddings Strong?...",
-      "url": "http://arxiv.org/abs/2611.41554v1"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Developer Tools",
       "title": "indexable-inc/blaze",
       "url": "https://github.com/indexable-inc/blaze"
@@ -3729,6 +3725,12 @@
       "subcat": "Models & Datasets",
       "title": "unsloth/Ornith-1.5-122B-GGUF",
       "url": "https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Lobsters Picks",
+      "title": "Canonical announces Zephyr 26.04 LTS",
+      "url": "https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts"
     }
   ]
 }
