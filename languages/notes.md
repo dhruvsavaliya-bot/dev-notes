@@ -264,6 +264,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~13 stars/day since launch.
 - **Link:** https://github.com/OutThisLife/azeroth-survivors-re
 
+**Added 2026-12-04**
+
+### [citizenhicks/mobius](https://github.com/citizenhicks/mobius)
+- **Stats:** 622 stars | 11 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-07-24 | **License:** Apache-2.0
+- **Topics:** agent, ai, ai-agents, framework, harness, llm
+- **What it is:** möbius is a small, frontend-neutral Rust framework for coding agents.
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/citizenhicks/mobius
+
 
 ## Go
 

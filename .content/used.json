@@ -1109,6 +1109,7 @@
     "https://github.com/cdyforever/how-to-live-better",
     "https://github.com/celldock/celldock-for-mac",
     "https://github.com/chasmlol/SkyCraft",
+    "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
     "https://github.com/cloudflare/kitesurf",
     "https://github.com/cloudflare/security-audit-skill",
@@ -3703,12 +3704,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "The New York Times is shutting down their API",
-      "url": "https://news.ycombinator.com/item?id=50736332"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Hacker News Picks",
       "title": "Show HN: misa77  Up to 3x faster decompression than...",
       "url": "https://news.ycombinator.com/item?id=50742379"
@@ -3760,6 +3755,12 @@
       "subcat": "Performance",
       "title": "Your Website Has a Design System. Does Your Marketing...",
       "url": "https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Rust",
+      "title": "citizenhicks/mobius",
+      "url": "https://github.com/citizenhicks/mobius"
     }
   ]
 }
