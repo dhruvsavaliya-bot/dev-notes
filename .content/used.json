@@ -754,6 +754,7 @@
     "https://github.com/0nelight/sutra-os",
     "https://github.com/0xShug0/audio.cpp",
     "https://github.com/0xdeadf1sh/AssemblyForNeovim",
+    "https://github.com/0xdeadf1sh/T1DMAI",
     "https://github.com/0xnyn/airship",
     "https://github.com/0xsline/OpenChatCut",
     "https://github.com/1337isnot1337/DOPPLERGEIST",
@@ -3089,6 +3090,7 @@
     "https://news.ycombinator.com/item?id=50440709",
     "https://news.ycombinator.com/item?id=50441518",
     "https://news.ycombinator.com/item?id=50443812",
+    "https://news.ycombinator.com/item?id=50444761",
     "https://news.ycombinator.com/item?id=50445401",
     "https://news.ycombinator.com/item?id=50446246",
     "https://news.ycombinator.com/item?id=50449748",
@@ -3674,12 +3676,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Developer Tools",
-      "title": "indexable-inc/blaze",
-      "url": "https://github.com/indexable-inc/blaze"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Lobsters Picks",
       "title": "Hare 0.26.3 released",
       "url": "https://lobste.rs/s/ilslmt/hare_0_26_3_released"
@@ -3731,6 +3727,12 @@
       "subcat": "Lobsters Picks",
       "title": "Canonical announces Zephyr 26.04 LTS",
       "url": "https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I have trained 15 blood glucose forecasting...",
+      "url": "https://news.ycombinator.com/item?id=50444761"
     }
   ]
 }

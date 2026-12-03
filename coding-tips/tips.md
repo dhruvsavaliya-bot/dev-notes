@@ -1061,6 +1061,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50453229
 - **Link:** https://github.com/0xdeadf1sh/AssemblyForNeovim
 
+**Added 2026-12-03**
+
+### [Show HN: I have trained 15 blood glucose forecasting models on my own data](https://github.com/0xdeadf1sh/T1DMAI)
+- **Source:** github.com | **Posted:** 2026-11-10 | **By:** 0xdeadf1sh
+- **Community:** 120 points, 64 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50444761
+- **Link:** https://github.com/0xdeadf1sh/T1DMAI
+
 
 ## Productivity
 
