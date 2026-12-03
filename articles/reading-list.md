@@ -624,6 +624,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50574968
 - **Link:** https://alpo.ge/remark.pdf
 
+**Added 2026-12-03**
+
+### [Gemini 4 Carbon is now available](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
+- **Source:** blog.google | **Posted:** 2026-11-10 | **By:** meetpateltech
+- **Community:** 296 points, 165 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50442303
+- **Link:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+
 
 ## Lobsters Picks
 

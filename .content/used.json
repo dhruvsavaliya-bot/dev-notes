@@ -293,6 +293,7 @@
     "https://blog.fyralabs.com/debunking-faster-than-rust-malicious-benchmarks-in-tov/",
     "https://blog.glyph.im/2026/10/programming-isnt-special.html",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
     "https://blog.google/security/chrome-stronger-with-every-update/",
     "https://blog.gradle.org/the-petty-reason-we-didnt-end-up-using-jj-at-gradle",
     "https://blog.haskell.org/foldl-and-foldr/",
@@ -3092,6 +3093,7 @@
     "https://news.ycombinator.com/item?id=50439284",
     "https://news.ycombinator.com/item?id=50440709",
     "https://news.ycombinator.com/item?id=50441518",
+    "https://news.ycombinator.com/item?id=50442303",
     "https://news.ycombinator.com/item?id=50443812",
     "https://news.ycombinator.com/item?id=50444761",
     "https://news.ycombinator.com/item?id=50445401",
@@ -3681,12 +3683,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: I wrote an entire Vim manual over 4 years",
-      "url": "https://news.ycombinator.com/item?id=50655868"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Models & Datasets",
       "title": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3"
@@ -3738,6 +3734,12 @@
       "subcat": "Models & Datasets",
       "title": "XUXU666/MechAtlas",
       "url": "https://huggingface.co/datasets/XUXU666/MechAtlas"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Hacker News Picks",
+      "title": "Gemini 4 Carbon is now available",
+      "url": "https://news.ycombinator.com/item?id=50442303"
     }
   ]
 }
