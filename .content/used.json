@@ -3221,6 +3221,7 @@
     "https://news.ycombinator.com/item?id=50704595",
     "https://news.ycombinator.com/item?id=50713581",
     "https://news.ycombinator.com/item?id=50715415",
+    "https://news.ycombinator.com/item?id=50716605",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=50735795",
@@ -3695,12 +3696,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Models & Datasets",
-      "title": "XUXU666/MechAtlas",
-      "url": "https://huggingface.co/datasets/XUXU666/MechAtlas"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Hacker News Picks",
       "title": "Gemini 4 Carbon is now available",
       "url": "https://news.ycombinator.com/item?id=50442303"
@@ -3752,6 +3747,12 @@
       "subcat": "AI & Machine Learning",
       "title": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716605"
     }
   ]
 }
