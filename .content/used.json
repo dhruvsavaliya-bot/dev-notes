@@ -681,6 +681,7 @@
     "https://developer.apple.com/news/?id=1ptvdtcm",
     "https://developer.apple.com/news/?id=p6zjojqw",
     "https://developer.chrome.com/blog/jpeg-xl-in-chrome",
+    "https://devicedaw.github.io/",
     "https://devlog.creusot.rs/v0-14-0/",
     "https://discourse.imfreedom.org/t/pidgin-3-0-alpha-4-2-98-0-has-been-released/445",
     "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
@@ -3210,6 +3211,7 @@
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
     "https://news.ycombinator.com/item?id=50702171",
+    "https://news.ycombinator.com/item?id=50704595",
     "https://news.ycombinator.com/item?id=50713581",
     "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50718594",
@@ -3683,12 +3685,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Models & Datasets",
-      "title": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Hacker News Picks",
       "title": "Amber Eye: a Slay the Spire engine approaching...",
       "url": "https://news.ycombinator.com/item?id=50733552"
@@ -3740,6 +3736,12 @@
       "subcat": "Hacker News Picks",
       "title": "Gemini 4 Carbon is now available",
       "url": "https://news.ycombinator.com/item?id=50442303"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Device, a free open-source DAW for Mac...",
+      "url": "https://news.ycombinator.com/item?id=50704595"
     }
   ]
 }

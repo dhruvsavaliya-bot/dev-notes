@@ -1079,6 +1079,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50735795
 - **Link:** https://guitarist.tools
 
+**Added 2026-12-03**
+
+### [Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)
+- **Source:** devicedaw.github.io | **Posted:** 2026-11-30 | **By:** devicedaw
+- **Community:** 205 points, 98 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50704595
+- **Link:** https://devicedaw.github.io/
+
 
 ## Productivity
 
