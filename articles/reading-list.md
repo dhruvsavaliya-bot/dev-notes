@@ -1153,6 +1153,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/alijyg/faster_easter_date_function
 - **Link:** https://www.benjoffe.com/fast-easter
 
+**Added 2026-12-03**
+
+### [GEFS: The File Shredder of the Future](https://exquisite.tube/w/3QQimMdswWJxrsPaJtak2u)
+- **Source:** exquisite.tube | **Posted:** 2026-09-13 | **By:** PuercoPop
+- **Community:** 16 score, 1 comments on Lobsters
+- **Tags:** openbsd, osdev, video
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vxkb8z/gefs_file_shredder_future
+- **Link:** https://exquisite.tube/w/3QQimMdswWJxrsPaJtak2u
+
 
 ## Security
 

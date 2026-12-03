@@ -710,6 +710,7 @@
     "https://essenceia.github.io/projects/expresso/",
     "https://etodd.io/2026/03/22/magic-link-pitfalls/",
     "https://exitpath-ruddy.vercel.app/",
+    "https://exquisite.tube/w/3QQimMdswWJxrsPaJtak2u",
     "https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html",
     "https://fabiensanglard.net/quake_shareware_cd/index.html",
     "https://fairscan.org/blog/did-ente-locker-copy-my-code-without-attribution/",
@@ -2296,6 +2297,7 @@
     "https://lobste.rs/s/vtjjbc/what_s_new_node_js_27",
     "https://lobste.rs/s/vulvk7/wild_version_0_11_0_released",
     "https://lobste.rs/s/vwgrix/new_way_think_about_borrow_checking",
+    "https://lobste.rs/s/vxkb8z/gefs_file_shredder_future",
     "https://lobste.rs/s/vyfegx/what_are_you_doing_this_week",
     "https://lobste.rs/s/w0qpxu/real_time_garbage_collector",
     "https://lobste.rs/s/w1va9j/it_doesn_t_matter_whether_matz_is_nice",
@@ -3662,12 +3664,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Hacker News Picks",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://news.ycombinator.com/item?id=50678901"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Models & Datasets",
       "title": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG"
@@ -3719,6 +3715,12 @@
       "subcat": "Research Papers",
       "title": "PathoInvariant-PD: Mechanism-Guided, Domain-Invariant...",
       "url": "http://arxiv.org/abs/2612.00417v1"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Lobsters Picks",
+      "title": "GEFS: The File Shredder of the Future",
+      "url": "https://lobste.rs/s/vxkb8z/gefs_file_shredder_future"
     }
   ]
 }
