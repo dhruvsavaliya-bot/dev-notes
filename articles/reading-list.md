@@ -606,6 +606,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50646108
 - **Link:** https://scottaaronson.blog/?p=10379
 
+**Added 2026-12-03**
+
+### [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+- **Source:** 8e9f.github.io | **Posted:** 2026-12-02 | **By:** gcmeplz
+- **Community:** 213 points, 98 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50733552
+- **Link:** https://8e9f.github.io/amber_eye/
+
 
 ## Lobsters Picks
 

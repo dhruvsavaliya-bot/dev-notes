@@ -200,6 +200,7 @@
     "https://00f.net/2026/10/09/llvm-compiles-branch-free-code-into-branches-on-risc-v/",
     "https://100toolkit.com/blog/deslop-model/",
     "https://386s.org/w/lua-antcc-pessimization/",
+    "https://8e9f.github.io/amber_eye/",
     "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
     "https://9to5mac.com/2026/10/12/apples-new-switch-to-safari-campaign-details-why-you-should-ditch-chrome/",
     "https://a5geo.org/blog/2026/10/14/a5-v1",
@@ -3199,6 +3200,7 @@
     "https://news.ycombinator.com/item?id=50713581",
     "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50718594",
+    "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3666,12 +3668,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-02",
-      "subcat": "Hacker News Picks",
-      "title": "Holy shit holy shit holy shit holy shit: The...",
-      "url": "https://news.ycombinator.com/item?id=50646108"
-    },
-    {
       "date": "2026-12-03",
       "subcat": "Web & Frontend",
       "title": "Koimsurai/Arke",
@@ -3724,6 +3720,12 @@
       "subcat": "Models & Datasets",
       "title": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Hacker News Picks",
+      "title": "Amber Eye: a Slay the Spire engine approaching...",
+      "url": "https://news.ycombinator.com/item?id=50733552"
     }
   ]
 }
