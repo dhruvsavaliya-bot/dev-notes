@@ -274,6 +274,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/citizenhicks/mobius
 
+**Added 2026-12-04**
+
+### [denialwm/droidloom](https://github.com/denialwm/droidloom)
+- **Stats:** 660 stars | 39 forks | 30 open issues
+- **Language:** Rust | **Created:** 2026-09-06 | **License:** NOASSERTION
+- **Topics:** android
+- **What it is:** Droidloom - weaving Android into Linux. Run Android Apps inside your Wayland session! Supports arm64 and x86_64 platforms, running arm64-only apps on x86_64 without closed source libraries.
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/denialwm/droidloom
+
 
 ## Go
 

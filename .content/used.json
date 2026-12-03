@@ -1147,6 +1147,7 @@
     "https://github.com/deepseek-ai/chat-demo",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/deepseek-ai/dsh-superagent-prototype",
+    "https://github.com/denialwm/droidloom",
     "https://github.com/denoland/celld",
     "https://github.com/dev-null-sh/dev-null.sh",
     "https://github.com/devdotfast/whiteboard",
@@ -3705,12 +3706,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "AI & Machine Learning",
-      "title": "iamajmeena/neonclipping",
-      "url": "https://github.com/iamajmeena/neonclipping"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Who wants to be hired? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50716605"
@@ -3762,6 +3757,12 @@
       "subcat": "AI & Machine Learning",
       "title": "HarnessRouter/harnessrouter",
       "url": "https://github.com/HarnessRouter/harnessrouter"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Rust",
+      "title": "denialwm/droidloom",
+      "url": "https://github.com/denialwm/droidloom"
     }
   ]
 }
