@@ -1176,6 +1176,7 @@
     "https://github.com/emmilco/us-tax-model",
     "https://github.com/enesozturk/dimensional-drawing",
     "https://github.com/erkamyaman/rust-anything",
+    "https://github.com/erkamyaman/unslop-anything",
     "https://github.com/eternity4719/HowToLiveBetter",
     "https://github.com/eternityspring/shuohao-skills",
     "https://github.com/expo/exact",
@@ -3698,12 +3699,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Device, a free open-source DAW for Mac...",
-      "url": "https://news.ycombinator.com/item?id=50704595"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Models & Datasets",
       "title": "nyanko-devs/danbooru2026",
       "url": "https://huggingface.co/datasets/nyanko-devs/danbooru2026"
@@ -3755,6 +3750,12 @@
       "subcat": "Hacker News Picks",
       "title": "Stop It. Just Stop It",
       "url": "https://news.ycombinator.com/item?id=50744748"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "AI & Machine Learning",
+      "title": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything"
     }
   ]
 }

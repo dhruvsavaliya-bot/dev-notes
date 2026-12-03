@@ -574,6 +574,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~231 stars/day since launch.
 - **Link:** https://github.com/iamajmeena/neonclipping
 
+**Added 2026-12-03**
+
+### [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Stats:** 2,512 stars | 209 forks | 32 open issues
+- **Language:** JavaScript | **Created:** 2026-11-09 | **License:** MIT
+- **Topics:** accessibility, agent-skills, agent-skills-tools, agents, agentskills, ai-slop
+- **What it is:** Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+- **Growth:** averaging ~104 stars/day since launch.
+- **Link:** https://github.com/erkamyaman/unslop-anything
+
 
 ## Other Cool Projects
 
