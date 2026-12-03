@@ -1522,6 +1522,7 @@
     "https://github.com/wasi-master/wmkeyboard",
     "https://github.com/waynesutton/builder-skills",
     "https://github.com/web-platform-tests/wpt",
+    "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
     "https://github.com/wheresryan22/anatomy",
     "https://github.com/wide-trace/open-higgsfield",
     "https://github.com/wie-project/kakehashi",
@@ -3223,6 +3224,7 @@
     "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=50735795",
     "https://news.ycombinator.com/item?id=50736332",
+    "https://news.ycombinator.com/item?id=50742379",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3692,12 +3694,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Hacker News Picks",
-      "title": "Levent Alpge claims proof of the Generalized Riemann...",
-      "url": "https://news.ycombinator.com/item?id=50574968"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Open-source guitar practice studio with stem...",
       "url": "https://news.ycombinator.com/item?id=50735795"
@@ -3749,6 +3745,12 @@
       "subcat": "Show & Ask HN",
       "title": "The New York Times is shutting down their API",
       "url": "https://news.ycombinator.com/item?id=50736332"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Hacker News Picks",
+      "title": "Show HN: misa77  Up to 3x faster decompression than...",
+      "url": "https://news.ycombinator.com/item?id=50742379"
     }
   ]
 }

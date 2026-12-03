@@ -642,6 +642,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50471731
 - **Link:** https://status.cloud.microsoft/
 
+**Added 2026-12-03**
+
+### [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+- **Source:** github.com | **Posted:** 2026-12-03 | **By:** nonadhocproblem
+- **Community:** 112 points, 35 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50742379
+- **Link:** https://github.com/welcome-to-the-sunny-side/misa77/tree/main
+
 
 ## Lobsters Picks
 
