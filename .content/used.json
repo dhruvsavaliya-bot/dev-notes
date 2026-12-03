@@ -364,6 +364,7 @@
     "https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase",
     "https://char.lt/blog/2026/09/sorcery-repo-viewer/",
     "https://cheapfoodmap.com/",
+    "https://cherwellvalleymotorclub.app",
     "https://chipweinberger.com/articles/20260719-hardware-is-not-so-hard",
     "https://chsxf.dev/2022/08/28/5-tup-why-i-quit-using-swiftui.html",
     "https://chszlab.github.io/AgenticAlgorithmEngineering/",
@@ -3164,6 +3165,7 @@
     "https://news.ycombinator.com/item?id=50556287",
     "https://news.ycombinator.com/item?id=50559719",
     "https://news.ycombinator.com/item?id=50563148",
+    "https://news.ycombinator.com/item?id=50574412",
     "https://news.ycombinator.com/item?id=50574968",
     "https://news.ycombinator.com/item?id=50577613",
     "https://news.ycombinator.com/item?id=50581260",
@@ -3688,12 +3690,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Models & Datasets",
-      "title": "unsloth/Ornith-1.5-122B-GGUF",
-      "url": "https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Lobsters Picks",
       "title": "Canonical announces Zephyr 26.04 LTS",
       "url": "https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts"
@@ -3745,6 +3741,12 @@
       "subcat": "Hacker News Picks",
       "title": "Service degradation on Microsoft 365",
       "url": "https://news.ycombinator.com/item?id=50471731"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Drive around my village in 3D",
+      "url": "https://news.ycombinator.com/item?id=50574412"
     }
   ]
 }

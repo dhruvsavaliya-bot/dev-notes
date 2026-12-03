@@ -1088,6 +1088,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50704595
 - **Link:** https://devicedaw.github.io/
 
+**Added 2026-12-03**
+
+### [Show HN: Drive around my village in 3D](https://cherwellvalleymotorclub.app)
+- **Source:** cherwellvalleymotorclub.app | **Posted:** 2026-11-20 | **By:** johnwards
+- **Community:** 133 points, 98 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50574412
+- **Link:** https://cherwellvalleymotorclub.app
+
 
 ## Productivity
 
