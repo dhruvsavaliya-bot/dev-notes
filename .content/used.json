@@ -226,6 +226,7 @@
     "https://alistair.sh/thenables",
     "https://alloyhtml.com/example.html",
     "https://alpinelinux.org/posts/GitLab-security-incident-CVE-2026-97229.html",
+    "https://alpo.ge/remark.pdf",
     "https://amiga-news.de/en/news/AN-2026-08-00070-EN.html",
     "https://amutable.com/blog/systemd-loves-rust",
     "https://andre.arko.net/2026/07/30/ruby-centrals-destructive-legacy/",
@@ -3156,6 +3157,7 @@
     "https://news.ycombinator.com/item?id=50556287",
     "https://news.ycombinator.com/item?id=50559719",
     "https://news.ycombinator.com/item?id=50563148",
+    "https://news.ycombinator.com/item?id=50574968",
     "https://news.ycombinator.com/item?id=50577613",
     "https://news.ycombinator.com/item?id=50581260",
     "https://news.ycombinator.com/item?id=50581403",
@@ -3676,12 +3678,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Lobsters Picks",
-      "title": "Hare 0.26.3 released",
-      "url": "https://lobste.rs/s/ilslmt/hare_0_26_3_released"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Research Papers",
       "title": "PathoInvariant-PD: Mechanism-Guided, Domain-Invariant...",
       "url": "http://arxiv.org/abs/2612.00417v1"
@@ -3733,6 +3729,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I have trained 15 blood glucose forecasting...",
       "url": "https://news.ycombinator.com/item?id=50444761"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Hacker News Picks",
+      "title": "Levent Alpge claims proof of the Generalized Riemann...",
+      "url": "https://news.ycombinator.com/item?id=50574968"
     }
   ]
 }

@@ -615,6 +615,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50733552
 - **Link:** https://8e9f.github.io/amber_eye/
 
+**Added 2026-12-03**
+
+### [Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]](https://alpo.ge/remark.pdf)
+- **Source:** alpo.ge | **Posted:** 2026-11-20 | **By:** iamronaldo
+- **Community:** 2935 points, 2128 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50574968
+- **Link:** https://alpo.ge/remark.pdf
+
 
 ## Lobsters Picks
 

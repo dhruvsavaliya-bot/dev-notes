@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2601 entries and counting** · Last updated: 2026-12-03
+**2602 entries and counting** · Last updated: 2026-12-03
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 529 |
 | [AI / LLM Notes](ai/notes.md) | 535 |
-| [Reading List](articles/reading-list.md) | 534 |
+| [Reading List](articles/reading-list.md) | 535 |
 | [Coding Tips](coding-tips/tips.md) | 534 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-03** · *Hacker News Picks* — [Levent Alpge claims proof of the Generalized Riemann...](https://news.ycombinator.com/item?id=50574968)
 - **2026-12-03** · *Show & Ask HN* — [Show HN: I have trained 15 blood glucose forecasting...](https://news.ycombinator.com/item?id=50444761)
 - **2026-12-03** · *Lobsters Picks* — [Canonical announces Zephyr 26.04 LTS](https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts)
 - **2026-12-03** · *Models & Datasets* — [unsloth/Ornith-1.5-122B-GGUF](https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF)
 - **2026-12-03** · *Show & Ask HN* — [Show HN: Godbolt-in-a-floating-window for Neovim (C...](https://news.ycombinator.com/item?id=50453229)
-- **2026-12-03** · *Hacker News Picks* — [Amber Eye: a Slay the Spire engine approaching...](https://news.ycombinator.com/item?id=50733552)
 
 ## How it works
 
