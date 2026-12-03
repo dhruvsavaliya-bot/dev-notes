@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2607 entries and counting** · Last updated: 2026-12-03
+**2608 entries and counting** · Last updated: 2026-12-03
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 529 |
 | [AI / LLM Notes](ai/notes.md) | 537 |
-| [Reading List](articles/reading-list.md) | 536 |
+| [Reading List](articles/reading-list.md) | 537 |
 | [Coding Tips](coding-tips/tips.md) | 536 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-03** · *Hacker News Picks* — [Service degradation on Microsoft 365](https://news.ycombinator.com/item?id=50471731)
 - **2026-12-03** · *Models & Datasets* — [nyanko-devs/danbooru2026](https://huggingface.co/datasets/nyanko-devs/danbooru2026)
 - **2026-12-03** · *Show & Ask HN* — [Show HN: Device, a free open-source DAW for Mac...](https://news.ycombinator.com/item?id=50704595)
 - **2026-12-03** · *Hacker News Picks* — [Gemini 4 Carbon is now available](https://news.ycombinator.com/item?id=50442303)
 - **2026-12-03** · *Models & Datasets* — [XUXU666/MechAtlas](https://huggingface.co/datasets/XUXU666/MechAtlas)
-- **2026-12-03** · *Show & Ask HN* — [Show HN: Open-source guitar practice studio with stem...](https://news.ycombinator.com/item?id=50735795)
 
 ## How it works
 

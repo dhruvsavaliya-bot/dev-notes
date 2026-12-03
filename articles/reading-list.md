@@ -633,6 +633,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50442303
 - **Link:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
 
+**Added 2026-12-03**
+
+### [Service degradation on Microsoft 365](https://status.cloud.microsoft/)
+- **Source:** status.cloud.microsoft | **Posted:** 2026-11-12 | **By:** dkpk
+- **Community:** 1176 points, 998 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50471731
+- **Link:** https://status.cloud.microsoft/
+
 
 ## Lobsters Picks
 

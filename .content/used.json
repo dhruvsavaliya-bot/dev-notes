@@ -3115,6 +3115,7 @@
     "https://news.ycombinator.com/item?id=50470488",
     "https://news.ycombinator.com/item?id=50471650",
     "https://news.ycombinator.com/item?id=50471668",
+    "https://news.ycombinator.com/item?id=50471731",
     "https://news.ycombinator.com/item?id=50473231",
     "https://news.ycombinator.com/item?id=50482279",
     "https://news.ycombinator.com/item?id=50484007",
@@ -3386,6 +3387,7 @@
     "https://ssoready.com/blog/engineering/ruby-saml-pwned-by-xml-signature-wrapping-attacks/",
     "https://stackoverflow.com/questions/50966676/why-do-arm-chips-have-an-instruction-with-javascript-in-the-name-fjcvtzs",
     "https://stalw.art/blog/stalwart-1-0/",
+    "https://status.cloud.microsoft/",
     "https://stealmybitcoin.com/",
     "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account",
     "https://stillwet.art/",
@@ -3686,12 +3688,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Godbolt-in-a-floating-window for Neovim (C...",
-      "url": "https://news.ycombinator.com/item?id=50453229"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Models & Datasets",
       "title": "unsloth/Ornith-1.5-122B-GGUF",
       "url": "https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF"
@@ -3743,6 +3739,12 @@
       "subcat": "Models & Datasets",
       "title": "nyanko-devs/danbooru2026",
       "url": "https://huggingface.co/datasets/nyanko-devs/danbooru2026"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Hacker News Picks",
+      "title": "Service degradation on Microsoft 365",
+      "url": "https://news.ycombinator.com/item?id=50471731"
     }
   ]
 }
