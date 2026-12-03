@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2603 entries and counting** · Last updated: 2026-12-03
+**2604 entries and counting** · Last updated: 2026-12-03
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 529 |
-| [AI / LLM Notes](ai/notes.md) | 535 |
+| [AI / LLM Notes](ai/notes.md) | 536 |
 | [Reading List](articles/reading-list.md) | 535 |
 | [Coding Tips](coding-tips/tips.md) | 535 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-03** · *Models & Datasets* — [XUXU666/MechAtlas](https://huggingface.co/datasets/XUXU666/MechAtlas)
 - **2026-12-03** · *Show & Ask HN* — [Show HN: Open-source guitar practice studio with stem...](https://news.ycombinator.com/item?id=50735795)
 - **2026-12-03** · *Hacker News Picks* — [Levent Alpge claims proof of the Generalized Riemann...](https://news.ycombinator.com/item?id=50574968)
 - **2026-12-03** · *Show & Ask HN* — [Show HN: I have trained 15 blood glucose forecasting...](https://news.ycombinator.com/item?id=50444761)
 - **2026-12-03** · *Lobsters Picks* — [Canonical announces Zephyr 26.04 LTS](https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts)
-- **2026-12-03** · *Models & Datasets* — [unsloth/Ornith-1.5-122B-GGUF](https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF)
 
 ## How it works
 

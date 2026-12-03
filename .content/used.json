@@ -1728,6 +1728,7 @@
     "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
     "https://huggingface.co/datasets/TuringEnterprises/Open-MM-RL",
     "https://huggingface.co/datasets/XDOF/ABC-130k",
+    "https://huggingface.co/datasets/XUXU666/MechAtlas",
     "https://huggingface.co/datasets/XYZAILab/XYZ-Aquila-SFT",
     "https://huggingface.co/datasets/XiaomiMiMo/MiMo-V2.6-RL-oss",
     "https://huggingface.co/datasets/ZefanCai/Open-Jev",
@@ -3680,12 +3681,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Lobsters Picks",
-      "title": "GEFS: The File Shredder of the Future",
-      "url": "https://lobste.rs/s/vxkb8z/gefs_file_shredder_future"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "https://news.ycombinator.com/item?id=50655868"
@@ -3737,6 +3732,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Open-source guitar practice studio with stem...",
       "url": "https://news.ycombinator.com/item?id=50735795"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Models & Datasets",
+      "title": "XUXU666/MechAtlas",
+      "url": "https://huggingface.co/datasets/XUXU666/MechAtlas"
     }
   ]
 }
