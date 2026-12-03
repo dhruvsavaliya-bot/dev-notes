@@ -846,6 +846,7 @@
     "https://github.com/HKUDS/CLI-Anything",
     "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
     "https://github.com/HanyuanWang/LiveStream-Agent-Studio",
+    "https://github.com/HarnessRouter/harnessrouter",
     "https://github.com/HazyResearch/ncm",
     "https://github.com/Hisn00w/ASu-skills",
     "https://github.com/HolyArrs/HolyArrs",
@@ -3704,12 +3705,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Hacker News Picks",
-      "title": "Show HN: misa77  Up to 3x faster decompression than...",
-      "url": "https://news.ycombinator.com/item?id=50742379"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "AI & Machine Learning",
       "title": "iamajmeena/neonclipping",
       "url": "https://github.com/iamajmeena/neonclipping"
@@ -3761,6 +3756,12 @@
       "subcat": "Rust",
       "title": "citizenhicks/mobius",
       "url": "https://github.com/citizenhicks/mobius"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "AI & Machine Learning",
+      "title": "HarnessRouter/harnessrouter",
+      "url": "https://github.com/HarnessRouter/harnessrouter"
     }
   ]
 }

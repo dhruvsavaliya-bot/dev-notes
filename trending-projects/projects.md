@@ -584,6 +584,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~104 stars/day since launch.
 - **Link:** https://github.com/erkamyaman/unslop-anything
 
+**Added 2026-12-04**
+
+### [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)
+- **Stats:** 4,636 stars | 517 forks | 28 open issues
+- **Language:** Python | **Created:** 2026-08-09 | **License:** Apache-2.0
+- **Topics:** agent-api, agent-framework, agent-harness, ai-agents, ai-infrastructure, coding-agent
+- **What it is:** HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.
+- **Growth:** averaging ~39 stars/day since launch.
+- **Link:** https://github.com/HarnessRouter/harnessrouter
+
 
 ## Other Cool Projects
 
