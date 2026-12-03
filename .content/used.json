@@ -192,6 +192,7 @@
     "http://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html",
     "http://scottbezek.blogspot.com/2026/10/making-flexible-neon-t-shirt-with-leds.html",
     "http://spotthedrowningchild.com",
+    "http://themouseless.dev/vim/",
     "http://www.ianlandsman.com/2012/02/22/laravel",
     "http://www.youtube.com/playlist?list=PLAkHRk3lgU_Q",
     "http://yummymelon.com/devnull/malleable-computing-emacs-and-you.html",
@@ -3178,6 +3179,7 @@
     "https://news.ycombinator.com/item?id=50649864",
     "https://news.ycombinator.com/item?id=50652184",
     "https://news.ycombinator.com/item?id=50655664",
+    "https://news.ycombinator.com/item?id=50655868",
     "https://news.ycombinator.com/item?id=50656763",
     "https://news.ycombinator.com/item?id=50657957",
     "https://news.ycombinator.com/item?id=50658193",
@@ -3664,12 +3666,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Models & Datasets",
-      "title": "baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Show & Ask HN",
       "title": "Show HN: A GUI for polishing the text your coding...",
       "url": "https://news.ycombinator.com/item?id=50713581"
@@ -3721,6 +3717,12 @@
       "subcat": "Lobsters Picks",
       "title": "GEFS: The File Shredder of the Future",
       "url": "https://lobste.rs/s/vxkb8z/gefs_file_shredder_future"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I wrote an entire Vim manual over 4 years",
+      "url": "https://news.ycombinator.com/item?id=50655868"
     }
   ]
 }
