@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2618 entries and counting** · Last updated: 2026-12-04
+**2619 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 532 |
+| [Trending Projects](trending-projects/projects.md) | 533 |
 | [AI / LLM Notes](ai/notes.md) | 537 |
 | [Reading List](articles/reading-list.md) | 539 |
 | [Coding Tips](coding-tips/tips.md) | 540 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-04** · *Developer Tools* — [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
 - **2026-12-04** · *Rust* — [OutThisLife/azeroth-survivors-re](https://github.com/OutThisLife/azeroth-survivors-re)
 - **2026-12-03** · *Show & Ask HN* — [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606)
 - **2026-12-03** · *AI & Machine Learning* — [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
 - **2026-12-03** · *Hacker News Picks* — [Stop It. Just Stop It](https://news.ycombinator.com/item?id=50744748)
-- **2026-12-03** · *Show & Ask HN* — [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605)
 
 ## How it works
 

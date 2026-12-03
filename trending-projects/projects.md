@@ -1243,6 +1243,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~68 stars/day since launch.
 - **Link:** https://github.com/indexable-inc/blaze
 
+**Added 2026-12-04**
+
+### [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
+- **Stats:** 2,989 stars | 713 forks | 85 open issues
+- **Language:** C | **Created:** 2026-10-02 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** Open source SDK to build Muse gadgets
+- **Growth:** averaging ~47 stars/day since launch.
+- **Link:** https://github.com/facebookincubator/muse-gadget-sdk
+
 
 ## Backend & Infrastructure
 

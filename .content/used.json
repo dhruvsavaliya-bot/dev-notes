@@ -1182,6 +1182,7 @@
     "https://github.com/eternityspring/shuohao-skills",
     "https://github.com/expo/exact",
     "https://github.com/exteraless/exteraless",
+    "https://github.com/facebookincubator/muse-gadget-sdk",
     "https://github.com/finic-ai/kairos",
     "https://github.com/finlater/weread.koplugin",
     "https://github.com/firecrawl/anydoc",
@@ -3701,12 +3702,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Drive around my village in 3D",
-      "url": "https://news.ycombinator.com/item?id=50574412"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Other Cool Projects",
       "title": "ItsNotRexed/Hookshot",
       "url": "https://github.com/ItsNotRexed/Hookshot"
@@ -3758,6 +3753,12 @@
       "subcat": "Rust",
       "title": "OutThisLife/azeroth-survivors-re",
       "url": "https://github.com/OutThisLife/azeroth-survivors-re"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Developer Tools",
+      "title": "facebookincubator/muse-gadget-sdk",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk"
     }
   ]
 }
