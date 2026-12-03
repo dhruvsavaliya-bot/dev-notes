@@ -1179,6 +1179,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/SulphurAI/Sulphur-3
 
+**Added 2026-12-03**
+
+### [unsloth/Ornith-1.5-122B-GGUF](https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF)
+- **Stats:** 118 likes | 1,120,712 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-10-20
+- **Tags:** gguf, ornith, qwen3_5_moe, unsloth, text-generation, endpoints_compatible
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF
+
 
 ## LLMs
 
