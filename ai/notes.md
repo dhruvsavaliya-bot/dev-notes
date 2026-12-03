@@ -1170,6 +1170,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/baidu/Unlimited-SVG
 
+**Added 2026-12-03**
+
+### [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)
+- **Stats:** 1,345 likes | 1,105,896 downloads
+- **Kind:** Hugging Face model | **Task:** n/a | **Created:** 2026-10-31
+- **Tags:** minimax-h3
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/SulphurAI/Sulphur-3
+
 
 ## LLMs
 

@@ -1652,6 +1652,7 @@
     "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
     "https://huggingface.co/Scantist/GLM-5.3-SLIM-GGUF",
     "https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview",
+    "https://huggingface.co/SulphurAI/Sulphur-3",
     "https://huggingface.co/TaichuAI/ZDTaichu5.0-9B",
     "https://huggingface.co/TenStrip/10Eros-Max",
     "https://huggingface.co/XHToken/Spark-X2.6-4B",
@@ -3666,12 +3667,6 @@
   "recent": [
     {
       "date": "2026-12-02",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: A GUI for polishing the text your coding...",
-      "url": "https://news.ycombinator.com/item?id=50713581"
-    },
-    {
-      "date": "2026-12-02",
       "subcat": "Hacker News Picks",
       "title": "Holy shit holy shit holy shit holy shit: The...",
       "url": "https://news.ycombinator.com/item?id=50646108"
@@ -3723,6 +3718,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I wrote an entire Vim manual over 4 years",
       "url": "https://news.ycombinator.com/item?id=50655868"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Models & Datasets",
+      "title": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3"
     }
   ]
 }
