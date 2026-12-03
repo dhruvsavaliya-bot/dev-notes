@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2616 entries and counting** · Last updated: 2026-12-03
+**2617 entries and counting** · Last updated: 2026-12-03
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 532 |
 | [AI / LLM Notes](ai/notes.md) | 537 |
 | [Reading List](articles/reading-list.md) | 539 |
-| [Coding Tips](coding-tips/tips.md) | 539 |
+| [Coding Tips](coding-tips/tips.md) | 540 |
 | [Language Notes](languages/notes.md) | 469 |
 
 ## Latest additions
 
+- **2026-12-03** · *Show & Ask HN* — [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606)
 - **2026-12-03** · *AI & Machine Learning* — [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
 - **2026-12-03** · *Hacker News Picks* — [Stop It. Just Stop It](https://news.ycombinator.com/item?id=50744748)
 - **2026-12-03** · *Show & Ask HN* — [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605)
 - **2026-12-03** · *AI & Machine Learning* — [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)
-- **2026-12-03** · *Hacker News Picks* — [Show HN: misa77  Up to 3x faster decompression than...](https://news.ycombinator.com/item?id=50742379)
 
 ## How it works
 

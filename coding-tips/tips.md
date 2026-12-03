@@ -1115,6 +1115,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50716605
 - **Link:** https://news.ycombinator.com/item?id=50716605
 
+**Added 2026-12-03**
+
+### [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-01 | **By:** whoishiring
+- **Community:** 218 points, 226 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50716606
+- **Link:** https://news.ycombinator.com/item?id=50716606
+
 
 ## Productivity
 

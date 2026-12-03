@@ -3223,6 +3223,7 @@
     "https://news.ycombinator.com/item?id=50713581",
     "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50716605",
+    "https://news.ycombinator.com/item?id=50716606",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=50735795",
@@ -3699,12 +3700,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Models & Datasets",
-      "title": "nyanko-devs/danbooru2026",
-      "url": "https://huggingface.co/datasets/nyanko-devs/danbooru2026"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Hacker News Picks",
       "title": "Service degradation on Microsoft 365",
       "url": "https://news.ycombinator.com/item?id=50471731"
@@ -3756,6 +3751,12 @@
       "subcat": "AI & Machine Learning",
       "title": "erkamyaman/unslop-anything",
       "url": "https://github.com/erkamyaman/unslop-anything"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606"
     }
   ]
 }
