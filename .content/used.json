@@ -1795,6 +1795,7 @@
     "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
     "https://huggingface.co/datasets/nvidia/simready-assets",
     "https://huggingface.co/datasets/nvidia/simready-central-library",
+    "https://huggingface.co/datasets/nyanko-devs/danbooru2026",
     "https://huggingface.co/datasets/open-r1/codeforces-cots",
     "https://huggingface.co/datasets/openai/gdpval",
     "https://huggingface.co/datasets/openai/healthbench",
@@ -3685,12 +3686,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Hacker News Picks",
-      "title": "Amber Eye: a Slay the Spire engine approaching...",
-      "url": "https://news.ycombinator.com/item?id=50733552"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Godbolt-in-a-floating-window for Neovim (C...",
       "url": "https://news.ycombinator.com/item?id=50453229"
@@ -3742,6 +3737,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Device, a free open-source DAW for Mac...",
       "url": "https://news.ycombinator.com/item?id=50704595"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Models & Datasets",
+      "title": "nyanko-devs/danbooru2026",
+      "url": "https://huggingface.co/datasets/nyanko-devs/danbooru2026"
     }
   ]
 }
