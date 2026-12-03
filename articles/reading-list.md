@@ -1329,3 +1329,14 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Tags:** ai, github, programming, opensource
 - **Summary:** Hello Devs 👋  Here's a situation many developers will recognize.  You've finished implementing a...
 - **Link:** https://dev.to/dev_kiran/local-ai-code-review-before-a-pr-tools-that-catch-bugs-before-you-push-b8e
+
+## Performance
+
+**Added 2026-12-04**
+
+### [Your Website Has a Design System. Does Your Marketing Team Have a Content System?](https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1)
+- **Author:** Hadil Ben Abdallah | **Published:** Nov 3 | **Read time:** 11 min
+- **Community:** 69 reactions, 7 comments -- a top post in #performance
+- **Tags:** webdev, marketing, designsystem, performance
+- **Summary:** A marketing content system gives your team a reliable way to create, organize, update, and publish...
+- **Link:** https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1
