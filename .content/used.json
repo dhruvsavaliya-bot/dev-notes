@@ -1217,6 +1217,7 @@
     "https://github.com/hyphatech/spindle",
     "https://github.com/hypit-ai/hypit",
     "https://github.com/iBUHub/AIStudioToAPI",
+    "https://github.com/iamajmeena/neonclipping",
     "https://github.com/iamlukethedev/Claw3D",
     "https://github.com/icysymmetra/tiktok-patches-for-morphe",
     "https://github.com/igorkulman/SwiftPascalInterpreter",
@@ -3694,12 +3695,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Open-source guitar practice studio with stem...",
-      "url": "https://news.ycombinator.com/item?id=50735795"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Models & Datasets",
       "title": "XUXU666/MechAtlas",
       "url": "https://huggingface.co/datasets/XUXU666/MechAtlas"
@@ -3751,6 +3746,12 @@
       "subcat": "Hacker News Picks",
       "title": "Show HN: misa77  Up to 3x faster decompression than...",
       "url": "https://news.ycombinator.com/item?id=50742379"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "AI & Machine Learning",
+      "title": "iamajmeena/neonclipping",
+      "url": "https://github.com/iamajmeena/neonclipping"
     }
   ]
 }

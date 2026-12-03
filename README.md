@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2612 entries and counting** · Last updated: 2026-12-03
+**2613 entries and counting** · Last updated: 2026-12-03
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 530 |
+| [Trending Projects](trending-projects/projects.md) | 531 |
 | [AI / LLM Notes](ai/notes.md) | 537 |
 | [Reading List](articles/reading-list.md) | 538 |
 | [Coding Tips](coding-tips/tips.md) | 538 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-03** · *AI & Machine Learning* — [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)
 - **2026-12-03** · *Hacker News Picks* — [Show HN: misa77  Up to 3x faster decompression than...](https://news.ycombinator.com/item?id=50742379)
 - **2026-12-03** · *Show & Ask HN* — [The New York Times is shutting down their API](https://news.ycombinator.com/item?id=50736332)
 - **2026-12-03** · *Other Cool Projects* — [ItsNotRexed/Hookshot](https://github.com/ItsNotRexed/Hookshot)
 - **2026-12-03** · *Show & Ask HN* — [Show HN: Drive around my village in 3D](https://news.ycombinator.com/item?id=50574412)
-- **2026-12-03** · *Hacker News Picks* — [Service degradation on Microsoft 365](https://news.ycombinator.com/item?id=50471731)
 
 ## How it works
 

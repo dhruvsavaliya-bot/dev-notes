@@ -564,6 +564,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~18 stars/day since launch.
 - **Link:** https://github.com/EthanYoQ/Pagekin
 
+**Added 2026-12-03**
+
+### [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)
+- **Stats:** 3,244 stars | 228 forks | 71 open issues
+- **Language:** Python | **Created:** 2026-11-19 | **License:** AGPL-3.0
+- **Topics:** ai-video-clipper, clipping, faster-whisper, ffmpeg, gameplay-clipper, local-llm
+- **What it is:** Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
+- **Growth:** averaging ~231 stars/day since launch.
+- **Link:** https://github.com/iamajmeena/neonclipping
+
 
 ## Other Cool Projects
 
