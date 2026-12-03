@@ -752,6 +752,7 @@
     "https://github.com/0din-ai/ai-scanner",
     "https://github.com/0nelight/sutra-os",
     "https://github.com/0xShug0/audio.cpp",
+    "https://github.com/0xdeadf1sh/AssemblyForNeovim",
     "https://github.com/0xnyn/airship",
     "https://github.com/0xsline/OpenChatCut",
     "https://github.com/1337isnot1337/DOPPLERGEIST",
@@ -3091,6 +3092,7 @@
     "https://news.ycombinator.com/item?id=50449891",
     "https://news.ycombinator.com/item?id=50450007",
     "https://news.ycombinator.com/item?id=50450488",
+    "https://news.ycombinator.com/item?id=50453229",
     "https://news.ycombinator.com/item?id=50454625",
     "https://news.ycombinator.com/item?id=50454951",
     "https://news.ycombinator.com/item?id=50457230",
@@ -3669,12 +3671,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Web & Frontend",
-      "title": "Koimsurai/Arke",
-      "url": "https://github.com/Koimsurai/Arke"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Lobsters Picks",
       "title": "NSA Advises Immediate Transition to Post-Quantum...",
       "url": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"
@@ -3726,6 +3722,12 @@
       "subcat": "Hacker News Picks",
       "title": "Amber Eye: a Slay the Spire engine approaching...",
       "url": "https://news.ycombinator.com/item?id=50733552"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Godbolt-in-a-floating-window for Neovim (C...",
+      "url": "https://news.ycombinator.com/item?id=50453229"
     }
   ]
 }

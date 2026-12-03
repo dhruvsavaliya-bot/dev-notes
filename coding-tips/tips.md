@@ -1052,6 +1052,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50655868
 - **Link:** http://themouseless.dev/vim/
 
+**Added 2026-12-03**
+
+### [Show HN: Godbolt-in-a-floating-window for Neovim (C, C++, Rust)](https://github.com/0xdeadf1sh/AssemblyForNeovim)
+- **Source:** github.com | **Posted:** 2026-11-11 | **By:** 0xdeadf1sh
+- **Community:** 107 points, 20 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50453229
+- **Link:** https://github.com/0xdeadf1sh/AssemblyForNeovim
+
 
 ## Productivity
 
