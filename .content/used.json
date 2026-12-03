@@ -1584,6 +1584,7 @@
     "https://gregoire.dev/writing/gus/",
     "https://grounds.top/",
     "https://groups.google.com/g/golang-announce/c/PCoQcdxoScw",
+    "https://guitarist.tools",
     "https://hackerbooks.org",
     "https://hackertimes.ca/",
     "https://handwritten.blog/",
@@ -3210,6 +3211,7 @@
     "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=50733552",
+    "https://news.ycombinator.com/item?id=50735795",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3678,12 +3680,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Research Papers",
-      "title": "PathoInvariant-PD: Mechanism-Guided, Domain-Invariant...",
-      "url": "http://arxiv.org/abs/2612.00417v1"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Lobsters Picks",
       "title": "GEFS: The File Shredder of the Future",
       "url": "https://lobste.rs/s/vxkb8z/gefs_file_shredder_future"
@@ -3735,6 +3731,12 @@
       "subcat": "Hacker News Picks",
       "title": "Levent Alpge claims proof of the Generalized Riemann...",
       "url": "https://news.ycombinator.com/item?id=50574968"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Open-source guitar practice studio with stem...",
+      "url": "https://news.ycombinator.com/item?id=50735795"
     }
   ]
 }
