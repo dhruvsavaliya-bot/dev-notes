@@ -932,6 +932,7 @@
     "https://github.com/OpenYSM/OpenYSM",
     "https://github.com/Optiscaler-Client/Optiscaler-Client",
     "https://github.com/OtterMind/Nubase",
+    "https://github.com/OutThisLife/azeroth-survivors-re",
     "https://github.com/Pal-AI-Lab/Coopanion",
     "https://github.com/Pan-Chera/Multi-Agent-CAD",
     "https://github.com/Paradigm-Study/claude-share",
@@ -3700,12 +3701,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Hacker News Picks",
-      "title": "Service degradation on Microsoft 365",
-      "url": "https://news.ycombinator.com/item?id=50471731"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Drive around my village in 3D",
       "url": "https://news.ycombinator.com/item?id=50574412"
@@ -3757,6 +3752,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Who is hiring? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50716606"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Rust",
+      "title": "OutThisLife/azeroth-survivors-re",
+      "url": "https://github.com/OutThisLife/azeroth-survivors-re"
     }
   ]
 }

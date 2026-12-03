@@ -254,6 +254,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~2,179 stars/day since launch.
 - **Link:** https://github.com/trustno1-coder/VIctory-NVIDIA
 
+**Added 2026-12-04**
+
+### [OutThisLife/azeroth-survivors-re](https://github.com/OutThisLife/azeroth-survivors-re)
+- **Stats:** 706 stars | 278 forks | 16 open issues
+- **Language:** Rust | **Created:** 2026-10-13 | **License:** Apache-2.0
+- **Topics:** bevy, game, rust, survivors, webassembly, wow
+- **What it is:** A survivors roguelite running on a from-scratch World of Warcraft 1.12.1 client engine (Rust + Bevy).
+- **Growth:** averaging ~13 stars/day since launch.
+- **Link:** https://github.com/OutThisLife/azeroth-survivors-re
+
 
 ## Go
 
