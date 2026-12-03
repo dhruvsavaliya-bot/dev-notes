@@ -651,6 +651,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50742379
 - **Link:** https://github.com/welcome-to-the-sunny-side/misa77/tree/main
 
+**Added 2026-12-03**
+
+### [Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it)
+- **Source:** www.science.org | **Posted:** 2026-12-03 | **By:** surprisetalk
+- **Community:** 143 points, 37 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50744748
+- **Link:** https://www.science.org/content/blog-post/stop-it-just-stop-it
+
 
 ## Lobsters Picks
 

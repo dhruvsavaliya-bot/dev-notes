@@ -3227,6 +3227,7 @@
     "https://news.ycombinator.com/item?id=50735795",
     "https://news.ycombinator.com/item?id=50736332",
     "https://news.ycombinator.com/item?id=50742379",
+    "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3618,6 +3619,7 @@
     "https://www.science.org/content/article/nasa-s-mars-sample-return-mission-dead",
     "https://www.science.org/content/article/odd-shapes-hidden-dense-amazon-rainforest-reveal-sprawling-ancient-civilization",
     "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+    "https://www.science.org/content/blog-post/stop-it-just-stop-it",
     "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
     "https://www.seangoedecke.com/software-is-slow-because-of-bad-design-not-slow-languages/",
     "https://www.seangoedecke.com/what-requirements-dont-you-have/",
@@ -3696,12 +3698,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Hacker News Picks",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://news.ycombinator.com/item?id=50442303"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Device, a free open-source DAW for Mac...",
       "url": "https://news.ycombinator.com/item?id=50704595"
@@ -3753,6 +3749,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Who wants to be hired? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50716605"
+    },
+    {
+      "date": "2026-12-03",
+      "subcat": "Hacker News Picks",
+      "title": "Stop It. Just Stop It",
+      "url": "https://news.ycombinator.com/item?id=50744748"
     }
   ]
 }
