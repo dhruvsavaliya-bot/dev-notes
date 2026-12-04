@@ -1257,6 +1257,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/pqyuhk/postgresql_19_released
 - **Link:** https://www.postgresql.org/about/news/postgresql-19-released-3449/
 
+**Added 2026-12-04**
+
+### [Postgres 19 REPACK: Built-In Online Table Bloat Cleanup](https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/)
+- **Source:** www.snowflake.com | **Posted:** 2026-11-03 | **By:** hongminhee
+- **Community:** 15 score, 1 comments on Lobsters
+- **Tags:** databases
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table
+- **Link:** https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/
+
 
 ## Security
 

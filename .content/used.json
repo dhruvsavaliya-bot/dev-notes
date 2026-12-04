@@ -2323,6 +2323,7 @@
     "https://lobste.rs/s/urcrqe/janet_reno_was_talking_about_my_friend",
     "https://lobste.rs/s/urg4yu/unattended_reboots_with_encrypted_disks",
     "https://lobste.rs/s/usdf7t/ruby2shell_ghsa_34m4_m9fh_gqp5",
+    "https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table",
     "https://lobste.rs/s/uz2j2h/google_summer_code_2026_results",
     "https://lobste.rs/s/uzn2t6/mutex_poisoning_is_not_for_everyone",
     "https://lobste.rs/s/v3uidx/lock_your_github_actions",
@@ -3651,6 +3652,7 @@
     "https://www.seangoedecke.com/what-requirements-dont-you-have/",
     "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
     "https://www.smithsonianmag.com/science-nature/archaeologists-are-reconstructing-the-invisible-technologies-of-the-stone-age-from-rope-to-thread-and-twine-180989534/",
+    "https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/",
     "https://www.solidjs.com/blog/solid-2-0-the-long-hold",
     "https://www.spacex.com/launches/starship-flight-15",
     "https://www.speedcrunch.org/",
@@ -3724,12 +3726,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Lobsters Picks",
-      "title": "The Demise of Deno",
-      "url": "https://lobste.rs/s/ikt7eo/demise_deno"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Backend & Infrastructure",
       "title": "elliothux/open-compute",
       "url": "https://github.com/elliothux/open-compute"
@@ -3781,6 +3777,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Gully Cricket",
       "url": "https://news.ycombinator.com/item?id=50693207"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "Postgres 19 REPACK: Built-In Online Table Bloat Cleanup",
+      "url": "https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table"
     }
   ]
 }
