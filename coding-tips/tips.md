@@ -1124,6 +1124,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50716606
 - **Link:** https://news.ycombinator.com/item?id=50716606
 
+**Added 2026-12-04**
+
+### [Show HN: Take Voyager 1 apart, down to a single memory chip](https://rshekhar.com/voyager/)
+- **Source:** rshekhar.com | **Posted:** 2026-11-18 | **By:** raj-shekhar
+- **Community:** 241 points, 60 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50548161
+- **Link:** https://rshekhar.com/voyager/
+
 
 ## Productivity
 

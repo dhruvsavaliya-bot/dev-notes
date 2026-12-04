@@ -3180,6 +3180,7 @@
     "https://news.ycombinator.com/item?id=50544821",
     "https://news.ycombinator.com/item?id=50547583",
     "https://news.ycombinator.com/item?id=50547980",
+    "https://news.ycombinator.com/item?id=50548161",
     "https://news.ycombinator.com/item?id=50548660",
     "https://news.ycombinator.com/item?id=50554935",
     "https://news.ycombinator.com/item?id=50555002",
@@ -3359,6 +3360,7 @@
     "https://robert.ocallahan.org/2026/09/goodbye-google.html",
     "https://romshark.github.io/ux-immediate-intent/",
     "https://root.cern.ch/cling",
+    "https://rshekhar.com/voyager/",
     "https://rtfeldman.com/fp-vs-c",
     "https://rtfeldman.com/roc-0.1.0",
     "https://runarcn.no/android-to-linux/",
@@ -3718,12 +3720,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Rust",
-      "title": "denialwm/droidloom",
-      "url": "https://github.com/denialwm/droidloom"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "AI & Machine Learning",
       "title": "furkankly/zoetrope",
       "url": "https://github.com/furkankly/zoetrope"
@@ -3775,6 +3771,12 @@
       "subcat": "Go",
       "title": "cgo's pointer check is all over the place",
       "url": "https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Take Voyager 1 apart, down to a single...",
+      "url": "https://news.ycombinator.com/item?id=50548161"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2632 entries and counting** · Last updated: 2026-12-04
+**2633 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 537 |
 | [AI / LLM Notes](ai/notes.md) | 540 |
 | [Reading List](articles/reading-list.md) | 542 |
-| [Coding Tips](coding-tips/tips.md) | 540 |
+| [Coding Tips](coding-tips/tips.md) | 541 |
 | [Language Notes](languages/notes.md) | 473 |
 
 ## Latest additions
 
+- **2026-12-04** · *Show & Ask HN* — [Show HN: Take Voyager 1 apart, down to a single...](https://news.ycombinator.com/item?id=50548161)
 - **2026-12-04** · *Go* — [cgo's pointer check is all over the place](https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place)
 - **2026-12-04** · *Models & Datasets* — [SeerRay-Lab/TAE-Bench](https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench)
 - **2026-12-04** · *AI & Machine Learning* — [IPedrax/BIMCraft](https://github.com/IPedrax/BIMCraft)
 - **2026-12-04** · *Lobsters Picks* — [1.1.1.1 is a palindrome](https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome)
-- **2026-12-04** · *Models & Datasets* — [google/MultiVerse](https://huggingface.co/datasets/google/MultiVerse)
 
 ## How it works
 
