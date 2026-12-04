@@ -1201,6 +1201,7 @@
     "https://github.com/firecrawl/anydoc",
     "https://github.com/fossaryhq/catalog",
     "https://github.com/foxhui/WebAI2API",
+    "https://github.com/free-dam-man/agent-deploy-memory-muse",
     "https://github.com/furkankly/zoetrope",
     "https://github.com/fuxicodex/Fuxi",
     "https://github.com/fyzugx/DEsk",
@@ -3747,12 +3748,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Kapso  Iterative learning from enterprise data",
-      "url": "https://news.ycombinator.com/item?id=50471281"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "From formal verification to bug-finding in CHERIoT",
       "url": "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding"
@@ -3804,6 +3799,12 @@
       "subcat": "Lobsters Picks",
       "title": "Unikernels in OCaml",
       "url": "https://lobste.rs/s/mfserj/unikernels_ocaml"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Other Cool Projects",
+      "title": "free-dam-man/agent-deploy-memory-muse",
+      "url": "https://github.com/free-dam-man/agent-deploy-memory-muse"
     }
   ]
 }

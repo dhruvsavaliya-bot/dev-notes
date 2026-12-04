@@ -1037,6 +1037,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/CoreyKaylor/diffbandit.nvim
 
+**Added 2026-12-04**
+
+### [free-dam-man/agent-deploy-memory-muse](https://github.com/free-dam-man/agent-deploy-memory-muse)
+- **Stats:** 570 stars | 124 forks | 0 open issues
+- **Language:** N/A | **Created:** 2026-11-05 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** 全球破甲记忆 · muse 版：免卡部署加密节点方法论（无密钥）
+- **Growth:** averaging ~19 stars/day since launch.
+- **Link:** https://github.com/free-dam-man/agent-deploy-memory-muse
+
 
 ## Web & Frontend
 
