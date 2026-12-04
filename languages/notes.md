@@ -337,6 +337,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~67 stars/day since launch.
 - **Link:** https://github.com/agentnativeinc/v2
 
+**Added 2026-12-04**
+
+### [cgo's pointer check is all over the place](https://theconsensus.dev/p/2026/11/15/cgos-pointer-check.html)
+- **Source:** theconsensus.dev | **Posted:** 2026-11-23 | **By:** eatonphil
+- **Community:** 31 score, 5 comments on Lobsters
+- **Tags:** go
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place
+- **Link:** https://theconsensus.dev/p/2026/11/15/cgos-pointer-check.html
+
 
 ## PHP
 

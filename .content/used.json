@@ -2137,6 +2137,7 @@
     "https://lobste.rs/s/ezl1sa/running_law_firm_on_free_software_2026",
     "https://lobste.rs/s/f1nsnm/hacking_t_mobile_sidekick_20_years_too",
     "https://lobste.rs/s/f6u0cg/contra_glue_work_considered_harmful",
+    "https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place",
     "https://lobste.rs/s/fgucra/observations_from_running",
     "https://lobste.rs/s/fllb0m/let_me_let_you_own_your_data",
     "https://lobste.rs/s/fmawla/enlightenment_0_28_0_release",
@@ -3449,6 +3450,7 @@
     "https://terriblesoftware.org/2026/10/02/the-brain-sandwich/",
     "https://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/",
     "https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/",
+    "https://theconsensus.dev/p/2026/11/15/cgos-pointer-check.html",
     "https://thedataexchange.media/leo-de-moura-lean-aws/",
     "https://thenumb.at/Syl-Intro/",
     "https://theremin.bizibah.com/",
@@ -3716,12 +3718,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "AI & Machine Learning",
-      "title": "HarnessRouter/harnessrouter",
-      "url": "https://github.com/HarnessRouter/harnessrouter"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Rust",
       "title": "denialwm/droidloom",
       "url": "https://github.com/denialwm/droidloom"
@@ -3773,6 +3769,12 @@
       "subcat": "Models & Datasets",
       "title": "SeerRay-Lab/TAE-Bench",
       "url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Go",
+      "title": "cgo's pointer check is all over the place",
+      "url": "https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place"
     }
   ]
 }
