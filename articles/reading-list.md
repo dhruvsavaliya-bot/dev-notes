@@ -1287,6 +1287,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding
 - **Link:** https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html
 
+**Added 2026-12-04**
+
+### [An OS with no threads - The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
+- **Source:** www.timdbg.com | **Posted:** 2026-12-04 | **By:** xyproto
+- **Community:** 22 score, 5 comments on Lobsters
+- **Tags:** compsci, osdev, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model
+- **Link:** https://www.timdbg.com/posts/dbgos-actor-model/
+
 
 ## Security
 
