@@ -1192,6 +1192,7 @@
     "https://github.com/firecrawl/anydoc",
     "https://github.com/fossaryhq/catalog",
     "https://github.com/foxhui/WebAI2API",
+    "https://github.com/furkankly/zoetrope",
     "https://github.com/fuxicodex/Fuxi",
     "https://github.com/fyzugx/DEsk",
     "https://github.com/garnix-io/garnix-ci",
@@ -3706,12 +3707,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716605"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Hacker News Picks",
       "title": "Stop It. Just Stop It",
       "url": "https://news.ycombinator.com/item?id=50744748"
@@ -3763,6 +3758,12 @@
       "subcat": "Rust",
       "title": "denialwm/droidloom",
       "url": "https://github.com/denialwm/droidloom"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "AI & Machine Learning",
+      "title": "furkankly/zoetrope",
+      "url": "https://github.com/furkankly/zoetrope"
     }
   ]
 }

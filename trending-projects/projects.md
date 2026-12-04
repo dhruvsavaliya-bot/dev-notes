@@ -594,6 +594,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~39 stars/day since launch.
 - **Link:** https://github.com/HarnessRouter/harnessrouter
 
+**Added 2026-12-04**
+
+### [furkankly/zoetrope](https://github.com/furkankly/zoetrope)
+- **Stats:** 1,228 stars | 86 forks | 20 open issues
+- **Language:** Rust | **Created:** 2026-08-18 | **License:** MIT
+- **Topics:** agent-visualization, claude-code, codex, coding-agents, flow, herdr
+- **What it is:** Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.
+- **Growth:** averaging ~11 stars/day since launch.
+- **Link:** https://github.com/furkankly/zoetrope
+
 
 ## Other Cool Projects
 

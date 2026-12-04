@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2623 entries and counting** · Last updated: 2026-12-04
+**2624 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 534 |
+| [Trending Projects](trending-projects/projects.md) | 535 |
 | [AI / LLM Notes](ai/notes.md) | 537 |
 | [Reading List](articles/reading-list.md) | 540 |
 | [Coding Tips](coding-tips/tips.md) | 540 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-04** · *AI & Machine Learning* — [furkankly/zoetrope](https://github.com/furkankly/zoetrope)
 - **2026-12-04** · *Rust* — [denialwm/droidloom](https://github.com/denialwm/droidloom)
 - **2026-12-04** · *AI & Machine Learning* — [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)
 - **2026-12-04** · *Rust* — [citizenhicks/mobius](https://github.com/citizenhicks/mobius)
 - **2026-12-04** · *Performance* — [Your Website Has a Design System. Does Your Marketing...](https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1)
-- **2026-12-04** · *Developer Tools* — [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)
 
 ## How it works
 
