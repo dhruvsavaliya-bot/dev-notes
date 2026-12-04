@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2649 entries and counting** · Last updated: 2026-12-04
+**2650 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 541 |
-| [AI / LLM Notes](ai/notes.md) | 541 |
+| [AI / LLM Notes](ai/notes.md) | 542 |
 | [Reading List](articles/reading-list.md) | 547 |
 | [Coding Tips](coding-tips/tips.md) | 545 |
 | [Language Notes](languages/notes.md) | 475 |
 
 ## Latest additions
 
+- **2026-12-04** · *Models & Datasets* — [huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF)
 - **2026-12-04** · *Developer Tools* — [relithlab/appkin](https://github.com/relithlab/appkin)
 - **2026-12-04** · *Lobsters Picks* — [An OS with no threads - The Actor Model](https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model)
 - **2026-12-04** · *Models & Datasets* — [AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF](https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF)
 - **2026-12-04** · *AI & Machine Learning* — [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen)
-- **2026-12-04** · *Other Cool Projects* — [CoreyKaylor/diffbandit.nvim](https://github.com/CoreyKaylor/diffbandit.nvim)
 
 ## How it works
 
