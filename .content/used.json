@@ -2263,6 +2263,7 @@
     "https://lobste.rs/s/ppfyza/how_notion_handles_concurrent_editing",
     "https://lobste.rs/s/pqyuhk/postgresql_19_released",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
+    "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary",
     "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
     "https://lobste.rs/s/qcgjpu/kolibri_sovereign_open_weight_model",
@@ -3339,6 +3340,7 @@
     "https://pranitha.dev/posts/rwlock-vs-lockfree/",
     "https://precastreinforced.co.uk/2026/08/16/new-worlds/",
     "https://progrium.github.io/9ux/",
+    "https://progrium.xyz/articles/2026/single-binary-postgres",
     "https://projectzero.google/2026/10/fuzzing-v-AI.html",
     "https://proofcraft.systems/news-2026/#2026-08-21",
     "https://pudding.cool/2026/07/essential-words/",
@@ -3728,12 +3730,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Models & Datasets",
-      "title": "google/MultiVerse",
-      "url": "https://huggingface.co/datasets/google/MultiVerse"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "1.1.1.1 is a palindrome",
       "url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"
@@ -3785,6 +3781,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://news.ycombinator.com/item?id=50681616"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "How I Got Postgres into a Single Binary",
+      "url": "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary"
     }
   ]
 }

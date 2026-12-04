@@ -1267,6 +1267,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table
 - **Link:** https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/
 
+**Added 2026-12-04**
+
+### [How I Got Postgres into a Single Binary](https://progrium.xyz/articles/2026/single-binary-postgres)
+- **Source:** progrium.xyz | **Posted:** 2026-11-21 | **By:** rrampage
+- **Community:** 37 score, 12 comments on Lobsters
+- **Tags:** databases
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary
+- **Link:** https://progrium.xyz/articles/2026/single-binary-postgres
+
 
 ## Security
 
