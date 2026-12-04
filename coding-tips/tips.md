@@ -1133,6 +1133,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50548161
 - **Link:** https://rshekhar.com/voyager/
 
+**Added 2026-12-04**
+
+### [Show HN: Gully Cricket](https://varun.ca/gully-cricket/)
+- **Source:** varun.ca | **Posted:** 2026-11-29 | **By:** winkerVSbecks
+- **Community:** 130 points, 41 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50693207
+- **Link:** https://varun.ca/gully-cricket/
+
 
 ## Productivity
 

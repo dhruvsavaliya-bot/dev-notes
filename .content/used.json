@@ -3235,6 +3235,7 @@
     "https://news.ycombinator.com/item?id=50678901",
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
+    "https://news.ycombinator.com/item?id=50693207",
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
     "https://news.ycombinator.com/item?id=50702171",
@@ -3489,6 +3490,7 @@
     "https://utcc.utoronto.ca/~cks/space/blog/linux/Ubuntu2604RustSudoNotCompatible",
     "https://uvbirds.com/",
     "https://v-os.dev/",
+    "https://varun.ca/gully-cricket/",
     "https://verdagon.dev/blog/reverse-borrow-checking",
     "https://verdagon.dev/blog/valen-group-borrowing",
     "https://verialabs.com/ruby2shell/",
@@ -3722,12 +3724,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Models & Datasets",
-      "title": "JaimeMaLangue/JML-Hackathon-fon-asr-data",
-      "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "The Demise of Deno",
       "url": "https://lobste.rs/s/ikt7eo/demise_deno"
@@ -3779,6 +3775,12 @@
       "subcat": "Lobsters Picks",
       "title": "PostgreSQL 19 Released",
       "url": "https://lobste.rs/s/pqyuhk/postgresql_19_released"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Gully Cricket",
+      "url": "https://news.ycombinator.com/item?id=50693207"
     }
   ]
 }
