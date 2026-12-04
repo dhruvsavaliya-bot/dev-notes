@@ -347,6 +347,7 @@
     "https://burntsushi.net/jiff/",
     "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/",
     "https://bw.swerdlow.dev/report",
+    "https://cachebag.sh/journal/palindrome/",
     "https://cacm.acm.org/opinion/now-is-the-time-to-give-llms-access-to-the-acm-digital-library/",
     "https://cactuscompute.com/needle",
     "https://cakehonolulu.github.io/linux-on-32x/",
@@ -2139,6 +2140,7 @@
     "https://lobste.rs/s/fmawla/enlightenment_0_28_0_release",
     "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
     "https://lobste.rs/s/fygpme/release_roto_v0_14_0",
+    "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
     "https://lobste.rs/s/g0bf9i/java4shell_write_once_rce_everywhere",
     "https://lobste.rs/s/g2ktrq/chasing_o2_pessimization_antcc",
     "https://lobste.rs/s/gajtrm/debunking_faster_than_rust_malicious",
@@ -3712,12 +3714,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Developer Tools",
-      "title": "facebookincubator/muse-gadget-sdk",
-      "url": "https://github.com/facebookincubator/muse-gadget-sdk"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Performance",
       "title": "Your Website Has a Design System. Does Your Marketing...",
       "url": "https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1"
@@ -3769,6 +3765,12 @@
       "subcat": "Models & Datasets",
       "title": "google/MultiVerse",
       "url": "https://huggingface.co/datasets/google/MultiVerse"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "1.1.1.1 is a palindrome",
+      "url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2628 entries and counting** · Last updated: 2026-12-04
+**2629 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 536 |
 | [AI / LLM Notes](ai/notes.md) | 539 |
-| [Reading List](articles/reading-list.md) | 541 |
+| [Reading List](articles/reading-list.md) | 542 |
 | [Coding Tips](coding-tips/tips.md) | 540 |
 | [Language Notes](languages/notes.md) | 472 |
 
 ## Latest additions
 
+- **2026-12-04** · *Lobsters Picks* — [1.1.1.1 is a palindrome](https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome)
 - **2026-12-04** · *Models & Datasets* — [google/MultiVerse](https://huggingface.co/datasets/google/MultiVerse)
 - **2026-12-04** · *Backend & Infrastructure* — [elliothux/open-compute](https://github.com/elliothux/open-compute)
 - **2026-12-04** · *Lobsters Picks* — [The Demise of Deno](https://lobste.rs/s/ikt7eo/demise_deno)
 - **2026-12-04** · *Models & Datasets* — [JaimeMaLangue/JML-Hackathon-fon-asr-data](https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data)
-- **2026-12-04** · *AI & Machine Learning* — [furkankly/zoetrope](https://github.com/furkankly/zoetrope)
 
 ## How it works
 
