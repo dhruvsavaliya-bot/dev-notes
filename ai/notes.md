@@ -1233,6 +1233,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench
 
+**Added 2026-12-04**
+
+### [AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF](https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF)
+- **Stats:** 93 likes | 1,206,728 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-10-09
+- **Tags:** gguf, atomic-chat, liquid, lfm2.5, lfm2moe, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF
+
 
 ## LLMs
 

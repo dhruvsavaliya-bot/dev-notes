@@ -1636,6 +1636,7 @@
     "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
     "https://huggingface.co/Amazon-FMR/Ergo",
+    "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
     "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
     "https://huggingface.co/Cloudflare/clairic",
     "https://huggingface.co/Cloudflare/clef",
@@ -3740,12 +3741,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://news.ycombinator.com/item?id=50681616"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "How I Got Postgres into a Single Binary",
       "url": "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary"
@@ -3797,6 +3792,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Lilpez/LPZ-Framegen",
       "url": "https://github.com/Lilpez/LPZ-Framegen"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Models & Datasets",
+      "title": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
     }
   ]
 }
