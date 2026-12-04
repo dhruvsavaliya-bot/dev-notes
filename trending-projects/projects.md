@@ -1313,6 +1313,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~47 stars/day since launch.
 - **Link:** https://github.com/facebookincubator/muse-gadget-sdk
 
+**Added 2026-12-04**
+
+### [relithlab/appkin](https://github.com/relithlab/appkin)
+- **Stats:** 542 stars | 23 forks | 3 open issues
+- **Language:** TypeScript | **Created:** 2026-11-24 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** Appkin, a self-hosted Android app builder
+- **Growth:** averaging ~54 stars/day since launch.
+- **Link:** https://github.com/relithlab/appkin
+
 
 ## Backend & Infrastructure
 

@@ -1422,6 +1422,7 @@
     "https://github.com/reacher-z/Awesome-REA",
     "https://github.com/redhat-et/ripwire",
     "https://github.com/rehan-remade/universal-modder",
+    "https://github.com/relithlab/appkin",
     "https://github.com/remorses/playwriter",
     "https://github.com/remoteinterview/zero",
     "https://github.com/repoprompt/repoprompt-ce",
@@ -3743,12 +3744,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: HyScribe  A drop-in replacement for...",
-      "url": "https://news.ycombinator.com/item?id=50744619"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Python",
       "title": "Jakeschincariol/youtube-agent-skill",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
@@ -3800,6 +3795,12 @@
       "subcat": "Lobsters Picks",
       "title": "An OS with no threads - The Actor Model",
       "url": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Developer Tools",
+      "title": "relithlab/appkin",
+      "url": "https://github.com/relithlab/appkin"
     }
   ]
 }
