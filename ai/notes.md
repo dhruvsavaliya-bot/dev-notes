@@ -1224,6 +1224,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/google/MultiVerse
 
+**Added 2026-12-04**
+
+### [SeerRay-Lab/TAE-Bench](https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench)
+- **Stats:** 78 likes | 406 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-26
+- **Tags:** agents, tool-use, benchmark, long-horizon, multimodal, agent
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench
+
 
 ## LLMs
 

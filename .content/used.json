@@ -1740,6 +1740,7 @@
     "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark",
     "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark",
     "https://huggingface.co/datasets/Sandflow/sand3d-nature",
+    "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench",
     "https://huggingface.co/datasets/ShadenA/MathNet",
     "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
     "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
@@ -3715,12 +3716,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Rust",
-      "title": "citizenhicks/mobius",
-      "url": "https://github.com/citizenhicks/mobius"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "AI & Machine Learning",
       "title": "HarnessRouter/harnessrouter",
       "url": "https://github.com/HarnessRouter/harnessrouter"
@@ -3772,6 +3767,12 @@
       "subcat": "AI & Machine Learning",
       "title": "IPedrax/BIMCraft",
       "url": "https://github.com/IPedrax/BIMCraft"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Models & Datasets",
+      "title": "SeerRay-Lab/TAE-Bench",
+      "url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench"
     }
   ]
 }
