@@ -794,6 +794,7 @@
     "https://github.com/BOMWiki/partmode",
     "https://github.com/BaaRai/ARTEX",
     "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
+    "https://github.com/Belluxx/Aleph",
     "https://github.com/BenMakesEverything/Pocket-Lab-Power-Supply",
     "https://github.com/BlackLabelHQ/SymphonyRecomp",
     "https://github.com/Blimp-Labs/claude-usage-bar",
@@ -3737,12 +3738,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Lobsters Picks",
-      "title": "PostgreSQL 19 Released",
-      "url": "https://lobste.rs/s/pqyuhk/postgresql_19_released"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Gully Cricket",
       "url": "https://news.ycombinator.com/item?id=50693207"
@@ -3794,6 +3789,12 @@
       "subcat": "Lobsters Picks",
       "title": "From formal verification to bug-finding in CHERIoT",
       "url": "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Python",
+      "title": "Belluxx/Aleph",
+      "url": "https://github.com/Belluxx/Aleph"
     }
   ]
 }

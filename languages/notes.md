@@ -741,6 +741,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~109 stars/day since launch.
 - **Link:** https://github.com/Jakeschincariol/youtube-agent-skill
 
+**Added 2026-12-04**
+
+### [Belluxx/Aleph](https://github.com/Belluxx/Aleph)
+- **Stats:** 995 stars | 97 forks | 3 open issues
+- **Language:** Python | **Created:** 2026-09-19 | **License:** MIT
+- **Topics:** 3d-city-model, 3d-tiles, geospatial, gis, gltf, openstreetmap
+- **What it is:** Give satellite imagery, terrain data, buildings, streetview photos to your LLM
+- **Growth:** averaging ~13 stars/day since launch.
+- **Link:** https://github.com/Belluxx/Aleph
+
 
 ## SQL & Databases
 
