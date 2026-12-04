@@ -859,6 +859,7 @@
     "https://github.com/IntegralPilot/rustc_codegen_jvm",
     "https://github.com/Intrect-io/OpenSwarm",
     "https://github.com/ItsNotRexed/Hookshot",
+    "https://github.com/Jakeschincariol/youtube-agent-skill",
     "https://github.com/Javis603/token-monitor",
     "https://github.com/Jestions-dev/BlueFatFish",
     "https://github.com/JetBrains/kotlin-toolchain",
@@ -3732,12 +3733,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "AI & Machine Learning",
-      "title": "IPedrax/BIMCraft",
-      "url": "https://github.com/IPedrax/BIMCraft"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Models & Datasets",
       "title": "SeerRay-Lab/TAE-Bench",
       "url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench"
@@ -3789,6 +3784,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: HyScribe  A drop-in replacement for...",
       "url": "https://news.ycombinator.com/item?id=50744619"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Python",
+      "title": "Jakeschincariol/youtube-agent-skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
     }
   ]
 }

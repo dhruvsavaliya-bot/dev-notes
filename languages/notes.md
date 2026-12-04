@@ -731,6 +731,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50597959
 - **Link:** https://simonwillison.net/2026/Nov/21/muru/
 
+**Added 2026-12-04**
+
+### [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
+- **Stats:** 8,684 stars | 2,343 forks | 157 open issues
+- **Language:** Python | **Created:** 2026-09-16 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.
+- **Growth:** averaging ~109 stars/day since launch.
+- **Link:** https://github.com/Jakeschincariol/youtube-agent-skill
+
 
 ## SQL & Databases
 
