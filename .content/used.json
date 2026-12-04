@@ -892,6 +892,7 @@
     "https://github.com/Leviidev/Husk",
     "https://github.com/LiamGvchi/gc-minimal-zine-poster",
     "https://github.com/LightningRAG/LightningRAG",
+    "https://github.com/Lilpez/LPZ-Framegen",
     "https://github.com/LordixDemon/apple_watch_connector",
     "https://github.com/LoreanXavier/pt-pc",
     "https://github.com/LosaLosSantos/aurelio-finance",
@@ -3739,12 +3740,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Lobsters Picks",
-      "title": "Postgres 19 REPACK: Built-In Online Table Bloat Cleanup",
-      "url": "https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://news.ycombinator.com/item?id=50681616"
@@ -3796,6 +3791,12 @@
       "subcat": "Other Cool Projects",
       "title": "CoreyKaylor/diffbandit.nvim",
       "url": "https://github.com/CoreyKaylor/diffbandit.nvim"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "AI & Machine Learning",
+      "title": "Lilpez/LPZ-Framegen",
+      "url": "https://github.com/Lilpez/LPZ-Framegen"
     }
   ]
 }

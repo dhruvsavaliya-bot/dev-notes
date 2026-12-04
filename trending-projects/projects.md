@@ -624,6 +624,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~13 stars/day since launch.
 - **Link:** https://github.com/aimeoa/hanshuang-codex
 
+**Added 2026-12-04**
+
+### [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen)
+- **Stats:** 532 stars | 27 forks | 45 open issues
+- **Language:** C | **Created:** 2026-11-29 | **License:** GPL-3.0
+- **Topics:** 60fps, frame-generation, framegen, gpu, homebrew, neural-network
+- **What it is:** Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!
+- **Growth:** averaging ~106 stars/day since launch.
+- **Link:** https://github.com/Lilpez/LPZ-Framegen
+
 
 ## Other Cool Projects
 
