@@ -1240,6 +1240,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~127 stars/day since launch.
 - **Link:** https://github.com/Koimsurai/Arke
 
+**Added 2026-12-05**
+
+### [St0ff3l/fileterm](https://github.com/St0ff3l/fileterm)
+- **Stats:** 450 stars | 62 forks | 14 open issues
+- **Language:** Rust | **Created:** 2026-05-15 | **License:** NOASSERTION
+- **Topics:** desktop-application, devops-tools, file-manager, ftp, ftp-client, monaco-editor
+- **What it is:** A modern, lightweight remote desktop workspace for SSH, SFTP, and FTP/FTPS. Powered by Tauri, Rust, and React.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/St0ff3l/fileterm
+
 
 ## Developer Tools
 

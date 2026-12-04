@@ -980,6 +980,7 @@
     "https://github.com/Socialpranker/deepdive",
     "https://github.com/SonicloudTech/sonicloud_opensdk",
     "https://github.com/SourceWeft/SourceWeft",
+    "https://github.com/St0ff3l/fileterm",
     "https://github.com/Star-Pie/StarPie",
     "https://github.com/Supermedo/uncharted_pc",
     "https://github.com/Swayingleaves/novanova-studio",
@@ -3749,12 +3750,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Python",
-      "title": "Belluxx/Aleph",
-      "url": "https://github.com/Belluxx/Aleph"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Other Cool Projects",
       "title": "CoreyKaylor/diffbandit.nvim",
       "url": "https://github.com/CoreyKaylor/diffbandit.nvim"
@@ -3806,6 +3801,12 @@
       "subcat": "Models & Datasets",
       "title": "mlx-community/Qwen3.8-27B-4bit",
       "url": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Web & Frontend",
+      "title": "St0ff3l/fileterm",
+      "url": "https://github.com/St0ff3l/fileterm"
     }
   ]
 }
