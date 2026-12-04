@@ -1247,6 +1247,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome
 - **Link:** https://cachebag.sh/journal/palindrome/
 
+**Added 2026-12-04**
+
+### [PostgreSQL 19 Released](https://www.postgresql.org/about/news/postgresql-19-released-3449/)
+- **Source:** www.postgresql.org | **Posted:** 2026-11-19 | **By:** bio
+- **Community:** 93 score, 4 comments on Lobsters
+- **Tags:** databases, release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pqyuhk/postgresql_19_released
+- **Link:** https://www.postgresql.org/about/news/postgresql-19-released-3449/
+
 
 ## Security
 

@@ -2261,6 +2261,7 @@
     "https://lobste.rs/s/plbei0/openfatigue_open_is_new_closed",
     "https://lobste.rs/s/plreds/memory_safety_bugs_rust_standard_library",
     "https://lobste.rs/s/ppfyza/how_notion_handles_concurrent_editing",
+    "https://lobste.rs/s/pqyuhk/postgresql_19_released",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
     "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
@@ -3616,6 +3617,7 @@
     "https://www.patrick-breyer.de/en/eu-parliament-greenlights-chat-control-1-0-breyer-our-children-lose-out/",
     "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
     "https://www.php.net/archive/2026.php#2026-10-21-5",
+    "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
     "https://www.primeintellect.ai/blog/prime-agent",
     "https://www.prux.org/posts/goodbye-swift-hello-rust/",
     "https://www.python.org/downloads/release/python-3150/",
@@ -3720,12 +3722,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "AI & Machine Learning",
-      "title": "furkankly/zoetrope",
-      "url": "https://github.com/furkankly/zoetrope"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Models & Datasets",
       "title": "JaimeMaLangue/JML-Hackathon-fon-asr-data",
       "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data"
@@ -3777,6 +3773,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Take Voyager 1 apart, down to a single...",
       "url": "https://news.ycombinator.com/item?id=50548161"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "PostgreSQL 19 Released",
+      "url": "https://lobste.rs/s/pqyuhk/postgresql_19_released"
     }
   ]
 }
