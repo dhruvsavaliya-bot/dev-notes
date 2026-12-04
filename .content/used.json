@@ -365,6 +365,7 @@
     "https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase",
     "https://char.lt/blog/2026/09/sorcery-repo-viewer/",
     "https://cheapfoodmap.com/",
+    "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
     "https://cherwellvalleymotorclub.app",
     "https://chipweinberger.com/articles/20260719-hardware-is-not-so-hard",
     "https://chsxf.dev/2022/08/28/5-tup-why-i-quit-using-swiftui.html",
@@ -2208,6 +2209,7 @@
     "https://lobste.rs/s/kcyzco/uuidv7_doesn_t_have_properties_you_think",
     "https://lobste.rs/s/kfla2w/demoting_i686_windows_targets_std_only",
     "https://lobste.rs/s/kh9fri/writing_dsl_for_high_performance",
+    "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding",
     "https://lobste.rs/s/kiivg2/partial_order_precedence",
     "https://lobste.rs/s/l6g7j1/typed_indexes_zig",
     "https://lobste.rs/s/lcldxn/rustc_codegen_jvm_rust_compiler_backend",
@@ -3735,12 +3737,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Take Voyager 1 apart, down to a single...",
-      "url": "https://news.ycombinator.com/item?id=50548161"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "PostgreSQL 19 Released",
       "url": "https://lobste.rs/s/pqyuhk/postgresql_19_released"
@@ -3792,6 +3788,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Kapso  Iterative learning from enterprise data",
       "url": "https://news.ycombinator.com/item?id=50471281"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "From formal verification to bug-finding in CHERIoT",
+      "url": "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding"
     }
   ]
 }

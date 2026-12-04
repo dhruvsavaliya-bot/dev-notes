@@ -1277,6 +1277,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary
 - **Link:** https://progrium.xyz/articles/2026/single-binary-postgres
 
+**Added 2026-12-04**
+
+### [From formal verification to bug-finding in CHERIoT](https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html)
+- **Source:** cheriot.org | **Posted:** 2026-11-24 | **By:** nwf
+- **Community:** 16 score, 1 comments on Lobsters
+- **Tags:** formalmethods, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding
+- **Link:** https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html
+
 
 ## Security
 
