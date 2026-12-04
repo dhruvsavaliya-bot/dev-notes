@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2627 entries and counting** · Last updated: 2026-12-04
+**2628 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 536 |
-| [AI / LLM Notes](ai/notes.md) | 538 |
+| [AI / LLM Notes](ai/notes.md) | 539 |
 | [Reading List](articles/reading-list.md) | 541 |
 | [Coding Tips](coding-tips/tips.md) | 540 |
 | [Language Notes](languages/notes.md) | 472 |
 
 ## Latest additions
 
+- **2026-12-04** · *Models & Datasets* — [google/MultiVerse](https://huggingface.co/datasets/google/MultiVerse)
 - **2026-12-04** · *Backend & Infrastructure* — [elliothux/open-compute](https://github.com/elliothux/open-compute)
 - **2026-12-04** · *Lobsters Picks* — [The Demise of Deno](https://lobste.rs/s/ikt7eo/demise_deno)
 - **2026-12-04** · *Models & Datasets* — [JaimeMaLangue/JML-Hackathon-fon-asr-data](https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data)
 - **2026-12-04** · *AI & Machine Learning* — [furkankly/zoetrope](https://github.com/furkankly/zoetrope)
-- **2026-12-04** · *Rust* — [denialwm/droidloom](https://github.com/denialwm/droidloom)
 
 ## How it works
 

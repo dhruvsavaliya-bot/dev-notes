@@ -1778,6 +1778,7 @@
     "https://huggingface.co/datasets/genrobot2025/Gen-HumanEgo",
     "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2",
     "https://huggingface.co/datasets/google-research-datasets/mbpp",
+    "https://huggingface.co/datasets/google/MultiVerse",
     "https://huggingface.co/datasets/google/multimodal-knowledge-agent",
     "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
     "https://huggingface.co/datasets/greghavens/kimi-k3-coding-and-debugging-traces",
@@ -3711,12 +3712,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Rust",
-      "title": "OutThisLife/azeroth-survivors-re",
-      "url": "https://github.com/OutThisLife/azeroth-survivors-re"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Developer Tools",
       "title": "facebookincubator/muse-gadget-sdk",
       "url": "https://github.com/facebookincubator/muse-gadget-sdk"
@@ -3768,6 +3763,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "elliothux/open-compute",
       "url": "https://github.com/elliothux/open-compute"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Models & Datasets",
+      "title": "google/MultiVerse",
+      "url": "https://huggingface.co/datasets/google/MultiVerse"
     }
   ]
 }

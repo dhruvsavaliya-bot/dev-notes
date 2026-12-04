@@ -1215,6 +1215,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data
 
+**Added 2026-12-04**
+
+### [google/MultiVerse](https://huggingface.co/datasets/google/MultiVerse)
+- **Stats:** 69 likes | 868 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-18
+- **Tags:** agents, tool-use, function-calling, benchmark
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/google/MultiVerse
+
 
 ## LLMs
 
