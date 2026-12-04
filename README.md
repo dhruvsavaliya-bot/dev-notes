@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2640 entries and counting** · Last updated: 2026-12-04
+**2641 entries and counting** · Last updated: 2026-12-04
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 537 |
+| [Trending Projects](trending-projects/projects.md) | 538 |
 | [AI / LLM Notes](ai/notes.md) | 540 |
 | [Reading List](articles/reading-list.md) | 545 |
 | [Coding Tips](coding-tips/tips.md) | 544 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-04** · *AI & Machine Learning* — [aimeoa/hanshuang-codex](https://github.com/aimeoa/hanshuang-codex)
 - **2026-12-04** · *Python* — [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
 - **2026-12-04** · *Show & Ask HN* — [Show HN: HyScribe  A drop-in replacement for...](https://news.ycombinator.com/item?id=50744619)
 - **2026-12-04** · *Lobsters Picks* — [How I Got Postgres into a Single Binary](https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary)
 - **2026-12-04** · *Show & Ask HN* — [Show HN: I made a tiny live replica of SFO](https://news.ycombinator.com/item?id=50681616)
-- **2026-12-04** · *Lobsters Picks* — [Postgres 19 REPACK: Built-In Online Table Bloat Cleanup](https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table)
 
 ## How it works
 

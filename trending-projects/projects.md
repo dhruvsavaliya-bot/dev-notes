@@ -614,6 +614,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~26 stars/day since launch.
 - **Link:** https://github.com/IPedrax/BIMCraft
 
+**Added 2026-12-04**
+
+### [aimeoa/hanshuang-codex](https://github.com/aimeoa/hanshuang-codex)
+- **Stats:** 1,200 stars | 282 forks | 22 open issues
+- **Language:** Lua | **Created:** 2026-09-06 | **License:** None
+- **Topics:** ai, codex, codex-cli, desktop-app, jailbreak, llm
+- **What it is:** 针对GPT 6.0,workbuddyV4.1flash的破甲实验项目
+- **Growth:** averaging ~13 stars/day since launch.
+- **Link:** https://github.com/aimeoa/hanshuang-codex
+
 
 ## Other Cool Projects
 

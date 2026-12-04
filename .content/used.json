@@ -1040,6 +1040,7 @@
     "https://github.com/ahmetomerv/photoc",
     "https://github.com/ai-sucks-butt/ai-sucks-butt",
     "https://github.com/aicodeking/leanrea",
+    "https://github.com/aimeoa/hanshuang-codex",
     "https://github.com/air-embodied-brain/Zetta-Embodiment",
     "https://github.com/akitaonrails/ai-book-2026",
     "https://github.com/akitaonrails/ai-memory",
@@ -3733,12 +3734,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Models & Datasets",
-      "title": "SeerRay-Lab/TAE-Bench",
-      "url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Go",
       "title": "cgo's pointer check is all over the place",
       "url": "https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place"
@@ -3790,6 +3785,12 @@
       "subcat": "Python",
       "title": "Jakeschincariol/youtube-agent-skill",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "AI & Machine Learning",
+      "title": "aimeoa/hanshuang-codex",
+      "url": "https://github.com/aimeoa/hanshuang-codex"
     }
   ]
 }
