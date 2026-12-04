@@ -1227,6 +1227,7 @@
     "https://github.com/humanitas-labs/quill",
     "https://github.com/hyphatech/spindle",
     "https://github.com/hypit-ai/hypit",
+    "https://github.com/hyscaler/HyScribe",
     "https://github.com/iBUHub/AIStudioToAPI",
     "https://github.com/iamajmeena/neonclipping",
     "https://github.com/iamlukethedev/Claw3D",
@@ -3252,6 +3253,7 @@
     "https://news.ycombinator.com/item?id=50735795",
     "https://news.ycombinator.com/item?id=50736332",
     "https://news.ycombinator.com/item?id=50742379",
+    "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3730,12 +3732,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Lobsters Picks",
-      "title": "1.1.1.1 is a palindrome",
-      "url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "AI & Machine Learning",
       "title": "IPedrax/BIMCraft",
       "url": "https://github.com/IPedrax/BIMCraft"
@@ -3787,6 +3783,12 @@
       "subcat": "Lobsters Picks",
       "title": "How I Got Postgres into a Single Binary",
       "url": "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: HyScribe  A drop-in replacement for...",
+      "url": "https://news.ycombinator.com/item?id=50744619"
     }
   ]
 }

@@ -1151,6 +1151,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50681616
 - **Link:** https://tinysfo.com/
 
+**Added 2026-12-04**
+
+### [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
+- **Source:** github.com | **Posted:** 2026-12-03 | **By:** Sid_Lmao
+- **Community:** 92 points, 76 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50744619
+- **Link:** https://github.com/hyscaler/HyScribe
+
 
 ## Productivity
 
