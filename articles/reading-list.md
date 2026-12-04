@@ -1227,6 +1227,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts
 - **Link:** https://canonical.com/blog/zephyr-lts-announcement
 
+**Added 2026-12-04**
+
+### [The Demise of Deno](https://kitsonkelly.com/posts/demise-of-deno)
+- **Source:** kitsonkelly.com | **Posted:** 2026-12-03 | **By:** hongminhee
+- **Community:** 20 score, 9 comments on Lobsters
+- **Tags:** javascript
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ikt7eo/demise_deno
+- **Link:** https://kitsonkelly.com/posts/demise-of-deno
+
 
 ## Security
 

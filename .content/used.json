@@ -1956,6 +1956,7 @@
     "https://kde.org/announcements/plasma/6/6.8.0/",
     "https://keepthescore.co/blog/posts/costs-of-running-webapp/",
     "https://kevquirk.com/i-switched-to-brave-browser",
+    "https://kitsonkelly.com/posts/demise-of-deno",
     "https://knownagents.com/insights",
     "https://koi.rest",
     "https://krebsonsecurity.com/2026/07/read-this-before-you-buy-that-tv-streaming-stick/",
@@ -2168,6 +2169,7 @@
     "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
     "https://lobste.rs/s/idktfu/go_turns_17",
     "https://lobste.rs/s/iii8sl/micro_language_implementation_calcium",
+    "https://lobste.rs/s/ikt7eo/demise_deno",
     "https://lobste.rs/s/ilslmt/hare_0_26_3_released",
     "https://lobste.rs/s/ily7as/programming_isn_t_special",
     "https://lobste.rs/s/imdwmj/pandas_should_go_extinct",
@@ -3708,12 +3710,6 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "subcat": "AI & Machine Learning",
-      "title": "erkamyaman/unslop-anything",
-      "url": "https://github.com/erkamyaman/unslop-anything"
-    },
-    {
-      "date": "2026-12-03",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Who is hiring? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50716606"
@@ -3765,6 +3761,12 @@
       "subcat": "Models & Datasets",
       "title": "JaimeMaLangue/JML-Hackathon-fon-asr-data",
       "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "The Demise of Deno",
+      "url": "https://lobste.rs/s/ikt7eo/demise_deno"
     }
   ]
 }
