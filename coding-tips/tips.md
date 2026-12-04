@@ -362,6 +362,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/ilslmt/hare_0_26_3_released
 - **Link:** https://harelang.org/blog/2026-12-01-hare-0.26.3-released/
 
+**Added 2026-12-05**
+
+### [An interactive reading of the leaked Windows XP source code](https://lr0.org/blog/p/winxp/)
+- **Source:** lr0.org | **Posted:** 2026-12-03 | **By:** dgv
+- **Community:** 44 score, 9 comments on Lobsters
+- **Tags:** historical, windows
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp
+- **Link:** https://lr0.org/blog/p/winxp/
+
 
 ## Show & Ask HN
 
