@@ -854,6 +854,7 @@
     "https://github.com/Human-Agent-Society/reef",
     "https://github.com/IBM/mcp-context-forge",
     "https://github.com/INK-Q/agy-fast",
+    "https://github.com/IPedrax/BIMCraft",
     "https://github.com/Ikaleio/lm-detector",
     "https://github.com/IntegralPilot/rustc_codegen_jvm",
     "https://github.com/Intrect-io/OpenSwarm",
@@ -3714,12 +3715,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Performance",
-      "title": "Your Website Has a Design System. Does Your Marketing...",
-      "url": "https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Rust",
       "title": "citizenhicks/mobius",
       "url": "https://github.com/citizenhicks/mobius"
@@ -3771,6 +3766,12 @@
       "subcat": "Lobsters Picks",
       "title": "1.1.1.1 is a palindrome",
       "url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "AI & Machine Learning",
+      "title": "IPedrax/BIMCraft",
+      "url": "https://github.com/IPedrax/BIMCraft"
     }
   ]
 }

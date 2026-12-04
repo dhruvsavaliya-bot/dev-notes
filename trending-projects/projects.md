@@ -604,6 +604,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~11 stars/day since launch.
 - **Link:** https://github.com/furkankly/zoetrope
 
+**Added 2026-12-04**
+
+### [IPedrax/BIMCraft](https://github.com/IPedrax/BIMCraft)
+- **Stats:** 1,309 stars | 238 forks | 121 open issues
+- **Language:** Rust | **Created:** 2026-10-15 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** BIMCraft: building information modeling; an open-source, clean-room take on the Revit workflow in pure Rust, built to be driven by agents
+- **Growth:** averaging ~26 stars/day since launch.
+- **Link:** https://github.com/IPedrax/BIMCraft
+
 
 ## Other Cool Projects
 
