@@ -1356,6 +1356,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~28 stars/day since launch.
 - **Link:** https://github.com/dofastted/vm2api
 
+**Added 2026-12-04**
+
+### [elliothux/open-compute](https://github.com/elliothux/open-compute)
+- **Stats:** 4,687 stars | 341 forks | 8 open issues
+- **Language:** Rust | **Created:** 2026-08-23 | **License:** Apache-2.0
+- **Topics:** cloud, cloudflare, cloudflare-workers, container, d1, durable-objects
+- **What it is:** Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.
+- **Growth:** averaging ~45 stars/day since launch.
+- **Link:** https://github.com/elliothux/open-compute
+
 
 ## Security
 

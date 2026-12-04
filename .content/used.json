@@ -1175,6 +1175,7 @@
     "https://github.com/egoist/mygo",
     "https://github.com/elder-plinius/T3MP3ST",
     "https://github.com/elie222/rakazo",
+    "https://github.com/elliothux/open-compute",
     "https://github.com/elstongun/leviathan",
     "https://github.com/elyosh/OpenTIE/",
     "https://github.com/elysia395/dsh-wallpaper-engine",
@@ -3709,12 +3710,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-03",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716606"
-    },
-    {
       "date": "2026-12-04",
       "subcat": "Rust",
       "title": "OutThisLife/azeroth-survivors-re",
@@ -3767,6 +3762,12 @@
       "subcat": "Lobsters Picks",
       "title": "The Demise of Deno",
       "url": "https://lobste.rs/s/ikt7eo/demise_deno"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Backend & Infrastructure",
+      "title": "elliothux/open-compute",
+      "url": "https://github.com/elliothux/open-compute"
     }
   ]
 }
