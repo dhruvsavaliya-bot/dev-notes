@@ -1017,6 +1017,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~65 stars/day since launch.
 - **Link:** https://github.com/ItsNotRexed/Hookshot
 
+**Added 2026-12-04**
+
+### [CoreyKaylor/diffbandit.nvim](https://github.com/CoreyKaylor/diffbandit.nvim)
+- **Stats:** 361 stars | 10 forks | 0 open issues
+- **Language:** Lua | **Created:** 2026-06-15 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map changes without inline diff noise.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/CoreyKaylor/diffbandit.nvim
+
 
 ## Web & Frontend
 
