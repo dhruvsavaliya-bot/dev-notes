@@ -1142,6 +1142,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50693207
 - **Link:** https://varun.ca/gully-cricket/
 
+**Added 2026-12-04**
+
+### [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+- **Source:** tinysfo.com | **Posted:** 2026-11-28 | **By:** eiiot
+- **Community:** 634 points, 187 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50681616
+- **Link:** https://tinysfo.com/
+
 
 ## Productivity
 

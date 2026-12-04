@@ -3234,6 +3234,7 @@
     "https://news.ycombinator.com/item?id=50670443",
     "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=50678901",
+    "https://news.ycombinator.com/item?id=50681616",
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
     "https://news.ycombinator.com/item?id=50693207",
@@ -3465,6 +3466,7 @@
     "https://tiki.li/blog/about_blqsort",
     "https://tildeweb.nl/~michiel/python-on-my-wrist.html",
     "https://tinygo.org/blog/2026/tinygo-0.42-recover-is-real/",
+    "https://tinysfo.com/",
     "https://tinyvalencia.com/",
     "https://titleart.dvy.io/",
     "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks",
@@ -3726,12 +3728,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Backend & Infrastructure",
-      "title": "elliothux/open-compute",
-      "url": "https://github.com/elliothux/open-compute"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Models & Datasets",
       "title": "google/MultiVerse",
       "url": "https://huggingface.co/datasets/google/MultiVerse"
@@ -3783,6 +3779,12 @@
       "subcat": "Lobsters Picks",
       "title": "Postgres 19 REPACK: Built-In Online Table Bloat Cleanup",
       "url": "https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://news.ycombinator.com/item?id=50681616"
     }
   ]
 }
