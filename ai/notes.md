@@ -1206,6 +1206,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nyanko-devs/danbooru2026
 
+**Added 2026-12-04**
+
+### [JaimeMaLangue/JML-Hackathon-fon-asr-data](https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data)
+- **Stats:** 86 likes | 4,865 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-13
+- **Tags:** fon, fongbe, benin, tonal, zindi, jaime-ma-langue
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data
+
 
 ## LLMs
 
