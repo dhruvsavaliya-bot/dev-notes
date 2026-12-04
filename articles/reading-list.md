@@ -1297,6 +1297,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model
 - **Link:** https://www.timdbg.com/posts/dbgos-actor-model/
 
+**Added 2026-12-04**
+
+### [Unikernels in OCaml](https://uniker.nl/)
+- **Source:** uniker.nl | **Posted:** 2026-10-21 | **By:** xvw
+- **Community:** 65 score, 16 comments on Lobsters
+- **Tags:** ml, osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/mfserj/unikernels_ocaml
+- **Link:** https://uniker.nl/
+
 
 ## Security
 

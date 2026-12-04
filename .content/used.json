@@ -2238,6 +2238,7 @@
     "https://lobste.rs/s/m7gqr6/per_vognsen_on_effect_avx_512_on_lexing",
     "https://lobste.rs/s/maqsgl/what_are_you_doing_this_week",
     "https://lobste.rs/s/me75ey/jailbreaking_switch_2",
+    "https://lobste.rs/s/mfserj/unikernels_ocaml",
     "https://lobste.rs/s/mgy3tr/pair_coding_lobste_rs_feat",
     "https://lobste.rs/s/mkq3x9/better_http_1_connection_reuse",
     "https://lobste.rs/s/mkv2pl/unit_tests_mark_territory_more_than",
@@ -3501,6 +3502,7 @@
     "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
     "https://uncracked.city",
     "https://undeadly.org/cgi?action=article;sid=20261106104957",
+    "https://uniker.nl/",
     "https://unim.press/#dataisbeautiful",
     "https://unlisted.careers/ghost-jobs/report/2026-09",
     "https://unric.org/en/unep-emissions-gap-report-2026-1-5-degree-overshoot/",
@@ -3745,12 +3747,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "AI & Machine Learning",
-      "title": "aimeoa/hanshuang-codex",
-      "url": "https://github.com/aimeoa/hanshuang-codex"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Kapso  Iterative learning from enterprise data",
       "url": "https://news.ycombinator.com/item?id=50471281"
@@ -3802,6 +3798,12 @@
       "subcat": "Models & Datasets",
       "title": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Lobsters Picks",
+      "title": "Unikernels in OCaml",
+      "url": "https://lobste.rs/s/mfserj/unikernels_ocaml"
     }
   ]
 }
