@@ -1251,6 +1251,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF
 
+**Added 2026-12-04**
+
+### [mlx-community/Qwen3.8-27B-4bit](https://huggingface.co/mlx-community/Qwen3.8-27B-4bit)
+- **Stats:** 262 likes | 1,260,578 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-08-14
+- **Tags:** mlx, safetensors, qwen3_5, image-text-to-text, conversational, 4-bit
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/mlx-community/Qwen3.8-27B-4bit
+
 
 ## LLMs
 

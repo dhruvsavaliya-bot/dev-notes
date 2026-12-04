@@ -1882,6 +1882,7 @@
     "https://huggingface.co/microsoft/TRELLIS-image-large",
     "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
     "https://huggingface.co/mistralai/Timestral-209M",
+    "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit",
     "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
     "https://huggingface.co/moonshotai/Kimi-K3",
     "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -3748,12 +3749,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Lobsters Picks",
-      "title": "From formal verification to bug-finding in CHERIoT",
-      "url": "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Python",
       "title": "Belluxx/Aleph",
       "url": "https://github.com/Belluxx/Aleph"
@@ -3805,6 +3800,12 @@
       "subcat": "Other Cool Projects",
       "title": "free-dam-man/agent-deploy-memory-muse",
       "url": "https://github.com/free-dam-man/agent-deploy-memory-muse"
+    },
+    {
+      "date": "2026-12-04",
+      "subcat": "Models & Datasets",
+      "title": "mlx-community/Qwen3.8-27B-4bit",
+      "url": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit"
     }
   ]
 }
