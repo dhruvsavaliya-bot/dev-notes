@@ -372,6 +372,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp
 - **Link:** https://lr0.org/blog/p/winxp/
 
+**Added 2026-12-05**
+
+### [Software purpose built for Nix](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
+- **Source:** fzakaria.com | **Posted:** 2026-12-05 | **By:** diktomat
+- **Community:** 25 score, 6 comments on Lobsters
+- **Tags:** nix
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/9brqxl/software_purpose_built_for_nix
+- **Link:** https://fzakaria.com/2026/12/04/software-purpose-built-for-nix
+
 
 ## Show & Ask HN
 

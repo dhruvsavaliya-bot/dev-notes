@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2675 entries and counting** · Last updated: 2026-12-05
+**2676 entries and counting** · Last updated: 2026-12-05
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 549 |
 | [AI / LLM Notes](ai/notes.md) | 548 |
 | [Reading List](articles/reading-list.md) | 551 |
-| [Coding Tips](coding-tips/tips.md) | 549 |
+| [Coding Tips](coding-tips/tips.md) | 550 |
 | [Language Notes](languages/notes.md) | 478 |
 
 ## Latest additions
 
+- **2026-12-05** · *Lobsters Picks* — [Software purpose built for Nix](https://lobste.rs/s/9brqxl/software_purpose_built_for_nix)
 - **2026-12-05** · *Web & Frontend* — [RevylAI/greenlight](https://github.com/RevylAI/greenlight)
 - **2026-12-05** · *Research Papers* — [Onchain Labs: A Smart Account Primitive for Human and...](http://arxiv.org/abs/2612.02549v1)
 - **2026-12-05** · *Swift* — [os6/nospeaker](https://github.com/os6/nospeaker)
 - **2026-12-05** · *Research Papers* — [When Action History Overrides Vision: Understanding...](http://arxiv.org/abs/2612.05412v1)
-- **2026-12-05** · *Swift* — [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel)
 
 ## How it works
 
