@@ -564,6 +564,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.34617v1
 
+**Added 2026-12-05**
+
+### [When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents](http://arxiv.org/abs/2612.05412v1)
+- **Authors:** Zhecheng Hu, Yuanyi Xu, Siyu Li, Zhixu Li et al.
+- **Published:** 2026-12-03 | **Primary category:** cs.CL
+- **Categories:** cs.CV, cs.AI, cs.CL, cs.LG
+- **Abstract:** Vision-language-action (VLA) agents in 3D games condition each step on recent video frames and their own past actions to sustain motion across occlusions. When the scene changes abruptly, however, those past actions can override current vision: in Minecraft, an agent can note that a target vanished and still emit repeated attack commands. Studying three open VLA backbones from 2B to 9B parameters, we find that late hidden states still linearly encode visual target direction, yet a small set of l...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.05412v1
+
 
 ## Models & Datasets
 
