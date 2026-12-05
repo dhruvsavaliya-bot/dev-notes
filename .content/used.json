@@ -1532,6 +1532,7 @@
     "https://github.com/vercel-labs/json-render",
     "https://github.com/vercel-labs/native",
     "https://github.com/vercel-labs/scriptc",
+    "https://github.com/vercel-labs/ui",
     "https://github.com/vikejs/vike",
     "https://github.com/vinvcn/mattpocock-skills-zh-CN",
     "https://github.com/vinzdg/codenotch",
@@ -3760,12 +3761,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-04",
-      "subcat": "Models & Datasets",
-      "title": "mlx-community/Qwen3.8-27B-4bit",
-      "url": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit"
-    },
-    {
       "date": "2026-12-05",
       "subcat": "Web & Frontend",
       "title": "St0ff3l/fileterm",
@@ -3818,6 +3813,12 @@
       "subcat": "Research Papers",
       "title": "The Refusal Loop: When Enforcement Undermines...",
       "url": "http://arxiv.org/abs/2612.01151v1"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "AI & Machine Learning",
+      "title": "vercel-labs/ui",
+      "url": "https://github.com/vercel-labs/ui"
     }
   ]
 }

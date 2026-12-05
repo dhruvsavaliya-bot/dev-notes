@@ -644,6 +644,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~39 stars/day since launch.
 - **Link:** https://github.com/glanderness/BeefTV
 
+**Added 2026-12-05**
+
+### [vercel-labs/ui](https://github.com/vercel-labs/ui)
+- **Stats:** 8,597 stars | 309 forks | 237 open issues
+- **Language:** TypeScript | **Created:** 2026-10-26 | **License:** Apache-2.0
+- **Topics:** accessibility, agent, agents, ai, angular, aria
+- **What it is:** A library of behaviors for agents to build and drive the next generation of user interfaces.
+- **Growth:** averaging ~214 stars/day since launch.
+- **Link:** https://github.com/vercel-labs/ui
+
 
 ## Other Cool Projects
 
