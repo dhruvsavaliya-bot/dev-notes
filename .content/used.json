@@ -175,6 +175,7 @@
     "http://arxiv.org/abs/2611.41554v1",
     "http://arxiv.org/abs/2612.00417v1",
     "http://arxiv.org/abs/2612.01151v1",
+    "http://arxiv.org/abs/2612.02549v1",
     "http://arxiv.org/abs/2612.05412v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -3776,12 +3777,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Rust",
-      "title": "Implementing 128-bit atomics in Cranelift",
-      "url": "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Research Papers",
       "title": "Interactive Prompting Assistant: Just-in-Time...",
       "url": "http://arxiv.org/abs/2611.35585v1"
@@ -3833,6 +3828,12 @@
       "subcat": "Swift",
       "title": "os6/nospeaker",
       "url": "https://github.com/os6/nospeaker"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Research Papers",
+      "title": "Onchain Labs: A Smart Account Primitive for Human and...",
+      "url": "http://arxiv.org/abs/2612.02549v1"
     }
   ]
 }

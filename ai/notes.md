@@ -574,6 +574,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.05412v1
 
+**Added 2026-12-05**
+
+### [Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams](http://arxiv.org/abs/2612.02549v1)
+- **Authors:** Phillip Lee, Vladimir Demidov, Manuel Meinert, Nour Karoui et al.
+- **Published:** 2026-12-01 | **Primary category:** cs.CR
+- **Categories:** cs.CR, cs.AI, cs.DC
+- **Abstract:** Decentralized science proposes to organize research on public blockchains, so that anyone can fund a project, inspect the rules that govern its assets, and verify its history. Such a project needs an account that can hold assets, act on its behalf and pass intact to new owners. No existing account type combines these with a verifiable link to the project's offchain data, and none gives the artificial intelligence (AI) agents that increasingly carry out research a scoped, revocable and attributab...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.02549v1
+
 
 ## Models & Datasets
 
