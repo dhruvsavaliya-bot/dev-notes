@@ -3194,6 +3194,7 @@
     "https://news.ycombinator.com/item?id=50527444",
     "https://news.ycombinator.com/item?id=50528119",
     "https://news.ycombinator.com/item?id=50529612",
+    "https://news.ycombinator.com/item?id=50530163",
     "https://news.ycombinator.com/item?id=50532118",
     "https://news.ycombinator.com/item?id=50532191",
     "https://news.ycombinator.com/item?id=50532385",
@@ -3642,6 +3643,7 @@
     "https://www.nytimes.com/2026/07/29/business/economy/data-center-electricians-training.html",
     "https://www.nytimes.com/2026/09/30/technology/william-draper-dead.html",
     "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
+    "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
     "https://www.oist.jp/news-center/news/2026/9/18/new-form-plastic-pollution-discovered-shores-vulnerable-coral-reefs",
     "https://www.onirom.fr/wiki/codegolf/x-87/",
     "https://www.openbsd.org/80.html",
@@ -3757,12 +3759,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Models & Datasets",
-      "title": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
-      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "Unikernels in OCaml",
       "url": "https://lobste.rs/s/mfserj/unikernels_ocaml"
@@ -3814,6 +3810,12 @@
       "subcat": "AI & Machine Learning",
       "title": "glanderness/BeefTV",
       "url": "https://github.com/glanderness/BeefTV"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Hacker News Picks",
+      "title": "New Evidence Shows School Phone Bans Are Gradually...",
+      "url": "https://news.ycombinator.com/item?id=50530163"
     }
   ]
 }
