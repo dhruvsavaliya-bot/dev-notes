@@ -687,6 +687,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50467087
 - **Link:** https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f
 
+**Added 2026-12-05**
+
+### [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident)
+- **Source:** 1password.com | **Posted:** 2026-11-25 | **By:** lxhrstn
+- **Community:** 1727 points, 741 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50644817
+- **Link:** https://1password.com/blog/update-on-nov-2026-security-incident
+
 
 ## Lobsters Picks
 
