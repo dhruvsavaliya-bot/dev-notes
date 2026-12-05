@@ -544,6 +544,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.01151v1
 
+**Added 2026-12-05**
+
+### [Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development](http://arxiv.org/abs/2611.35585v1)
+- **Authors:** Cuong Chi Le, Minh Le-Anh, Long Vu, Tien N. Nguyen
+- **Published:** 2026-11-26 | **Primary category:** cs.SE
+- **Categories:** cs.SE, cs.CL
+- **Abstract:** As LLM-based software agents increasingly generate code from natural-language requirements, developers need assistance not only in writing code, but also in writing the prompts that specify what the code should do. We introduce the Interactive Prompting Assistant (IPA), an IDE-like assistant that provides just-in-time requirement clarification while a developer is still composing a problem description. IPA continuously observes the evolving prompt and selectively surfaces clarification questions...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.35585v1
+
 
 ## Models & Datasets
 

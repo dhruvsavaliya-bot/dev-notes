@@ -167,6 +167,7 @@
     "http://arxiv.org/abs/2611.29354v1",
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
+    "http://arxiv.org/abs/2611.35585v1",
     "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38411v1",
     "http://arxiv.org/abs/2611.38568v1",
@@ -3764,12 +3765,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Lobsters Picks",
-      "title": "An interactive reading of the leaked Windows XP...",
-      "url": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Other Cool Projects",
       "title": "z7786/wenxi",
       "url": "https://github.com/z7786/wenxi"
@@ -3821,6 +3816,12 @@
       "subcat": "Rust",
       "title": "Implementing 128-bit atomics in Cranelift",
       "url": "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Research Papers",
+      "title": "Interactive Prompting Assistant: Just-in-Time...",
+      "url": "http://arxiv.org/abs/2611.35585v1"
     }
   ]
 }
