@@ -1016,6 +1016,7 @@
     "https://github.com/Vincentwei1021/video-shotcraft",
     "https://github.com/Waishnav/devspace",
     "https://github.com/WeblateOrg/weblate",
+    "https://github.com/WhiteBr1ck/agy-powertools",
     "https://github.com/WhiteDNS/WhiteVPN-Desktop",
     "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
     "https://github.com/XiaoDuoYa/codex-with-chatgpt",
@@ -3767,12 +3768,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What non-AI products are you working on?",
-      "url": "https://news.ycombinator.com/item?id=50760079"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Hacker News Picks",
       "title": "FM-1 Workbench",
       "url": "https://news.ycombinator.com/item?id=50488325"
@@ -3824,6 +3819,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Apron Chat Protocol",
       "url": "https://news.ycombinator.com/item?id=50470343"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Other Cool Projects",
+      "title": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools"
     }
   ]
 }

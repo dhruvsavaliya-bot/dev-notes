@@ -1087,6 +1087,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~28 stars/day since launch.
 - **Link:** https://github.com/tgeorgiadis/quiver-launcher
 
+**Added 2026-12-05**
+
+### [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)
+- **Stats:** 4,721 stars | 231 forks | 17 open issues
+- **Language:** JavaScript | **Created:** 2026-11-16 | **License:** MIT
+- **Topics:** antigravity, antigravity-plugin, codex, telemetry, ui-enhancement
+- **What it is:** Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
+- **Growth:** averaging ~248 stars/day since launch.
+- **Link:** https://github.com/WhiteBr1ck/agy-powertools
+
 
 ## Web & Frontend
 
