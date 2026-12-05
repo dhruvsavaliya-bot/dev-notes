@@ -967,6 +967,7 @@
     "https://github.com/RafliAbdulHaliim/sylenth-1-enhancement-suite",
     "https://github.com/Renhuai123/ziwei-doushu",
     "https://github.com/ResistanceTo/MiniWatts",
+    "https://github.com/RevylAI/greenlight",
     "https://github.com/Rion-Wu-tech/wechat-intelligence-hub",
     "https://github.com/Rizzo-AI-Academy/rizzo-flow",
     "https://github.com/RoutineMiku/apkstart",
@@ -3777,12 +3778,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Research Papers",
-      "title": "Interactive Prompting Assistant: Just-in-Time...",
-      "url": "http://arxiv.org/abs/2611.35585v1"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Apron Chat Protocol",
       "url": "https://news.ycombinator.com/item?id=50470343"
@@ -3834,6 +3829,12 @@
       "subcat": "Research Papers",
       "title": "Onchain Labs: A Smart Account Primitive for Human and...",
       "url": "http://arxiv.org/abs/2612.02549v1"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Web & Frontend",
+      "title": "RevylAI/greenlight",
+      "url": "https://github.com/RevylAI/greenlight"
     }
   ]
 }

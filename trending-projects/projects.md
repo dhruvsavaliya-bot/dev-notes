@@ -1300,6 +1300,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/St0ff3l/fileterm
 
+**Added 2026-12-05**
+
+### [RevylAI/greenlight](https://github.com/RevylAI/greenlight)
+- **Stats:** 2,504 stars | 148 forks | 7 open issues
+- **Language:** Go | **Created:** 2026-02-11 | **License:** MIT
+- **Topics:** android, app-store, app-store-review, cli, compliance, devtools
+- **What it is:** Pre-submission compliance scanner for the Apple App Store and Google Play. Scans code, privacy manifests, Android manifests, and IPA/APK/AAB binaries against the review guidelines. Offline, no account.
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/RevylAI/greenlight
+
 
 ## Developer Tools
 
