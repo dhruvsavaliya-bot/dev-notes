@@ -1179,6 +1179,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50471281
 - **Link:** https://news.ycombinator.com/item?id=50471281
 
+**Added 2026-12-05**
+
+### [Ask HN: What non-AI products are you working on?](https://news.ycombinator.com/item?id=50760079)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-04 | **By:** simonkk
+- **Community:** 66 points, 90 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50760079
+- **Link:** https://news.ycombinator.com/item?id=50760079
+
 
 ## Productivity
 

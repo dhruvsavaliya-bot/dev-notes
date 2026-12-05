@@ -3274,6 +3274,7 @@
     "https://news.ycombinator.com/item?id=50742379",
     "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
+    "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3753,12 +3754,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Models & Datasets",
-      "title": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Lobsters Picks",
       "title": "An OS with no threads - The Actor Model",
       "url": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model"
@@ -3810,6 +3805,12 @@
       "subcat": "Other Cool Projects",
       "title": "z7786/wenxi",
       "url": "https://github.com/z7786/wenxi"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What non-AI products are you working on?",
+      "url": "https://news.ycombinator.com/item?id=50760079"
     }
   ]
 }
