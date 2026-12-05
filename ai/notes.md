@@ -554,6 +554,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.35585v1
 
+**Added 2026-12-05**
+
+### [Evaluating More with Less: Black-Box Test Selection for AI Agents](http://arxiv.org/abs/2611.34617v1)
+- **Authors:** Ali Asgari, Mitchell Olsthoorn, Arie van Deursen, Annibale Panichella
+- **Published:** 2026-11-25 | **Primary category:** cs.SE
+- **Categories:** cs.SE
+- **Abstract:** Agentic software systems are increasingly used in development, where changes to the model, prompt, scaffold, tools, or execution environment require repeated testing. Test case selection (TCS) can reduce testing costs while providing estimates of agent performance or exposing failures early. Although TCS has been studied for deep neural networks and LLM code models, prior work does not directly address agentic systems and often requires model information unavailable for proprietary agents. We pr...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.34617v1
+
 
 ## Models & Datasets
 

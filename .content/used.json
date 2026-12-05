@@ -167,6 +167,7 @@
     "http://arxiv.org/abs/2611.29354v1",
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
+    "http://arxiv.org/abs/2611.34617v1",
     "http://arxiv.org/abs/2611.35585v1",
     "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38411v1",
@@ -3770,12 +3771,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "AI & Machine Learning",
-      "title": "glanderness/BeefTV",
-      "url": "https://github.com/glanderness/BeefTV"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Hacker News Picks",
       "title": "New Evidence Shows School Phone Bans Are Gradually...",
       "url": "https://news.ycombinator.com/item?id=50530163"
@@ -3827,6 +3822,12 @@
       "subcat": "Hacker News Picks",
       "title": "Jensen Huang resigns",
       "url": "https://news.ycombinator.com/item?id=50467087"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Research Papers",
+      "title": "Evaluating More with Less: Black-Box Test Selection...",
+      "url": "http://arxiv.org/abs/2611.34617v1"
     }
   ]
 }
