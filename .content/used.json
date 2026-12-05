@@ -1368,6 +1368,7 @@
     "https://github.com/nbedos/termtosvg",
     "https://github.com/nestrilabs/virtio-nvgpu",
     "https://github.com/newliver666/apk-reverse",
+    "https://github.com/nextlevelbuilder/goclaw",
     "https://github.com/nexu-io/opengame",
     "https://github.com/nightly-labs/openbot",
     "https://github.com/nirholas/cryptocurrency.cv",
@@ -3784,12 +3785,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: DragDropMath  Learn math by feel",
-      "url": "https://news.ycombinator.com/item?id=50669673"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Swift",
       "title": "TuguiDragos/Peel",
       "url": "https://github.com/TuguiDragos/Peel"
@@ -3841,6 +3836,12 @@
       "subcat": "Research Papers",
       "title": "Revisiting the Performance of Privacy-Preserving DNS...",
       "url": "http://arxiv.org/abs/2612.01665v1"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "AI & Machine Learning",
+      "title": "nextlevelbuilder/goclaw",
+      "url": "https://github.com/nextlevelbuilder/goclaw"
     }
   ]
 }

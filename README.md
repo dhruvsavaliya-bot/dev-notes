@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2679 entries and counting** · Last updated: 2026-12-05
+**2680 entries and counting** · Last updated: 2026-12-05
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 549 |
+| [Trending Projects](trending-projects/projects.md) | 550 |
 | [AI / LLM Notes](ai/notes.md) | 549 |
 | [Reading List](articles/reading-list.md) | 552 |
 | [Coding Tips](coding-tips/tips.md) | 550 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-05** · *AI & Machine Learning* — [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw)
 - **2026-12-05** · *Research Papers* — [Revisiting the Performance of Privacy-Preserving DNS...](http://arxiv.org/abs/2612.01665v1)
 - **2026-12-05** · *Swift* — [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill)
 - **2026-12-05** · *Hacker News Picks* — [1Password Security Incident](https://news.ycombinator.com/item?id=50644817)
 - **2026-12-05** · *Lobsters Picks* — [Software purpose built for Nix](https://lobste.rs/s/9brqxl/software_purpose_built_for_nix)
-- **2026-12-05** · *Web & Frontend* — [RevylAI/greenlight](https://github.com/RevylAI/greenlight)
 
 ## How it works
 

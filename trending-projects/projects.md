@@ -654,6 +654,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~214 stars/day since launch.
 - **Link:** https://github.com/vercel-labs/ui
 
+**Added 2026-12-05**
+
+### [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw)
+- **Stats:** 3,727 stars | 1,103 forks | 283 open issues
+- **Language:** Go | **Created:** 2026-02-22 | **License:** NOASSERTION
+- **Topics:** agent-orchestration, ai-agent, ai-gateway, anthropic, chatbot, discord-bot
+- **What it is:** GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Deploy AI agent teams at scale without compromising on safety.
+- **Growth:** averaging ~13 stars/day since launch.
+- **Link:** https://github.com/nextlevelbuilder/goclaw
+
 
 ## Other Cool Projects
 
