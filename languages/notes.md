@@ -543,6 +543,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~24 stars/day since launch.
 - **Link:** https://github.com/Akshayykadam/PixelBoard
 
+**Added 2026-12-06**
+
+### [lesnolie/Tigris](https://github.com/lesnolie/Tigris)
+- **Stats:** 704 stars | 55 forks | 5 open issues
+- **Language:** Kotlin | **Created:** 2026-10-20 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Tigris — tvOS 27 style launcher for Android TV: Liquid Glass dock, Top Shelf, glass Control Center, photo screensaver. Agent-installable.
+- **Growth:** averaging ~14 stars/day since launch.
+- **Link:** https://github.com/lesnolie/Tigris
+
 
 ## TypeScript
 

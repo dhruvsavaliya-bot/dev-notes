@@ -1315,6 +1315,7 @@
     "https://github.com/lemomo-ai/lemo-opuscar",
     "https://github.com/lennney/stop-that-shit",
     "https://github.com/lerdb/HotDownloader",
+    "https://github.com/lesnolie/Tigris",
     "https://github.com/lgse/strata",
     "https://github.com/lhlGitHub/threejs-architecture-effects",
     "https://github.com/liangmianya/dsh-synapse",
@@ -3785,12 +3786,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Swift",
-      "title": "TuguiDragos/Peel",
-      "url": "https://github.com/TuguiDragos/Peel"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Research Papers",
       "title": "When Action History Overrides Vision: Understanding...",
       "url": "http://arxiv.org/abs/2612.05412v1"
@@ -3842,6 +3837,12 @@
       "subcat": "AI & Machine Learning",
       "title": "nextlevelbuilder/goclaw",
       "url": "https://github.com/nextlevelbuilder/goclaw"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Kotlin",
+      "title": "lesnolie/Tigris",
+      "url": "https://github.com/lesnolie/Tigris"
     }
   ]
 }
