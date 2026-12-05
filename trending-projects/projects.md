@@ -1047,6 +1047,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~19 stars/day since launch.
 - **Link:** https://github.com/free-dam-man/agent-deploy-memory-muse
 
+**Added 2026-12-05**
+
+### [z7786/wenxi](https://github.com/z7786/wenxi)
+- **Stats:** 2,600 stars | 228 forks | 24 open issues
+- **Language:** Dart | **Created:** 2026-09-19 | **License:** AGPL-3.0
+- **Topics:** none listed
+- **What it is:** 文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端
+- **Growth:** averaging ~33 stars/day since launch.
+- **Link:** https://github.com/z7786/wenxi
+
 
 ## Web & Frontend
 

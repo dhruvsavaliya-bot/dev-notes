@@ -1578,6 +1578,7 @@
     "https://github.com/yjh051108/dsh-routing-suite",
     "https://github.com/yynxxxxx/Codex-5.5-codex-instruct-5.5",
     "https://github.com/yynxxxxx/Codex-X",
+    "https://github.com/z7786/wenxi",
     "https://github.com/zachahn/vomit",
     "https://github.com/zachlatta/freeflow",
     "https://github.com/zai-org/Open-AutoGLM",
@@ -3752,12 +3753,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "AI & Machine Learning",
-      "title": "Lilpez/LPZ-Framegen",
-      "url": "https://github.com/Lilpez/LPZ-Framegen"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Models & Datasets",
       "title": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
@@ -3809,6 +3804,12 @@
       "subcat": "Lobsters Picks",
       "title": "An interactive reading of the leaked Windows XP...",
       "url": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Other Cool Projects",
+      "title": "z7786/wenxi",
+      "url": "https://github.com/z7786/wenxi"
     }
   ]
 }

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2655 entries and counting** · Last updated: 2026-12-05
+**2656 entries and counting** · Last updated: 2026-12-05
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 543 |
+| [Trending Projects](trending-projects/projects.md) | 544 |
 | [AI / LLM Notes](ai/notes.md) | 543 |
 | [Reading List](articles/reading-list.md) | 548 |
 | [Coding Tips](coding-tips/tips.md) | 546 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-05** · *Other Cool Projects* — [z7786/wenxi](https://github.com/z7786/wenxi)
 - **2026-12-05** · *Lobsters Picks* — [An interactive reading of the leaked Windows XP...](https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp)
 - **2026-12-05** · *Web & Frontend* — [St0ff3l/fileterm](https://github.com/St0ff3l/fileterm)
 - **2026-12-04** · *Models & Datasets* — [mlx-community/Qwen3.8-27B-4bit](https://huggingface.co/mlx-community/Qwen3.8-27B-4bit)
 - **2026-12-04** · *Other Cool Projects* — [free-dam-man/agent-deploy-memory-muse](https://github.com/free-dam-man/agent-deploy-memory-muse)
-- **2026-12-04** · *Lobsters Picks* — [Unikernels in OCaml](https://lobste.rs/s/mfserj/unikernels_ocaml)
 
 ## How it works
 
