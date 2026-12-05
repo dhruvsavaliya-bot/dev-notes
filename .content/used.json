@@ -1396,6 +1396,7 @@
     "https://github.com/openfilm/openfilm",
     "https://github.com/opengeos/RustGIS",
     "https://github.com/openobserve/openobserve",
+    "https://github.com/os6/nospeaker",
     "https://github.com/oso95/scroll-world",
     "https://github.com/outsourc-e/hermes-workspace",
     "https://github.com/oxydizer/rediwm",
@@ -3775,12 +3776,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "AI & Machine Learning",
-      "title": "vercel-labs/ui",
-      "url": "https://github.com/vercel-labs/ui"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Rust",
       "title": "Implementing 128-bit atomics in Cranelift",
       "url": "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift"
@@ -3832,6 +3827,12 @@
       "subcat": "Research Papers",
       "title": "When Action History Overrides Vision: Understanding...",
       "url": "http://arxiv.org/abs/2612.05412v1"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Swift",
+      "title": "os6/nospeaker",
+      "url": "https://github.com/os6/nospeaker"
     }
   ]
 }

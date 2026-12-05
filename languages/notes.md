@@ -712,6 +712,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~10 stars/day since launch.
 - **Link:** https://github.com/TuguiDragos/Peel
 
+**Added 2026-12-05**
+
+### [os6/nospeaker](https://github.com/os6/nospeaker)
+- **Stats:** 2,229 stars | 143 forks | 26 open issues
+- **Language:** Swift | **Created:** 2026-11-22 | **License:** MIT
+- **Topics:** haptics, macos, swift, trackpad
+- **What it is:** make your macbook's trackpad talk using its haptic motor
+- **Growth:** averaging ~171 stars/day since launch.
+- **Link:** https://github.com/os6/nospeaker
+
 
 ## Python
 
