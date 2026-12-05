@@ -634,6 +634,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~106 stars/day since launch.
 - **Link:** https://github.com/Lilpez/LPZ-Framegen
 
+**Added 2026-12-05**
+
+### [glanderness/BeefTV](https://github.com/glanderness/BeefTV)
+- **Stats:** 2,817 stars | 543 forks | 15 open issues
+- **Language:** TypeScript | **Created:** 2026-09-24 | **License:** NOASSERTION
+- **Topics:** ai-image-generation, ai-video, ai-video-generation, ai-workspace, aigc, creative-tools
+- **What it is:** High-performance · Lightweight · AI Native Video workspace. 面向 AI 时代的视频创作工作台。 在画布中，和Agent一起自由连接创意和素材。
+- **Growth:** averaging ~39 stars/day since launch.
+- **Link:** https://github.com/glanderness/BeefTV
+
 
 ## Other Cool Projects
 

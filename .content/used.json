@@ -1210,6 +1210,7 @@
     "https://github.com/geastack/examples",
     "https://github.com/genspark-ai/genoffice",
     "https://github.com/getmydia/mydia",
+    "https://github.com/glanderness/BeefTV",
     "https://github.com/gmkurtzer/ginux",
     "https://github.com/golang/go/issues/45624",
     "https://github.com/golang/go/issues/82345",
@@ -3756,12 +3757,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Developer Tools",
-      "title": "relithlab/appkin",
-      "url": "https://github.com/relithlab/appkin"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Models & Datasets",
       "title": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
@@ -3813,6 +3808,12 @@
       "subcat": "Hacker News Picks",
       "title": "FM-1 Workbench",
       "url": "https://news.ycombinator.com/item?id=50488325"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "AI & Machine Learning",
+      "title": "glanderness/BeefTV",
+      "url": "https://github.com/glanderness/BeefTV"
     }
   ]
 }
