@@ -1197,6 +1197,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50470343
 - **Link:** https://apron.chat/
 
+**Added 2026-12-05**
+
+### [Show HN: DragDropMath – Learn math by feel](https://dragdropmath.com/)
+- **Source:** dragdropmath.com | **Posted:** 2026-11-27 | **By:** ziofill
+- **Community:** 182 points, 51 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50669673
+- **Link:** https://dragdropmath.com/
+
 
 ## Productivity
 
