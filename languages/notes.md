@@ -284,6 +284,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/denialwm/droidloom
 
+**Added 2026-12-05**
+
+### [Implementing 128-bit atomics in Cranelift](https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/)
+- **Source:** trifectatech.org | **Posted:** 2026-12-02 | **By:** folkertdev
+- **Community:** 36 score, 4 comments on Lobsters
+- **Tags:** compilers, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift
+- **Link:** https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/
+
 
 ## Go
 

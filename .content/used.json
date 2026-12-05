@@ -2044,6 +2044,7 @@
     "https://lobste.rs/s/4hxxad/zeroization_part_1_wiping_can_make_things",
     "https://lobste.rs/s/4xgljh/how_do_i_write_elixir_tests",
     "https://lobste.rs/s/4zmka2/kiesel_devlog_15_release_0_4_0",
+    "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift",
     "https://lobste.rs/s/54xwm8/novellas_with_groff",
     "https://lobste.rs/s/5cwnpu/pushing_limits_with_getaddrinfo",
     "https://lobste.rs/s/5kmyma/big_list_slop",
@@ -3503,6 +3504,7 @@
     "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks",
     "https://transactional.blog/talk/please-implement-a-quorum-database",
     "https://tratt.net/laurie/blog/2026/adapting_cpython_for_yk.html",
+    "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
     "https://trynotched.com/find",
     "https://tucker.wales/writing/bias-towards-action/",
     "https://tweedegolf.nl/en/blog/242/finding-panics-with-call-graph-analyzer/",
@@ -3762,12 +3764,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Web & Frontend",
-      "title": "St0ff3l/fileterm",
-      "url": "https://github.com/St0ff3l/fileterm"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Lobsters Picks",
       "title": "An interactive reading of the leaked Windows XP...",
       "url": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"
@@ -3819,6 +3815,12 @@
       "subcat": "AI & Machine Learning",
       "title": "vercel-labs/ui",
       "url": "https://github.com/vercel-labs/ui"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Rust",
+      "title": "Implementing 128-bit atomics in Cranelift",
+      "url": "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift"
     }
   ]
 }
