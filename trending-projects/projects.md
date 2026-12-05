@@ -1067,6 +1067,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~33 stars/day since launch.
 - **Link:** https://github.com/z7786/wenxi
 
+**Added 2026-12-05**
+
+### [tgeorgiadis/quiver-launcher](https://github.com/tgeorgiadis/quiver-launcher)
+- **Stats:** 4,819 stars | 156 forks | 52 open issues
+- **Language:** TypeScript | **Created:** 2026-06-18 | **License:** NOASSERTION
+- **Topics:** none listed
+- **What it is:** A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.
+- **Growth:** averaging ~28 stars/day since launch.
+- **Link:** https://github.com/tgeorgiadis/quiver-launcher
+
 
 ## Web & Frontend
 

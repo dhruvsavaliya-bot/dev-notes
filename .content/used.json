@@ -1504,6 +1504,7 @@
     "https://github.com/tangency-labs/solidcraft",
     "https://github.com/tester-army/e2e",
     "https://github.com/tfrce/thedaywefightback.js",
+    "https://github.com/tgeorgiadis/quiver-launcher",
     "https://github.com/thebuggeddev/anatomy",
     "https://github.com/theconsensuslabs/noalloc",
     "https://github.com/thiagoaureliomartins-programador/chief-architect-premier",
@@ -3759,12 +3760,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Lobsters Picks",
-      "title": "Unikernels in OCaml",
-      "url": "https://lobste.rs/s/mfserj/unikernels_ocaml"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Other Cool Projects",
       "title": "free-dam-man/agent-deploy-memory-muse",
       "url": "https://github.com/free-dam-man/agent-deploy-memory-muse"
@@ -3816,6 +3811,12 @@
       "subcat": "Hacker News Picks",
       "title": "New Evidence Shows School Phone Bans Are Gradually...",
       "url": "https://news.ycombinator.com/item?id=50530163"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Other Cool Projects",
+      "title": "tgeorgiadis/quiver-launcher",
+      "url": "https://github.com/tgeorgiadis/quiver-launcher"
     }
   ]
 }
