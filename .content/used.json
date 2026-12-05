@@ -245,6 +245,7 @@
     "https://apnews.com/article/h1b-visa-program-vance-microsoft-e7b3a407f822702b269ee277d21343ea",
     "https://apnews.com/article/oregon-waterfall-for-sale-lawmakers-996de63462d49ec3ad9bee1629fb9488",
     "https://app.dealroom.co/news/feed/oracle-bans-ai-generated-code-from-openjdk-despite-ellison-s-claim-oracle-isn-t-writing-its-own-code",
+    "https://apron.chat/",
     "https://arachnoid.com/lutusp/sailbook.html",
     "https://arc.net/",
     "https://archaeologymag.com/2026/09/gobeklitepe-burials-hundreds-of-scattered-bones/",
@@ -3162,6 +3163,7 @@
     "https://news.ycombinator.com/item?id=50462177",
     "https://news.ycombinator.com/item?id=50468720",
     "https://news.ycombinator.com/item?id=50469994",
+    "https://news.ycombinator.com/item?id=50470343",
     "https://news.ycombinator.com/item?id=50470488",
     "https://news.ycombinator.com/item?id=50471281",
     "https://news.ycombinator.com/item?id=50471650",
@@ -3765,12 +3767,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Other Cool Projects",
-      "title": "z7786/wenxi",
-      "url": "https://github.com/z7786/wenxi"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What non-AI products are you working on?",
       "url": "https://news.ycombinator.com/item?id=50760079"
@@ -3822,6 +3818,12 @@
       "subcat": "Research Papers",
       "title": "Interactive Prompting Assistant: Just-in-Time...",
       "url": "http://arxiv.org/abs/2611.35585v1"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Apron Chat Protocol",
+      "url": "https://news.ycombinator.com/item?id=50470343"
     }
   ]
 }

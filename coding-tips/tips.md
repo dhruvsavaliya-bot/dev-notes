@@ -1188,6 +1188,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50760079
 - **Link:** https://news.ycombinator.com/item?id=50760079
 
+**Added 2026-12-05**
+
+### [Show HN: Apron Chat Protocol](https://apron.chat/)
+- **Source:** apron.chat | **Posted:** 2026-11-12 | **By:** shazow
+- **Community:** 66 points, 6 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50470343
+- **Link:** https://apron.chat/
+
 
 ## Productivity
 
