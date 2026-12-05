@@ -584,6 +584,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.02549v1
 
+**Added 2026-12-05**
+
+### [Revisiting the Performance of Privacy-Preserving DNS Resolution: An Evaluation of ODoQ](http://arxiv.org/abs/2612.01665v1)
+- **Authors:** Prakriti Tripathi, Aditya Kulkarni, Tamal Das
+- **Published:** 2026-12-01 | **Primary category:** cs.CR
+- **Categories:** cs.CR
+- **Abstract:** Oblivious DNS protocols hide the client's IP address from the recursive resolver by relaying encrypted queries through a proxy. Oblivious DNS-over-QUIC (ODoQ) was proposed as a faster alternative to Oblivious DNS-over-HTTPS (ODoH). We implement ODoQ, and compare it with ODoH over both HTTP/3 and HTTP/2, on one controlled testbed, and measure 144,000 queries under emulated delay and packet loss, with reused connections, full handshakes, and 0-RTT session resumption. Our results show that the obli...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.01665v1
+
 
 ## Models & Datasets
 

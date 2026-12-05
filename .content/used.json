@@ -175,6 +175,7 @@
     "http://arxiv.org/abs/2611.41554v1",
     "http://arxiv.org/abs/2612.00417v1",
     "http://arxiv.org/abs/2612.01151v1",
+    "http://arxiv.org/abs/2612.01665v1",
     "http://arxiv.org/abs/2612.02549v1",
     "http://arxiv.org/abs/2612.05412v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
@@ -3783,12 +3784,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Research Papers",
-      "title": "Evaluating More with Less: Black-Box Test Selection...",
-      "url": "http://arxiv.org/abs/2611.34617v1"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Show & Ask HN",
       "title": "Show HN: DragDropMath  Learn math by feel",
       "url": "https://news.ycombinator.com/item?id=50669673"
@@ -3840,6 +3835,12 @@
       "subcat": "Swift",
       "title": "rossark0/rossark-motion-skill",
       "url": "https://github.com/rossark0/rossark-motion-skill"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Research Papers",
+      "title": "Revisiting the Performance of Privacy-Preserving DNS...",
+      "url": "http://arxiv.org/abs/2612.01665v1"
     }
   ]
 }

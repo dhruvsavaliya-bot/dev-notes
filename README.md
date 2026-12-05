@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2678 entries and counting** · Last updated: 2026-12-05
+**2679 entries and counting** · Last updated: 2026-12-05
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 549 |
-| [AI / LLM Notes](ai/notes.md) | 548 |
+| [AI / LLM Notes](ai/notes.md) | 549 |
 | [Reading List](articles/reading-list.md) | 552 |
 | [Coding Tips](coding-tips/tips.md) | 550 |
 | [Language Notes](languages/notes.md) | 479 |
 
 ## Latest additions
 
+- **2026-12-05** · *Research Papers* — [Revisiting the Performance of Privacy-Preserving DNS...](http://arxiv.org/abs/2612.01665v1)
 - **2026-12-05** · *Swift* — [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill)
 - **2026-12-05** · *Hacker News Picks* — [1Password Security Incident](https://news.ycombinator.com/item?id=50644817)
 - **2026-12-05** · *Lobsters Picks* — [Software purpose built for Nix](https://lobste.rs/s/9brqxl/software_purpose_built_for_nix)
 - **2026-12-05** · *Web & Frontend* — [RevylAI/greenlight](https://github.com/RevylAI/greenlight)
-- **2026-12-05** · *Research Papers* — [Onchain Labs: A Smart Account Primitive for Human and...](http://arxiv.org/abs/2612.02549v1)
 
 ## How it works
 
