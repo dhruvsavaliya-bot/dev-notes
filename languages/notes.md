@@ -702,6 +702,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50538303
 - **Link:** https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/
 
+**Added 2026-12-05**
+
+### [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel)
+- **Stats:** 748 stars | 34 forks | 2 open issues
+- **Language:** Swift | **Created:** 2026-09-24 | **License:** GPL-3.0
+- **Topics:** cache-cleaner, cli, developer-tools, disk-cleaner, disk-cleanup, disk-space
+- **What it is:** A Mac uninstaller that shows its work
+- **Growth:** averaging ~10 stars/day since launch.
+- **Link:** https://github.com/TuguiDragos/Peel
+
 
 ## Python
 

@@ -1009,6 +1009,7 @@
     "https://github.com/ToolJet/ToolJet",
     "https://github.com/ToomRamcharan/tv-vibehack",
     "https://github.com/Tracer-Cloud/opensre",
+    "https://github.com/TuguiDragos/Peel",
     "https://github.com/TurkeyDesignate/GitHub-Copilot-app",
     "https://github.com/UNDERdecoded/Gen2Recomped",
     "https://github.com/UniXNU/UniXNU",
@@ -3773,12 +3774,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Other Cool Projects",
-      "title": "tgeorgiadis/quiver-launcher",
-      "url": "https://github.com/tgeorgiadis/quiver-launcher"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Research Papers",
       "title": "The Refusal Loop: When Enforcement Undermines...",
       "url": "http://arxiv.org/abs/2612.01151v1"
@@ -3830,6 +3825,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: DragDropMath  Learn math by feel",
       "url": "https://news.ycombinator.com/item?id=50669673"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Swift",
+      "title": "TuguiDragos/Peel",
+      "url": "https://github.com/TuguiDragos/Peel"
     }
   ]
 }
