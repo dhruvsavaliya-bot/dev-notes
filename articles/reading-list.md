@@ -660,6 +660,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50744748
 - **Link:** https://www.science.org/content/blog-post/stop-it-just-stop-it
 
+**Added 2026-12-05**
+
+### [FM-1 Workbench](https://open.m-vave.com/fm1-workbench)
+- **Source:** open.m-vave.com | **Posted:** 2026-11-13 | **By:** simonebrunozzi
+- **Community:** 281 points, 180 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50488325
+- **Link:** https://open.m-vave.com/fm1-workbench
+
 
 ## Lobsters Picks
 
