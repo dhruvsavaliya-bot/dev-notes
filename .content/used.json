@@ -243,6 +243,7 @@
     "https://anycrap.shop/",
     "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
     "https://apnews.com/article/h1b-visa-program-vance-microsoft-e7b3a407f822702b269ee277d21343ea",
+    "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
     "https://apnews.com/article/oregon-waterfall-for-sale-lawmakers-996de63462d49ec3ad9bee1629fb9488",
     "https://app.dealroom.co/news/feed/oracle-bans-ai-generated-code-from-openjdk-despite-ellison-s-claim-oracle-isn-t-writing-its-own-code",
     "https://apron.chat/",
@@ -3162,6 +3163,7 @@
     "https://news.ycombinator.com/item?id=50457230",
     "https://news.ycombinator.com/item?id=50459703",
     "https://news.ycombinator.com/item?id=50462177",
+    "https://news.ycombinator.com/item?id=50467087",
     "https://news.ycombinator.com/item?id=50468720",
     "https://news.ycombinator.com/item?id=50469994",
     "https://news.ycombinator.com/item?id=50470343",
@@ -3768,12 +3770,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Hacker News Picks",
-      "title": "FM-1 Workbench",
-      "url": "https://news.ycombinator.com/item?id=50488325"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "AI & Machine Learning",
       "title": "glanderness/BeefTV",
       "url": "https://github.com/glanderness/BeefTV"
@@ -3825,6 +3821,12 @@
       "subcat": "Other Cool Projects",
       "title": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Hacker News Picks",
+      "title": "Jensen Huang resigns",
+      "url": "https://news.ycombinator.com/item?id=50467087"
     }
   ]
 }

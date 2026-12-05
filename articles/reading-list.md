@@ -678,6 +678,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50530163
 - **Link:** https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html
 
+**Added 2026-12-05**
+
+### [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f)
+- **Source:** apnews.com | **Posted:** 2026-11-12 | **By:** lldb
+- **Community:** 4060 points, 3493 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50467087
+- **Link:** https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f
+
 
 ## Lobsters Picks
 
