@@ -1450,6 +1450,7 @@
     "https://github.com/rochus-keller/Micron",
     "https://github.com/rorkai/app-store-connect-cli-skills",
     "https://github.com/rorygallagher2024/glasshouse",
+    "https://github.com/rossark0/rossark-motion-skill",
     "https://github.com/royalbhati/sqltoerdiagram",
     "https://github.com/rpamis/comet",
     "https://github.com/rsutcliffe/nightwatch",
@@ -3782,12 +3783,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Hacker News Picks",
-      "title": "Jensen Huang resigns",
-      "url": "https://news.ycombinator.com/item?id=50467087"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Research Papers",
       "title": "Evaluating More with Less: Black-Box Test Selection...",
       "url": "http://arxiv.org/abs/2611.34617v1"
@@ -3839,6 +3834,12 @@
       "subcat": "Hacker News Picks",
       "title": "1Password Security Incident",
       "url": "https://news.ycombinator.com/item?id=50644817"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Swift",
+      "title": "rossark0/rossark-motion-skill",
+      "url": "https://github.com/rossark0/rossark-motion-skill"
     }
   ]
 }

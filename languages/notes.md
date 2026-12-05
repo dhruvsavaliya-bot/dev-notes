@@ -722,6 +722,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~171 stars/day since launch.
 - **Link:** https://github.com/os6/nospeaker
 
+**Added 2026-12-05**
+
+### [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill)
+- **Stats:** 1,016 stars | 85 forks | 1 open issues
+- **Language:** Swift | **Created:** 2026-10-22 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anything drawn to life: live faces, full-body acting and whole scenes, in React Native and SwiftUI.
+- **Growth:** averaging ~23 stars/day since launch.
+- **Link:** https://github.com/rossark0/rossark-motion-skill
+
 
 ## Python
 
