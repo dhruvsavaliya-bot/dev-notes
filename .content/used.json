@@ -172,6 +172,7 @@
     "http://arxiv.org/abs/2611.38568v1",
     "http://arxiv.org/abs/2611.41554v1",
     "http://arxiv.org/abs/2612.00417v1",
+    "http://arxiv.org/abs/2612.01151v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -3760,12 +3761,6 @@
   "recent": [
     {
       "date": "2026-12-04",
-      "subcat": "Other Cool Projects",
-      "title": "free-dam-man/agent-deploy-memory-muse",
-      "url": "https://github.com/free-dam-man/agent-deploy-memory-muse"
-    },
-    {
-      "date": "2026-12-04",
       "subcat": "Models & Datasets",
       "title": "mlx-community/Qwen3.8-27B-4bit",
       "url": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit"
@@ -3817,6 +3812,12 @@
       "subcat": "Other Cool Projects",
       "title": "tgeorgiadis/quiver-launcher",
       "url": "https://github.com/tgeorgiadis/quiver-launcher"
+    },
+    {
+      "date": "2026-12-05",
+      "subcat": "Research Papers",
+      "title": "The Refusal Loop: When Enforcement Undermines...",
+      "url": "http://arxiv.org/abs/2612.01151v1"
     }
   ]
 }
