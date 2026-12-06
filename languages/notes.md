@@ -811,6 +811,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~17 stars/day since launch.
 - **Link:** https://github.com/carnot-tech/jinba-consulting-pptx-skill
 
+**Added 2026-12-06**
+
+### [google-research/harness2](https://github.com/google-research/harness2)
+- **Stats:** 27,187 stars | 2,703 forks | 202 open issues
+- **Language:** Python | **Created:** 2026-10-06 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~445 stars/day since launch.
+- **Link:** https://github.com/google-research/harness2
+
 
 ## SQL & Databases
 

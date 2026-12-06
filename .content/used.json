@@ -1230,6 +1230,7 @@
     "https://github.com/golang/go/issues/45624",
     "https://github.com/golang/go/issues/82345",
     "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "https://github.com/google-research/harness2",
     "https://github.com/google-research/tabfm",
     "https://github.com/google/elephant-goldfish-model",
     "https://github.com/gufo-org/gufo",
@@ -3791,12 +3792,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Lobsters Picks",
-      "title": "Software purpose built for Nix",
-      "url": "https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Hacker News Picks",
       "title": "1Password Security Incident",
       "url": "https://news.ycombinator.com/item?id=50644817"
@@ -3848,6 +3843,12 @@
       "subcat": "Lobsters Picks",
       "title": "Snapshot tests in Gleam: smarter testing, less work",
       "url": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Python",
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2"
     }
   ]
 }
