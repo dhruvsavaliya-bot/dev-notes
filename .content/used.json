@@ -3328,6 +3328,7 @@
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
+    "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=5673032",
@@ -3818,12 +3819,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: I restored Palm's last device, and brought...",
-      "url": "https://news.ycombinator.com/item?id=50667452"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Go",
       "title": "tim-today/tim-agent",
       "url": "https://github.com/tim-today/tim-agent"
@@ -3875,6 +3870,12 @@
       "subcat": "TypeScript",
       "title": "HazAT/ultimate",
       "url": "https://github.com/HazAT/ultimate"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: How do I reach a human being at Microsoft to...",
+      "url": "https://news.ycombinator.com/item?id=50773852"
     }
   ]
 }

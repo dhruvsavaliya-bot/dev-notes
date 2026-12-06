@@ -1243,6 +1243,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50469007
 - **Link:** https://fable52.games
 
+**Added 2026-12-07**
+
+### [Ask HN: How do I reach a human being at Microsoft to fix a problem?](https://news.ycombinator.com/item?id=50773852)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-05 | **By:** helaoban
+- **Community:** 62 points, 33 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50773852
+- **Link:** https://news.ycombinator.com/item?id=50773852
+
 
 ## Productivity
 
