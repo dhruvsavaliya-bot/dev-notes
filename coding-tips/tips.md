@@ -1234,6 +1234,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50682432
 - **Link:** https://trost.co/venndetta/
 
+**Added 2026-12-06**
+
+### [Show HN: Fable52.games – Play and inspect Fable 5.2 single-file HTML games](https://fable52.games)
+- **Source:** fable52.games | **Posted:** 2026-11-12 | **By:** felixne
+- **Community:** 72 points, 61 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50469007
+- **Link:** https://fable52.games
+
 
 ## Productivity
 

@@ -737,6 +737,7 @@
     "https://exquisite.tube/w/3QQimMdswWJxrsPaJtak2u",
     "https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html",
     "https://fabiensanglard.net/quake_shareware_cd/index.html",
+    "https://fable52.games",
     "https://fairscan.org/blog/did-ente-locker-copy-my-code-without-attribution/",
     "https://finance.yahoo.com/markets/article/the-intel-stock-collapse-is-getting-worse--and-the-37-trillion-chip-rout-is-spreading-212154947.html",
     "https://fireborn.mataroa.blog/blog/outside-the-scope-of-our-support/",
@@ -3195,6 +3196,7 @@
     "https://news.ycombinator.com/item?id=50462177",
     "https://news.ycombinator.com/item?id=50467087",
     "https://news.ycombinator.com/item?id=50468720",
+    "https://news.ycombinator.com/item?id=50469007",
     "https://news.ycombinator.com/item?id=50469994",
     "https://news.ycombinator.com/item?id=50470343",
     "https://news.ycombinator.com/item?id=50470488",
@@ -3814,12 +3816,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Other Cool Projects",
-      "title": "adriadam10/mkw-recomp",
-      "url": "https://github.com/adriadam10/mkw-recomp"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Hacker News Picks",
       "title": "Cryptography rumors are getting more specific",
       "url": "https://news.ycombinator.com/item?id=50777765"
@@ -3871,6 +3867,12 @@
       "subcat": "Go",
       "title": "armanlife/arman-vpn-client",
       "url": "https://github.com/armanlife/arman-vpn-client"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Fable52.games  Play and inspect Fable 5.2...",
+      "url": "https://news.ycombinator.com/item?id=50469007"
     }
   ]
 }
