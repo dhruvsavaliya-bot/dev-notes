@@ -1534,6 +1534,7 @@
     "https://github.com/thebuggeddev/anatomy",
     "https://github.com/theconsensuslabs/noalloc",
     "https://github.com/thiagoaureliomartins-programador/chief-architect-premier",
+    "https://github.com/tim-today/tim-agent",
     "https://github.com/tldev/dorso",
     "https://github.com/tobi/walgit",
     "https://github.com/totec448-spec/chat-on-steroids",
@@ -3806,12 +3807,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Python",
-      "title": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Rust",
       "title": "In defense of lock poisoning in Rust (2025)",
       "url": "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025"
@@ -3863,6 +3858,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I restored Palm's last device, and brought...",
       "url": "https://news.ycombinator.com/item?id=50667452"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Go",
+      "title": "tim-today/tim-agent",
+      "url": "https://github.com/tim-today/tim-agent"
     }
   ]
 }

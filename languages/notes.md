@@ -367,6 +367,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place
 - **Link:** https://theconsensus.dev/p/2026/11/15/cgos-pointer-check.html
 
+**Added 2026-12-06**
+
+### [tim-today/tim-agent](https://github.com/tim-today/tim-agent)
+- **Stats:** 413 stars | 5 forks | 0 open issues
+- **Language:** Go | **Created:** 2026-10-02 | **License:** MIT
+- **Topics:** agent, claude-code, codex, frp, golang, mobile-terminal
+- **What it is:** Native GUI Terminal Agent & Mobile Vibe Coding Hub for Claude Code, Codex & CLI Agents. Seamless Phone ↔ PC task collaboration over Tailscale & FRP.
+- **Growth:** averaging ~6 stars/day since launch.
+- **Link:** https://github.com/tim-today/tim-agent
+
 
 ## PHP
 
