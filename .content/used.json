@@ -868,6 +868,7 @@
     "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
     "https://github.com/HanyuanWang/LiveStream-Agent-Studio",
     "https://github.com/HarnessRouter/harnessrouter",
+    "https://github.com/HazAT/ultimate",
     "https://github.com/HazyResearch/ncm",
     "https://github.com/Hisn00w/ASu-skills",
     "https://github.com/HolyArrs/HolyArrs",
@@ -3817,12 +3818,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Python",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust...",
-      "url": "https://news.ycombinator.com/item?id=50762625"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I restored Palm's last device, and brought...",
       "url": "https://news.ycombinator.com/item?id=50667452"
@@ -3874,6 +3869,12 @@
       "subcat": "Research Papers",
       "title": "Can LLM Agents Program Model Safety? Exploring...",
       "url": "http://arxiv.org/abs/2612.05484v1"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "TypeScript",
+      "title": "HazAT/ultimate",
+      "url": "https://github.com/HazAT/ultimate"
     }
   ]
 }

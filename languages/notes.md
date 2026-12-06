@@ -626,6 +626,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/abcwyc/pi-agent-desktop
 
+**Added 2026-12-07**
+
+### [HazAT/ultimate](https://github.com/HazAT/ultimate)
+- **Stats:** 653 stars | 172 forks | 180 open issues
+- **Language:** TypeScript | **Created:** 2026-10-01 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** A local coding agent with a web UI that builds itself while it runs, on Pi Durable
+- **Growth:** averaging ~9 stars/day since launch.
+- **Link:** https://github.com/HazAT/ultimate
+
 
 ## C++
 
