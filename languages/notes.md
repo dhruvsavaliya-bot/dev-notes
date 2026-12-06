@@ -831,6 +831,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~445 stars/day since launch.
 - **Link:** https://github.com/google-research/harness2
 
+**Added 2026-12-06**
+
+### [Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)
+- **Source:** github.com | **Posted:** 2026-12-04 | **By:** deyvium
+- **Community:** 346 points, 162 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50762625
+- **Link:** https://github.com/weavon/weavon
+
 
 ## SQL & Databases
 

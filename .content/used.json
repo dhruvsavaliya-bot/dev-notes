@@ -1572,6 +1572,7 @@
     "https://github.com/wangzhishou/OneBox",
     "https://github.com/wasi-master/wmkeyboard",
     "https://github.com/waynesutton/builder-skills",
+    "https://github.com/weavon/weavon",
     "https://github.com/web-platform-tests/wpt",
     "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
     "https://github.com/wheresryan22/anatomy",
@@ -3315,6 +3316,7 @@
     "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=50760079",
+    "https://news.ycombinator.com/item?id=50762625",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=5673032",
@@ -3802,12 +3804,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Web & Frontend",
-      "title": "havenicec/google-qr-sms-helper",
-      "url": "https://github.com/havenicec/google-qr-sms-helper"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Lobsters Picks",
       "title": "Snapshot tests in Gleam: smarter testing, less work",
       "url": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"
@@ -3859,6 +3855,12 @@
       "subcat": "Hacker News Picks",
       "title": "Cryptography rumors are getting more specific",
       "url": "https://news.ycombinator.com/item?id=50777765"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Python",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust...",
+      "url": "https://news.ycombinator.com/item?id=50762625"
     }
   ]
 }
