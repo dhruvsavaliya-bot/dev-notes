@@ -1556,6 +1556,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~45 stars/day since launch.
 - **Link:** https://github.com/elliothux/open-compute
 
+**Added 2026-12-07**
+
+### [yacuo/check-cc](https://github.com/yacuo/check-cc)
+- **Stats:** 4,244 stars | 89 forks | 3 open issues
+- **Language:** TypeScript | **Created:** 2026-07-06 | **License:** MIT
+- **Topics:** check, claude, claude-code, claude-max, claude-pro
+- **What it is:** https://checkcc.org  是一个 Claude 运行环境检测与账号风险分析工具，面向正在注册 Claude 账号、订阅 Claude Pro、申请 Claude API、使用 Claude Code，或担心 Claude 封号、账号受限、订阅失败的用户。
+- **Growth:** averaging ~27 stars/day since launch.
+- **Link:** https://github.com/yacuo/check-cc
+
 
 ## Security
 
