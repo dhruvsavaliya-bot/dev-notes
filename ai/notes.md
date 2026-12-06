@@ -1446,6 +1446,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** I asked my favorite AI to Roast me. Thanks @trickell for this idea.   You need to try this with your...
 - **Link:** https://dev.to/annavi11arrea1/ultimate-ai-roast-168b
 
+**Added 2026-12-07**
+
+### [Stratagems #36: They Finished Their Coffee. The AI Still Has No Answer.](https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh)
+- **Author:** xulingfeng | **Published:** Nov 19 | **Read time:** 11 min
+- **Community:** 119 reactions, 59 comments -- a top post in #ai
+- **Tags:** discuss, ai, career, programming
+- **Summary:** Know When to Walk Away  The Thirty-Six Stratagems, Stratagem 36               Open as Usual   When...
+- **Link:** https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh
+
 
 ## Machine Learning
 
