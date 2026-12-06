@@ -801,6 +801,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~13 stars/day since launch.
 - **Link:** https://github.com/Belluxx/Aleph
 
+**Added 2026-12-06**
+
+### [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill)
+- **Stats:** 1,689 stars | 137 forks | 5 open issues
+- **Language:** Python | **Created:** 2026-09-02 | **License:** NOASSERTION
+- **Topics:** none listed
+- **What it is:** AIにまじなPPTXを作らせる Claude Code / Codex スキル
+- **Growth:** averaging ~17 stars/day since launch.
+- **Link:** https://github.com/carnot-tech/jinba-consulting-pptx-skill
+
 
 ## SQL & Databases
 
