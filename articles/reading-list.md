@@ -696,6 +696,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50644817
 - **Link:** https://1password.com/blog/update-on-nov-2026-security-incident
 
+**Added 2026-12-06**
+
+### [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359)
+- **Source:** blog.ovalerio.net | **Posted:** 2026-12-05 | **By:** brazukadev
+- **Community:** 223 points, 156 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50776982
+- **Link:** https://blog.ovalerio.net/archives/3359
+
 
 ## Lobsters Picks
 

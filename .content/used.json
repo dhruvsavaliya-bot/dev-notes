@@ -321,6 +321,7 @@
     "https://blog.netbsd.org/tnf/entry/netbsd_9_5_released_and",
     "https://blog.nns.ee/2026/11/02/renault-hack/",
     "https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/",
+    "https://blog.ovalerio.net/archives/3359",
     "https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/",
     "https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
     "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
@@ -3312,6 +3313,7 @@
     "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=50760079",
+    "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3795,12 +3797,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-05",
-      "subcat": "AI & Machine Learning",
-      "title": "nextlevelbuilder/goclaw",
-      "url": "https://github.com/nextlevelbuilder/goclaw"
-    },
-    {
       "date": "2026-12-06",
       "subcat": "Kotlin",
       "title": "lesnolie/Tigris",
@@ -3853,6 +3849,12 @@
       "subcat": "AI & Machine Learning",
       "title": "jackwener/DSH-Android",
       "url": "https://github.com/jackwener/DSH-Android"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Hacker News Picks",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://news.ycombinator.com/item?id=50776982"
     }
   ]
 }
