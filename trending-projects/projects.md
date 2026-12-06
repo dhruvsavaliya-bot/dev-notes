@@ -1127,6 +1127,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~76 stars/day since launch.
 - **Link:** https://github.com/adriadam10/mkw-recomp
 
+**Added 2026-12-06**
+
+### [laravel/rust](https://github.com/laravel/rust)
+- **Stats:** 2,674 stars | 136 forks | 50 open issues
+- **Language:** TypeScript | **Created:** 2026-10-05 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Laravel Rust is a full-stack web framework for ambitious applications.
+- **Growth:** averaging ~43 stars/day since launch.
+- **Link:** https://github.com/laravel/rust
+
 
 ## Web & Frontend
 

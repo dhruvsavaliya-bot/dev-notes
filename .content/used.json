@@ -1321,6 +1321,7 @@
     "https://github.com/laogou717/dogsc",
     "https://github.com/laoma528/awesome-zhuiju-free",
     "https://github.com/laramint/laravel-brain",
+    "https://github.com/laravel/rust",
     "https://github.com/lemomo-ai/lemo-opuscar",
     "https://github.com/lennney/stop-that-shit",
     "https://github.com/lerdb/HotDownloader",
@@ -3810,12 +3811,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "AI & Machine Learning",
-      "title": "jackwener/DSH-Android",
-      "url": "https://github.com/jackwener/DSH-Android"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Hacker News Picks",
       "title": "The need for at least a third mobile OS option",
       "url": "https://news.ycombinator.com/item?id=50776982"
@@ -3867,6 +3862,12 @@
       "subcat": "Research Papers",
       "title": "Evaluating Enterprise Agents From the Traces They Leave",
       "url": "http://arxiv.org/abs/2612.05459v1"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Other Cool Projects",
+      "title": "laravel/rust",
+      "url": "https://github.com/laravel/rust"
     }
   ]
 }
