@@ -3291,6 +3291,7 @@
     "https://news.ycombinator.com/item?id=50659841",
     "https://news.ycombinator.com/item?id=50663261",
     "https://news.ycombinator.com/item?id=50663595",
+    "https://news.ycombinator.com/item?id=50667452",
     "https://news.ycombinator.com/item?id=50667726",
     "https://news.ycombinator.com/item?id=50669673",
     "https://news.ycombinator.com/item?id=50670443",
@@ -3761,6 +3762,7 @@
     "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
     "https://www.washingtonpost.com/climate-environment/2026/10/27/i-saw-future-driving-mexico-its-off-limits-americans/",
     "https://www.watched.earth",
+    "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
     "https://www.willett.io/posts/data/",
     "https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/",
     "https://www.wired.com/story/the-us-government-is-hiding-a-secret-court-ruling-about-how-it-spies-on-americans/",
@@ -3802,12 +3804,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-06",
-      "subcat": "Lobsters Picks",
-      "title": "Snapshot tests in Gleam: smarter testing, less work",
-      "url": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"
-    },
     {
       "date": "2026-12-06",
       "subcat": "Python",
@@ -3861,6 +3857,12 @@
       "subcat": "Python",
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust...",
       "url": "https://news.ycombinator.com/item?id=50762625"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I restored Palm's last device, and brought...",
+      "url": "https://news.ycombinator.com/item?id=50667452"
     }
   ]
 }

@@ -1216,6 +1216,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50669673
 - **Link:** https://dragdropmath.com/
 
+**Added 2026-12-06**
+
+### [Show HN: I restored Palm's last device, and brought its OS to other platforms](https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/)
+- **Source:** www.webosarchive.org | **Posted:** 2026-11-27 | **By:** codepoet80
+- **Community:** 93 points, 30 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50667452
+- **Link:** https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/
+
 
 ## Productivity
 
