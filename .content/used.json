@@ -440,6 +440,7 @@
     "https://dev.to/anchildress1/what-do-you-do-while-ai-codes-k8k",
     "https://dev.to/andriiboyko/restates-single-binary-vs-temporals-cluster-when-the-lighter-engine-wins-3635",
     "https://dev.to/annavi11arrea1/sharing-dev-followers-count-on-github-profile-bj3",
+    "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b",
     "https://dev.to/antfarm-tech/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg",
     "https://dev.to/antfarm-tech/missing-my-coworker-jason-today-23h3",
     "https://dev.to/antfarm-tech/your-microservices-arent-scalable-your-database-is-just-crying-mbd",
@@ -3819,12 +3820,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Go",
-      "title": "tim-today/tim-agent",
-      "url": "https://github.com/tim-today/tim-agent"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Venndetta, daily Venn diagram puzzles about...",
       "url": "https://news.ycombinator.com/item?id=50682432"
@@ -3876,6 +3871,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do I reach a human being at Microsoft to...",
       "url": "https://news.ycombinator.com/item?id=50773852"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "AI Engineering",
+      "title": "Ultimate AI Roast!",
+      "url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b"
     }
   ]
 }

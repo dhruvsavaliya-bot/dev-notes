@@ -1437,6 +1437,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** I see a lot of posts from developers who insist on reviewing every single line of code that AI agents...
 - **Link:** https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj
 
+**Added 2026-12-07**
+
+### [Ultimate AI Roast! 😂😹](https://dev.to/annavi11arrea1/ultimate-ai-roast-168b)
+- **Author:** Anna Villarreal | **Published:** Nov 12 | **Read time:** 4 min
+- **Community:** 103 reactions, 52 comments -- a top post in #ai
+- **Tags:** ai, webdev, claude, cli
+- **Summary:** I asked my favorite AI to Roast me. Thanks @trickell for this idea.   You need to try this with your...
+- **Link:** https://dev.to/annavi11arrea1/ultimate-ai-roast-168b
+
 
 ## Machine Learning
 
