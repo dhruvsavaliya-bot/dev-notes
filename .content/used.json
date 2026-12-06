@@ -3222,6 +3222,7 @@
     "https://news.ycombinator.com/item?id=50504072",
     "https://news.ycombinator.com/item?id=50506180",
     "https://news.ycombinator.com/item?id=50507303",
+    "https://news.ycombinator.com/item?id=50508715",
     "https://news.ycombinator.com/item?id=50510042",
     "https://news.ycombinator.com/item?id=50511718",
     "https://news.ycombinator.com/item?id=50513451",
@@ -3791,6 +3792,7 @@
     "https://xoranth.net/gcc-switch/",
     "https://xpipe.io/blog/java-aot-cache",
     "https://yappologistic.github.io/CUI/",
+    "https://ykiko.me/en/articles/2105384023094834022/",
     "https://yorickpeterse.com/articles/migrating-from-github-to-codeberg/",
     "https://yosefk.com/blog/unit-tests-mark-territory-more-than-squash-bugs.html",
     "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
@@ -3809,12 +3811,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-06",
-      "subcat": "Hacker News Picks",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://news.ycombinator.com/item?id=50776982"
-    },
     {
       "date": "2026-12-06",
       "subcat": "Research Papers",
@@ -3868,6 +3864,12 @@
       "subcat": "Other Cool Projects",
       "title": "laravel/rust",
       "url": "https://github.com/laravel/rust"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Hacker News Picks",
+      "title": "Clice v1.0 Released: Welcome to Modern C++",
+      "url": "https://news.ycombinator.com/item?id=50508715"
     }
   ]
 }

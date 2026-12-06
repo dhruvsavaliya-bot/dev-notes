@@ -714,6 +714,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50777765
 - **Link:** https://www.johndcook.com/blog/2026/12/05/dlp-attack/
 
+**Added 2026-12-06**
+
+### [Clice v1.0 Released: Welcome to Modern C++](https://ykiko.me/en/articles/2105384023094834022/)
+- **Source:** ykiko.me | **Posted:** 2026-11-15 | **By:** molenzwiebel
+- **Community:** 195 points, 102 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50508715
+- **Link:** https://ykiko.me/en/articles/2105384023094834022/
+
 
 ## Lobsters Picks
 
