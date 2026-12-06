@@ -1320,6 +1320,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/RevylAI/greenlight
 
+**Added 2026-12-06**
+
+### [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper)
+- **Stats:** 10,214 stars | 1,474 forks | 87 open issues
+- **Language:** JavaScript | **Created:** 2026-10-26 | **License:** MIT
+- **Topics:** browser-automation, chrome-extension, google-auth, manifest-v3, sms-verification
+- **What it is:** Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.
+- **Growth:** averaging ~249 stars/day since launch.
+- **Link:** https://github.com/havenicec/google-qr-sms-helper
+
 
 ## Developer Tools
 

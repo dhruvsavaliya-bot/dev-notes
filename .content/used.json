@@ -1239,6 +1239,7 @@
     "https://github.com/harikumar35626-hash/wondshare-recoverit",
     "https://github.com/harris21/laravel-fuse",
     "https://github.com/harry0703/MangoDisk",
+    "https://github.com/havenicec/google-qr-sms-helper",
     "https://github.com/hedgerow-dev/coldframe",
     "https://github.com/herdrdev/herdr",
     "https://github.com/heydamir/unslop",
@@ -3788,12 +3789,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Research Papers",
-      "title": "Onchain Labs: A Smart Account Primitive for Human and...",
-      "url": "http://arxiv.org/abs/2612.02549v1"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Web & Frontend",
       "title": "RevylAI/greenlight",
       "url": "https://github.com/RevylAI/greenlight"
@@ -3845,6 +3840,12 @@
       "subcat": "Models & Datasets",
       "title": "collinear-ai/cwe-bench",
       "url": "https://huggingface.co/datasets/collinear-ai/cwe-bench"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Web & Frontend",
+      "title": "havenicec/google-qr-sms-helper",
+      "url": "https://github.com/havenicec/google-qr-sms-helper"
     }
   ]
 }

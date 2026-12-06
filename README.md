@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2683 entries and counting** · Last updated: 2026-12-06
+**2684 entries and counting** · Last updated: 2026-12-06
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 550 |
+| [Trending Projects](trending-projects/projects.md) | 551 |
 | [AI / LLM Notes](ai/notes.md) | 550 |
 | [Reading List](articles/reading-list.md) | 552 |
 | [Coding Tips](coding-tips/tips.md) | 550 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-06** · *Web & Frontend* — [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper)
 - **2026-12-06** · *Models & Datasets* — [collinear-ai/cwe-bench](https://huggingface.co/datasets/collinear-ai/cwe-bench)
 - **2026-12-06** · *Python* — [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill)
 - **2026-12-06** · *Kotlin* — [lesnolie/Tigris](https://github.com/lesnolie/Tigris)
 - **2026-12-05** · *AI & Machine Learning* — [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw)
-- **2026-12-05** · *Research Papers* — [Revisiting the Performance of Privacy-Preserving DNS...](http://arxiv.org/abs/2612.01665v1)
 
 ## How it works
 
