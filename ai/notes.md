@@ -1320,6 +1320,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/mlx-community/Qwen3.8-27B-4bit
 
+**Added 2026-12-06**
+
+### [collinear-ai/cwe-bench](https://huggingface.co/datasets/collinear-ai/cwe-bench)
+- **Stats:** 123 likes | 14,523 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-29
+- **Tags:** rl-environment
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/collinear-ai/cwe-bench
+
 
 ## LLMs
 

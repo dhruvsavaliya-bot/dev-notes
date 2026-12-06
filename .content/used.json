@@ -1802,6 +1802,7 @@
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
     "https://huggingface.co/datasets/codepawl/abo-glb",
     "https://huggingface.co/datasets/codepawl/simready-glb",
+    "https://huggingface.co/datasets/collinear-ai/cwe-bench",
     "https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity",
     "https://huggingface.co/datasets/datacurve/deep-swe",
     "https://huggingface.co/datasets/datasocial/tiktok-5.6B-videos",
@@ -3787,12 +3788,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Swift",
-      "title": "os6/nospeaker",
-      "url": "https://github.com/os6/nospeaker"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Research Papers",
       "title": "Onchain Labs: A Smart Account Primitive for Human and...",
       "url": "http://arxiv.org/abs/2612.02549v1"
@@ -3844,6 +3839,12 @@
       "subcat": "Python",
       "title": "carnot-tech/jinba-consulting-pptx-skill",
       "url": "https://github.com/carnot-tech/jinba-consulting-pptx-skill"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Models & Datasets",
+      "title": "collinear-ai/cwe-bench",
+      "url": "https://huggingface.co/datasets/collinear-ai/cwe-bench"
     }
   ]
 }
