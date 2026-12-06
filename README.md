@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2710 entries and counting** · Last updated: 2026-12-07
+**2711 entries and counting** · Last updated: 2026-12-07
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 556 |
 | [Reading List](articles/reading-list.md) | 556 |
 | [Coding Tips](coding-tips/tips.md) | 554 |
-| [Language Notes](languages/notes.md) | 488 |
+| [Language Notes](languages/notes.md) | 489 |
 
 ## Latest additions
 
+- **2026-12-07** · *TypeScript* — [Leonxlnx/tastecode](https://github.com/Leonxlnx/tastecode)
 - **2026-12-07** · *Backend & Infrastructure* — [yacuo/check-cc](https://github.com/yacuo/check-cc)
 - **2026-12-07** · *AI Engineering* — [Stratagems #36: They Finished Their Coffee. The AI...](https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh)
 - **2026-12-07** · *TypeScript* — [bridge-mind/leonida](https://github.com/bridge-mind/leonida)
 - **2026-12-07** · *AI & Machine Learning* — [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)
-- **2026-12-07** · *AI Engineering* — [Ultimate AI Roast!](https://dev.to/annavi11arrea1/ultimate-ai-roast-168b)
 
 ## How it works
 

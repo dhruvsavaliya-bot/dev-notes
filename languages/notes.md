@@ -646,6 +646,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/bridge-mind/leonida
 
+**Added 2026-12-07**
+
+### [Leonxlnx/tastecode](https://github.com/Leonxlnx/tastecode)
+- **Stats:** 694 stars | 89 forks | 25 open issues
+- **Language:** TypeScript | **Created:** 2026-07-28 | **License:** Apache-2.0
+- **Topics:** claude-code, codex, coding-agents, creative-coding, cursor, design
+- **What it is:** One desktop app for your coding agents, made for creative work. Early beta, Windows and macOS.
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/Leonxlnx/tastecode
+
 
 ## C++
 
