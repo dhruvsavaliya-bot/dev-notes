@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2686 entries and counting** · Last updated: 2026-12-06
+**2687 entries and counting** · Last updated: 2026-12-06
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 550 |
 | [Reading List](articles/reading-list.md) | 553 |
 | [Coding Tips](coding-tips/tips.md) | 550 |
-| [Language Notes](languages/notes.md) | 482 |
+| [Language Notes](languages/notes.md) | 483 |
 
 ## Latest additions
 
+- **2026-12-06** · *Rust* — [In defense of lock poisoning in Rust (2025)](https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025)
 - **2026-12-06** · *Python* — [google-research/harness2](https://github.com/google-research/harness2)
 - **2026-12-06** · *Lobsters Picks* — [Snapshot tests in Gleam: smarter testing, less work](https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing)
 - **2026-12-06** · *Web & Frontend* — [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper)
 - **2026-12-06** · *Models & Datasets* — [collinear-ai/cwe-bench](https://huggingface.co/datasets/collinear-ai/cwe-bench)
-- **2026-12-06** · *Python* — [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill)
 
 ## How it works
 

@@ -2394,6 +2394,7 @@
     "https://lobste.rs/s/wi4nnl/railway_security_disclosure_wednesday",
     "https://lobste.rs/s/wn293o/interactive_refactoring_gopls",
     "https://lobste.rs/s/wno4h3/understanding_nix_flakes",
+    "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025",
     "https://lobste.rs/s/wq1csk/elixir_v1_20_released_now_gradually_typed",
     "https://lobste.rs/s/wqml56/someone_s_impersonating_this_blog",
     "https://lobste.rs/s/wrt9wm/solaris_turnstiles",
@@ -3494,6 +3495,7 @@
     "https://sujithjay.com/inventing-work",
     "https://sunshowers.io/posts/anthropic-mononoke/",
     "https://sunshowers.io/posts/glue-work/",
+    "https://sunshowers.io/posts/on-poisoning/",
     "https://sunshowers.io/posts/sshole/",
     "https://support.google.com/photos/thread/256212140/how-do-i-permanently-disable-google-photos-pop-up-prompt-to-backup-my-photos-i?hl=en",
     "https://supuk.ch/papers/android-natt-keepalive-vpn-bypass",
@@ -3792,12 +3794,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Hacker News Picks",
-      "title": "1Password Security Incident",
-      "url": "https://news.ycombinator.com/item?id=50644817"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "Swift",
       "title": "rossark0/rossark-motion-skill",
       "url": "https://github.com/rossark0/rossark-motion-skill"
@@ -3849,6 +3845,12 @@
       "subcat": "Python",
       "title": "google-research/harness2",
       "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Rust",
+      "title": "In defense of lock poisoning in Rust (2025)",
+      "url": "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025"
     }
   ]
 }

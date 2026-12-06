@@ -294,6 +294,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift
 - **Link:** https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/
 
+**Added 2026-12-06**
+
+### [In defense of lock poisoning in Rust (2025)](https://sunshowers.io/posts/on-poisoning/)
+- **Source:** sunshowers.io | **Posted:** 2026-11-26 | **By:** m0th
+- **Community:** 34 score, 16 comments on Lobsters
+- **Tags:** rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025
+- **Link:** https://sunshowers.io/posts/on-poisoning/
+
 
 ## Go
 
