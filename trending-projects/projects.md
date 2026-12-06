@@ -664,6 +664,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~13 stars/day since launch.
 - **Link:** https://github.com/nextlevelbuilder/goclaw
 
+**Added 2026-12-06**
+
+### [jackwener/DSH-Android](https://github.com/jackwener/DSH-Android)
+- **Stats:** 1,159 stars | 137 forks | 29 open issues
+- **Language:** Kotlin | **Created:** 2026-10-27 | **License:** Apache-2.0
+- **Topics:** ai-agent, android, deepseek, deepseek-harness, llm, phone-agent
+- **What it is:** 免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku
+- **Growth:** averaging ~28 stars/day since launch.
+- **Link:** https://github.com/jackwener/DSH-Android
+
 
 ## Other Cool Projects
 

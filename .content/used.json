@@ -1269,6 +1269,7 @@
     "https://github.com/isjiamu/gzh-design-skill",
     "https://github.com/ivankovic/omnidiff",
     "https://github.com/ja7ad/hydra",
+    "https://github.com/jackwener/DSH-Android",
     "https://github.com/jakubkrehel/skills",
     "https://github.com/jamesob/local-llm",
     "https://github.com/jamesondh/chimera-vocal-synth",
@@ -3795,12 +3796,6 @@
   "recent": [
     {
       "date": "2026-12-05",
-      "subcat": "Research Papers",
-      "title": "Revisiting the Performance of Privacy-Preserving DNS...",
-      "url": "http://arxiv.org/abs/2612.01665v1"
-    },
-    {
-      "date": "2026-12-05",
       "subcat": "AI & Machine Learning",
       "title": "nextlevelbuilder/goclaw",
       "url": "https://github.com/nextlevelbuilder/goclaw"
@@ -3852,6 +3847,12 @@
       "subcat": "Research Papers",
       "title": "Reward Fine-tuning of One-step Generators via...",
       "url": "http://arxiv.org/abs/2612.03760v1"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "AI & Machine Learning",
+      "title": "jackwener/DSH-Android",
+      "url": "https://github.com/jackwener/DSH-Android"
     }
   ]
 }
