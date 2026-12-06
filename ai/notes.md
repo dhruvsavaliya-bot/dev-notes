@@ -614,6 +614,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.03686v1
 
+**Added 2026-12-06**
+
+### [Evaluating Enterprise Agents From the Traces They Leave](http://arxiv.org/abs/2612.05459v1)
+- **Authors:** Lorenzo Antonelli, Negar Arabzadeh, Mert Cemri, Andrea Ermellino et al.
+- **Published:** 2026-12-03 | **Primary category:** cs.AI
+- **Categories:** cs.AI
+- **Abstract:** The adoption of AI agents in enterprise environments is hindered by unreliability, motivating researchers to benchmark the behavior of agents and test their capabilities. Amid a fast-growing body of evaluation frameworks, enterprise practitioners face two gaps. On the one hand, they lack a structured view on the available evaluation frameworks that match their practical constraints; on the other, enterprise agents may be poorly served by general-purpose frameworks, which often rely on invasive i...
+- **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.05459v1
+
 
 ## Models & Datasets
 

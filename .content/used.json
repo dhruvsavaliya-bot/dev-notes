@@ -180,6 +180,7 @@
     "http://arxiv.org/abs/2612.03686v1",
     "http://arxiv.org/abs/2612.03760v1",
     "http://arxiv.org/abs/2612.05412v1",
+    "http://arxiv.org/abs/2612.05459v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -3809,12 +3810,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Research Papers",
-      "title": "Reward Fine-tuning of One-step Generators via...",
-      "url": "http://arxiv.org/abs/2612.03760v1"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "AI & Machine Learning",
       "title": "jackwener/DSH-Android",
       "url": "https://github.com/jackwener/DSH-Android"
@@ -3866,6 +3861,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Venndetta, daily Venn diagram puzzles about...",
       "url": "https://news.ycombinator.com/item?id=50682432"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Research Papers",
+      "title": "Evaluating Enterprise Agents From the Traces They Leave",
+      "url": "http://arxiv.org/abs/2612.05459v1"
     }
   ]
 }
