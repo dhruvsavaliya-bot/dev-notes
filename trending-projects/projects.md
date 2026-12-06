@@ -1117,6 +1117,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~248 stars/day since launch.
 - **Link:** https://github.com/WhiteBr1ck/agy-powertools
 
+**Added 2026-12-06**
+
+### [adriadam10/mkw-recomp](https://github.com/adriadam10/mkw-recomp)
+- **Stats:** 2,073 stars | 167 forks | 174 open issues
+- **Language:** C | **Created:** 2026-11-09 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program
+- **Growth:** averaging ~76 stars/day since launch.
+- **Link:** https://github.com/adriadam10/mkw-recomp
+
 
 ## Web & Frontend
 

@@ -1055,6 +1055,7 @@
     "https://github.com/adityatandon15/Spring-Framework-Full-Course",
     "https://github.com/adonis-singh/re4",
     "https://github.com/adrbn/bo2-mac",
+    "https://github.com/adriadam10/mkw-recomp",
     "https://github.com/agent-substrate/substrate",
     "https://github.com/agentnativeinc/v2",
     "https://github.com/agno-agi/agno",
@@ -3799,12 +3800,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Python",
-      "title": "carnot-tech/jinba-consulting-pptx-skill",
-      "url": "https://github.com/carnot-tech/jinba-consulting-pptx-skill"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Models & Datasets",
       "title": "collinear-ai/cwe-bench",
       "url": "https://huggingface.co/datasets/collinear-ai/cwe-bench"
@@ -3856,6 +3851,12 @@
       "subcat": "Research Papers",
       "title": "TraffiCL: Regime-Aware Continual Learning for Traffic...",
       "url": "http://arxiv.org/abs/2612.03686v1"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Other Cool Projects",
+      "title": "adriadam10/mkw-recomp",
+      "url": "https://github.com/adriadam10/mkw-recomp"
     }
   ]
 }
