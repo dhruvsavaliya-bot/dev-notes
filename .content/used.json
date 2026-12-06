@@ -1139,6 +1139,7 @@
     "https://github.com/caezium/burrow",
     "https://github.com/carloslfu/slotstream",
     "https://github.com/carnot-tech/jinba-consulting-pptx-skill",
+    "https://github.com/caru-ini/stack-diagram",
     "https://github.com/cbrock84/headcount",
     "https://github.com/ccch1mneyyy/dsh-TUI",
     "https://github.com/cdyforever/how-to-live-better",
@@ -3820,12 +3821,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about...",
-      "url": "https://news.ycombinator.com/item?id=50682432"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Research Papers",
       "title": "Evaluating Enterprise Agents From the Traces They Leave",
       "url": "http://arxiv.org/abs/2612.05459v1"
@@ -3877,6 +3872,12 @@
       "subcat": "AI Engineering",
       "title": "Ultimate AI Roast!",
       "url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "AI & Machine Learning",
+      "title": "caru-ini/stack-diagram",
+      "url": "https://github.com/caru-ini/stack-diagram"
     }
   ]
 }

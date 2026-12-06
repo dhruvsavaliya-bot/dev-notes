@@ -674,6 +674,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~28 stars/day since launch.
 - **Link:** https://github.com/jackwener/DSH-Android
 
+**Added 2026-12-07**
+
+### [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)
+- **Stats:** 3,145 stars | 177 forks | 2 open issues
+- **Language:** TypeScript | **Created:** 2026-11-01 | **License:** MIT
+- **Topics:** agent-skills, architecture-diagram, claude-code, claude-skills, codex, diagram
+- **What it is:** Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
+- **Growth:** averaging ~87 stars/day since launch.
+- **Link:** https://github.com/caru-ini/stack-diagram
+
 
 ## Other Cool Projects
 
