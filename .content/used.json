@@ -1098,6 +1098,7 @@
     "https://github.com/apache/ossie",
     "https://github.com/ardatan/graphql-tools",
     "https://github.com/arjunskumar/Robotics_CPP_Notes",
+    "https://github.com/armanlife/arman-vpn-client",
     "https://github.com/arnegiacomo/fugleramme",
     "https://github.com/aru-labs/lossless-memory",
     "https://github.com/arvids-unavailable/openGym",
@@ -3813,12 +3814,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Research Papers",
-      "title": "TraffiCL: Regime-Aware Continual Learning for Traffic...",
-      "url": "http://arxiv.org/abs/2612.03686v1"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Other Cool Projects",
       "title": "adriadam10/mkw-recomp",
       "url": "https://github.com/adriadam10/mkw-recomp"
@@ -3870,6 +3865,12 @@
       "subcat": "Hacker News Picks",
       "title": "Clice v1.0 Released: Welcome to Modern C++",
       "url": "https://news.ycombinator.com/item?id=50508715"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Go",
+      "title": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client"
     }
   ]
 }

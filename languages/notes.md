@@ -377,6 +377,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~6 stars/day since launch.
 - **Link:** https://github.com/tim-today/tim-agent
 
+**Added 2026-12-06**
+
+### [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+- **Stats:** 1,392 stars | 113 forks | 21 open issues
+- **Language:** Go | **Created:** 2026-10-18 | **License:** GPL-3.0
+- **Topics:** android-vpn, fastly, firefox-vpn, free-to-use, masque, unofficial
+- **What it is:** Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
+- **Growth:** averaging ~28 stars/day since launch.
+- **Link:** https://github.com/armanlife/arman-vpn-client
+
 
 ## PHP
 
