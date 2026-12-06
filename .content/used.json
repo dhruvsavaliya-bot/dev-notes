@@ -1132,6 +1132,7 @@
     "https://github.com/boykopovar/AnyPS5",
     "https://github.com/bozhouDev/codex-orange-book",
     "https://github.com/brenpoly/CardboardXR",
+    "https://github.com/bridge-mind/leonida",
     "https://github.com/browser-use/browser-use-pi",
     "https://github.com/browser-use/jev-ultrafast",
     "https://github.com/bryanthaboi/gen1recomp",
@@ -3821,12 +3822,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Research Papers",
-      "title": "Evaluating Enterprise Agents From the Traces They Leave",
-      "url": "http://arxiv.org/abs/2612.05459v1"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Other Cool Projects",
       "title": "laravel/rust",
       "url": "https://github.com/laravel/rust"
@@ -3878,6 +3873,12 @@
       "subcat": "AI & Machine Learning",
       "title": "caru-ini/stack-diagram",
       "url": "https://github.com/caru-ini/stack-diagram"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "TypeScript",
+      "title": "bridge-mind/leonida",
+      "url": "https://github.com/bridge-mind/leonida"
     }
   ]
 }

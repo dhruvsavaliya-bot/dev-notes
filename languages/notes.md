@@ -636,6 +636,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~9 stars/day since launch.
 - **Link:** https://github.com/HazAT/ultimate
 
+**Added 2026-12-07**
+
+### [bridge-mind/leonida](https://github.com/bridge-mind/leonida)
+- **Stats:** 731 stars | 107 forks | 13 open issues
+- **Language:** TypeScript | **Created:** 2026-09-02 | **License:** MIT
+- **Topics:** browser-game, fan-project, game, open-world, rapier, threejs
+- **What it is:** LEONIDA — a GTA VI-style open-world crime sandbox that runs in the browser (Three.js + Rapier). Non-commercial fan project.
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/bridge-mind/leonida
+
 
 ## C++
 
