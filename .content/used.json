@@ -3299,6 +3299,7 @@
     "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=50678901",
     "https://news.ycombinator.com/item?id=50681616",
+    "https://news.ycombinator.com/item?id=50682432",
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
     "https://news.ycombinator.com/item?id=50693207",
@@ -3545,6 +3546,7 @@
     "https://transactional.blog/talk/please-implement-a-quorum-database",
     "https://tratt.net/laurie/blog/2026/adapting_cpython_for_yk.html",
     "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+    "https://trost.co/venndetta/",
     "https://trynotched.com/find",
     "https://tucker.wales/writing/bias-towards-action/",
     "https://tweedegolf.nl/en/blog/242/finding-panics-with-call-graph-analyzer/",
@@ -3807,12 +3809,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Rust",
-      "title": "In defense of lock poisoning in Rust (2025)",
-      "url": "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Research Papers",
       "title": "Reward Fine-tuning of One-step Generators via...",
       "url": "http://arxiv.org/abs/2612.03760v1"
@@ -3864,6 +3860,12 @@
       "subcat": "Go",
       "title": "tim-today/tim-agent",
       "url": "https://github.com/tim-today/tim-agent"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about...",
+      "url": "https://news.ycombinator.com/item?id=50682432"
     }
   ]
 }
