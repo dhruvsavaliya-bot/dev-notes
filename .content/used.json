@@ -181,6 +181,7 @@
     "http://arxiv.org/abs/2612.03760v1",
     "http://arxiv.org/abs/2612.05412v1",
     "http://arxiv.org/abs/2612.05459v1",
+    "http://arxiv.org/abs/2612.05484v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -3816,12 +3817,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Hacker News Picks",
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://news.ycombinator.com/item?id=50777765"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Python",
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust...",
       "url": "https://news.ycombinator.com/item?id=50762625"
@@ -3873,6 +3868,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Fable52.games  Play and inspect Fable 5.2...",
       "url": "https://news.ycombinator.com/item?id=50469007"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Research Papers",
+      "title": "Can LLM Agents Program Model Safety? Exploring...",
+      "url": "http://arxiv.org/abs/2612.05484v1"
     }
   ]
 }

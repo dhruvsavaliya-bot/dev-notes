@@ -624,6 +624,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.05459v1
 
+**Added 2026-12-06**
+
+### [Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space](http://arxiv.org/abs/2612.05484v1)
+- **Authors:** Junchi Chen, Changtao Miao, Zhenchao Jin, Yuxiao Xiang et al.
+- **Published:** 2026-12-03 | **Primary category:** cs.AI
+- **Categories:** cs.AI, cs.SE
+- **Abstract:** Safety alignment in large language models remains fragile under parameter changes. While existing weight interventions rely on researcher-designed procedures, open weights and code execution enable LLM agents to autonomously explore target-specific edits. We investigate whether general-purpose agents can autonomously modify a model's safety behavior via gradient-free weight interventions while preserving normal task capabilities. We propose Autonomous Safety Control, a reusable framework built a...
+- **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.05484v1
+
 
 ## Models & Datasets
 
