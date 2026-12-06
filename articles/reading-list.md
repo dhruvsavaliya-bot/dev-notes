@@ -1343,6 +1343,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/mfserj/unikernels_ocaml
 - **Link:** https://uniker.nl/
 
+**Added 2026-12-06**
+
+### [Snapshot tests in Gleam: smarter testing, less work](https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW)
+- **Source:** youtu.be | **Posted:** 2026-12-05 | **By:** giacomo_cavalieri
+- **Community:** 27 score, 0 comments on Lobsters
+- **Tags:** gleam, testing, video
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing
+- **Link:** https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW
+
 
 ## Security
 

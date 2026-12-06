@@ -2402,6 +2402,7 @@
     "https://lobste.rs/s/wzli60/normalization_inexplicable_failures",
     "https://lobste.rs/s/x4kaac/30_years_internet_transfers_with_curl",
     "https://lobste.rs/s/xca2qj/probabilistic_data_structures_go",
+    "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing",
     "https://lobste.rs/s/xiq59t/linus_torvalds_on_ai_assisted_kernel",
     "https://lobste.rs/s/xmtjzq/pointer_provenance_rust_vs_c",
     "https://lobste.rs/s/xpyahx/grubby_static_site_generator_for_git",
@@ -3774,6 +3775,7 @@
     "https://yosefk.com/blog/unit-tests-mark-territory-more-than-squash-bugs.html",
     "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
     "https://yossarian.net/til/post/rust-s-derive-often-implies-inline/",
+    "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
     "https://youtu.be/89yAiqYEwKg",
     "https://yoyo-code.com/2026-is-exciting-year-for-rust-compiler-and-me/",
     "https://z.ai/blog/glm-5.3",
@@ -3787,12 +3789,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-05",
-      "subcat": "Web & Frontend",
-      "title": "RevylAI/greenlight",
-      "url": "https://github.com/RevylAI/greenlight"
-    },
     {
       "date": "2026-12-05",
       "subcat": "Lobsters Picks",
@@ -3846,6 +3842,12 @@
       "subcat": "Web & Frontend",
       "title": "havenicec/google-qr-sms-helper",
       "url": "https://github.com/havenicec/google-qr-sms-helper"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Lobsters Picks",
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"
     }
   ]
 }
