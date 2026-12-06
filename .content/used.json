@@ -177,6 +177,7 @@
     "http://arxiv.org/abs/2612.01151v1",
     "http://arxiv.org/abs/2612.01665v1",
     "http://arxiv.org/abs/2612.02549v1",
+    "http://arxiv.org/abs/2612.03686v1",
     "http://arxiv.org/abs/2612.03760v1",
     "http://arxiv.org/abs/2612.05412v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
@@ -3798,12 +3799,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Kotlin",
-      "title": "lesnolie/Tigris",
-      "url": "https://github.com/lesnolie/Tigris"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Python",
       "title": "carnot-tech/jinba-consulting-pptx-skill",
       "url": "https://github.com/carnot-tech/jinba-consulting-pptx-skill"
@@ -3855,6 +3850,12 @@
       "subcat": "Hacker News Picks",
       "title": "The need for at least a third mobile OS option",
       "url": "https://news.ycombinator.com/item?id=50776982"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Research Papers",
+      "title": "TraffiCL: Regime-Aware Continual Learning for Traffic...",
+      "url": "http://arxiv.org/abs/2612.03686v1"
     }
   ]
 }

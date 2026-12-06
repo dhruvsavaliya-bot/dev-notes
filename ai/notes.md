@@ -604,6 +604,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.03760v1
 
+**Added 2026-12-06**
+
+### [TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting](http://arxiv.org/abs/2612.03686v1)
+- **Authors:** Lilin Chen, Weiying Chen, Bogen Lin, Hao Xue
+- **Published:** 2026-12-02 | **Primary category:** cs.LG
+- **Categories:** cs.LG
+- **Abstract:** Large-scale transportation systems continuously generate streams of spatiotemporal data whose distributions evolve over time. Learning from such evolving data requires forecasting models to adapt to emerging traffic patterns while preserving and reusing historical knowledge. This is particularly challenging because traffic dynamics exhibit both non-stationarity and recurrence, where similar global traffic regimes may reappear after long intervals while exhibiting different local operating states...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.03686v1
+
 
 ## Models & Datasets
 
