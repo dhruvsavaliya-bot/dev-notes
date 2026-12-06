@@ -594,6 +594,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.01665v1
 
+**Added 2026-12-06**
+
+### [Reward Fine-tuning of One-step Generators via Backward Drifting](http://arxiv.org/abs/2612.03760v1)
+- **Authors:** Jiwoo Yoon, Hyunsoo Song, Hoseong Hwang, Jaehoon Hahm et al.
+- **Published:** 2026-12-02 | **Primary category:** cs.LG
+- **Categories:** cs.LG, cs.AI
+- **Abstract:** Reward fine-tuning of one-step generators remains challenging, since existing alignment methods typically rely on tractable likelihoods or multi-step sampling trajectories, neither of which is available in one-step generators. To overcome this, recent works adopt drifting frameworks, which can be understood as a forward Euler discretization of a Wasserstein gradient flow (WGF) toward the target distribution. However, the forward Euler scheme is sensitive to the regularity of the energy, guarante...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.03760v1
+
 
 ## Models & Datasets
 
