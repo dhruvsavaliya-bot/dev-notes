@@ -3316,6 +3316,7 @@
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50776982",
+    "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3654,6 +3655,7 @@
     "https://www.ischool.berkeley.edu/sites/default/files/vinton_report_5.pdf",
     "https://www.iwm.org.uk/history/iwm/cwr/telephone",
     "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
     "https://www.joshwcomeau.com/css/interop-2027/",
     "https://www.kimi.ai/blog/kimi-k3-1-pro",
     "https://www.kotlinvsjava.com",
@@ -3800,12 +3802,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Models & Datasets",
-      "title": "collinear-ai/cwe-bench",
-      "url": "https://huggingface.co/datasets/collinear-ai/cwe-bench"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Web & Frontend",
       "title": "havenicec/google-qr-sms-helper",
       "url": "https://github.com/havenicec/google-qr-sms-helper"
@@ -3857,6 +3853,12 @@
       "subcat": "Other Cool Projects",
       "title": "adriadam10/mkw-recomp",
       "url": "https://github.com/adriadam10/mkw-recomp"
+    },
+    {
+      "date": "2026-12-06",
+      "subcat": "Hacker News Picks",
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://news.ycombinator.com/item?id=50777765"
     }
   ]
 }
