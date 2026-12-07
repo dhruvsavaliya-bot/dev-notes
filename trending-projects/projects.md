@@ -1167,6 +1167,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/mvm-sh/mvm
 
+**Added 2026-12-07**
+
+### [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
+- **Stats:** 7,412 stars | 944 forks | 162 open issues
+- **Language:** Rust | **Created:** 2026-11-27 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~741 stars/day since launch.
+- **Link:** https://github.com/nvdriver/nvdriver
+
 
 ## Web & Frontend
 

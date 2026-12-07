@@ -1408,6 +1408,7 @@
     "https://github.com/nthnclrk/CleanFrame",
     "https://github.com/nullmoth/nvidia-macos-driver",
     "https://github.com/nv-tlabs/PiD",
+    "https://github.com/nvdriver/nvdriver",
     "https://github.com/nyblnet/bento",
     "https://github.com/nykooi1/vibe-wise",
     "https://github.com/obsidianmd/pele",
@@ -3852,12 +3853,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Lobsters Picks",
-      "title": "Minisign 2 is here",
-      "url": "https://lobste.rs/s/iczq80/minisign_2_is_here"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Research Papers",
       "title": "SimFusion: Multi-Fidelity Simulation-based Testing of...",
       "url": "http://arxiv.org/abs/2611.34202v1"
@@ -3909,6 +3904,12 @@
       "subcat": "C++",
       "title": "C++ needs to catch up",
       "url": "https://news.ycombinator.com/item?id=50712143"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Other Cool Projects",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver"
     }
   ]
 }
