@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2722 entries and counting** · Last updated: 2026-12-07
+**2723 entries and counting** · Last updated: 2026-12-07
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 557 |
-| [AI / LLM Notes](ai/notes.md) | 558 |
+| [AI / LLM Notes](ai/notes.md) | 559 |
 | [Reading List](articles/reading-list.md) | 559 |
 | [Coding Tips](coding-tips/tips.md) | 558 |
 | [Language Notes](languages/notes.md) | 490 |
 
 ## Latest additions
 
+- **2026-12-07** · *Research Papers* — [AI-Generated Code Issues: A Taxonomy from Repository...](http://arxiv.org/abs/2611.32676v1)
 - **2026-12-07** · *Lobsters Picks* — [addEventListener discards duplicates](https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates)
 - **2026-12-07** · *Hacker News Picks* — [NSA weighing restrictions on AI-powered cryptography...](https://news.ycombinator.com/item?id=50787397)
 - **2026-12-07** · *Research Papers* — [SimFusion: Multi-Fidelity Simulation-based Testing of...](http://arxiv.org/abs/2611.34202v1)
 - **2026-12-07** · *Lobsters Picks* — [Minisign 2 is here](https://lobste.rs/s/iczq80/minisign_2_is_here)
-- **2026-12-07** · *Hacker News Picks* — [Windows 11 is collecting data on which coding agents...](https://news.ycombinator.com/item?id=50524736)
 
 ## How it works
 

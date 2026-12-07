@@ -654,6 +654,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.34202v1
 
+**Added 2026-12-07**
+
+### [AI-Generated Code Issues: A Taxonomy from Repository Histories, AI Conversations, and Developer Interviews](http://arxiv.org/abs/2611.32676v1)
+- **Authors:** Rosalia Tufano, Nargiz Humbatova, Daniele Bifolco, Gunel Jahangirova et al.
+- **Published:** 2026-11-24 | **Primary category:** cs.SE
+- **Categories:** cs.SE
+- **Abstract:** Large language models (LLMs) are increasingly used to generate source code, yet the quality issues in such code remain only partially understood. Understanding these issues can help developers adapt quality assurance practices, such as code review and testing, to better detect problems that may be more common in AI-generated than in human-written code. We study how quality issues in AI-generated code manifest in real software development activities through a mixed-method empirical study that dra...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.32676v1
+
 
 ## Models & Datasets
 
