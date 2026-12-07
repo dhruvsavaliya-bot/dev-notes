@@ -694,6 +694,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~429 stars/day since launch.
 - **Link:** https://github.com/EL4CTEO/fast-anything
 
+**Added 2026-12-08**
+
+### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+- **Stats:** 40,203 stars | 1,920 forks | 1,360 open issues
+- **Language:** Dart | **Created:** 2026-10-25 | **License:** AGPL-3.0
+- **Topics:** ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness
+- **What it is:** dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- **Growth:** averaging ~913 stars/day since launch.
+- **Link:** https://github.com/ccch1mneyyy/dsh-Go
+
 
 ## Other Cool Projects
 

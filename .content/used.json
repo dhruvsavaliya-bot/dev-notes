@@ -1157,6 +1157,7 @@
     "https://github.com/carnot-tech/jinba-consulting-pptx-skill",
     "https://github.com/caru-ini/stack-diagram",
     "https://github.com/cbrock84/headcount",
+    "https://github.com/ccch1mneyyy/dsh-Go",
     "https://github.com/ccch1mneyyy/dsh-TUI",
     "https://github.com/cdyforever/how-to-live-better",
     "https://github.com/celldock/celldock-for-mac",
@@ -3867,12 +3868,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "C#",
-      "title": "Lertaro/Lertaro",
-      "url": "https://github.com/Lertaro/Lertaro"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Understanding FAT16  an interactive...",
       "url": "https://news.ycombinator.com/item?id=50678938"
@@ -3924,6 +3919,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is Learning a Waste of Time?",
       "url": "https://news.ycombinator.com/item?id=50797973"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "AI & Machine Learning",
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go"
     }
   ]
 }
