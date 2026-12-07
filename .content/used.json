@@ -1991,6 +1991,7 @@
     "https://huggingface.co/zai-org/chatglm3-6b",
     "https://hugovk.dev/blog/2026/lock-github-actions/",
     "https://hugovk.dev/blog/2026/soft-deprecating-re.match/",
+    "https://hy.tencent.ai/research/hymath?langVersion=en",
     "https://iain.rocks/blog/dont-couple-your-go-code-to-github",
     "https://imaginationlibrary.com/",
     "https://indigene.app/",
@@ -3355,6 +3356,7 @@
     "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
+    "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3847,12 +3849,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Lobsters Picks",
-      "title": "Aseprite Model Maker 3D",
-      "url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Research Papers",
       "title": "Mars Sample Recovery Helicopter Aerial Mode Commander...",
       "url": "http://arxiv.org/abs/2611.35189v1"
@@ -3904,6 +3900,12 @@
       "subcat": "AI & Machine Learning",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Hacker News Picks",
+      "title": "Making open-source models reliable research...",
+      "url": "https://news.ycombinator.com/item?id=50784883"
     }
   ]
 }

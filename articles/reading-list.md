@@ -741,6 +741,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50787397
 - **Link:** https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
 
+**Added 2026-12-07**
+
+### [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+- **Source:** hy.tencent.ai | **Posted:** 2026-12-06 | **By:** iamjs
+- **Community:** 871 points, 308 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50784883
+- **Link:** https://hy.tencent.ai/research/hymath?langVersion=en
+
 
 ## Lobsters Picks
 
