@@ -664,6 +664,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.32676v1
 
+**Added 2026-12-07**
+
+### [What Does Cross-Source On-Policy Distillation Transfer?](http://arxiv.org/abs/2612.06556v1)
+- **Authors:** Cen Lu, Yifei Song, Andrea Cavallaro
+- **Published:** 2026-12-03 | **Primary category:** cs.CL
+- **Categories:** cs.CL
+- **Abstract:** On-policy distillation trains a student on its own samples using a teacher's token distributions. Recent studies show that out-of-domain prompts can raise benchmark accuracy, but leave open how the prompt source changes student behavior and when in-domain prompts still matter. Comparing mathematics, code and chat prompts on Qwen3 and Gemma 3, we show that all sources improve cross-domain benchmarks and some shared behaviors, but move other behaviors in different directions, such as the mention o...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.06556v1
+
 
 ## Models & Datasets
 

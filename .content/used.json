@@ -185,6 +185,7 @@
     "http://arxiv.org/abs/2612.05412v1",
     "http://arxiv.org/abs/2612.05459v1",
     "http://arxiv.org/abs/2612.05484v1",
+    "http://arxiv.org/abs/2612.06556v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -3849,12 +3850,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Research Papers",
-      "title": "Mars Sample Recovery Helicopter Aerial Mode Commander...",
-      "url": "http://arxiv.org/abs/2611.35189v1"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Hacker News Picks",
       "title": "Windows 11 is collecting data on which coding agents...",
       "url": "https://news.ycombinator.com/item?id=50524736"
@@ -3906,6 +3901,12 @@
       "subcat": "Hacker News Picks",
       "title": "Making open-source models reliable research...",
       "url": "https://news.ycombinator.com/item?id=50784883"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Research Papers",
+      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
+      "url": "http://arxiv.org/abs/2612.06556v1"
     }
   ]
 }
