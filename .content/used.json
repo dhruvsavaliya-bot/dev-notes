@@ -1381,6 +1381,7 @@
     "https://github.com/mottopanikeiku/doomformer",
     "https://github.com/mromidev/claude-animated-shorts",
     "https://github.com/mshumer/Claude-of-Duty",
+    "https://github.com/mvm-sh/mvm",
     "https://github.com/n4ze3m/tiny-voca",
     "https://github.com/n8n-io/nod",
     "https://github.com/nano-muse/nanoMuse",
@@ -3828,12 +3829,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "TypeScript",
-      "title": "HazAT/ultimate",
-      "url": "https://github.com/HazAT/ultimate"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do I reach a human being at Microsoft to...",
       "url": "https://news.ycombinator.com/item?id=50773852"
@@ -3885,6 +3880,12 @@
       "subcat": "Lobsters Picks",
       "title": "Capitulation Address: Realise Software for Social Need",
       "url": "https://lobste.rs/s/0ltzfu/capitulation_address_realise_software"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Other Cool Projects",
+      "title": "mvm-sh/mvm",
+      "url": "https://github.com/mvm-sh/mvm"
     }
   ]
 }

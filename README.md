@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2713 entries and counting** · Last updated: 2026-12-07
+**2714 entries and counting** · Last updated: 2026-12-07
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 556 |
+| [Trending Projects](trending-projects/projects.md) | 557 |
 | [AI / LLM Notes](ai/notes.md) | 556 |
 | [Reading List](articles/reading-list.md) | 556 |
 | [Coding Tips](coding-tips/tips.md) | 555 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-07** · *Other Cool Projects* — [mvm-sh/mvm](https://github.com/mvm-sh/mvm)
 - **2026-12-07** · *Lobsters Picks* — [Capitulation Address: Realise Software for Social Need](https://lobste.rs/s/0ltzfu/capitulation_address_realise_software)
 - **2026-12-07** · *C#* — [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)
 - **2026-12-07** · *TypeScript* — [Leonxlnx/tastecode](https://github.com/Leonxlnx/tastecode)
 - **2026-12-07** · *Backend & Infrastructure* — [yacuo/check-cc](https://github.com/yacuo/check-cc)
-- **2026-12-07** · *AI Engineering* — [Stratagems #36: They Finished Their Coffee. The AI...](https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh)
 
 ## How it works
 

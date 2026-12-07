@@ -1147,6 +1147,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~43 stars/day since launch.
 - **Link:** https://github.com/laravel/rust
 
+**Added 2026-12-07**
+
+### [mvm-sh/mvm](https://github.com/mvm-sh/mvm)
+- **Stats:** 343 stars | 9 forks | 11 open issues
+- **Language:** Go | **Created:** 2026-04-26 | **License:** BSD-3-Clause
+- **Topics:** bytecode, compiler, embeddable, go, golang, interpreter
+- **What it is:** Mvm is a fast interpreter and virtual machine for Go and beyond.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/mvm-sh/mvm
+
 
 ## Web & Frontend
 
