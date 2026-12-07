@@ -1417,6 +1417,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd
 - **Link:** https://modulovalue.com/blog/vectorizing-ascii-decoding/
 
+**Added 2026-12-08**
+
+### [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
+- **Source:** www.int08h.com | **Posted:** 2026-12-07 | **By:** dhruvp
+- **Community:** 30 score, 61 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked
+- **Link:** https://www.int08h.com/post/how-cooked-are-your-keys/
+
 
 ## Security
 

@@ -2416,6 +2416,7 @@
     "https://lobste.rs/s/vbx0g4/look_at_datastar",
     "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for",
     "https://lobste.rs/s/vghqe8/terminal2shell_critical_flaw_grants",
+    "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
     "https://lobste.rs/s/vjmn84/decoherence_trap_when_ai_slop_drowns_out",
     "https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your",
     "https://lobste.rs/s/vtjjbc/what_s_new_node_js_27",
@@ -3703,6 +3704,7 @@
     "https://www.ihatethefuture.com/2026/09/the-normalization-of-inexplicable.html",
     "https://www.impossiblemachines.xyz",
     "https://www.infohawk.com/news/2026-11-05-scamwich-restaurant-skimming",
+    "https://www.int08h.com/post/how-cooked-are-your-keys/",
     "https://www.iroh.computer/blog/iroh-global-content-discovery",
     "https://www.iroh.computer/blog/the-road-to-iroh-1-0",
     "https://www.ischool.berkeley.edu/sites/default/files/vinton_report_5.pdf",
@@ -3860,12 +3862,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "AI & Machine Learning",
-      "title": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Hacker News Picks",
       "title": "Making open-source models reliable research...",
       "url": "https://news.ycombinator.com/item?id=50784883"
@@ -3917,6 +3913,12 @@
       "subcat": "Other Cool Projects",
       "title": "storytold/cadcraft",
       "url": "https://github.com/storytold/cadcraft"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Lobsters Picks",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"
     }
   ]
 }
