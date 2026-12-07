@@ -1671,6 +1671,7 @@
     "https://hauleth.dev/post/guards-guards/",
     "https://hauleth.dev/post/writing-tests/",
     "https://help.duckduckgo.com/duckduckgo-help-pages/features/non-javascript/",
+    "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/",
     "https://herdr.dev/blog/herdr-is-joining-y-combinator/",
     "https://herecomesthemoon.net/2026/10/async-rust-where-does-the-scheduler-live/",
     "https://herecomesthemoon.net/2026/11/cpp26-failed-the-national-bodies/",
@@ -3295,6 +3296,7 @@
     "https://news.ycombinator.com/item?id=50599762",
     "https://news.ycombinator.com/item?id=50600511",
     "https://news.ycombinator.com/item?id=50600771",
+    "https://news.ycombinator.com/item?id=50600838",
     "https://news.ycombinator.com/item?id=50601280",
     "https://news.ycombinator.com/item?id=50604355",
     "https://news.ycombinator.com/item?id=50611593",
@@ -3844,12 +3846,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Other Cool Projects",
-      "title": "mvm-sh/mvm",
-      "url": "https://github.com/mvm-sh/mvm"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Lobsters Picks",
       "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
       "url": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd"
@@ -3901,6 +3897,12 @@
       "subcat": "Research Papers",
       "title": "AI-Generated Code Issues: A Taxonomy from Repository...",
       "url": "http://arxiv.org/abs/2611.32676v1"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "C++",
+      "title": "C++26 is done (again): ISO C++ meeting trip report",
+      "url": "https://news.ycombinator.com/item?id=50600838"
     }
   ]
 }

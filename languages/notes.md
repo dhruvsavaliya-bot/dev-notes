@@ -707,6 +707,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50643199
 - **Link:** https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/
 
+**Added 2026-12-07**
+
+### [C++26 is done (again): ISO C++ meeting trip report](https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/)
+- **Source:** herbsutter.com | **Posted:** 2026-11-22 | **By:** dverlaeckt80
+- **Community:** 149 points, 221 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50600838
+- **Link:** https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/
+
 
 ## Elixir
 
