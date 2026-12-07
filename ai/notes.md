@@ -634,6 +634,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.05484v1
 
+**Added 2026-12-07**
+
+### [Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models](http://arxiv.org/abs/2611.35189v1)
+- **Authors:** Laura Jones-Wilson, Fatma Karagoz, Maximilian Vierlboeck, Thomas Boyer-Chammard et al.
+- **Published:** 2026-11-25 | **Primary category:** cs.SE
+- **Categories:** cs.SE, cs.RO, eess.SY
+- **Abstract:** This paper explores a case study of the use of behavioral modeling in a mode commander for aerial flight of a Sample Recovery Helicopter (SRH) mission concept that was designed to retrieve and deliver sample tubes to the Sample Retrieval Lander (SRL) as a part of the planned Mars Sample Return (MSR) mission. In particular, we describe the application of model-based systems engineering with executable system modeling for describing the behavior of the Aerial Mode Commander of the helicopter. Desc...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.35189v1
+
 
 ## Models & Datasets
 

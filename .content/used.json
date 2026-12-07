@@ -168,6 +168,7 @@
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
     "http://arxiv.org/abs/2611.34617v1",
+    "http://arxiv.org/abs/2611.35189v1",
     "http://arxiv.org/abs/2611.35585v1",
     "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38411v1",
@@ -3833,12 +3834,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "AI & Machine Learning",
-      "title": "caru-ini/stack-diagram",
-      "url": "https://github.com/caru-ini/stack-diagram"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "TypeScript",
       "title": "bridge-mind/leonida",
       "url": "https://github.com/bridge-mind/leonida"
@@ -3890,6 +3885,12 @@
       "subcat": "Lobsters Picks",
       "title": "Aseprite Model Maker 3D",
       "url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Research Papers",
+      "title": "Mars Sample Recovery Helicopter Aerial Mode Commander...",
+      "url": "http://arxiv.org/abs/2611.35189v1"
     }
   ]
 }
