@@ -674,6 +674,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.06556v1
 
+**Added 2026-12-08**
+
+### [LaVA: Flexible Machine Unlearning through Learnable Vector Arithmetic](http://arxiv.org/abs/2612.01098v1)
+- **Authors:** Yuting Xu, Xiaokun Yang, Jian Liang, Xiao-Yu Zhang
+- **Published:** 2026-12-01 | **Primary category:** cs.CR
+- **Categories:** cs.LG, cs.CR
+- **Abstract:** Machine unlearning (MU) aims to remove the influence of specific data from a trained model without retraining from scratch. Existing approximate methods often operate in the full parameter space, making them prone to catastrophic degradation when the remaining data is limited. We propose Learnable Vector Arithmetic (LaVA), which decomposes unlearning into two task vectors -- a forgetting vector and a remaining vector -- obtained by subtracting the original model weights from models fine-tuned on...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.01098v1
+
 
 ## Models & Datasets
 

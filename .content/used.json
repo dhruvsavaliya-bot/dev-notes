@@ -177,6 +177,7 @@
     "http://arxiv.org/abs/2611.38568v1",
     "http://arxiv.org/abs/2611.41554v1",
     "http://arxiv.org/abs/2612.00417v1",
+    "http://arxiv.org/abs/2612.01098v1",
     "http://arxiv.org/abs/2612.01151v1",
     "http://arxiv.org/abs/2612.01665v1",
     "http://arxiv.org/abs/2612.02549v1",
@@ -3862,12 +3863,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Hacker News Picks",
-      "title": "Making open-source models reliable research...",
-      "url": "https://news.ycombinator.com/item?id=50784883"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Research Papers",
       "title": "What Does Cross-Source On-Policy Distillation Transfer?",
       "url": "http://arxiv.org/abs/2612.06556v1"
@@ -3919,6 +3914,12 @@
       "subcat": "Lobsters Picks",
       "title": "Yes, P-256 is probably cooked",
       "url": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Research Papers",
+      "title": "LaVA: Flexible Machine Unlearning through Learnable...",
+      "url": "http://arxiv.org/abs/2612.01098v1"
     }
   ]
 }
