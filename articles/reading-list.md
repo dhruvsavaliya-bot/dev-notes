@@ -732,6 +732,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50524736
 - **Link:** https://xusheng.dev/posts/windows-coding-agent-telemetry/
 
+**Added 2026-12-07**
+
+### [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)
+- **Source:** www.reuters.com | **Posted:** 2026-12-06 | **By:** m-hodges
+- **Community:** 275 points, 273 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50787397
+- **Link:** https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
+
 
 ## Lobsters Picks
 

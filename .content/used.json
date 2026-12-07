@@ -3349,6 +3349,7 @@
     "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
+    "https://news.ycombinator.com/item?id=50787397",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3742,6 +3743,7 @@
     "https://www.redox-os.org/news/virtualized-redox/",
     "https://www.reuters.com/world/how-texas-student-blew-whistle-rogue-ai-hacking-attempt-2026-08-20/",
     "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
     "https://www.rickmanelius.com/p/aidr-ai-didnt-read",
     "https://www.righto.com/2026/09/8087-microcode-reverse-engineering-fscale.html",
     "https://www.righto.com/2026/10/8087-addition-subtraction-microcode.html",
@@ -3839,12 +3841,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "TypeScript",
-      "title": "Leonxlnx/tastecode",
-      "url": "https://github.com/Leonxlnx/tastecode"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "C#",
       "title": "Goblinmine/homelab-diagram",
       "url": "https://github.com/Goblinmine/homelab-diagram"
@@ -3896,6 +3892,12 @@
       "subcat": "Research Papers",
       "title": "SimFusion: Multi-Fidelity Simulation-based Testing of...",
       "url": "http://arxiv.org/abs/2611.34202v1"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Hacker News Picks",
+      "title": "NSA weighing restrictions on AI-powered cryptography...",
+      "url": "https://news.ycombinator.com/item?id=50787397"
     }
   ]
 }
