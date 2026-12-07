@@ -499,6 +499,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/a1uff5/java4shell_is_reason_use_java
 - **Link:** https://mccue.dev/pages/11-18-26-java4shell
 
+**Added 2026-12-08**
+
+### [Fortnite is now available on Linux through Proton](https://twitter.com/FortniteStatus/status/2128130519758234032)
+- **Source:** twitter.com | **Posted:** 2026-12-02 | **By:** tosh
+- **Community:** 223 points, 195 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50732593
+- **Link:** https://twitter.com/FortniteStatus/status/2128130519758234032
+
 
 ## Ruby
 

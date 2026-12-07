@@ -3351,6 +3351,7 @@
     "https://news.ycombinator.com/item?id=50716605",
     "https://news.ycombinator.com/item?id=50716606",
     "https://news.ycombinator.com/item?id=50718594",
+    "https://news.ycombinator.com/item?id=50732593",
     "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=50735795",
     "https://news.ycombinator.com/item?id=50736332",
@@ -3594,6 +3595,7 @@
     "https://tucker.wales/writing/bias-towards-action/",
     "https://tweedegolf.nl/en/blog/242/finding-panics-with-call-graph-analyzer/",
     "https://twitchinstalls.com",
+    "https://twitter.com/FortniteStatus/status/2128130519758234032",
     "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
     "https://twitter.com/lemire/status/2091894299289874926",
     "https://twitter.com/moxie/status/2091218652133732491",
@@ -3856,12 +3858,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Lobsters Picks",
-      "title": "addEventListener discards duplicates",
-      "url": "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Research Papers",
       "title": "AI-Generated Code Issues: A Taxonomy from Repository...",
       "url": "http://arxiv.org/abs/2611.32676v1"
@@ -3913,6 +3909,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Understanding FAT16  an interactive...",
       "url": "https://news.ycombinator.com/item?id=50678938"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Java",
+      "title": "Fortnite is now available on Linux through Proton",
+      "url": "https://news.ycombinator.com/item?id=50732593"
     }
   ]
 }
