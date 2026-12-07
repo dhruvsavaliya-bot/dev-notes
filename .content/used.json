@@ -844,6 +844,7 @@
     "https://github.com/Dodaios/ste80-humanizer",
     "https://github.com/Draculabo/AntigravityManager",
     "https://github.com/Droid-Deck/DroidDeck",
+    "https://github.com/EL4CTEO/fast-anything",
     "https://github.com/Edge0-AI/Edge0",
     "https://github.com/EpicGames/lore",
     "https://github.com/EthanYoQ/Pagekin",
@@ -3847,12 +3848,6 @@
     {
       "date": "2026-12-07",
       "subcat": "Lobsters Picks",
-      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-      "url": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd"
-    },
-    {
-      "date": "2026-12-07",
-      "subcat": "Lobsters Picks",
       "title": "Aseprite Model Maker 3D",
       "url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"
     },
@@ -3903,6 +3898,12 @@
       "subcat": "C++",
       "title": "C++26 is done (again): ISO C++ meeting trip report",
       "url": "https://news.ycombinator.com/item?id=50600838"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "AI & Machine Learning",
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything"
     }
   ]
 }

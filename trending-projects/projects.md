@@ -684,6 +684,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~87 stars/day since launch.
 - **Link:** https://github.com/caru-ini/stack-diagram
 
+**Added 2026-12-07**
+
+### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
+- **Stats:** 6,866 stars | 541 forks | 7 open issues
+- **Language:** Rust | **Created:** 2026-11-21 | **License:** Apache-2.0
+- **Topics:** agent-skills, ai-agents, claude-code, claude-code-plugin, codex, developer-tools
+- **What it is:** Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
+- **Growth:** averaging ~429 stars/day since launch.
+- **Link:** https://github.com/EL4CTEO/fast-anything
+
 
 ## Other Cool Projects
 
