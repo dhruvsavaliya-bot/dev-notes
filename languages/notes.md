@@ -508,6 +508,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50732593
 - **Link:** https://twitter.com/FortniteStatus/status/2128130519758234032
 
+**Added 2026-12-08**
+
+### [Getting old Java phones online again](https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html)
+- **Source:** antcating.github.io | **Posted:** 2026-11-24 | **By:** waximabbax
+- **Community:** 179 points, 83 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50627726
+- **Link:** https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html
+
 
 ## Ruby
 

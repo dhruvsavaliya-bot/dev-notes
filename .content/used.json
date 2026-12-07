@@ -249,6 +249,7 @@
     "https://andre.arko.net/2026/07/30/ruby-centrals-destructive-legacy/",
     "https://andrealeopardi.com/posts/beam-metrics-in-clickhouse/",
     "https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code/",
+    "https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html",
     "https://antithesis.com/blog/2026/nethack/",
     "https://antonz.org/go-concurrency-distilled/",
     "https://antonz.org/go-concurrency/",
@@ -3311,6 +3312,7 @@
     "https://news.ycombinator.com/item?id=50604355",
     "https://news.ycombinator.com/item?id=50611593",
     "https://news.ycombinator.com/item?id=50626413",
+    "https://news.ycombinator.com/item?id=50627726",
     "https://news.ycombinator.com/item?id=50630294",
     "https://news.ycombinator.com/item?id=50630809",
     "https://news.ycombinator.com/item?id=50633159",
@@ -3863,12 +3865,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Research Papers",
-      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
-      "url": "http://arxiv.org/abs/2612.06556v1"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "C++",
       "title": "C++ needs to catch up",
       "url": "https://news.ycombinator.com/item?id=50712143"
@@ -3920,6 +3916,12 @@
       "subcat": "Research Papers",
       "title": "LaVA: Flexible Machine Unlearning through Learnable...",
       "url": "http://arxiv.org/abs/2612.01098v1"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Java",
+      "title": "Getting old Java phones online again",
+      "url": "https://news.ycombinator.com/item?id=50627726"
     }
   ]
 }
