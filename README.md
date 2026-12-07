@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2730 entries and counting** · Last updated: 2026-12-07
+**2731 entries and counting** · Last updated: 2026-12-07
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 559 |
 | [AI / LLM Notes](ai/notes.md) | 560 |
 | [Reading List](articles/reading-list.md) | 560 |
-| [Coding Tips](coding-tips/tips.md) | 558 |
+| [Coding Tips](coding-tips/tips.md) | 559 |
 | [Language Notes](languages/notes.md) | 493 |
 
 ## Latest additions
 
+- **2026-12-07** · *Show & Ask HN* — [Show HN: Understanding FAT16  an interactive...](https://news.ycombinator.com/item?id=50678938)
 - **2026-12-07** · *C#* — [Lertaro/Lertaro](https://github.com/Lertaro/Lertaro)
 - **2026-12-07** · *Other Cool Projects* — [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
 - **2026-12-07** · *C++* — [C++ needs to catch up](https://news.ycombinator.com/item?id=50712143)
 - **2026-12-07** · *Research Papers* — [What Does Cross-Source On-Policy Distillation Transfer?](http://arxiv.org/abs/2612.06556v1)
-- **2026-12-07** · *Hacker News Picks* — [Making open-source models reliable research...](https://news.ycombinator.com/item?id=50784883)
 
 ## How it works
 

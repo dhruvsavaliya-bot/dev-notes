@@ -1292,6 +1292,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50773852
 - **Link:** https://news.ycombinator.com/item?id=50773852
 
+**Added 2026-12-07**
+
+### [Show HN: Understanding FAT16 – an interactive filesystem explainer](https://fat16.asciitweezers.com/)
+- **Source:** fat16.asciitweezers.com | **Posted:** 2026-11-28 | **By:** giant_fern
+- **Community:** 127 points, 25 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50678938
+- **Link:** https://fat16.asciitweezers.com/
+
 
 ## Productivity
 

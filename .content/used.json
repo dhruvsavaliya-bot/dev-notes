@@ -748,6 +748,7 @@
     "https://fabiensanglard.net/quake_shareware_cd/index.html",
     "https://fable52.games",
     "https://fairscan.org/blog/did-ente-locker-copy-my-code-without-attribution/",
+    "https://fat16.asciitweezers.com/",
     "https://finance.yahoo.com/markets/article/the-intel-stock-collapse-is-getting-worse--and-the-37-trillion-chip-rout-is-spreading-212154947.html",
     "https://fireborn.mataroa.blog/blog/outside-the-scope-of-our-support/",
     "https://fireflyk64.github.io/wcmulti/",
@@ -3334,6 +3335,7 @@
     "https://news.ycombinator.com/item?id=50670443",
     "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=50678901",
+    "https://news.ycombinator.com/item?id=50678938",
     "https://news.ycombinator.com/item?id=50681616",
     "https://news.ycombinator.com/item?id=50682432",
     "https://news.ycombinator.com/item?id=50686688",
@@ -3854,12 +3856,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Hacker News Picks",
-      "title": "NSA weighing restrictions on AI-powered cryptography...",
-      "url": "https://news.ycombinator.com/item?id=50787397"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Lobsters Picks",
       "title": "addEventListener discards duplicates",
       "url": "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates"
@@ -3911,6 +3907,12 @@
       "subcat": "C#",
       "title": "Lertaro/Lertaro",
       "url": "https://github.com/Lertaro/Lertaro"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Understanding FAT16  an interactive...",
+      "url": "https://news.ycombinator.com/item?id=50678938"
     }
   ]
 }
