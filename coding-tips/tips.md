@@ -402,6 +402,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/lzzjns/aseprite_model_maker_3d
 - **Link:** https://puszke.itch.io/asepritemodelmaker
 
+**Added 2026-12-07**
+
+### [Minisign 2 is here](https://00f.net/2026/12/04/minisign2/)
+- **Source:** 00f.net | **Posted:** 2026-12-05 | **By:** trousers
+- **Community:** 72 score, 9 comments on Lobsters
+- **Tags:** cryptography
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/iczq80/minisign_2_is_here
+- **Link:** https://00f.net/2026/12/04/minisign2/
+
 
 ## Show & Ask HN
 

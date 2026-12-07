@@ -209,6 +209,7 @@
     "http://yummymelon.com/devnull/malleable-computing-emacs-and-you.html",
     "https://00f.net/2026/10/06/zeroization-1/",
     "https://00f.net/2026/10/09/llvm-compiles-branch-free-code-into-branches-on-risc-v/",
+    "https://00f.net/2026/12/04/minisign2/",
     "https://100toolkit.com/blog/deslop-model/",
     "https://1password.com/blog/update-on-nov-2026-security-incident",
     "https://386s.org/w/lua-antcc-pessimization/",
@@ -2240,6 +2241,7 @@
     "https://lobste.rs/s/hsmtyg/security_advisories_multiple",
     "https://lobste.rs/s/hzrmwz/simple_netbsd_webserver",
     "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
+    "https://lobste.rs/s/iczq80/minisign_2_is_here",
     "https://lobste.rs/s/idktfu/go_turns_17",
     "https://lobste.rs/s/iii8sl/micro_language_implementation_calcium",
     "https://lobste.rs/s/ikt7eo/demise_deno",
@@ -3836,12 +3838,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "AI Engineering",
-      "title": "Stratagems #36: They Finished Their Coffee. The AI...",
-      "url": "https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Backend & Infrastructure",
       "title": "yacuo/check-cc",
       "url": "https://github.com/yacuo/check-cc"
@@ -3893,6 +3889,12 @@
       "subcat": "Hacker News Picks",
       "title": "Windows 11 is collecting data on which coding agents...",
       "url": "https://news.ycombinator.com/item?id=50524736"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Lobsters Picks",
+      "title": "Minisign 2 is here",
+      "url": "https://lobste.rs/s/iczq80/minisign_2_is_here"
     }
   ]
 }
