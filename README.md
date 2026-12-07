@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2737 entries and counting** · Last updated: 2026-12-08
+**2738 entries and counting** · Last updated: 2026-12-08
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 561 |
 | [Reading List](articles/reading-list.md) | 561 |
 | [Coding Tips](coding-tips/tips.md) | 560 |
-| [Language Notes](languages/notes.md) | 495 |
+| [Language Notes](languages/notes.md) | 496 |
 
 ## Latest additions
 
+- **2026-12-08** · *C++* — [momusdigital/fnv_decomp](https://github.com/momusdigital/fnv_decomp)
 - **2026-12-08** · *Java* — [Getting old Java phones online again](https://news.ycombinator.com/item?id=50627726)
 - **2026-12-08** · *Research Papers* — [LaVA: Flexible Machine Unlearning through Learnable...](http://arxiv.org/abs/2612.01098v1)
 - **2026-12-08** · *Lobsters Picks* — [Yes, P-256 is probably cooked](https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked)
 - **2026-12-08** · *Other Cool Projects* — [storytold/cadcraft](https://github.com/storytold/cadcraft)
-- **2026-12-08** · *Career & Craft* — [Code Is Cheap Now. Judgment Isn't: The Review...](https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg)
 
 ## How it works
 

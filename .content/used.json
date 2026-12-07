@@ -1389,6 +1389,7 @@
     "https://github.com/mmparko/dsh-purge",
     "https://github.com/mnfst/awesome-free-llm-apis",
     "https://github.com/modelflare-ai/AnyModelBot",
+    "https://github.com/momusdigital/fnv_decomp",
     "https://github.com/morganlinton/BeautifulRust",
     "https://github.com/mottopanikeiku/doomformer",
     "https://github.com/mromidev/claude-animated-shorts",
@@ -3865,12 +3866,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "C++",
-      "title": "C++ needs to catch up",
-      "url": "https://news.ycombinator.com/item?id=50712143"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "Other Cool Projects",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver"
@@ -3922,6 +3917,12 @@
       "subcat": "Java",
       "title": "Getting old Java phones online again",
       "url": "https://news.ycombinator.com/item?id=50627726"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "C++",
+      "title": "momusdigital/fnv_decomp",
+      "url": "https://github.com/momusdigital/fnv_decomp"
     }
   ]
 }

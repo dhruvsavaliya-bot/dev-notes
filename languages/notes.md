@@ -743,6 +743,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50712143
 - **Link:** https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast
 
+**Added 2026-12-08**
+
+### [momusdigital/fnv_decomp](https://github.com/momusdigital/fnv_decomp)
+- **Stats:** 658 stars | 118 forks | 25 open issues
+- **Language:** C++ | **Created:** 2026-10-31 | **License:** CC0-1.0
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~17 stars/day since launch.
+- **Link:** https://github.com/momusdigital/fnv_decomp
+
 
 ## Elixir
 
