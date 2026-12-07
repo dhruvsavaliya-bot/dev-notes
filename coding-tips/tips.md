@@ -1301,6 +1301,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50678938
 - **Link:** https://fat16.asciitweezers.com/
 
+**Added 2026-12-08**
+
+### [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-07 | **By:** dylanhouli
+- **Community:** 191 points, 204 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50797973
+- **Link:** https://news.ycombinator.com/item?id=50797973
+
 
 ## Productivity
 

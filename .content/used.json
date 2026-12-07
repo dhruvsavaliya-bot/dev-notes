@@ -3372,6 +3372,7 @@
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
+    "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3866,12 +3867,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Other Cool Projects",
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "C#",
       "title": "Lertaro/Lertaro",
       "url": "https://github.com/Lertaro/Lertaro"
@@ -3923,6 +3918,12 @@
       "subcat": "C++",
       "title": "momusdigital/fnv_decomp",
       "url": "https://github.com/momusdigital/fnv_decomp"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973"
     }
   ]
 }
