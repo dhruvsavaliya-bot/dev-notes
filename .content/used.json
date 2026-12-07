@@ -167,6 +167,7 @@
     "http://arxiv.org/abs/2611.29354v1",
     "http://arxiv.org/abs/2611.29909v1",
     "http://arxiv.org/abs/2611.31682v1",
+    "http://arxiv.org/abs/2611.34202v1",
     "http://arxiv.org/abs/2611.34617v1",
     "http://arxiv.org/abs/2611.35189v1",
     "http://arxiv.org/abs/2611.35585v1",
@@ -3838,12 +3839,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Backend & Infrastructure",
-      "title": "yacuo/check-cc",
-      "url": "https://github.com/yacuo/check-cc"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "TypeScript",
       "title": "Leonxlnx/tastecode",
       "url": "https://github.com/Leonxlnx/tastecode"
@@ -3895,6 +3890,12 @@
       "subcat": "Lobsters Picks",
       "title": "Minisign 2 is here",
       "url": "https://lobste.rs/s/iczq80/minisign_2_is_here"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Research Papers",
+      "title": "SimFusion: Multi-Fidelity Simulation-based Testing of...",
+      "url": "http://arxiv.org/abs/2611.34202v1"
     }
   ]
 }

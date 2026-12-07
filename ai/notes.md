@@ -644,6 +644,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.35189v1
 
+**Added 2026-12-07**
+
+### [SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems](http://arxiv.org/abs/2611.34202v1)
+- **Authors:** Lev Sorokin, Berfin Dinler, Alessio Gambi, Andrea Stocco
+- **Published:** 2026-11-25 | **Primary category:** cs.SE
+- **Categories:** cs.SE
+- **Abstract:** Simulation is the primary means of validating automated driving systems (ADS). Testing typically relies on a single simulator, forcing a trade-off between the speed of low-fidelity (LoFi) simulation and the realism of computationally expensive high-fidelity (HiFi) simulation. We present SimFusion, a multi-fidelity search-based testing framework that decides, for every candidate scenario, which simulator should execute it. Rather than approximating the ADS or its fitness, SimFusion learns whether...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.34202v1
+
 
 ## Models & Datasets
 
