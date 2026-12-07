@@ -556,6 +556,7 @@
     "https://dev.to/javz/thank-you-dev-community-the-thinking-engineer-toolkit-is-live-3762",
     "https://dev.to/jenlooper/surviving-as-a-human-in-the-age-of-ai-1p1b",
     "https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n",
+    "https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg",
     "https://dev.to/katcosgrove/when-projects-fail-why-companies-should-treat-open-source-as-infrastructure-32c0",
     "https://dev.to/kenielzep97/tell-me-about-you-1hi4",
     "https://dev.to/kenwalger/four-ways-a-test-can-lie-to-you-2ibf",
@@ -3858,12 +3859,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Research Papers",
-      "title": "AI-Generated Code Issues: A Taxonomy from Repository...",
-      "url": "http://arxiv.org/abs/2611.32676v1"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "C++",
       "title": "C++26 is done (again): ISO C++ meeting trip report",
       "url": "https://news.ycombinator.com/item?id=50600838"
@@ -3915,6 +3910,12 @@
       "subcat": "Java",
       "title": "Fortnite is now available on Linux through Proton",
       "url": "https://news.ycombinator.com/item?id=50732593"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Career & Craft",
+      "title": "Code Is Cheap Now. Judgment Isn't: The Review...",
+      "url": "https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg"
     }
   ]
 }

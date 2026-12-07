@@ -1433,6 +1433,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** What neuroscience reveals about movement, creative thinking, and why stepping away from your screen...
 - **Link:** https://dev.to/khalisollis/your-best-code-might-be-written-while-youre-not-coding-4kci
 
+**Added 2026-12-08**
+
+### [Code Is Cheap Now. Judgment Isn't: The Review Bottleneck and the Vanishing Apprenticeship](https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg)
+- **Author:** Mirella | **Published:** Nov 14 | **Read time:** 8 min
+- **Community:** 67 reactions, 15 comments -- a top post in #career
+- **Tags:** ai, career, programming, discuss
+- **Summary:** Writing code has become the cheapest part of software development. Understanding it hasn't.  Over the...
+- **Link:** https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg
+
 
 ## Testing
 

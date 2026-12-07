@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2732 entries and counting** · Last updated: 2026-12-08
+**2733 entries and counting** · Last updated: 2026-12-08
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 559 |
 | [AI / LLM Notes](ai/notes.md) | 560 |
 | [Reading List](articles/reading-list.md) | 560 |
-| [Coding Tips](coding-tips/tips.md) | 559 |
+| [Coding Tips](coding-tips/tips.md) | 560 |
 | [Language Notes](languages/notes.md) | 494 |
 
 ## Latest additions
 
+- **2026-12-08** · *Career & Craft* — [Code Is Cheap Now. Judgment Isn't: The Review...](https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg)
 - **2026-12-08** · *Java* — [Fortnite is now available on Linux through Proton](https://news.ycombinator.com/item?id=50732593)
 - **2026-12-07** · *Show & Ask HN* — [Show HN: Understanding FAT16  an interactive...](https://news.ycombinator.com/item?id=50678938)
 - **2026-12-07** · *C#* — [Lertaro/Lertaro](https://github.com/Lertaro/Lertaro)
 - **2026-12-07** · *Other Cool Projects* — [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
-- **2026-12-07** · *C++* — [C++ needs to catch up](https://news.ycombinator.com/item?id=50712143)
 
 ## How it works
 
