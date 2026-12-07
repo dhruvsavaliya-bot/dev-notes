@@ -770,6 +770,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~75 stars/day since launch.
 - **Link:** https://github.com/Goblinmine/homelab-diagram
 
+**Added 2026-12-07**
+
+### [Lertaro/Lertaro](https://github.com/Lertaro/Lertaro)
+- **Stats:** 1,561 stars | 78 forks | 5 open issues
+- **Language:** C# | **Created:** 2026-08-06 | **License:** MIT
+- **Topics:** application-launcher, desktop, efficiency, everyting, keyboard-launcher, launcher
+- **What it is:** A modern, high-performance local file search and productivity tool for Windows. A sleek, customizable alternative to Everything and Listary built with C# WPF and NT Services, featuring instant NTFS MFT parsing, real-time USN monitoring, and plugin support.
+- **Growth:** averaging ~12 stars/day since launch.
+- **Link:** https://github.com/Lertaro/Lertaro
+
 
 ## Swift
 
