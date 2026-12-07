@@ -716,6 +716,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50600838
 - **Link:** https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/
 
+**Added 2026-12-07**
+
+### [C++ needs to catch up](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
+- **Source:** www.vinniefalco.com | **Posted:** 2026-12-01 | **By:** simonask
+- **Community:** 371 points, 416 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50712143
+- **Link:** https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast
+
 
 ## Elixir
 

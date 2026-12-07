@@ -3341,6 +3341,7 @@
     "https://news.ycombinator.com/item?id=50697631",
     "https://news.ycombinator.com/item?id=50702171",
     "https://news.ycombinator.com/item?id=50704595",
+    "https://news.ycombinator.com/item?id=50712143",
     "https://news.ycombinator.com/item?id=50713581",
     "https://news.ycombinator.com/item?id=50715415",
     "https://news.ycombinator.com/item?id=50716605",
@@ -3800,6 +3801,7 @@
     "https://www.unison-lang.org/blog/unison-cloud-open-source/",
     "https://www.unitree.com/As2-W/",
     "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
+    "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
     "https://www.vlt.io/blog/competition-keeps-javascript-moving",
     "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
     "https://www.washingtonpost.com/climate-environment/2026/10/27/i-saw-future-driving-mexico-its-off-limits-americans/",
@@ -3848,12 +3850,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-07",
-      "subcat": "Hacker News Picks",
-      "title": "Windows 11 is collecting data on which coding agents...",
-      "url": "https://news.ycombinator.com/item?id=50524736"
-    },
     {
       "date": "2026-12-07",
       "subcat": "Lobsters Picks",
@@ -3907,6 +3903,12 @@
       "subcat": "Research Papers",
       "title": "What Does Cross-Source On-Policy Distillation Transfer?",
       "url": "http://arxiv.org/abs/2612.06556v1"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "C++",
+      "title": "C++ needs to catch up",
+      "url": "https://news.ycombinator.com/item?id=50712143"
     }
   ]
 }
