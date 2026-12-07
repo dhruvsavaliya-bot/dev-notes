@@ -382,6 +382,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/9brqxl/software_purpose_built_for_nix
 - **Link:** https://fzakaria.com/2026/12/04/software-purpose-built-for-nix
 
+**Added 2026-12-07**
+
+### [Capitulation Address: Realise Software for Social Need](https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html)
+- **Source:** marewolf.me | **Posted:** 2026-12-05 | **By:** JadedBlueEyes
+- **Community:** 20 score, 0 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/0ltzfu/capitulation_address_realise_software
+- **Link:** https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html
+
 
 ## Show & Ask HN
 
