@@ -723,6 +723,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50508715
 - **Link:** https://ykiko.me/en/articles/2105384023094834022/
 
+**Added 2026-12-07**
+
+### [Windows 11 is collecting data on which coding agents and developer tools you use](https://xusheng.dev/posts/windows-coding-agent-telemetry/)
+- **Source:** xusheng.dev | **Posted:** 2026-11-16 | **By:** cwaffles
+- **Community:** 738 points, 626 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50524736
+- **Link:** https://xusheng.dev/posts/windows-coding-agent-telemetry/
+
 
 ## Lobsters Picks
 

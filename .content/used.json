@@ -3248,6 +3248,7 @@
     "https://news.ycombinator.com/item?id=50520076",
     "https://news.ycombinator.com/item?id=50522980",
     "https://news.ycombinator.com/item?id=50523377",
+    "https://news.ycombinator.com/item?id=50524736",
     "https://news.ycombinator.com/item?id=50524767",
     "https://news.ycombinator.com/item?id=50525052",
     "https://news.ycombinator.com/item?id=50527444",
@@ -3812,6 +3813,7 @@
     "https://xenodium.com/my-emacs-31-contributions",
     "https://xoranth.net/gcc-switch/",
     "https://xpipe.io/blog/java-aot-cache",
+    "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
     "https://yappologistic.github.io/CUI/",
     "https://ykiko.me/en/articles/2105384023094834022/",
     "https://yorickpeterse.com/articles/migrating-from-github-to-codeberg/",
@@ -3832,12 +3834,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-07",
-      "subcat": "TypeScript",
-      "title": "bridge-mind/leonida",
-      "url": "https://github.com/bridge-mind/leonida"
-    },
     {
       "date": "2026-12-07",
       "subcat": "AI Engineering",
@@ -3891,6 +3887,12 @@
       "subcat": "Research Papers",
       "title": "Mars Sample Recovery Helicopter Aerial Mode Commander...",
       "url": "http://arxiv.org/abs/2611.35189v1"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Hacker News Picks",
+      "title": "Windows 11 is collecting data on which coding agents...",
+      "url": "https://news.ycombinator.com/item?id=50524736"
     }
   ]
 }
