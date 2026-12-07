@@ -392,6 +392,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/0ltzfu/capitulation_address_realise_software
 - **Link:** https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html
 
+**Added 2026-12-07**
+
+### [Aseprite Model Maker 3D](https://puszke.itch.io/asepritemodelmaker)
+- **Source:** puszke.itch.io | **Posted:** 2026-12-06 | **By:** linkdd
+- **Community:** 34 score, 4 comments on Lobsters
+- **Tags:** art, games
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/lzzjns/aseprite_model_maker_3d
+- **Link:** https://puszke.itch.io/asepritemodelmaker
+
 
 ## Show & Ask HN
 

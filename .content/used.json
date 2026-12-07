@@ -2288,6 +2288,7 @@
     "https://lobste.rs/s/lyyksp/optimizing_rustc_s_next_trait_solver",
     "https://lobste.rs/s/lz0qfv/canonical_announces_zephyr_26_04_lts",
     "https://lobste.rs/s/lzxb0m/magic_link_pitfalls",
+    "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d",
     "https://lobste.rs/s/m43bas/how_do_you_actually_self_host_securely",
     "https://lobste.rs/s/m6fw0x/netbsd_adds_new_emacs_like_text_editor",
     "https://lobste.rs/s/m7gqr6/per_vognsen_on_effect_avx_512_on_lexing",
@@ -3437,6 +3438,7 @@
     "https://pudding.cool/2026/07/essential-words/",
     "https://purplesyringa.moe/blog/superoptimizing-an-fpu-emulator/",
     "https://purplesyringa.moe/blog/who-is-vfmaddrnd231pd/",
+    "https://puszke.itch.io/asepritemodelmaker",
     "https://pydantic.dev/articles/dynamic-shredding-2026-01-26",
     "https://quebec.yarn.so",
     "https://queue.acm.org/detail.cfm?id=3807963",
@@ -3831,12 +3833,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "AI Engineering",
-      "title": "Ultimate AI Roast!",
-      "url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "AI & Machine Learning",
       "title": "caru-ini/stack-diagram",
       "url": "https://github.com/caru-ini/stack-diagram"
@@ -3888,6 +3884,12 @@
       "subcat": "Lobsters Picks",
       "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
       "url": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Lobsters Picks",
+      "title": "Aseprite Model Maker 3D",
+      "url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"
     }
   ]
 }
