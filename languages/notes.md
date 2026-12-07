@@ -742,6 +742,17 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~11 stars/day since launch.
 - **Link:** https://github.com/samuelit0davila/fifa-street-pc-port
 
+**Added 2026-12-07**
+
+### [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)
+- **Stats:** 2,272 stars | 195 forks | 2 open issues
+- **Language:** C# | **Created:** 2026-11-07 | **License:** MIT
+- **Topics:** blazor, blazor-webassembly, csharp, diagram-editor, dotnet, homelab
+- **What it is:** Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.
+- **Growth:** averaging ~75 stars/day since launch.
+- **Link:** https://github.com/Goblinmine/homelab-diagram
+
+
 ## Swift
 
 **Added 2026-11-24**

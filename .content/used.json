@@ -861,6 +861,7 @@
     "https://github.com/GMGNAI/gmgn-skills",
     "https://github.com/Gambekears/tableauERP",
     "https://github.com/Gathin23/cleanyourtv",
+    "https://github.com/Goblinmine/homelab-diagram",
     "https://github.com/GoogleChrome/modern-web-guidance",
     "https://github.com/GordenSun/GordenPPTSkill",
     "https://github.com/Graphicle-AI/graphicle",
@@ -3825,12 +3826,6 @@
   "recent": [
     {
       "date": "2026-12-06",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Fable52.games  Play and inspect Fable 5.2...",
-      "url": "https://news.ycombinator.com/item?id=50469007"
-    },
-    {
-      "date": "2026-12-06",
       "subcat": "Research Papers",
       "title": "Can LLM Agents Program Model Safety? Exploring...",
       "url": "http://arxiv.org/abs/2612.05484v1"
@@ -3882,6 +3877,12 @@
       "subcat": "TypeScript",
       "title": "Leonxlnx/tastecode",
       "url": "https://github.com/Leonxlnx/tastecode"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "C#",
+      "title": "Goblinmine/homelab-diagram",
+      "url": "https://github.com/Goblinmine/homelab-diagram"
     }
   ]
 }
