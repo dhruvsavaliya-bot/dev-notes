@@ -412,6 +412,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/iczq80/minisign_2_is_here
 - **Link:** https://00f.net/2026/12/04/minisign2/
 
+**Added 2026-12-07**
+
+### [addEventListener discards duplicates](https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/)
+- **Source:** devblogs.microsoft.com | **Posted:** 2026-12-05 | **By:** abareplace
+- **Community:** 22 score, 14 comments on Lobsters
+- **Tags:** javascript, web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates
+- **Link:** https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/
+
 
 ## Show & Ask HN
 
