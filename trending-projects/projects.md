@@ -1177,6 +1177,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~741 stars/day since launch.
 - **Link:** https://github.com/nvdriver/nvdriver
 
+**Added 2026-12-08**
+
+### [storytold/cadcraft](https://github.com/storytold/cadcraft)
+- **Stats:** 8,848 stars | 3,653 forks | 1,324 open issues
+- **Language:** Rust | **Created:** 2026-10-07 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust
+- **Growth:** averaging ~142 stars/day since launch.
+- **Link:** https://github.com/storytold/cadcraft
+
 
 ## Web & Frontend
 
