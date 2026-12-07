@@ -2069,6 +2069,7 @@
     "https://lobste.rs/s/1pmuy7/how_hard_is_it_check_for_whitespace",
     "https://lobste.rs/s/1s3dve/superoptimizing_fpu_emulator",
     "https://lobste.rs/s/1skdhv/pick_os_is_living_fossil_computer_history",
+    "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
     "https://lobste.rs/s/1zpy4w/sqlite_db_simple_process_reliable_fast",
     "https://lobste.rs/s/253two/residential_proxies_detected_on_white",
     "https://lobste.rs/s/27dxjg/petty_reason_we_didn_t_end_up_using_jj",
@@ -2507,6 +2508,7 @@
     "https://mistral.ai/news/voxtral-3/",
     "https://mitchellh.com/writing/libghostty-1-0",
     "https://mjtsai.com/blog/2026/10/15/passkeys-attestation-trap/",
+    "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
     "https://momentic.ai/",
     "https://monkeyisland.pages.dev/",
     "https://movq.de/blog/postings/2026-10-31/0/POSTING-en.html",
@@ -3829,12 +3831,6 @@
   "recent": [
     {
       "date": "2026-12-07",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: How do I reach a human being at Microsoft to...",
-      "url": "https://news.ycombinator.com/item?id=50773852"
-    },
-    {
-      "date": "2026-12-07",
       "subcat": "AI Engineering",
       "title": "Ultimate AI Roast!",
       "url": "https://dev.to/annavi11arrea1/ultimate-ai-roast-168b"
@@ -3886,6 +3882,12 @@
       "subcat": "Other Cool Projects",
       "title": "mvm-sh/mvm",
       "url": "https://github.com/mvm-sh/mvm"
+    },
+    {
+      "date": "2026-12-07",
+      "subcat": "Lobsters Picks",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd"
     }
   ]
 }

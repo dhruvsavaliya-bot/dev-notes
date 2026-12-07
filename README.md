@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2714 entries and counting** · Last updated: 2026-12-07
+**2715 entries and counting** · Last updated: 2026-12-07
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 557 |
 | [AI / LLM Notes](ai/notes.md) | 556 |
-| [Reading List](articles/reading-list.md) | 556 |
+| [Reading List](articles/reading-list.md) | 557 |
 | [Coding Tips](coding-tips/tips.md) | 555 |
 | [Language Notes](languages/notes.md) | 490 |
 
 ## Latest additions
 
+- **2026-12-07** · *Lobsters Picks* — [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd)
 - **2026-12-07** · *Other Cool Projects* — [mvm-sh/mvm](https://github.com/mvm-sh/mvm)
 - **2026-12-07** · *Lobsters Picks* — [Capitulation Address: Realise Software for Social Need](https://lobste.rs/s/0ltzfu/capitulation_address_realise_software)
 - **2026-12-07** · *C#* — [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)
 - **2026-12-07** · *TypeScript* — [Leonxlnx/tastecode](https://github.com/Leonxlnx/tastecode)
-- **2026-12-07** · *Backend & Infrastructure* — [yacuo/check-cc](https://github.com/yacuo/check-cc)
 
 ## How it works
 

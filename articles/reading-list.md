@@ -1380,6 +1380,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing
 - **Link:** https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW
 
+**Added 2026-12-07**
+
+### [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://modulovalue.com/blog/vectorizing-ascii-decoding/)
+- **Source:** modulovalue.com | **Posted:** 2026-12-04 | **By:** modulovalue
+- **Community:** 29 score, 12 comments on Lobsters
+- **Tags:** performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd
+- **Link:** https://modulovalue.com/blog/vectorizing-ascii-decoding/
+
 
 ## Security
 
