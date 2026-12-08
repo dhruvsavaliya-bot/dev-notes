@@ -957,6 +957,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50762625
 - **Link:** https://github.com/weavon/weavon
 
+**Added 2026-12-08**
+
+### [ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+- **Source:** astral.sh | **Posted:** 2026-12-01 | **By:** bezdomni
+- **Community:** 74 score, 9 comments on Lobsters
+- **Tags:** python, release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker
+- **Link:** https://astral.sh/blog/ty-1.0
+
 
 ## SQL & Databases
 

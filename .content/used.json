@@ -283,6 +283,7 @@
     "https://arxiv.org/abs/2609.18842",
     "https://asm-editor.specy.app/",
     "https://astral.sh/blog/tar-codec",
+    "https://astral.sh/blog/ty-1.0",
     "https://astral.sh/blog/uv-ty-integration",
     "https://atgreen.github.io/repl-yell/posts/openldk-java-in-common-lisp/",
     "https://backstage.polyend.com/t/tracker-the-biggest-update-yet/25120",
@@ -2269,6 +2270,7 @@
     "https://lobste.rs/s/ipplhe/how_are_you_dealing_with_all_negative_side",
     "https://lobste.rs/s/iqhxz6/i_was_wrong_about_dark_mode",
     "https://lobste.rs/s/iufma5/parsing_json_at_tens_gigabytes_per_second",
+    "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
     "https://lobste.rs/s/j63dme/meridian_experimental_web_browser_built",
     "https://lobste.rs/s/j7kltq/turbo_haskell",
     "https://lobste.rs/s/jbnmj9/chatgpt_now_knows_what_you_do_on_other",
@@ -3867,12 +3869,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-07",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Understanding FAT16  an interactive...",
-      "url": "https://news.ycombinator.com/item?id=50678938"
-    },
-    {
       "date": "2026-12-08",
       "subcat": "Java",
       "title": "Fortnite is now available on Linux through Proton",
@@ -3925,6 +3921,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Python",
+      "title": "ty 1.0: an extremely fast Python type checker and...",
+      "url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"
     }
   ]
 }
