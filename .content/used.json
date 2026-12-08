@@ -3264,6 +3264,7 @@
     "https://news.ycombinator.com/item?id=50499038",
     "https://news.ycombinator.com/item?id=50500963",
     "https://news.ycombinator.com/item?id=50504072",
+    "https://news.ycombinator.com/item?id=50504718",
     "https://news.ycombinator.com/item?id=50506180",
     "https://news.ycombinator.com/item?id=50507303",
     "https://news.ycombinator.com/item?id=50508715",
@@ -3396,6 +3397,7 @@
     "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
     "https://nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html",
     "https://nicholascharriere.com/blog/being-ambitious-and-being-a-dad/",
+    "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
     "https://niklasroy.com/gtc/",
     "https://nikolays.github.io/PGSimCity/",
     "https://nitter.click/AikidoSecurity/status/2113759110625906950?__galadriel=lPmlGl9id4oAd5UeBwMhlYKArHyr6lR2IDGujPwB5HV2kQ1aLoPWFd5A9sGuzNcmrp8fUso8qygmHcKTDZ8MNHWqQ3bDJcycV87xp_0VypzQLYj6O_RRHlZuQqj33oASGY2YLSoAiMjeOZN40h7Stf8AG7DPrGZbAPVKUXy36HoMudRbvwF3_r2uYNmfJMhpKzywQDM6Ab8",
@@ -3878,12 +3880,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "C++",
-      "title": "momusdigital/fnv_decomp",
-      "url": "https://github.com/momusdigital/fnv_decomp"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is Learning a Waste of Time?",
       "url": "https://news.ycombinator.com/item?id=50797973"
@@ -3935,6 +3931,12 @@
       "subcat": "Models & Datasets",
       "title": "thinkingmachines/Inkling",
       "url": "https://huggingface.co/thinkingmachines/Inkling"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Hacker News Picks",
+      "title": "Book list for streetfighting computer scientists",
+      "url": "https://news.ycombinator.com/item?id=50504718"
     }
   ]
 }

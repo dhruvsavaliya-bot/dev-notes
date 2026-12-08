@@ -768,6 +768,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50558559
 - **Link:** https://contralabs.com/frontierdesign
 
+**Added 2026-12-08**
+
+### [Book list for streetfighting computer scientists](https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists)
+- **Source:** nick-black.com | **Posted:** 2026-11-15 | **By:** num42
+- **Community:** 155 points, 65 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50504718
+- **Link:** https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists
+
 
 ## Lobsters Picks
 
