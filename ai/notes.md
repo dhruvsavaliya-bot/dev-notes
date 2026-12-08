@@ -1428,6 +1428,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Sentinel7/h3
 
+**Added 2026-12-08**
+
+### [thinkingmachines/Inkling](https://huggingface.co/thinkingmachines/Inkling)
+- **Stats:** 1,884 likes | 189,600 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-07-14
+- **Tags:** transformers, safetensors, inkling_mm_model, image-text-to-text, conversational, audio-text-to-text
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/thinkingmachines/Inkling
+
 
 ## LLMs
 
