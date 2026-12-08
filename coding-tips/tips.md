@@ -1479,6 +1479,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** Writing code has become the cheapest part of software development. Understanding it hasn't.  Over the...
 - **Link:** https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg
 
+**Added 2026-12-08**
+
+### [Everyone Is Building AI to Replace Developers. Nobody Is Building the Plan for What Comes After.](https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o)
+- **Author:** TheBitForge | **Published:** Nov 9 | **Read time:** 8 min
+- **Community:** 79 reactions, 37 comments -- a top post in #career
+- **Tags:** discuss, ai, programming, career
+- **Summary:** Quick game. Open the launch post for any AI coding tool and count the verbs.  Generates. Refactors....
+- **Link:** https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o
+
 
 ## Testing
 

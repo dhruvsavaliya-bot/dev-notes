@@ -664,6 +664,7 @@
     "https://dev.to/the_nortern_dev/the-cloud-exit-strategy-how-to-run-a-production-saas-for-5month-51fi",
     "https://dev.to/thebitforge/10-javascript-console-methods-you-didnt-know-existed-and-how-theyll-save-you-hours-of-debugging-4a7c",
     "https://dev.to/thebitforge/best-stock-market-apis-for-python-developers-in-2026-4j15",
+    "https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o",
     "https://dev.to/thebitforge/the-architecture-nobody-talks-about-how-i-built-systems-that-actually-scale-and-why-most-dont-3fk5",
     "https://dev.to/thebitforge/top-10-productivity-hacks-every-developer-should-know-151h",
     "https://dev.to/therealmrmumba/7-best-ai-project-management-tools-for-software-development-teams-in-2026-fik",
@@ -3885,12 +3886,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Models & Datasets",
       "title": "Sentinel7/h3",
       "url": "https://huggingface.co/Sentinel7/h3"
@@ -3942,6 +3937,12 @@
       "subcat": "AI & Machine Learning",
       "title": "miqdadbadjuber/anti-slop",
       "url": "https://github.com/miqdadbadjuber/anti-slop"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Career & Craft",
+      "title": "Everyone Is Building AI to Replace Developers. Nobody...",
+      "url": "https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o"
     }
   ]
 }

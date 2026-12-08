@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2752 entries and counting** · Last updated: 2026-12-08
+**2753 entries and counting** · Last updated: 2026-12-08
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 562 |
 | [AI / LLM Notes](ai/notes.md) | 564 |
 | [Reading List](articles/reading-list.md) | 564 |
-| [Coding Tips](coding-tips/tips.md) | 564 |
+| [Coding Tips](coding-tips/tips.md) | 565 |
 | [Language Notes](languages/notes.md) | 498 |
 
 ## Latest additions
 
+- **2026-12-08** · *Career & Craft* — [Everyone Is Building AI to Replace Developers. Nobody...](https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o)
 - **2026-12-08** · *AI & Machine Learning* — [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)
 - **2026-12-08** · *Swift* — [missuo/kumone](https://github.com/missuo/kumone)
 - **2026-12-08** · *Models & Datasets* — [nvidia/USDCraft-10K](https://huggingface.co/datasets/nvidia/USDCraft-10K)
 - **2026-12-08** · *Lobsters Picks* — [Security incident follow-up](https://lobste.rs/s/kyajp0/security_incident_follow_up)
-- **2026-12-08** · *Hacker News Picks* — [Book list for streetfighting computer scientists](https://news.ycombinator.com/item?id=50504718)
 
 ## How it works
 
