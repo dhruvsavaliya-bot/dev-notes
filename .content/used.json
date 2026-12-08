@@ -1398,6 +1398,7 @@
     "https://github.com/mnfst/awesome-free-llm-apis",
     "https://github.com/modelflare-ai/AnyModelBot",
     "https://github.com/momusdigital/fnv_decomp",
+    "https://github.com/moonoops/Droy",
     "https://github.com/morganlinton/BeautifulRust",
     "https://github.com/mottopanikeiku/doomformer",
     "https://github.com/mromidev/claude-animated-shorts",
@@ -3892,12 +3893,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Hacker News Picks",
-      "title": "Book list for streetfighting computer scientists",
-      "url": "https://news.ycombinator.com/item?id=50504718"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Lobsters Picks",
       "title": "Security incident follow-up",
       "url": "https://lobste.rs/s/kyajp0/security_incident_follow_up"
@@ -3949,6 +3944,12 @@
       "subcat": "C++",
       "title": "Eglantine-Community/Eglantine",
       "url": "https://github.com/Eglantine-Community/Eglantine"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "AI & Machine Learning",
+      "title": "moonoops/Droy",
+      "url": "https://github.com/moonoops/Droy"
     }
   ]
 }

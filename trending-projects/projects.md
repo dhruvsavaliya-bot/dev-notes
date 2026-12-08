@@ -714,6 +714,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~89 stars/day since launch.
 - **Link:** https://github.com/miqdadbadjuber/anti-slop
 
+**Added 2026-12-09**
+
+### [moonoops/Droy](https://github.com/moonoops/Droy)
+- **Stats:** 357 stars | 5 forks | 2 open issues
+- **Language:** Java | **Created:** 2026-10-26 | **License:** AGPL-3.0
+- **Topics:** ai-agent, android, android-use, llm, mobile-agent, personal-agent
+- **What it is:** An Android AI Agent built on DeepSeek Harness, with Android Use tools, voice and a cat companion.
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/moonoops/Droy
+
 
 ## Other Cool Projects
 
