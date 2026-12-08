@@ -1890,6 +1890,7 @@
     "https://huggingface.co/datasets/nvidia/OpenMathInstruct-2",
     "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
     "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
+    "https://huggingface.co/datasets/nvidia/USDCraft-10K",
     "https://huggingface.co/datasets/nvidia/simready-assets",
     "https://huggingface.co/datasets/nvidia/simready-central-library",
     "https://huggingface.co/datasets/nyanko-devs/danbooru2026",
@@ -3882,12 +3883,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "AI & Machine Learning",
-      "title": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Python",
       "title": "ty 1.0: an extremely fast Python type checker and...",
       "url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"
@@ -3939,6 +3934,12 @@
       "subcat": "Lobsters Picks",
       "title": "Security incident follow-up",
       "url": "https://lobste.rs/s/kyajp0/security_incident_follow_up"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Models & Datasets",
+      "title": "nvidia/USDCraft-10K",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K"
     }
   ]
 }

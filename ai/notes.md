@@ -1437,6 +1437,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/thinkingmachines/Inkling
 
+**Added 2026-12-08**
+
+### [nvidia/USDCraft-10K](https://huggingface.co/datasets/nvidia/USDCraft-10K)
+- **Stats:** 299 likes | 342,812 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-28
+- **Tags:** usd, openusd, isaac-sim, physx, simulation, articulated-objects
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/nvidia/USDCraft-10K
+
 
 ## LLMs
 
