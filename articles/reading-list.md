@@ -1454,6 +1454,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked
 - **Link:** https://www.int08h.com/post/how-cooked-are-your-keys/
 
+**Added 2026-12-08**
+
+### [Document Everything](https://gracefulliberty.com/articles/document-everything/)
+- **Source:** gracefulliberty.com | **Posted:** 2026-12-07 | **By:** liberty
+- **Community:** 22 score, 9 comments on Lobsters
+- **Tags:** practices
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/y9vqdq/document_everything
+- **Link:** https://gracefulliberty.com/articles/document-everything/
+
 
 ## Security
 

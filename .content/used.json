@@ -1673,6 +1673,7 @@
     "https://google.github.io/styleguide/rustguide.html",
     "https://gpu-demo-gallery.pages.dev/",
     "https://gpuopen.com/learn/ray-tracing-massive-amounts-animated-geometry/",
+    "https://gracefulliberty.com/articles/document-everything/",
     "https://grafana.com/grafana/download",
     "https://gram-editor.com/posts/release-3.6.1/",
     "https://gregoire.dev/writing/gus/",
@@ -2473,6 +2474,7 @@
     "https://lobste.rs/s/xxgezw/illiterate_programming",
     "https://lobste.rs/s/y3hvme/inside_github_s_new_git_storage",
     "https://lobste.rs/s/y56k2b/beyond_linux_journey_through_open_source",
+    "https://lobste.rs/s/y9vqdq/document_everything",
     "https://lobste.rs/s/yba0yg/introducing_adaptive_dark_mode",
     "https://lobste.rs/s/yczems/emacs_finally_folds_my_liking",
     "https://lobste.rs/s/yervw7/this_month_redox_october_2026",
@@ -3886,12 +3888,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Models & Datasets",
-      "title": "Sentinel7/h3",
-      "url": "https://huggingface.co/Sentinel7/h3"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Hacker News Picks",
       "title": "Two stealth models just appeared on the leaderboard...",
       "url": "https://news.ycombinator.com/item?id=50558559"
@@ -3943,6 +3939,12 @@
       "subcat": "Career & Craft",
       "title": "Everyone Is Building AI to Replace Developers. Nobody...",
       "url": "https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Lobsters Picks",
+      "title": "Document Everything",
+      "url": "https://lobste.rs/s/y9vqdq/document_everything"
     }
   ]
 }
