@@ -1446,6 +1446,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nvidia/USDCraft-10K
 
+**Added 2026-12-09**
+
+### [Quran-Lab/quran-tajweed-phonetics](https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics)
+- **Stats:** 50 likes | 1,533 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-08-15
+- **Tags:** quran, tajweed, phonetics, g2p, hafs, arabic
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics
+
 
 ## LLMs
 

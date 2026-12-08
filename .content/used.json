@@ -1821,6 +1821,7 @@
     "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
     "https://huggingface.co/datasets/OpenGVLab/ShareGPT-4o",
     "https://huggingface.co/datasets/PentesterFlow/OffsecCyber",
+    "https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics",
     "https://huggingface.co/datasets/Qwen/BlenderWorld",
     "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark",
     "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark",
@@ -3893,12 +3894,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Lobsters Picks",
-      "title": "Security incident follow-up",
-      "url": "https://lobste.rs/s/kyajp0/security_incident_follow_up"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Models & Datasets",
       "title": "nvidia/USDCraft-10K",
       "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K"
@@ -3950,6 +3945,12 @@
       "subcat": "AI & Machine Learning",
       "title": "moonoops/Droy",
       "url": "https://github.com/moonoops/Droy"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Models & Datasets",
+      "title": "Quran-Lab/quran-tajweed-phonetics",
+      "url": "https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics"
     }
   ]
 }
