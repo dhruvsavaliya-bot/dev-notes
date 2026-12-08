@@ -753,6 +753,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~17 stars/day since launch.
 - **Link:** https://github.com/momusdigital/fnv_decomp
 
+**Added 2026-12-09**
+
+### [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine)
+- **Stats:** 6,436 stars | 676 forks | 180 open issues
+- **Language:** C++ | **Created:** 2026-10-29 | **License:** GPL-3.0
+- **Topics:** eden, emulator, switch2, switch2-emulator
+- **What it is:** An experimental Switch 2 Emulator built for Windows, Linux and MacOS.
+- **Growth:** averaging ~156 stars/day since launch.
+- **Link:** https://github.com/Eglantine-Community/Eglantine
+
 
 ## Elixir
 

@@ -855,6 +855,7 @@
     "https://github.com/Droid-Deck/DroidDeck",
     "https://github.com/EL4CTEO/fast-anything",
     "https://github.com/Edge0-AI/Edge0",
+    "https://github.com/Eglantine-Community/Eglantine",
     "https://github.com/EpicGames/lore",
     "https://github.com/EthanYoQ/Pagekin",
     "https://github.com/EverMind-AI/Raven",
@@ -3891,12 +3892,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Models & Datasets",
-      "title": "thinkingmachines/Inkling",
-      "url": "https://huggingface.co/thinkingmachines/Inkling"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Hacker News Picks",
       "title": "Book list for streetfighting computer scientists",
       "url": "https://news.ycombinator.com/item?id=50504718"
@@ -3948,6 +3943,12 @@
       "subcat": "Lobsters Picks",
       "title": "The Tech Stack for My First Book",
       "url": "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "C++",
+      "title": "Eglantine-Community/Eglantine",
+      "url": "https://github.com/Eglantine-Community/Eglantine"
     }
   ]
 }
