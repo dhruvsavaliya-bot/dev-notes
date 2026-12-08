@@ -3361,6 +3361,7 @@
     "https://news.ycombinator.com/item?id=50716605",
     "https://news.ycombinator.com/item?id=50716606",
     "https://news.ycombinator.com/item?id=50718594",
+    "https://news.ycombinator.com/item?id=50728302",
     "https://news.ycombinator.com/item?id=50732593",
     "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=50735795",
@@ -3707,6 +3708,7 @@
     "https://www.githubstatus.com/incidents/8tzbpcnl75jp",
     "https://www.githubstatus.com/incidents/pwxsjgnvrk6b",
     "https://www.gnu.org/philosophy/whats-wrong-with-github.html",
+    "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
     "https://www.igalia.com/2026/08/19/Linux-72-Released.html",
     "https://www.ign.com/articles/nintendo-takes-down-switch-emulators-and-mod-chip-firmware-in-massive-github-dmca-sweep",
     "https://www.ihatethefuture.com/2026/09/the-normalization-of-inexplicable.html",
@@ -3870,12 +3872,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Java",
-      "title": "Fortnite is now available on Linux through Proton",
-      "url": "https://news.ycombinator.com/item?id=50732593"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Career & Craft",
       "title": "Code Is Cheap Now. Judgment Isn't: The Review...",
       "url": "https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg"
@@ -3927,6 +3923,12 @@
       "subcat": "Python",
       "title": "ty 1.0: an extremely fast Python type checker and...",
       "url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Hacker News Picks",
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://news.ycombinator.com/item?id=50728302"
     }
   ]
 }

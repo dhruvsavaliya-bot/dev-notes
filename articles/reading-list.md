@@ -750,6 +750,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50784883
 - **Link:** https://hy.tencent.ai/research/hymath?langVersion=en
 
+**Added 2026-12-08**
+
+### [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
+- **Source:** www.honest-broker.com | **Posted:** 2026-12-02 | **By:** baud147258
+- **Community:** 1094 points, 459 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50728302
+- **Link:** https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
+
 
 ## Lobsters Picks
 
