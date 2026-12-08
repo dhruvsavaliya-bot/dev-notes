@@ -831,6 +831,7 @@
     "https://github.com/BlackLabelHQ/SymphonyRecomp",
     "https://github.com/Blimp-Labs/claude-usage-bar",
     "https://github.com/BlueHeisenberg/SCSKiller",
+    "https://github.com/BryceYuuu/RUN",
     "https://github.com/BuSung-dev/Root-My-Galaxy",
     "https://github.com/BuilderIO/skills",
     "https://github.com/BytePioneer-AI/codex-host",
@@ -3888,12 +3889,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Hacker News Picks",
-      "title": "Two stealth models just appeared on the leaderboard...",
-      "url": "https://news.ycombinator.com/item?id=50558559"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Show & Ask HN",
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828"
@@ -3945,6 +3940,12 @@
       "subcat": "Lobsters Picks",
       "title": "Document Everything",
       "url": "https://lobste.rs/s/y9vqdq/document_everything"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Other Cool Projects",
+      "title": "BryceYuuu/RUN",
+      "url": "https://github.com/BryceYuuu/RUN"
     }
   ]
 }

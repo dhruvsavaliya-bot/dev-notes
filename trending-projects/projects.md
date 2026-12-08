@@ -1207,6 +1207,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~142 stars/day since launch.
 - **Link:** https://github.com/storytold/cadcraft
 
+**Added 2026-12-08**
+
+### [BryceYuuu/RUN](https://github.com/BryceYuuu/RUN)
+- **Stats:** 5,254 stars | 368 forks | 7 open issues
+- **Language:** Python | **Created:** 2026-10-29 | **License:** CC-BY-SA-4.0
+- **Topics:** china, chinese, digital-nomad, digital-nomad-visa, emigration, eu-blue-card
+- **What it is:** RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。
+- **Growth:** averaging ~131 stars/day since launch.
+- **Link:** https://github.com/BryceYuuu/RUN
+
 
 ## Web & Frontend
 

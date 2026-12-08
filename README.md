@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2754 entries and counting** · Last updated: 2026-12-08
+**2755 entries and counting** · Last updated: 2026-12-08
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 562 |
+| [Trending Projects](trending-projects/projects.md) | 563 |
 | [AI / LLM Notes](ai/notes.md) | 564 |
 | [Reading List](articles/reading-list.md) | 565 |
 | [Coding Tips](coding-tips/tips.md) | 565 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-08** · *Other Cool Projects* — [BryceYuuu/RUN](https://github.com/BryceYuuu/RUN)
 - **2026-12-08** · *Lobsters Picks* — [Document Everything](https://lobste.rs/s/y9vqdq/document_everything)
 - **2026-12-08** · *Career & Craft* — [Everyone Is Building AI to Replace Developers. Nobody...](https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o)
 - **2026-12-08** · *AI & Machine Learning* — [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)
 - **2026-12-08** · *Swift* — [missuo/kumone](https://github.com/missuo/kumone)
-- **2026-12-08** · *Models & Datasets* — [nvidia/USDCraft-10K](https://huggingface.co/datasets/nvidia/USDCraft-10K)
 
 ## How it works
 
