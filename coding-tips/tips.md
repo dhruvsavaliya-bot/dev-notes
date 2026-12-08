@@ -1319,6 +1319,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50796504
 - **Link:** https://news.ycombinator.com/item?id=50796504
 
+**Added 2026-12-08**
+
+### [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-07 | **By:** susam
+- **Community:** 765 points, 86 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50798828
+- **Link:** https://news.ycombinator.com/item?id=50798828
+
 
 ## Productivity
 

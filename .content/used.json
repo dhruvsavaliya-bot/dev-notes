@@ -3381,6 +3381,7 @@
     "https://news.ycombinator.com/item?id=50787397",
     "https://news.ycombinator.com/item?id=50796504",
     "https://news.ycombinator.com/item?id=50797973",
+    "https://news.ycombinator.com/item?id=50798828",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3876,12 +3877,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Research Papers",
-      "title": "LaVA: Flexible Machine Unlearning through Learnable...",
-      "url": "http://arxiv.org/abs/2612.01098v1"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Java",
       "title": "Getting old Java phones online again",
       "url": "https://news.ycombinator.com/item?id=50627726"
@@ -3933,6 +3928,12 @@
       "subcat": "Hacker News Picks",
       "title": "Two stealth models just appeared on the leaderboard...",
       "url": "https://news.ycombinator.com/item?id=50558559"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Show & Ask HN",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828"
     }
   ]
 }
