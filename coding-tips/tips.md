@@ -422,6 +422,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates
 - **Link:** https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/
 
+**Added 2026-12-08**
+
+### [Security incident follow-up](https://hex.pm/blog/security-incident-follow-up)
+- **Source:** hex.pm | **Posted:** 2026-12-07 | **By:** pushcx
+- **Community:** 25 score, 1 comments on Lobsters
+- **Tags:** elixir, erlang, gleam, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/kyajp0/security_incident_follow_up
+- **Link:** https://hex.pm/blog/security-incident-follow-up
+
 
 ## Show & Ask HN
 

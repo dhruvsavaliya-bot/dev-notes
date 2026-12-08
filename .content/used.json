@@ -1688,6 +1688,7 @@
     "https://herdr.dev/blog/herdr-is-joining-y-combinator/",
     "https://herecomesthemoon.net/2026/10/async-rust-where-does-the-scheduler-live/",
     "https://herecomesthemoon.net/2026/11/cpp26-failed-the-national-bodies/",
+    "https://hex.pm/blog/security-incident-follow-up",
     "https://hex.pm/blog/security-incident-on-hexpm",
     "https://heyjonny.dev/posts/rss-to-eink-newspaper/",
     "https://heynote.com/",
@@ -2297,6 +2298,7 @@
     "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding",
     "https://lobste.rs/s/kiivg2/partial_order_precedence",
     "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model",
+    "https://lobste.rs/s/kyajp0/security_incident_follow_up",
     "https://lobste.rs/s/l6g7j1/typed_indexes_zig",
     "https://lobste.rs/s/lcldxn/rustc_codegen_jvm_rust_compiler_backend",
     "https://lobste.rs/s/leqwqu/github_actions_accepts_invalid_yaml",
@@ -3880,12 +3882,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Is Learning a Waste of Time?",
-      "url": "https://news.ycombinator.com/item?id=50797973"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "AI & Machine Learning",
       "title": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -3937,6 +3933,12 @@
       "subcat": "Hacker News Picks",
       "title": "Book list for streetfighting computer scientists",
       "url": "https://news.ycombinator.com/item?id=50504718"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Lobsters Picks",
+      "title": "Security incident follow-up",
+      "url": "https://lobste.rs/s/kyajp0/security_incident_follow_up"
     }
   ]
 }
