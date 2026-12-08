@@ -1419,6 +1419,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/collinear-ai/cwe-bench
 
+**Added 2026-12-08**
+
+### [Sentinel7/h3](https://huggingface.co/Sentinel7/h3)
+- **Stats:** 2,227 likes | 0 downloads
+- **Kind:** Hugging Face model | **Task:** n/a | **Created:** 2026-08-06
+- **Tags:** not-for-all-audiences
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Sentinel7/h3
+
 
 ## LLMs
 
