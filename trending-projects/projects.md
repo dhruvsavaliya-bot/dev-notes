@@ -724,6 +724,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/moonoops/Droy
 
+**Added 2026-12-09**
+
+### [maomada/KubeAtlas](https://github.com/maomada/KubeAtlas)
+- **Stats:** 332 stars | 5 forks | 0 open issues
+- **Language:** Go | **Created:** 2026-11-02 | **License:** Apache-2.0
+- **Topics:** gitops, helm, kubernetes, kubernetes-dashboard, mcp, multi-cluster
+- **What it is:** Self-hosted Kubernetes operations console with Hub/Agent, multi-cluster visibility, Helm and scoped MCP access.
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/maomada/KubeAtlas
+
 
 ## Other Cool Projects
 

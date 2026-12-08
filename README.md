@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2759 entries and counting** · Last updated: 2026-12-09
+**2760 entries and counting** · Last updated: 2026-12-09
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 564 |
+| [Trending Projects](trending-projects/projects.md) | 565 |
 | [AI / LLM Notes](ai/notes.md) | 565 |
 | [Reading List](articles/reading-list.md) | 565 |
 | [Coding Tips](coding-tips/tips.md) | 566 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-09** · *AI & Machine Learning* — [maomada/KubeAtlas](https://github.com/maomada/KubeAtlas)
 - **2026-12-09** · *Models & Datasets* — [Quran-Lab/quran-tajweed-phonetics](https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics)
 - **2026-12-09** · *AI & Machine Learning* — [moonoops/Droy](https://github.com/moonoops/Droy)
 - **2026-12-09** · *C++* — [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine)
 - **2026-12-08** · *Lobsters Picks* — [The Tech Stack for My First Book](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book)
-- **2026-12-08** · *Other Cool Projects* — [BryceYuuu/RUN](https://github.com/BryceYuuu/RUN)
 
 ## How it works
 

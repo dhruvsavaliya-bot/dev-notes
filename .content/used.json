@@ -1372,6 +1372,7 @@
     "https://github.com/lxe/phoneuse",
     "https://github.com/magnitudedev/magnitude",
     "https://github.com/makecindy/cindy",
+    "https://github.com/maomada/KubeAtlas",
     "https://github.com/marorateb/burning-studio-desktop",
     "https://github.com/matheuzgomes/gawain",
     "https://github.com/mattprusak/autoresearch-genealogy",
@@ -3894,12 +3895,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Models & Datasets",
-      "title": "nvidia/USDCraft-10K",
-      "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Swift",
       "title": "missuo/kumone",
       "url": "https://github.com/missuo/kumone"
@@ -3951,6 +3946,12 @@
       "subcat": "Models & Datasets",
       "title": "Quran-Lab/quran-tajweed-phonetics",
       "url": "https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "AI & Machine Learning",
+      "title": "maomada/KubeAtlas",
+      "url": "https://github.com/maomada/KubeAtlas"
     }
   ]
 }
