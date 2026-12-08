@@ -704,6 +704,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~913 stars/day since launch.
 - **Link:** https://github.com/ccch1mneyyy/dsh-Go
 
+**Added 2026-12-08**
+
+### [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)
+- **Stats:** 11,045 stars | 738 forks | 6 open issues
+- **Language:** Python | **Created:** 2026-08-07 | **License:** MIT
+- **Topics:** accessibility, agent-skills, ai-agents, ai-coding-agent, ai-slop, anti-slop
+- **What it is:** Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+- **Growth:** averaging ~89 stars/day since launch.
+- **Link:** https://github.com/miqdadbadjuber/anti-slop
+
 
 ## Other Cool Projects
 

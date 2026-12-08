@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2751 entries and counting** · Last updated: 2026-12-08
+**2752 entries and counting** · Last updated: 2026-12-08
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 561 |
+| [Trending Projects](trending-projects/projects.md) | 562 |
 | [AI / LLM Notes](ai/notes.md) | 564 |
 | [Reading List](articles/reading-list.md) | 564 |
 | [Coding Tips](coding-tips/tips.md) | 564 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-08** · *AI & Machine Learning* — [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)
 - **2026-12-08** · *Swift* — [missuo/kumone](https://github.com/missuo/kumone)
 - **2026-12-08** · *Models & Datasets* — [nvidia/USDCraft-10K](https://huggingface.co/datasets/nvidia/USDCraft-10K)
 - **2026-12-08** · *Lobsters Picks* — [Security incident follow-up](https://lobste.rs/s/kyajp0/security_incident_follow_up)
 - **2026-12-08** · *Hacker News Picks* — [Book list for streetfighting computer scientists](https://news.ycombinator.com/item?id=50504718)
-- **2026-12-08** · *Models & Datasets* — [thinkingmachines/Inkling](https://huggingface.co/thinkingmachines/Inkling)
 
 ## How it works
 

@@ -1384,6 +1384,7 @@
     "https://github.com/mihirgupta0900/tv-home",
     "https://github.com/mikehasa/golive-skill",
     "https://github.com/mikroverk/esp32sim",
+    "https://github.com/miqdadbadjuber/anti-slop",
     "https://github.com/missuo/kumone",
     "https://github.com/miumiupy98-art/miuread-koreader",
     "https://github.com/mizorewww/gdirect",
@@ -3884,12 +3885,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Hacker News Picks",
-      "title": "Don't Trust People Who Talk Like This",
-      "url": "https://news.ycombinator.com/item?id=50728302"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504"
@@ -3941,6 +3936,12 @@
       "subcat": "Swift",
       "title": "missuo/kumone",
       "url": "https://github.com/missuo/kumone"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "AI & Machine Learning",
+      "title": "miqdadbadjuber/anti-slop",
+      "url": "https://github.com/miqdadbadjuber/anti-slop"
     }
   ]
 }
