@@ -3376,6 +3376,7 @@
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
+    "https://news.ycombinator.com/item?id=50796504",
     "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3872,12 +3873,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Career & Craft",
-      "title": "Code Is Cheap Now. Judgment Isn't: The Review...",
-      "url": "https://dev.to/karmen_f883f51347e4136a4e/code-is-cheap-now-judgment-isnt-the-review-bottleneck-and-the-vanishing-apprenticeship-1neg"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Other Cool Projects",
       "title": "storytold/cadcraft",
       "url": "https://github.com/storytold/cadcraft"
@@ -3929,6 +3924,12 @@
       "subcat": "Hacker News Picks",
       "title": "Don't Trust People Who Talk Like This",
       "url": "https://news.ycombinator.com/item?id=50728302"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504"
     }
   ]
 }
