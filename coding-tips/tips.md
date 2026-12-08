@@ -432,6 +432,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/kyajp0/security_incident_follow_up
 - **Link:** https://hex.pm/blog/security-incident-follow-up
 
+**Added 2026-12-08**
+
+### [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
+- **Source:** refactoringenglish.com | **Posted:** 2026-12-07 | **By:** mtlynch
+- **Community:** 26 score, 21 comments on Lobsters
+- **Tags:** programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book
+- **Link:** https://refactoringenglish.com/blog/tech-stack-first-book/
+
 
 ## Show & Ask HN
 

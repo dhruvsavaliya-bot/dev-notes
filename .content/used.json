@@ -2299,6 +2299,7 @@
     "https://lobste.rs/s/kb3fs1/beating_frontier_on_nethack",
     "https://lobste.rs/s/kbrpx3/unlocking_any_car_from_x_brand_most_world",
     "https://lobste.rs/s/kcyzco/uuidv7_doesn_t_have_properties_you_think",
+    "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book",
     "https://lobste.rs/s/kfla2w/demoting_i686_windows_targets_std_only",
     "https://lobste.rs/s/kh9fri/writing_dsl_for_high_performance",
     "https://lobste.rs/s/khb1yv/from_formal_verification_bug_finding",
@@ -3501,6 +3502,7 @@
     "https://ratfactor.com/cards/hello-baochip",
     "https://rdmsr.github.io/writing/turnstiles/",
     "https://refactoringenglish.com/blog/anti-patterns-software-blogging/",
+    "https://refactoringenglish.com/blog/tech-stack-first-book/",
     "https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/",
     "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
     "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
@@ -3889,12 +3891,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Show & Ask HN",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Models & Datasets",
       "title": "thinkingmachines/Inkling",
       "url": "https://huggingface.co/thinkingmachines/Inkling"
@@ -3946,6 +3942,12 @@
       "subcat": "Other Cool Projects",
       "title": "BryceYuuu/RUN",
       "url": "https://github.com/BryceYuuu/RUN"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Lobsters Picks",
+      "title": "The Tech Stack for My First Book",
+      "url": "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
     }
   ]
 }
