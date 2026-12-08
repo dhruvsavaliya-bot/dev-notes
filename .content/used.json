@@ -1384,6 +1384,7 @@
     "https://github.com/mihirgupta0900/tv-home",
     "https://github.com/mikehasa/golive-skill",
     "https://github.com/mikroverk/esp32sim",
+    "https://github.com/missuo/kumone",
     "https://github.com/miumiupy98-art/miuread-koreader",
     "https://github.com/mizorewww/gdirect",
     "https://github.com/mizorewww/laya-mlx",
@@ -3883,12 +3884,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Python",
-      "title": "ty 1.0: an extremely fast Python type checker and...",
-      "url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Hacker News Picks",
       "title": "Don't Trust People Who Talk Like This",
       "url": "https://news.ycombinator.com/item?id=50728302"
@@ -3940,6 +3935,12 @@
       "subcat": "Models & Datasets",
       "title": "nvidia/USDCraft-10K",
       "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Swift",
+      "title": "missuo/kumone",
+      "url": "https://github.com/missuo/kumone"
     }
   ]
 }

@@ -869,6 +869,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~23 stars/day since launch.
 - **Link:** https://github.com/rossark0/rossark-motion-skill
 
+**Added 2026-12-08**
+
+### [missuo/kumone](https://github.com/missuo/kumone)
+- **Stats:** 1,472 stars | 126 forks | 21 open issues
+- **Language:** Swift | **Created:** 2026-08-16 | **License:** LGPL-3.0
+- **Topics:** none listed
+- **What it is:** 雲の音 — A native music player for macOS and iOS, built with SwiftUI
+- **Growth:** averaging ~12 stars/day since launch.
+- **Link:** https://github.com/missuo/kumone
+
 
 ## Python
 
