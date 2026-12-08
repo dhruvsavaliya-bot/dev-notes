@@ -406,6 +406,7 @@
     "https://comonad.com/reader/2026/turbo-haskell/",
     "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
     "https://construct22.com/",
+    "https://contralabs.com/frontierdesign",
     "https://copperhead.sh/",
     "https://corgi.computer/",
     "https://cr.yp.to/2025/fil-c.html",
@@ -3294,6 +3295,7 @@
     "https://news.ycombinator.com/item?id=50554935",
     "https://news.ycombinator.com/item?id=50555002",
     "https://news.ycombinator.com/item?id=50556287",
+    "https://news.ycombinator.com/item?id=50558559",
     "https://news.ycombinator.com/item?id=50559719",
     "https://news.ycombinator.com/item?id=50563148",
     "https://news.ycombinator.com/item?id=50574412",
@@ -3874,12 +3876,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Lobsters Picks",
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Research Papers",
       "title": "LaVA: Flexible Machine Unlearning through Learnable...",
       "url": "http://arxiv.org/abs/2612.01098v1"
@@ -3931,6 +3927,12 @@
       "subcat": "Models & Datasets",
       "title": "Sentinel7/h3",
       "url": "https://huggingface.co/Sentinel7/h3"
+    },
+    {
+      "date": "2026-12-08",
+      "subcat": "Hacker News Picks",
+      "title": "Two stealth models just appeared on the leaderboard...",
+      "url": "https://news.ycombinator.com/item?id=50558559"
     }
   ]
 }

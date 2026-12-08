@@ -759,6 +759,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50728302
 - **Link:** https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
 
+**Added 2026-12-08**
+
+### [Two stealth models just appeared on the leaderboard, both ahead of Fable 5.2](https://contralabs.com/frontierdesign)
+- **Source:** contralabs.com | **Posted:** 2026-11-19 | **By:** cheptsov
+- **Community:** 153 points, 53 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50558559
+- **Link:** https://contralabs.com/frontierdesign
+
 
 ## Lobsters Picks
 
