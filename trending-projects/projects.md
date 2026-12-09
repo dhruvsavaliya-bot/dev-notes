@@ -1267,6 +1267,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~131 stars/day since launch.
 - **Link:** https://github.com/BryceYuuu/RUN
 
+**Added 2026-12-09**
+
+### [tylertms/Stela](https://github.com/tylertms/Stela)
+- **Stats:** 3,452 stars | 412 forks | 92 open issues
+- **Language:** N/A | **Created:** 2026-10-12 | **License:** None
+- **Topics:** none listed
+- **What it is:** A translation-based Apple Silicon layer for x86-64 PCs
+- **Growth:** averaging ~59 stars/day since launch.
+- **Link:** https://github.com/tylertms/Stela
+
 
 ## Web & Frontend
 
