@@ -1484,6 +1484,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/cljmxt/last_human_release_sqlite
 - **Link:** https://hackernoon.com/the-last-human-release-of-sqlite
 
+**Added 2026-12-09**
+
+### [Burnt TOAST](https://www.pgedge.com/blog/burnt-toast)
+- **Source:** www.pgedge.com | **Posted:** 2026-11-04 | **By:** fanf
+- **Community:** 17 score, 7 comments on Lobsters
+- **Tags:** databases
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dmpdid/burnt_toast
+- **Link:** https://www.pgedge.com/blog/burnt-toast
+
 
 ## Security
 

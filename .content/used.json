@@ -2214,6 +2214,7 @@
     "https://lobste.rs/s/dfieqa/bringing_uv_ty_together",
     "https://lobste.rs/s/dgvb5g/what_is_w2rt6byl5nf1opmc_com",
     "https://lobste.rs/s/dldhpw/rust_s_derive_often_implies_inline",
+    "https://lobste.rs/s/dmpdid/burnt_toast",
     "https://lobste.rs/s/dodzdb/highlights_from_i_spent_6_years",
     "https://lobste.rs/s/dpfpr3/goroutine_leak_profiles",
     "https://lobste.rs/s/dpvrbv/solid_2_0",
@@ -3788,6 +3789,7 @@
     "https://www.openwall.com/lists/oss-security/2026/11/25/9",
     "https://www.opsian.com/blog/javas-new-zgc-is-very-exciting/",
     "https://www.patrick-breyer.de/en/eu-parliament-greenlights-chat-control-1-0-breyer-our-children-lose-out/",
+    "https://www.pgedge.com/blog/burnt-toast",
     "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
     "https://www.php.net/archive/2026.php#2026-10-21-5",
     "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
@@ -3903,12 +3905,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "C++",
-      "title": "Eglantine-Community/Eglantine",
-      "url": "https://github.com/Eglantine-Community/Eglantine"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "AI & Machine Learning",
       "title": "moonoops/Droy",
       "url": "https://github.com/moonoops/Droy"
@@ -3960,6 +3956,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Were you notified by DoorDash about its...",
       "url": "https://news.ycombinator.com/item?id=50795410"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Lobsters Picks",
+      "title": "Burnt TOAST",
+      "url": "https://lobste.rs/s/dmpdid/burnt_toast"
     }
   ]
 }

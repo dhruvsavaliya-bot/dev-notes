@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2766 entries and counting** · Last updated: 2026-12-09
+**2767 entries and counting** · Last updated: 2026-12-09
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 567 |
 | [AI / LLM Notes](ai/notes.md) | 565 |
-| [Reading List](articles/reading-list.md) | 567 |
+| [Reading List](articles/reading-list.md) | 568 |
 | [Coding Tips](coding-tips/tips.md) | 568 |
 | [Language Notes](languages/notes.md) | 499 |
 
 ## Latest additions
 
+- **2026-12-09** · *Lobsters Picks* — [Burnt TOAST](https://lobste.rs/s/dmpdid/burnt_toast)
 - **2026-12-09** · *Show & Ask HN* — [Ask HN: Were you notified by DoorDash about its...](https://news.ycombinator.com/item?id=50795410)
 - **2026-12-09** · *AI & Machine Learning* — [prod-forge/backend](https://github.com/prod-forge/backend)
 - **2026-12-09** · *Lobsters Picks* — [The Last Human Release of SQLite](https://lobste.rs/s/cljmxt/last_human_release_sqlite)
 - **2026-12-09** · *Show & Ask HN* — [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
-- **2026-12-09** · *AI & Machine Learning* — [ntthanh2603/gemini-web-to-api](https://github.com/ntthanh2603/gemini-web-to-api)
 
 ## How it works
 
