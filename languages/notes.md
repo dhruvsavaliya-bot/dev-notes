@@ -127,6 +127,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/sebattfg/ZeroScript-Free
 
+**Added 2026-12-10**
+
+### [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh)
+- **Stats:** 883 stars | 128 forks | 24 open issues
+- **Language:** JavaScript | **Created:** 2026-08-19 | **License:** MIT
+- **Topics:** agent-skills, ai-agents, ai-novel-writing, ai-writing, creative-writing, deepseek
+- **What it is:** DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/zenstory-ai/oh-story-dsh
+
 
 ## Rust
 

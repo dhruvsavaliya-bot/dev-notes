@@ -1659,6 +1659,7 @@
     "https://github.com/zachlatta/freeflow",
     "https://github.com/zai-org/Open-AutoGLM",
     "https://github.com/zai-org/ZCode",
+    "https://github.com/zenstory-ai/oh-story-dsh",
     "https://github.com/zerx-lab/FluxDown",
     "https://github.com/zeusinsight/FinderSearch",
     "https://github.com/zhongerxin/Cowart",
@@ -3913,12 +3914,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "AI & Machine Learning",
-      "title": "prod-forge/backend",
-      "url": "https://github.com/prod-forge/backend"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Were you notified by DoorDash about its...",
       "url": "https://news.ycombinator.com/item?id=50795410"
@@ -3970,6 +3965,12 @@
       "subcat": "TypeScript",
       "title": "OpenBMB/StaffDeck",
       "url": "https://github.com/OpenBMB/StaffDeck"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "JavaScript",
+      "title": "zenstory-ai/oh-story-dsh",
+      "url": "https://github.com/zenstory-ai/oh-story-dsh"
     }
   ]
 }
