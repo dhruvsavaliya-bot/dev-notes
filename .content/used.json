@@ -1262,6 +1262,7 @@
     "https://github.com/geastack/examples",
     "https://github.com/genspark-ai/genoffice",
     "https://github.com/getmydia/mydia",
+    "https://github.com/gfire-sigs/gvx",
     "https://github.com/glanderness/BeefTV",
     "https://github.com/gmkurtzer/ginux",
     "https://github.com/golang/go/issues/45624",
@@ -3405,6 +3406,7 @@
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
     "https://news.ycombinator.com/item?id=50773852",
+    "https://news.ycombinator.com/item?id=50774390",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=50784883",
@@ -3915,12 +3917,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Lobsters Picks",
-      "title": "Burnt TOAST",
-      "url": "https://lobste.rs/s/dmpdid/burnt_toast"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "AI & Machine Learning",
       "title": "NIyueeE/ds-free-api",
       "url": "https://github.com/NIyueeE/ds-free-api"
@@ -3972,6 +3968,12 @@
       "subcat": "Research Papers",
       "title": "Closed Convex Hulls for Linear Integer-Real Arithmetic",
       "url": "http://arxiv.org/abs/2611.37457v1"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN:GVX - Unprivileged Linux Containers via...",
+      "url": "https://news.ycombinator.com/item?id=50774390"
     }
   ]
 }

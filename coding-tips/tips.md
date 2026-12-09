@@ -1375,6 +1375,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50808369
 - **Link:** https://news.ycombinator.com/item?id=50808369
 
+**Added 2026-12-10**
+
+### [Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)](https://github.com/gfire-sigs/gvx)
+- **Source:** github.com | **Posted:** 2026-12-05 | **By:** lemonmint
+- **Community:** 75 points, 16 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50774390
+- **Link:** https://github.com/gfire-sigs/gvx
+
 
 ## Productivity
 
