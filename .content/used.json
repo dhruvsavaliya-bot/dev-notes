@@ -172,6 +172,7 @@
     "http://arxiv.org/abs/2611.34617v1",
     "http://arxiv.org/abs/2611.35189v1",
     "http://arxiv.org/abs/2611.35585v1",
+    "http://arxiv.org/abs/2611.37457v1",
     "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38411v1",
     "http://arxiv.org/abs/2611.38568v1",
@@ -3914,12 +3915,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Were you notified by DoorDash about its...",
-      "url": "https://news.ycombinator.com/item?id=50795410"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "Lobsters Picks",
       "title": "Burnt TOAST",
       "url": "https://lobste.rs/s/dmpdid/burnt_toast"
@@ -3971,6 +3966,12 @@
       "subcat": "JavaScript",
       "title": "zenstory-ai/oh-story-dsh",
       "url": "https://github.com/zenstory-ai/oh-story-dsh"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Research Papers",
+      "title": "Closed Convex Hulls for Linear Integer-Real Arithmetic",
+      "url": "http://arxiv.org/abs/2611.37457v1"
     }
   ]
 }

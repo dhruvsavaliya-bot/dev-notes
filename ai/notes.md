@@ -684,6 +684,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.01098v1
 
+**Added 2026-12-10**
+
+### [Closed Convex Hulls for Linear Integer-Real Arithmetic](http://arxiv.org/abs/2611.37457v1)
+- **Authors:** Nicolas Koh, Zachary Kincaid
+- **Published:** 2026-11-27 | **Primary category:** cs.PL
+- **Categories:** cs.PL, cs.LO
+- **Abstract:** This paper tackles a foundational problem at the intersection of logic and geometry: given an existential formula $F$ in linear integer-real arithmetic, compute the closed convex hull of the set of models of $F$. We introduce an algorithm that learns the convex hull of a formula from models sampled by a satisfiability-modulo-theories solver. The key idea is the notion of a local abstraction operator, which generalizes a model relative to the input formula, enabling the algorithm to learn the con...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.37457v1
+
 
 ## Models & Datasets
 
