@@ -1686,6 +1686,7 @@
     "https://groups.google.com/g/golang-announce/c/PCoQcdxoScw",
     "https://guitarist.tools",
     "https://hackerbooks.org",
+    "https://hackernoon.com/the-last-human-release-of-sqlite",
     "https://hackertimes.ca/",
     "https://handwritten.blog/",
     "https://happihacking.com/blog/posts/2025/why_I_wrote_theBEAMBook/",
@@ -2197,6 +2198,7 @@
     "https://lobste.rs/s/cf8mdy/openldk_bringing_java_world_into_common",
     "https://lobste.rs/s/chypzr/death_comes_for_xslt",
     "https://lobste.rs/s/ckfcg1/advent_code_2026",
+    "https://lobste.rs/s/cljmxt/last_human_release_sqlite",
     "https://lobste.rs/s/cpf8w6/rust_for_cpython_python_language_summit",
     "https://lobste.rs/s/cquwex/flow_typing_new_lens_on_linearity",
     "https://lobste.rs/s/cqzwwg/london_meetup_nov_2026",
@@ -3899,12 +3901,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Lobsters Picks",
-      "title": "Document Everything",
-      "url": "https://lobste.rs/s/y9vqdq/document_everything"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Other Cool Projects",
       "title": "BryceYuuu/RUN",
       "url": "https://github.com/BryceYuuu/RUN"
@@ -3956,6 +3952,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Lobsters Picks",
+      "title": "The Last Human Release of SQLite",
+      "url": "https://lobste.rs/s/cljmxt/last_human_release_sqlite"
     }
   ]
 }

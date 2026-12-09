@@ -1474,6 +1474,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/z4rhlt/redict_is_deprecated
 - **Link:** https://redict.io/posts/2026-11-17-redict-deprecated/
 
+**Added 2026-12-09**
+
+### [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite)
+- **Source:** hackernoon.com | **Posted:** 2026-12-06 | **By:** ahobson
+- **Community:** 37 score, 29 comments on Lobsters
+- **Tags:** databases, person
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/cljmxt/last_human_release_sqlite
+- **Link:** https://hackernoon.com/the-last-human-release-of-sqlite
+
 
 ## Security
 
