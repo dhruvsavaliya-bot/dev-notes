@@ -716,6 +716,7 @@
     "https://developer.chrome.com/blog/jpeg-xl-in-chrome",
     "https://devicedaw.github.io/",
     "https://devlog.creusot.rs/v0-14-0/",
+    "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
     "https://discourse.imfreedom.org/t/pidgin-3-0-alpha-4-2-98-0-has-been-released/445",
     "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
     "https://divagr.com/blog/qwenputer",
@@ -2451,6 +2452,7 @@
     "https://lobste.rs/s/v3uidx/lock_your_github_actions",
     "https://lobste.rs/s/vbx0g4/look_at_datastar",
     "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for",
+    "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override",
     "https://lobste.rs/s/vghqe8/terminal2shell_critical_flaw_grants",
     "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
     "https://lobste.rs/s/vjmn84/decoherence_trap_when_ai_slop_drowns_out",
@@ -3919,12 +3921,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "TypeScript",
-      "title": "cloudflare/nimbus",
-      "url": "https://github.com/cloudflare/nimbus"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "Models & Datasets",
       "title": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
@@ -3976,6 +3972,12 @@
       "subcat": "Hacker News Picks",
       "title": "France bill would jail Monero and crypto-mixer users...",
       "url": "https://news.ycombinator.com/item?id=50826852"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Rust",
+      "title": "If you use Tokio, you should override the default...",
+      "url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
     }
   ]
 }

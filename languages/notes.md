@@ -314,6 +314,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025
 - **Link:** https://sunshowers.io/posts/on-poisoning/
 
+**Added 2026-12-10**
+
+### [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
+- **Source:** dial9-rs.github.io | **Posted:** 2026-12-07 | **By:** fanf
+- **Community:** 27 score, 13 comments on Lobsters
+- **Tags:** performance, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override
+- **Link:** https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/
+
 
 ## Go
 
