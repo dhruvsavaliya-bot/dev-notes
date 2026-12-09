@@ -1366,6 +1366,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50795410
 - **Link:** https://news.ycombinator.com/item?id=50795410
 
+**Added 2026-12-09**
+
+### [Ask HN: How do I make less mistakes?](https://news.ycombinator.com/item?id=50808369)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-08 | **By:** codingrightnow
+- **Community:** 96 points, 125 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50808369
+- **Link:** https://news.ycombinator.com/item?id=50808369
+
 
 ## Productivity
 

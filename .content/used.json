@@ -3408,6 +3408,7 @@
     "https://news.ycombinator.com/item?id=50796504",
     "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=50798828",
+    "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3908,12 +3909,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Lobsters Picks",
-      "title": "Redict is deprecated",
-      "url": "https://lobste.rs/s/z4rhlt/redict_is_deprecated"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "AI & Machine Learning",
       "title": "ntthanh2603/gemini-web-to-api",
       "url": "https://github.com/ntthanh2603/gemini-web-to-api"
@@ -3965,6 +3960,12 @@
       "subcat": "Models & Datasets",
       "title": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: How do I make less mistakes?",
+      "url": "https://news.ycombinator.com/item?id=50808369"
     }
   ]
 }
