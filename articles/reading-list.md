@@ -1464,6 +1464,16 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/y9vqdq/document_everything
 - **Link:** https://gracefulliberty.com/articles/document-everything/
 
+**Added 2026-12-09**
+
+### [Redict is deprecated](https://redict.io/posts/2026-11-17-redict-deprecated/)
+- **Source:** redict.io | **Posted:** 2026-11-17 | **By:** val
+- **Community:** 78 score, 10 comments on Lobsters
+- **Tags:** databases
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/z4rhlt/redict_is_deprecated
+- **Link:** https://redict.io/posts/2026-11-17-redict-deprecated/
+
 
 ## Security
 

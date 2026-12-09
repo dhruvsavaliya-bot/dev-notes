@@ -2495,6 +2495,7 @@
     "https://lobste.rs/s/yxnovw/end_end_encrypted_relays_for_ocapn",
     "https://lobste.rs/s/yxuvie/alpinebsd",
     "https://lobste.rs/s/yxvn7j/fixing_webkit_bug_see_if_promises_are_made",
+    "https://lobste.rs/s/z4rhlt/redict_is_deprecated",
     "https://lobste.rs/s/z8f3vz/type_inference_narrowing_with_reverse",
     "https://lobste.rs/s/zftely/qwenputer_fully_functioning",
     "https://lobste.rs/s/zingk1/announcing_net_11",
@@ -3505,6 +3506,7 @@
     "https://ratfactor.com/cards/git-commit-size",
     "https://ratfactor.com/cards/hello-baochip",
     "https://rdmsr.github.io/writing/turnstiles/",
+    "https://redict.io/posts/2026-11-17-redict-deprecated/",
     "https://refactoringenglish.com/blog/anti-patterns-software-blogging/",
     "https://refactoringenglish.com/blog/tech-stack-first-book/",
     "https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/",
@@ -3895,12 +3897,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Swift",
-      "title": "missuo/kumone",
-      "url": "https://github.com/missuo/kumone"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "AI & Machine Learning",
       "title": "miqdadbadjuber/anti-slop",
       "url": "https://github.com/miqdadbadjuber/anti-slop"
@@ -3952,6 +3948,12 @@
       "subcat": "AI & Machine Learning",
       "title": "maomada/KubeAtlas",
       "url": "https://github.com/maomada/KubeAtlas"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Lobsters Picks",
+      "title": "Redict is deprecated",
+      "url": "https://lobste.rs/s/z4rhlt/redict_is_deprecated"
     }
   ]
 }
