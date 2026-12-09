@@ -1422,6 +1422,7 @@
     "https://github.com/nodes-app/swift-markdown-engine",
     "https://github.com/noonghunna/club-3090",
     "https://github.com/nthnclrk/CleanFrame",
+    "https://github.com/ntthanh2603/gemini-web-to-api",
     "https://github.com/nullmoth/nvidia-macos-driver",
     "https://github.com/nv-tlabs/PiD",
     "https://github.com/nvdriver/nvdriver",
@@ -3897,12 +3898,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "AI & Machine Learning",
-      "title": "miqdadbadjuber/anti-slop",
-      "url": "https://github.com/miqdadbadjuber/anti-slop"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Career & Craft",
       "title": "Everyone Is Building AI to Replace Developers. Nobody...",
       "url": "https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o"
@@ -3954,6 +3949,12 @@
       "subcat": "Lobsters Picks",
       "title": "Redict is deprecated",
       "url": "https://lobste.rs/s/z4rhlt/redict_is_deprecated"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "AI & Machine Learning",
+      "title": "ntthanh2603/gemini-web-to-api",
+      "url": "https://github.com/ntthanh2603/gemini-web-to-api"
     }
   ]
 }

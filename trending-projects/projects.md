@@ -734,6 +734,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/maomada/KubeAtlas
 
+**Added 2026-12-09**
+
+### [ntthanh2603/gemini-web-to-api](https://github.com/ntthanh2603/gemini-web-to-api)
+- **Stats:** 720 stars | 189 forks | 0 open issues
+- **Language:** Go | **Created:** 2025-12-31 | **License:** MIT
+- **Topics:** ai, api, chatbot, claude, docker, fiber-framework
+- **What it is:** ✨Reverse-engineered API for Gemini web app. It can be used as a genuine API key from OpenAI, Gemini, and Claude.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/ntthanh2603/gemini-web-to-api
+
 
 ## Other Cool Projects
 
