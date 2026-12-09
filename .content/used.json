@@ -963,6 +963,7 @@
     "https://github.com/MusicTribeOpenSource/0700-AAM",
     "https://github.com/N4darae/anti-mage",
     "https://github.com/N4darae/shrt",
+    "https://github.com/NIyueeE/ds-free-api",
     "https://github.com/NVIDIA-Omniverse/usd-brep",
     "https://github.com/NVIDIA/cuml",
     "https://github.com/NVlabs/SoL-Pi",
@@ -3905,12 +3906,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "AI & Machine Learning",
-      "title": "moonoops/Droy",
-      "url": "https://github.com/moonoops/Droy"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "Models & Datasets",
       "title": "Quran-Lab/quran-tajweed-phonetics",
       "url": "https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics"
@@ -3962,6 +3957,12 @@
       "subcat": "Lobsters Picks",
       "title": "Burnt TOAST",
       "url": "https://lobste.rs/s/dmpdid/burnt_toast"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "AI & Machine Learning",
+      "title": "NIyueeE/ds-free-api",
+      "url": "https://github.com/NIyueeE/ds-free-api"
     }
   ]
 }

@@ -754,6 +754,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/prod-forge/backend
 
+**Added 2026-12-09**
+
+### [NIyueeE/ds-free-api](https://github.com/NIyueeE/ds-free-api)
+- **Stats:** 880 stars | 200 forks | 10 open issues
+- **Language:** Rust | **Created:** 2026-03-21 | **License:** GPL-3.0
+- **Topics:** api, api-proxy, claude-api, deepseek-api, freeapi, openai-api
+- **What it is:** DeepSeek网页端API代理，支持OpenAI与Anthropic兼容接口 | OpenAI & Anthropic compatible API proxy for DeepSeek web
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/NIyueeE/ds-free-api
+
 
 ## Other Cool Projects
 
