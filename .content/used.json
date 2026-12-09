@@ -1478,6 +1478,7 @@
     "https://github.com/pollen-robotics/microduck",
     "https://github.com/postmanlabs/postman-app-support/issues/14370",
     "https://github.com/privastead/privastead",
+    "https://github.com/prod-forge/backend",
     "https://github.com/punkpeye/awesome-remote-mcp-servers",
     "https://github.com/qingchencloud/clawpanel",
     "https://github.com/qingjian-team/qingjian",
@@ -3901,12 +3902,6 @@
   "recent": [
     {
       "date": "2026-12-08",
-      "subcat": "Other Cool Projects",
-      "title": "BryceYuuu/RUN",
-      "url": "https://github.com/BryceYuuu/RUN"
-    },
-    {
-      "date": "2026-12-08",
       "subcat": "Lobsters Picks",
       "title": "The Tech Stack for My First Book",
       "url": "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
@@ -3958,6 +3953,12 @@
       "subcat": "Lobsters Picks",
       "title": "The Last Human Release of SQLite",
       "url": "https://lobste.rs/s/cljmxt/last_human_release_sqlite"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "AI & Machine Learning",
+      "title": "prod-forge/backend",
+      "url": "https://github.com/prod-forge/backend"
     }
   ]
 }

@@ -744,6 +744,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/ntthanh2603/gemini-web-to-api
 
+**Added 2026-12-09**
+
+### [prod-forge/backend](https://github.com/prod-forge/backend)
+- **Stats:** 484 stars | 30 forks | 16 open issues
+- **Language:** TypeScript | **Created:** 2026-03-05 | **License:** MIT
+- **Topics:** api, architecture, architecture-api, aws, backend, ci-cd
+- **What it is:** Prod Forge is an open-source reference that shows how to build and operate a production-ready system: AI-assisted development, quality gates, CI/CD, infrastructure, observability, migrations, and rollback.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/prod-forge/backend
+
 
 ## Other Cool Projects
 
