@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2773 entries and counting** · Last updated: 2026-12-09
+**2774 entries and counting** · Last updated: 2026-12-09
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 566 |
 | [Reading List](articles/reading-list.md) | 569 |
 | [Coding Tips](coding-tips/tips.md) | 569 |
-| [Language Notes](languages/notes.md) | 500 |
+| [Language Notes](languages/notes.md) | 501 |
 
 ## Latest additions
 
+- **2026-12-09** · *TypeScript* — [OpenBMB/StaffDeck](https://github.com/OpenBMB/StaffDeck)
 - **2026-12-09** · *Other Cool Projects* — [tylertms/Stela](https://github.com/tylertms/Stela)
 - **2026-12-09** · *Lobsters Picks* — [Gdels letter to von Neumann (1956)](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956)
 - **2026-12-09** · *Show & Ask HN* — [Ask HN: How do I make less mistakes?](https://news.ycombinator.com/item?id=50808369)
 - **2026-12-09** · *Models & Datasets* — [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
-- **2026-12-09** · *TypeScript* — [cloudflare/nimbus](https://github.com/cloudflare/nimbus)
 
 ## How it works
 

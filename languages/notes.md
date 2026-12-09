@@ -684,6 +684,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~11 stars/day since launch.
 - **Link:** https://github.com/cloudflare/nimbus
 
+**Added 2026-12-09**
+
+### [OpenBMB/StaffDeck](https://github.com/OpenBMB/StaffDeck)
+- **Stats:** 2,405 stars | 446 forks | 24 open issues
+- **Language:** TypeScript | **Created:** 2026-07-13 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** Enterprise Digital Employee Platform
+- **Growth:** averaging ~16 stars/day since launch.
+- **Link:** https://github.com/OpenBMB/StaffDeck
+
 
 ## C++
 

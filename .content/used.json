@@ -975,6 +975,7 @@
     "https://github.com/NomaDamas/k-skill",
     "https://github.com/Nyxera0x/cutaway",
     "https://github.com/OmniJev/Flide",
+    "https://github.com/OpenBMB/StaffDeck",
     "https://github.com/OpenMili/aimili-vpngate",
     "https://github.com/OpenNHP/opennhp",
     "https://github.com/OpenWAM-Official/OpenWAM",
@@ -3912,12 +3913,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Lobsters Picks",
-      "title": "The Last Human Release of SQLite",
-      "url": "https://lobste.rs/s/cljmxt/last_human_release_sqlite"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "AI & Machine Learning",
       "title": "prod-forge/backend",
       "url": "https://github.com/prod-forge/backend"
@@ -3969,6 +3964,12 @@
       "subcat": "Other Cool Projects",
       "title": "tylertms/Stela",
       "url": "https://github.com/tylertms/Stela"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "TypeScript",
+      "title": "OpenBMB/StaffDeck",
+      "url": "https://github.com/OpenBMB/StaffDeck"
     }
   ]
 }
