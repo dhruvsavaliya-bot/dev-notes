@@ -1494,6 +1494,18 @@ I'm working on some supplementary materials for a course I'm TAing, my universit
 - **Discussion:** https://lobste.rs/s/dmpdid/burnt_toast
 - **Link:** https://www.pgedge.com/blog/burnt-toast
 
+**Added 2026-12-09**
+
+### [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
+- **Source:** www.cs.cmu.edu | **Posted:** 2026-12-07 | **By:** artem
+- **Community:** 40 score, 19 comments on Lobsters
+- **Tags:** math, pdf
+- **Summary:** “Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to
+choose the natural number n so large that when the machine does not deliver a result, it makes
+no sense to think more about the problem”
+- **Discussion:** https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956
+- **Link:** https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf
+
 
 ## Security
 
