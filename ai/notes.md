@@ -1455,6 +1455,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics
 
+**Added 2026-12-09**
+
+### [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+- **Stats:** 4,160 likes | 382,728 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-11-17
+- **Tags:** transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/thinkingmachines/Inkling-2-Mini
+
 
 ## LLMs
 

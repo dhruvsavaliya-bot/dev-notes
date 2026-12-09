@@ -1999,6 +1999,7 @@
     "https://huggingface.co/tencent/Hy3",
     "https://huggingface.co/thejagstudio/tessera-small",
     "https://huggingface.co/thinkingmachines/Inkling",
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "https://huggingface.co/thinkingmachines/Inkling-Small",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
@@ -3907,12 +3908,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "AI & Machine Learning",
-      "title": "maomada/KubeAtlas",
-      "url": "https://github.com/maomada/KubeAtlas"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "Lobsters Picks",
       "title": "Redict is deprecated",
       "url": "https://lobste.rs/s/z4rhlt/redict_is_deprecated"
@@ -3964,6 +3959,12 @@
       "subcat": "TypeScript",
       "title": "cloudflare/nimbus",
       "url": "https://github.com/cloudflare/nimbus"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Models & Datasets",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     }
   ]
 }

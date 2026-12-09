@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2769 entries and counting** · Last updated: 2026-12-09
+**2770 entries and counting** · Last updated: 2026-12-09
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 568 |
-| [AI / LLM Notes](ai/notes.md) | 565 |
+| [AI / LLM Notes](ai/notes.md) | 566 |
 | [Reading List](articles/reading-list.md) | 568 |
 | [Coding Tips](coding-tips/tips.md) | 568 |
 | [Language Notes](languages/notes.md) | 500 |
 
 ## Latest additions
 
+- **2026-12-09** · *Models & Datasets* — [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
 - **2026-12-09** · *TypeScript* — [cloudflare/nimbus](https://github.com/cloudflare/nimbus)
 - **2026-12-09** · *AI & Machine Learning* — [NIyueeE/ds-free-api](https://github.com/NIyueeE/ds-free-api)
 - **2026-12-09** · *Lobsters Picks* — [Burnt TOAST](https://lobste.rs/s/dmpdid/burnt_toast)
 - **2026-12-09** · *Show & Ask HN* — [Ask HN: Were you notified by DoorDash about its...](https://news.ycombinator.com/item?id=50795410)
-- **2026-12-09** · *AI & Machine Learning* — [prod-forge/backend](https://github.com/prod-forge/backend)
 
 ## How it works
 
