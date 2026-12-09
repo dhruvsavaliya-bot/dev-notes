@@ -3400,6 +3400,7 @@
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
+    "https://news.ycombinator.com/item?id=50795410",
     "https://news.ycombinator.com/item?id=50796504",
     "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=50798828",
@@ -3901,12 +3902,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-08",
-      "subcat": "Lobsters Picks",
-      "title": "The Tech Stack for My First Book",
-      "url": "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
-    },
-    {
       "date": "2026-12-09",
       "subcat": "C++",
       "title": "Eglantine-Community/Eglantine",
@@ -3959,6 +3954,12 @@
       "subcat": "AI & Machine Learning",
       "title": "prod-forge/backend",
       "url": "https://github.com/prod-forge/backend"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Were you notified by DoorDash about its...",
+      "url": "https://news.ycombinator.com/item?id=50795410"
     }
   ]
 }
