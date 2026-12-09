@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2777 entries and counting** · Last updated: 2026-12-10
+**2778 entries and counting** · Last updated: 2026-12-10
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 569 |
 | [AI / LLM Notes](ai/notes.md) | 567 |
-| [Reading List](articles/reading-list.md) | 569 |
+| [Reading List](articles/reading-list.md) | 570 |
 | [Coding Tips](coding-tips/tips.md) | 570 |
 | [Language Notes](languages/notes.md) | 502 |
 
 ## Latest additions
 
+- **2026-12-10** · *Hacker News Picks* — [France bill would jail Monero and crypto-mixer users...](https://news.ycombinator.com/item?id=50826852)
 - **2026-12-10** · *Show & Ask HN* — [Show HN:GVX - Unprivileged Linux Containers via...](https://news.ycombinator.com/item?id=50774390)
 - **2026-12-10** · *Research Papers* — [Closed Convex Hulls for Linear Integer-Real Arithmetic](http://arxiv.org/abs/2611.37457v1)
 - **2026-12-10** · *JavaScript* — [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh)
 - **2026-12-09** · *TypeScript* — [OpenBMB/StaffDeck](https://github.com/OpenBMB/StaffDeck)
-- **2026-12-09** · *Other Cool Projects* — [tylertms/Stela](https://github.com/tylertms/Stela)
 
 ## How it works
 

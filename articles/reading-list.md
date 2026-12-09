@@ -777,6 +777,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50504718
 - **Link:** https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists
 
+**Added 2026-12-10**
+
+### [France bill would jail Monero and crypto-mixer users for five years](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
+- **Source:** www.msn.com | **Posted:** 2026-12-09 | **By:** privacyishuman
+- **Community:** 144 points, 117 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50826852
+- **Link:** https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s
+
 
 ## Lobsters Picks
 

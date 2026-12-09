@@ -3417,6 +3417,7 @@
     "https://news.ycombinator.com/item?id=50798828",
     "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
+    "https://news.ycombinator.com/item?id=50826852",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3777,6 +3778,7 @@
     "https://www.minimax.io/blog/minimax-m31f",
     "https://www.mixedbread.com/blog/toast-1",
     "https://www.mixfont.com/experiments/decoy-font",
+    "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
     "https://www.nasa.gov/press-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon",
     "https://www.nature.com/articles/d41586-023-02585-7",
     "https://www.naut.ca/blog/2026/11/05/the-hackintosh-reborn-with-ai/",
@@ -3917,12 +3919,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "AI & Machine Learning",
-      "title": "NIyueeE/ds-free-api",
-      "url": "https://github.com/NIyueeE/ds-free-api"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "TypeScript",
       "title": "cloudflare/nimbus",
       "url": "https://github.com/cloudflare/nimbus"
@@ -3974,6 +3970,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN:GVX - Unprivileged Linux Containers via...",
       "url": "https://news.ycombinator.com/item?id=50774390"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Hacker News Picks",
+      "title": "France bill would jail Monero and crypto-mixer users...",
+      "url": "https://news.ycombinator.com/item?id=50826852"
     }
   ]
 }
