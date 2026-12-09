@@ -1171,6 +1171,7 @@
     "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
     "https://github.com/cloudflare/kitesurf",
+    "https://github.com/cloudflare/nimbus",
     "https://github.com/cloudflare/security-audit-skill",
     "https://github.com/cocojojo5213/Dev-Janitor",
     "https://github.com/coder/boo",
@@ -3906,12 +3907,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Models & Datasets",
-      "title": "Quran-Lab/quran-tajweed-phonetics",
-      "url": "https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "AI & Machine Learning",
       "title": "maomada/KubeAtlas",
       "url": "https://github.com/maomada/KubeAtlas"
@@ -3963,6 +3958,12 @@
       "subcat": "AI & Machine Learning",
       "title": "NIyueeE/ds-free-api",
       "url": "https://github.com/NIyueeE/ds-free-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subcat": "TypeScript",
+      "title": "cloudflare/nimbus",
+      "url": "https://github.com/cloudflare/nimbus"
     }
   ]
 }

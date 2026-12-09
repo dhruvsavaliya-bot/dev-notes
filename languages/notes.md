@@ -674,6 +674,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/Leonxlnx/tastecode
 
+**Added 2026-12-09**
+
+### [cloudflare/nimbus](https://github.com/cloudflare/nimbus)
+- **Stats:** 1,811 stars | 66 forks | 21 open issues
+- **Language:** TypeScript | **Created:** 2026-07-09 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Docs for humans and agents, built on Astro
+- **Growth:** averaging ~11 stars/day since launch.
+- **Link:** https://github.com/cloudflare/nimbus
+
 
 ## C++
 
