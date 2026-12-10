@@ -1070,6 +1070,7 @@
     "https://github.com/Yu9191/wloc",
     "https://github.com/Zeejay0/gathered-scenes-zine-skill",
     "https://github.com/Zesty0wl/mac-performance-monitor",
+    "https://github.com/ZiChuanLan/freebie-radar",
     "https://github.com/ZigEmbeddedGroup/microzig",
     "https://github.com/ZigaoWang/zigzag",
     "https://github.com/Zleap-AI/SAG",
@@ -3927,12 +3928,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-09",
-      "subcat": "TypeScript",
-      "title": "OpenBMB/StaffDeck",
-      "url": "https://github.com/OpenBMB/StaffDeck"
-    },
-    {
       "date": "2026-12-10",
       "subcat": "JavaScript",
       "title": "zenstory-ai/oh-story-dsh",
@@ -3985,6 +3980,12 @@
       "subcat": "PHP",
       "title": "Paprika Powers This Village in Serbia",
       "url": "https://news.ycombinator.com/item?id=50690049"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "AI & Machine Learning",
+      "title": "ZiChuanLan/freebie-radar",
+      "url": "https://github.com/ZiChuanLan/freebie-radar"
     }
   ]
 }

@@ -764,6 +764,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/NIyueeE/ds-free-api
 
+**Added 2026-12-10**
+
+### [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)
+- **Stats:** 5,376 stars | 660 forks | 0 open issues
+- **Language:** TypeScript | **Created:** 2026-11-12 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
+- **Growth:** averaging ~192 stars/day since launch.
+- **Link:** https://github.com/ZiChuanLan/freebie-radar
+
 
 ## Other Cool Projects
 
