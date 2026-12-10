@@ -784,6 +784,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~48 stars/day since launch.
 - **Link:** https://github.com/truefoundry/trueforge
 
+**Added 2026-12-10**
+
+### [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot)
+- **Stats:** 10,210 stars | 1,032 forks | 533 open issues
+- **Language:** JavaScript | **Created:** 2026-10-07 | **License:** Apache-2.0
+- **Topics:** bot, deepseek-harness, dsh-plugin, multi-agent
+- **What it is:** A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
+- **Growth:** averaging ~159 stars/day since launch.
+- **Link:** https://github.com/Fei-Craft/DS-Bot
+
 
 ## Other Cool Projects
 

@@ -868,6 +868,7 @@
     "https://github.com/FalkorDB/FalkorDB",
     "https://github.com/FareedKhan-dev/kimi-k3-in-c",
     "https://github.com/Fei-Away/Codex-Dream-Skin",
+    "https://github.com/Fei-Craft/DS-Bot",
     "https://github.com/Fei2411/DS-Bot",
     "https://github.com/Fervent-Tempo/AF-Media-Bar",
     "https://github.com/Flaminis/Dalaran",
@@ -3943,12 +3944,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Lobsters Picks",
-      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
-      "url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "PHP",
       "title": "Huang says he had security clearance but did not...",
       "url": "https://news.ycombinator.com/item?id=50750642"
@@ -4000,6 +3995,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are the best resources/examples for...",
       "url": "https://news.ycombinator.com/item?id=50820868"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "AI & Machine Learning",
+      "title": "Fei-Craft/DS-Bot",
+      "url": "https://github.com/Fei-Craft/DS-Bot"
     }
   ]
 }
