@@ -3430,6 +3430,7 @@
     "https://news.ycombinator.com/item?id=50796504",
     "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=50798828",
+    "https://news.ycombinator.com/item?id=50805617",
     "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
     "https://news.ycombinator.com/item?id=50822944",
@@ -3938,12 +3939,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Developer Tools",
-      "title": "flectar/mail",
-      "url": "https://github.com/flectar/mail"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Lobsters Picks",
       "title": "Making rustc faster with TPDE",
       "url": "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
@@ -3995,6 +3990,12 @@
       "subcat": "Lobsters Picks",
       "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
       "url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617"
     }
   ]
 }
