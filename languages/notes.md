@@ -447,6 +447,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50642086
 - **Link:** https://github.com/google-research/google-research/tree/master/cogentic_research_papers
 
+**Added 2026-12-10**
+
+### [Paprika Powers This Village in Serbia](https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html)
+- **Source:** www.nytimes.com | **Posted:** 2026-11-29 | **By:** mooreds
+- **Community:** 147 points, 79 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50690049
+- **Link:** https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
+
 
 ## Java
 

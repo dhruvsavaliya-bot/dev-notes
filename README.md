@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2782 entries and counting** · Last updated: 2026-12-10
+**2783 entries and counting** · Last updated: 2026-12-10
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 567 |
 | [Reading List](articles/reading-list.md) | 571 |
 | [Coding Tips](coding-tips/tips.md) | 570 |
-| [Language Notes](languages/notes.md) | 504 |
+| [Language Notes](languages/notes.md) | 505 |
 
 ## Latest additions
 
+- **2026-12-10** · *PHP* — [Paprika Powers This Village in Serbia](https://news.ycombinator.com/item?id=50690049)
 - **2026-12-10** · *Lobsters Picks* — [Making rustc faster with TPDE](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde)
 - **2026-12-10** · *Developer Tools* — [flectar/mail](https://github.com/flectar/mail)
 - **2026-12-10** · *PHP* — [Google releases Cogentic papers on integer...](https://news.ycombinator.com/item?id=50642086)
 - **2026-12-10** · *Rust* — [If you use Tokio, you should override the default...](https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override)
-- **2026-12-10** · *Hacker News Picks* — [France bill would jail Monero and crypto-mixer users...](https://news.ycombinator.com/item?id=50826852)
 
 ## How it works
 

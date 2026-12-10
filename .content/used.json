@@ -3390,6 +3390,7 @@
     "https://news.ycombinator.com/item?id=50682432",
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
+    "https://news.ycombinator.com/item?id=50690049",
     "https://news.ycombinator.com/item?id=50693207",
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
@@ -3804,6 +3805,7 @@
     "https://www.nytimes.com/2026/09/30/technology/william-draper-dead.html",
     "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
     "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
+    "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
     "https://www.oist.jp/news-center/news/2026/9/18/new-form-plastic-pollution-discovered-shores-vulnerable-coral-reefs",
     "https://www.onirom.fr/wiki/codegolf/x-87/",
     "https://www.openbsd.org/80.html",
@@ -3926,12 +3928,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Other Cool Projects",
-      "title": "tylertms/Stela",
-      "url": "https://github.com/tylertms/Stela"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "TypeScript",
       "title": "OpenBMB/StaffDeck",
       "url": "https://github.com/OpenBMB/StaffDeck"
@@ -3983,6 +3979,12 @@
       "subcat": "Lobsters Picks",
       "title": "Making rustc faster with TPDE",
       "url": "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "PHP",
+      "title": "Paprika Powers This Village in Serbia",
+      "url": "https://news.ycombinator.com/item?id=50690049"
     }
   ]
 }
