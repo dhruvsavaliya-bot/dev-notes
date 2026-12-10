@@ -1515,6 +1515,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956
 - **Link:** https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf
 
+**Added 2026-12-10**
+
+### [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
+- **Source:** technop.org | **Posted:** 2026-12-08 | **By:** itamarst
+- **Community:** 59 score, 31 comments on Lobsters
+- **Tags:** performance, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde
+- **Link:** https://technop.org/blog/tpde/
+
 
 ## Security
 
