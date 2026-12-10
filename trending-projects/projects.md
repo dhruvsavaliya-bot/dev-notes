@@ -1593,6 +1593,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~54 stars/day since launch.
 - **Link:** https://github.com/relithlab/appkin
 
+**Added 2026-12-10**
+
+### [flectar/mail](https://github.com/flectar/mail)
+- **Stats:** 3,821 stars | 338 forks | 65 open issues
+- **Language:** Rust | **Created:** 2026-09-03 | **License:** AGPL-3.0
+- **Topics:** android, caldav, calendar, contacts, cross-platform, desktop-app
+- **What it is:** Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+- **Growth:** averaging ~38 stars/day since launch.
+- **Link:** https://github.com/flectar/mail
+
 
 ## Backend & Infrastructure
 
