@@ -3413,6 +3413,7 @@
     "https://news.ycombinator.com/item?id=50742379",
     "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
+    "https://news.ycombinator.com/item?id=50750642",
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
     "https://news.ycombinator.com/item?id=50773852",
@@ -3808,6 +3809,7 @@
     "https://www.nytimes.com/2026/09/30/technology/william-draper-dead.html",
     "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
     "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
+    "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
     "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
     "https://www.oist.jp/news-center/news/2026/9/18/new-form-plastic-pollution-discovered-shores-vulnerable-coral-reefs",
     "https://www.onirom.fr/wiki/codegolf/x-87/",
@@ -3931,12 +3933,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Research Papers",
-      "title": "Closed Convex Hulls for Linear Integer-Real Arithmetic",
-      "url": "http://arxiv.org/abs/2611.37457v1"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Show & Ask HN",
       "title": "Show HN:GVX - Unprivileged Linux Containers via...",
       "url": "https://news.ycombinator.com/item?id=50774390"
@@ -3988,6 +3984,12 @@
       "subcat": "Lobsters Picks",
       "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
       "url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "PHP",
+      "title": "Huang says he had security clearance but did not...",
+      "url": "https://news.ycombinator.com/item?id=50750642"
     }
   ]
 }

@@ -456,6 +456,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50690049
 - **Link:** https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
 
+**Added 2026-12-10**
+
+### [Huang says he had security clearance but did not report his affair](https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html)
+- **Source:** www.nytimes.com | **Posted:** 2026-12-03 | **By:** cdrnsf
+- **Community:** 91 points, 1 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50750642
+- **Link:** https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html
+
 
 ## Java
 
