@@ -1297,6 +1297,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~59 stars/day since launch.
 - **Link:** https://github.com/tylertms/Stela
 
+**Added 2026-12-10**
+
+### [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel)
+- **Stats:** 2,235 stars | 188 forks | 267 open issues
+- **Language:** C++ | **Created:** 2026-08-02 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+- **Growth:** averaging ~17 stars/day since launch.
+- **Link:** https://github.com/noctalia-dev/umbriel
+
 
 ## Web & Frontend
 

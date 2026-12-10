@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2791 entries and counting** · Last updated: 2026-12-10
+**2792 entries and counting** · Last updated: 2026-12-10
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 573 |
+| [Trending Projects](trending-projects/projects.md) | 574 |
 | [AI / LLM Notes](ai/notes.md) | 567 |
 | [Reading List](articles/reading-list.md) | 573 |
 | [Coding Tips](coding-tips/tips.md) | 572 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-10** · *Other Cool Projects* — [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel)
 - **2026-12-10** · *Show & Ask HN* — [Tell HN: Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
 - **2026-12-10** · *Lobsters Picks* — [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680)
 - **2026-12-10** · *Developer Tools* — [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune)
 - **2026-12-10** · *Show & Ask HN* — [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
-- **2026-12-10** · *AI & Machine Learning* — [truefoundry/trueforge](https://github.com/truefoundry/trueforge)
 
 ## How it works
 

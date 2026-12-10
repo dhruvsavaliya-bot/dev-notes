@@ -1429,6 +1429,7 @@
     "https://github.com/nirholas/cryptocurrency.cv",
     "https://github.com/noahdunnagan/mcopt",
     "https://github.com/noctalia-dev/noctalia-greeter",
+    "https://github.com/noctalia-dev/umbriel",
     "https://github.com/nodes-app/swift-markdown-engine",
     "https://github.com/noonghunna/club-3090",
     "https://github.com/nthnclrk/CleanFrame",
@@ -3939,12 +3940,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Lobsters Picks",
-      "title": "Making rustc faster with TPDE",
-      "url": "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "PHP",
       "title": "Paprika Powers This Village in Serbia",
       "url": "https://news.ycombinator.com/item?id=50690049"
@@ -3996,6 +3991,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Other Cool Projects",
+      "title": "noctalia-dev/umbriel",
+      "url": "https://github.com/noctalia-dev/umbriel"
     }
   ]
 }
