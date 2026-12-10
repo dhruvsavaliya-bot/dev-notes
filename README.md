@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2784 entries and counting** · Last updated: 2026-12-10
+**2785 entries and counting** · Last updated: 2026-12-10
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 571 |
 | [AI / LLM Notes](ai/notes.md) | 567 |
-| [Reading List](articles/reading-list.md) | 571 |
+| [Reading List](articles/reading-list.md) | 572 |
 | [Coding Tips](coding-tips/tips.md) | 570 |
 | [Language Notes](languages/notes.md) | 505 |
 
 ## Latest additions
 
+- **2026-12-10** · *Lobsters Picks* — [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim)
 - **2026-12-10** · *AI & Machine Learning* — [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)
 - **2026-12-10** · *PHP* — [Paprika Powers This Village in Serbia](https://news.ycombinator.com/item?id=50690049)
 - **2026-12-10** · *Lobsters Picks* — [Making rustc faster with TPDE](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde)
 - **2026-12-10** · *Developer Tools* — [flectar/mail](https://github.com/flectar/mail)
-- **2026-12-10** · *PHP* — [Google releases Cogentic papers on integer...](https://news.ycombinator.com/item?id=50642086)
 
 ## How it works
 

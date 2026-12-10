@@ -1525,6 +1525,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde
 - **Link:** https://technop.org/blog/tpde/
 
+**Added 2026-12-10**
+
+### [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
+- **Source:** neovim.io | **Posted:** 2026-12-09 | **By:** lukasmwerner
+- **Community:** 49 score, 10 comments on Lobsters
+- **Tags:** editors
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim
+- **Link:** https://neovim.io/news/release-0.13/
+
 
 ## Security
 

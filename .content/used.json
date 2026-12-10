@@ -2204,6 +2204,7 @@
     "https://lobste.rs/s/c0yniy/stalwart_v1_0_fastest_mail_server_on",
     "https://lobste.rs/s/c2ouz0/2026_is_exciting_year_for_rust_compiler_me",
     "https://lobste.rs/s/cajuq6/python_s_experimental_jit_be_removed",
+    "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
     "https://lobste.rs/s/ccnirb/there_are_only_twelve_4x4_sudokus_cool",
     "https://lobste.rs/s/cd5gdk/i_got_targeted_trying_get_your",
     "https://lobste.rs/s/cdnepk/passkeys_attestation_trap",
@@ -2588,6 +2589,7 @@
     "https://nedbatchelder.com/blog/202608/micro_language_implementation_calcium",
     "https://neil.fraser.name/news/2026/09/03/",
     "https://nemin.hu/llm-letter/index.html",
+    "https://neovim.io/news/release-0.13/",
     "https://news.cornell.edu/stories/2026/11/data-centers-need-power-lower-income-rural-residents-pay-price",
     "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
     "https://news.mit.edu/2026/mit-class-project-turns-into-fda-cleared-treatment-for-tremors-1002",
@@ -3929,12 +3931,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "JavaScript",
-      "title": "zenstory-ai/oh-story-dsh",
-      "url": "https://github.com/zenstory-ai/oh-story-dsh"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Research Papers",
       "title": "Closed Convex Hulls for Linear Integer-Real Arithmetic",
       "url": "http://arxiv.org/abs/2611.37457v1"
@@ -3986,6 +3982,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ZiChuanLan/freebie-radar",
       "url": "https://github.com/ZiChuanLan/freebie-radar"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Lobsters Picks",
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"
     }
   ]
 }
