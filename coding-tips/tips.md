@@ -1402,6 +1402,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50805617
 - **Link:** https://news.ycombinator.com/item?id=50805617
 
+**Added 2026-12-10**
+
+### [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-09 | **By:** mobiuscog
+- **Community:** 368 points, 228 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50820868
+- **Link:** https://news.ycombinator.com/item?id=50820868
+
 
 ## Productivity
 

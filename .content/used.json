@@ -3435,6 +3435,7 @@
     "https://news.ycombinator.com/item?id=50805617",
     "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
+    "https://news.ycombinator.com/item?id=50820868",
     "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
     "https://news.ycombinator.com/item?id=5673032",
@@ -3942,12 +3943,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "AI & Machine Learning",
-      "title": "ZiChuanLan/freebie-radar",
-      "url": "https://github.com/ZiChuanLan/freebie-radar"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Lobsters Picks",
       "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
       "url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"
@@ -3999,6 +3994,12 @@
       "subcat": "Lobsters Picks",
       "title": "NemesIIS: The Path to RCE in Microsoft IIS",
       "url": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What are the best resources/examples for...",
+      "url": "https://news.ycombinator.com/item?id=50820868"
     }
   ]
 }
