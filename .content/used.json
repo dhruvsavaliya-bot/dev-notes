@@ -3429,6 +3429,7 @@
     "https://news.ycombinator.com/item?id=50798828",
     "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
+    "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3934,12 +3935,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Hacker News Picks",
-      "title": "France bill would jail Monero and crypto-mixer users...",
-      "url": "https://news.ycombinator.com/item?id=50826852"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Rust",
       "title": "If you use Tokio, you should override the default...",
       "url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
@@ -3991,6 +3986,12 @@
       "subcat": "AI & Machine Learning",
       "title": "truefoundry/trueforge",
       "url": "https://github.com/truefoundry/trueforge"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Show & Ask HN",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944"
     }
   ]
 }

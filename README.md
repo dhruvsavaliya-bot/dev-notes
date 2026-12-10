@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2787 entries and counting** · Last updated: 2026-12-10
+**2788 entries and counting** · Last updated: 2026-12-10
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 572 |
 | [AI / LLM Notes](ai/notes.md) | 567 |
 | [Reading List](articles/reading-list.md) | 572 |
-| [Coding Tips](coding-tips/tips.md) | 570 |
+| [Coding Tips](coding-tips/tips.md) | 571 |
 | [Language Notes](languages/notes.md) | 506 |
 
 ## Latest additions
 
+- **2026-12-10** · *Show & Ask HN* — [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
 - **2026-12-10** · *AI & Machine Learning* — [truefoundry/trueforge](https://github.com/truefoundry/trueforge)
 - **2026-12-10** · *PHP* — [Huang says he had security clearance but did not...](https://news.ycombinator.com/item?id=50750642)
 - **2026-12-10** · *Lobsters Picks* — [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim)
 - **2026-12-10** · *AI & Machine Learning* — [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar)
-- **2026-12-10** · *PHP* — [Paprika Powers This Village in Serbia](https://news.ycombinator.com/item?id=50690049)
 
 ## How it works
 
