@@ -1590,6 +1590,7 @@
     "https://github.com/trailofbits/CoBRA",
     "https://github.com/triglav-os/gem",
     "https://github.com/trinodb/trino",
+    "https://github.com/truefoundry/trueforge",
     "https://github.com/trustno1-coder/VIctory-NVIDIA",
     "https://github.com/trycompai/crm",
     "https://github.com/trypostit/trypost",
@@ -3933,12 +3934,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN:GVX - Unprivileged Linux Containers via...",
-      "url": "https://news.ycombinator.com/item?id=50774390"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Hacker News Picks",
       "title": "France bill would jail Monero and crypto-mixer users...",
       "url": "https://news.ycombinator.com/item?id=50826852"
@@ -3990,6 +3985,12 @@
       "subcat": "PHP",
       "title": "Huang says he had security clearance but did not...",
       "url": "https://news.ycombinator.com/item?id=50750642"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "AI & Machine Learning",
+      "title": "truefoundry/trueforge",
+      "url": "https://github.com/truefoundry/trueforge"
     }
   ]
 }

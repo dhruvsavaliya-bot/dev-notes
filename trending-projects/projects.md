@@ -774,6 +774,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~192 stars/day since launch.
 - **Link:** https://github.com/ZiChuanLan/freebie-radar
 
+**Added 2026-12-10**
+
+### [truefoundry/trueforge](https://github.com/truefoundry/trueforge)
+- **Stats:** 6,729 stars | 596 forks | 128 open issues
+- **Language:** TypeScript | **Created:** 2026-07-23 | **License:** MIT
+- **Topics:** agent, agentic-ai, agents, engineering-team, harness, harness-engineering
+- **What it is:** The open-source agent harness - the runtime layer that turns an LLM into a working agent.
+- **Growth:** averaging ~48 stars/day since launch.
+- **Link:** https://github.com/truefoundry/trueforge
+
 
 ## Other Cool Projects
 
