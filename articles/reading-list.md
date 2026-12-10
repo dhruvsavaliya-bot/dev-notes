@@ -1535,6 +1535,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim
 - **Link:** https://neovim.io/news/release-0.13/
 
+**Added 2026-12-10**
+
+### [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
+- **Source:** journal.bsd.cafe | **Posted:** 2026-12-09 | **By:** draga79
+- **Community:** 23 score, 10 comments on Lobsters
+- **Tags:** netbsd, retrocomputing
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680
+- **Link:** https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/
+
 
 ## Security
 

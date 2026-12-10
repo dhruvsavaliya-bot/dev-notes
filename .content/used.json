@@ -2061,6 +2061,7 @@
     "https://josephg.com/blog/electron-is-flash-for-the-desktop/",
     "https://joshstrange.com/2026/11/09/i-saw-your-hn-comment/",
     "https://joshua.hu/magic-switch-easily-switch-magic-keyboard-trackpad-mouse-between-mac-macbook-macos",
+    "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
     "https://journaloflostspecies.org/index.php/jls/article/view/37/33",
     "https://jrcpl.us/contrib/2020/gardening-for-engineers/",
     "https://julialang.org/blog/2026/09/julia-1.13-highlights/",
@@ -2463,6 +2464,7 @@
     "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
     "https://lobste.rs/s/vjmn84/decoherence_trap_when_ai_slop_drowns_out",
     "https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your",
+    "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680",
     "https://lobste.rs/s/vtjjbc/what_s_new_node_js_27",
     "https://lobste.rs/s/vulvk7/wild_version_0_11_0_released",
     "https://lobste.rs/s/vwgrix/new_way_think_about_borrow_checking",
@@ -3936,12 +3938,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "PHP",
-      "title": "Google releases Cogentic papers on integer...",
-      "url": "https://news.ycombinator.com/item?id=50642086"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Developer Tools",
       "title": "flectar/mail",
       "url": "https://github.com/flectar/mail"
@@ -3993,6 +3989,12 @@
       "subcat": "Developer Tools",
       "title": "anomalyco/opencode-rune",
       "url": "https://github.com/anomalyco/opencode-rune"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Lobsters Picks",
+      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+      "url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
     }
   ]
 }
