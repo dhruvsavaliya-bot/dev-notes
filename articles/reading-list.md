@@ -1545,6 +1545,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680
 - **Link:** https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/
 
+**Added 2026-12-10**
+
+### [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
+- **Source:** www.slcyber.io | **Posted:** 2026-12-09 | **By:** buherator
+- **Community:** 16 score, 6 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis
+- **Link:** https://www.slcyber.io/research/nemesiis-writeup
+
 
 ## Security
 

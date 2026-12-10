@@ -2236,6 +2236,7 @@
     "https://lobste.rs/s/dodzdb/highlights_from_i_spent_6_years",
     "https://lobste.rs/s/dpfpr3/goroutine_leak_profiles",
     "https://lobste.rs/s/dpvrbv/solid_2_0",
+    "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis",
     "https://lobste.rs/s/drwd4j/jepsen_particledb_1_1_4",
     "https://lobste.rs/s/dsbt5a/branches_branch_free_code",
     "https://lobste.rs/s/dsrruj/london_meetup",
@@ -3859,6 +3860,7 @@
     "https://www.seangoedecke.com/software-is-slow-because-of-bad-design-not-slow-languages/",
     "https://www.seangoedecke.com/what-requirements-dont-you-have/",
     "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+    "https://www.slcyber.io/research/nemesiis-writeup",
     "https://www.smithsonianmag.com/science-nature/archaeologists-are-reconstructing-the-invisible-technologies-of-the-stone-age-from-rope-to-thread-and-twine-180989534/",
     "https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/",
     "https://www.solidjs.com/blog/solid-2-0-the-long-hold",
@@ -3940,12 +3942,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "PHP",
-      "title": "Paprika Powers This Village in Serbia",
-      "url": "https://news.ycombinator.com/item?id=50690049"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "AI & Machine Learning",
       "title": "ZiChuanLan/freebie-radar",
       "url": "https://github.com/ZiChuanLan/freebie-radar"
@@ -3997,6 +3993,12 @@
       "subcat": "Other Cool Projects",
       "title": "noctalia-dev/umbriel",
       "url": "https://github.com/noctalia-dev/umbriel"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Lobsters Picks",
+      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+      "url": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"
     }
   ]
 }
