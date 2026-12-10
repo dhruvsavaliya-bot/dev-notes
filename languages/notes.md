@@ -438,6 +438,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50457230
 - **Link:** https://termsheetplease.com/
 
+**Added 2026-12-10**
+
+### [Google releases Cogentic papers on integer factorization, discrete logs and more](https://github.com/google-research/google-research/tree/master/cogentic_research_papers)
+- **Source:** github.com | **Posted:** 2026-11-25 | **By:** rgwohlbold
+- **Community:** 517 points, 375 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50642086
+- **Link:** https://github.com/google-research/google-research/tree/master/cogentic_research_papers
+
 
 ## Java
 

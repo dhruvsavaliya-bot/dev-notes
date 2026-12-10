@@ -1269,6 +1269,7 @@
     "https://github.com/golang/go/issues/45624",
     "https://github.com/golang/go/issues/82345",
     "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
     "https://github.com/google-research/harness2",
     "https://github.com/google-research/tabfm",
     "https://github.com/google/elephant-goldfish-model",
@@ -3358,6 +3359,7 @@
     "https://news.ycombinator.com/item?id=50633159",
     "https://news.ycombinator.com/item?id=50634658",
     "https://news.ycombinator.com/item?id=50638503",
+    "https://news.ycombinator.com/item?id=50642086",
     "https://news.ycombinator.com/item?id=50643129",
     "https://news.ycombinator.com/item?id=50643158",
     "https://news.ycombinator.com/item?id=50643199",
@@ -3921,12 +3923,6 @@
   "recent": [
     {
       "date": "2026-12-09",
-      "subcat": "Models & Datasets",
-      "title": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "date": "2026-12-09",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do I make less mistakes?",
       "url": "https://news.ycombinator.com/item?id=50808369"
@@ -3978,6 +3974,12 @@
       "subcat": "Rust",
       "title": "If you use Tokio, you should override the default...",
       "url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "PHP",
+      "title": "Google releases Cogentic papers on integer...",
+      "url": "https://news.ycombinator.com/item?id=50642086"
     }
   ]
 }
