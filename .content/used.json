@@ -1115,6 +1115,7 @@
     "https://github.com/angusdevgo/IDM_Pro_Tool",
     "https://github.com/angusdevgo/Seep-Reverse-Lab",
     "https://github.com/anomalyco/hex",
+    "https://github.com/anomalyco/opencode-rune",
     "https://github.com/anomalyco/rune",
     "https://github.com/anteloc/ldraw-nova",
     "https://github.com/anthropics/commerce-agents",
@@ -3935,12 +3936,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Rust",
-      "title": "If you use Tokio, you should override the default...",
-      "url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "PHP",
       "title": "Google releases Cogentic papers on integer...",
       "url": "https://news.ycombinator.com/item?id=50642086"
@@ -3992,6 +3987,12 @@
       "subcat": "Show & Ask HN",
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944"
+    },
+    {
+      "date": "2026-12-10",
+      "subcat": "Developer Tools",
+      "title": "anomalyco/opencode-rune",
+      "url": "https://github.com/anomalyco/opencode-rune"
     }
   ]
 }

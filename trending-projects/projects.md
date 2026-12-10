@@ -1623,6 +1623,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~38 stars/day since launch.
 - **Link:** https://github.com/flectar/mail
 
+**Added 2026-12-10**
+
+### [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune)
+- **Stats:** 2,573 stars | 148 forks | 89 open issues
+- **Language:** Rust | **Created:** 2026-11-04 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** OpenCode (Rune) desktop client and embeddable Rune session crates
+- **Growth:** averaging ~71 stars/day since launch.
+- **Link:** https://github.com/anomalyco/opencode-rune
+
 
 ## Backend & Infrastructure
 
