@@ -1429,6 +1429,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50561515
 - **Link:** https://cornholenews.news
 
+**Added 2026-12-12**
+
+### [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-11 | **By:** Hack3r1729
+- **Community:** 72 points, 66 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50854831
+- **Link:** https://news.ycombinator.com/item?id=50854831
+
 
 ## Productivity
 
