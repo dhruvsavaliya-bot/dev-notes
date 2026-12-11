@@ -407,6 +407,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~28 stars/day since launch.
 - **Link:** https://github.com/armanlife/arman-vpn-client
 
+**Added 2026-12-11**
+
+### [Zig, C, Rust and Go: Which One for Which Job](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
+- **Source:** www.mtsoukalos.eu | **Posted:** 2026-12-08 | **By:** abnercoimbre
+- **Community:** 54 score, 37 comments on Lobsters
+- **Tags:** c, go, rust, zig
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job
+- **Link:** https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/
+
 
 ## PHP
 
