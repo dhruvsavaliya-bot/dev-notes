@@ -592,6 +592,7 @@
     "https://dev.to/maame-codes/i-fixed-the-bug-then-my-pipeline-refused-to-run-4c7i",
     "https://dev.to/maame-codes/localhost-is-a-lie-everything-uni-missed-about-real-world-tech-66n",
     "https://dev.to/maame-codes/stop-asking-ai-to-write-your-code-ask-it-to-explain-like-youre-5-1ej",
+    "https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef",
     "https://dev.to/malusev998/why-i-built-an-ssh-config-and-tunnel-manager-for-macos-58n8",
     "https://dev.to/mashraf_aiman/how-to-make-link-to-saas-launch-video-system-5a8k",
     "https://dev.to/mashrulhaque/how-to-design-a-maintainable-net-solution-structure-for-growing-teams-284n",
@@ -3972,12 +3973,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "AI & Machine Learning",
-      "title": "ibelick/skills",
-      "url": "https://github.com/ibelick/skills"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Web Development",
       "title": "The Third Cup: After Everything Has a Name",
       "url": "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14"
@@ -4029,6 +4024,12 @@
       "subcat": "Models & Datasets",
       "title": "harness-hub/UltraTerminal",
       "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Python",
+      "title": "Suffering from BUGS: How I Almost Deleted My Entire...",
+      "url": "https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef"
     }
   ]
 }

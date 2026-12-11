@@ -1074,6 +1074,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker
 - **Link:** https://astral.sh/blog/ty-1.0
 
+**Added 2026-12-11**
+
+### [Suffering from BUGS: How I Almost Deleted My Entire Project](https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef)
+- **Author:** Maame Afua A. P. Fordjour  | **Published:** Feb 19 | **Read time:** 5 min
+- **Community:** 112 reactions, 45 comments -- a top post in #python
+- **Tags:** showdev, devops, python, typescript
+- **Summary:** You know that iconic DJ Khaled album, "Suffering from Success"? The one where he looks overwhelmed by...
+- **Link:** https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef
+
 
 ## SQL & Databases
 
