@@ -324,6 +324,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override
 - **Link:** https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/
 
+**Added 2026-12-12**
+
+### [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
+- **Source:** servo.org | **Posted:** 2026-12-11 | **By:** joshsharp
+- **Community:** 53 score, 1 comments on Lobsters
+- **Tags:** browsers, release, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo
+- **Link:** https://servo.org/blog/2026/12/11/servo-0.9.0-release/
+
 
 ## Go
 
