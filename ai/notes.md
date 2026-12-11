@@ -1474,6 +1474,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/thinkingmachines/Inkling-2-Mini
 
+**Added 2026-12-11**
+
+### [peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP](https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP)
+- **Stats:** 355 likes | 2,109,357 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-08-24
+- **Tags:** gguf, llama.cpp, qwen35moe, moe, imatrix, unsloth-dynamic
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP
+
 
 ## LLMs
 

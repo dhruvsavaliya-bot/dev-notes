@@ -2002,6 +2002,7 @@
     "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
     "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF",
     "https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+    "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
     "https://huggingface.co/poolside/Laguna-S-2.1",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-mlx-2bit",
@@ -3944,12 +3945,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "PHP",
-      "title": "Huang says he had security clearance but did not...",
-      "url": "https://news.ycombinator.com/item?id=50750642"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "AI & Machine Learning",
       "title": "truefoundry/trueforge",
       "url": "https://github.com/truefoundry/trueforge"
@@ -4001,6 +3996,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Fei-Craft/DS-Bot",
       "url": "https://github.com/Fei-Craft/DS-Bot"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Models & Datasets",
+      "title": "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
+      "url": "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP"
     }
   ]
 }
