@@ -1510,6 +1510,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
 
+**Added 2026-12-11**
+
+### [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal)
+- **Stats:** 466 likes | 23,576 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-27
+- **Tags:** agents, coding, cyber, cybersecurity, systems, terminal-bench
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/harness-hub/UltraTerminal
+
 
 ## LLMs
 
