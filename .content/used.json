@@ -817,6 +817,7 @@
     "https://github.com/3441293738/creatorhub",
     "https://github.com/3641397194-wq/gpt6-Astra",
     "https://github.com/49-Agents/49-IDE",
+    "https://github.com/4lwayz/portwatch-vi",
     "https://github.com/4yk5/Ghostman",
     "https://github.com/852wa/JIZURA",
     "https://github.com/AARomanov1985/Audio-Cassette-Simulation",
@@ -3979,12 +3980,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Models & Datasets",
-      "title": "nvidia/USDCraft-Daily-10K",
-      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Cornhole News  A Hacker News inspired site...",
       "url": "https://news.ycombinator.com/item?id=50561515"
@@ -4036,6 +4031,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Technical Books for Learning AI?",
       "url": "https://news.ycombinator.com/item?id=50854831"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Other Cool Projects",
+      "title": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi"
     }
   ]
 }

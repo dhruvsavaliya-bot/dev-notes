@@ -1357,6 +1357,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~57 stars/day since launch.
 - **Link:** https://github.com/wy51ai/floorplan-3d
 
+**Added 2026-12-12**
+
+### [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)
+- **Stats:** 9,174 stars | 292 forks | 417 open issues
+- **Language:** JavaScript | **Created:** 2026-11-21 | **License:** None
+- **Topics:** none listed
+- **What it is:** Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- **Growth:** averaging ~436 stars/day since launch.
+- **Link:** https://github.com/4lwayz/portwatch-vi
+
 
 ## Web & Frontend
 

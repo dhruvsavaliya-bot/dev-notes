@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2821 entries and counting** · Last updated: 2026-12-12
+**2822 entries and counting** · Last updated: 2026-12-12
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 580 |
+| [Trending Projects](trending-projects/projects.md) | 581 |
 | [AI / LLM Notes](ai/notes.md) | 572 |
 | [Reading List](articles/reading-list.md) | 581 |
 | [Coding Tips](coding-tips/tips.md) | 577 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-12** · *Other Cool Projects* — [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)
 - **2026-12-12** · *Show & Ask HN* — [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 - **2026-12-12** · *Rust* — [Servo 0.9.0 (or November in Servo)](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo)
 - **2026-12-11** · *Java* — [Cloudflare CLI (cf) 1.0 is now generally available](https://news.ycombinator.com/item?id=50814250)
 - **2026-12-11** · *Productivity* — [What Actually Determines AI Agent Runtime](https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8)
-- **2026-12-11** · *Python* — [Suffering from BUGS: How I Almost Deleted My Entire...](https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef)
 
 ## How it works
 
