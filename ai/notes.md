@@ -1492,6 +1492,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF
 
+**Added 2026-12-11**
+
+### [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)
+- **Stats:** 1,447 likes | 2,238,683 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-05
+- **Tags:** gguf, gsq, rco, quantization, mixed-precision, ist-daslab
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+
 
 ## LLMs
 
