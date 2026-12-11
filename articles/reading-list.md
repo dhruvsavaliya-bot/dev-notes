@@ -1575,6 +1575,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/lcytmk/nix_quiz
 - **Link:** https://figsoda.github.io/nix-quiz/
 
+**Added 2026-12-11**
+
+### [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
+- **Source:** blog.trailofbits.com | **Posted:** 2026-12-10 | **By:** jo3_l
+- **Community:** 36 score, 7 comments on Lobsters
+- **Tags:** python, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities
+- **Link:** https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+
 
 ## Security
 

@@ -347,6 +347,7 @@
     "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
     "https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5",
     "https://blog.startifact.com/posts/how-rust-changed-me/",
+    "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
     "https://blog.webb.page/WM-105",
     "https://blog.yoshuawuyts.com/the-future-trait-has-a-missing-state",
     "https://blogs.gentoo.org/mgorny/2026/10/12/a-plea-not-to-use-uv-build/",
@@ -2394,6 +2395,7 @@
     "https://lobste.rs/s/okk4bg/async_rust_where_does_scheduler_live",
     "https://lobste.rs/s/ooshl8/entirety_let_over_lambda_is_now_freely",
     "https://lobste.rs/s/opqtiv/finding_panics_with_call_graph_analyzer",
+    "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities",
     "https://lobste.rs/s/owsnms/sshole_when_are_we_finally_going_get_rid_c",
     "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
     "https://lobste.rs/s/paryb7/rails_is_done",
@@ -3953,12 +3955,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Lobsters Picks",
-      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-      "url": "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are the best resources/examples for...",
       "url": "https://news.ycombinator.com/item?id=50820868"
@@ -4010,6 +4006,12 @@
       "subcat": "Models & Datasets",
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Lobsters Picks",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
     }
   ]
 }
