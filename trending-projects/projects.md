@@ -794,6 +794,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~159 stars/day since launch.
 - **Link:** https://github.com/Fei-Craft/DS-Bot
 
+**Added 2026-12-11**
+
+### [xr843/fojin](https://github.com/xr843/fojin)
+- **Stats:** 368 stars | 68 forks | 15 open issues
+- **Language:** Python | **Created:** 2026-03-10 | **License:** Apache-2.0
+- **Topics:** ai, buddhism, buddhist-studies, chinese-classics, digital-humanities, docker
+- **What it is:** Buddhist Digital Text Platform — 10,500+ texts, 660+ sources, trilingual cross-canon, AI Q&A (RAG), knowledge graph, full-text search · fojin.ai: paste a passage, see which lines come from the canon
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/xr843/fojin
+
 
 ## Other Cool Projects
 

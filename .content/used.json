@@ -1649,6 +1649,7 @@
     "https://github.com/xiaobright/dsh-anchored-standard",
     "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
     "https://github.com/xm486/YukiHub",
+    "https://github.com/xr843/fojin",
     "https://github.com/xuchonglang/investing-for-beginners",
     "https://github.com/xweiba/location-spoofer",
     "https://github.com/yacuo/check-cc",
@@ -3947,12 +3948,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Show & Ask HN",
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Developer Tools",
       "title": "anomalyco/opencode-rune",
       "url": "https://github.com/anomalyco/opencode-rune"
@@ -4004,6 +3999,12 @@
       "subcat": "Lobsters Picks",
       "title": "Cloudflares forced withdrawal of 1.1.1.1 from Belgium",
       "url": "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "AI & Machine Learning",
+      "title": "xr843/fojin",
+      "url": "https://github.com/xr843/fojin"
     }
   ]
 }
