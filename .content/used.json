@@ -482,6 +482,7 @@
     "https://dev.to/dannwaneri/someone-else-pays-for-your-ai-access-5149",
     "https://dev.to/dannwaneri/super-intelligent-yes-men-are-we-training-ai-to-ignore-the-truth-epp",
     "https://dev.to/dannwaneri/the-gatekeeping-panic-what-ai-actually-threatens-in-software-development-5b9l",
+    "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
     "https://dev.to/dannwaneri/you-stopped-reading-the-docs-now-you-dont-understand-the-systems-go1",
     "https://dev.to/debashish_ghosal/i-stopped-trusting-ai-agents-with-tools-so-i-built-a-gatekeeper-26fb",
     "https://dev.to/dev_kiran/local-ai-code-review-before-a-pr-tools-that-catch-bugs-before-you-push-b8e",
@@ -3973,12 +3974,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Web Development",
-      "title": "The Third Cup: After Everything Has a Name",
-      "url": "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "AI & Machine Learning",
       "title": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers"
@@ -4030,6 +4025,12 @@
       "subcat": "Python",
       "title": "Suffering from BUGS: How I Almost Deleted My Entire...",
       "url": "https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Productivity",
+      "title": "What Actually Determines AI Agent Runtime",
+      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8"
     }
   ]
 }

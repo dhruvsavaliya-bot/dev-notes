@@ -1522,6 +1522,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** I recently read an article by @miracool asking the question: do people still genuinely care about technical articles? My answer is nuanced: yes, but not
 - **Link:** https://dev.to/pascal_cescato_692b7a8a20/who-are-we-still-writing-technical-articles-for-i64
 
+**Added 2026-12-11**
+
+### [What Actually Determines AI Agent Runtime](https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8)
+- **Author:** Daniel Nwaneri | **Published:** Dec 9 | **Read time:** 5 min
+- **Community:** 56 reactions, 39 comments -- a top post in #productivity
+- **Tags:** ai, llm, productivity, programming
+- **Summary:** "Hey, how long will it take you to audit twenty open source repositories against the PR history on...
+- **Link:** https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8
+
 
 ## Career & Craft
 
