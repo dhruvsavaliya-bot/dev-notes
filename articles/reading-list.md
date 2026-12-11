@@ -1636,6 +1636,16 @@ no sense to think more about the problem”
 - **Summary:** Here's a scene you might know.  It's 8:40 PM. Dinner is done. You open your laptop to finally work on...
 - **Link:** https://dev.to/startupcafe/tips-to-work-on-your-side-project-while-working-full-time-n50
 
+**Added 2026-12-11**
+
+### [The Café Replaced Its Espresso Machine. Then Nobody Could Find Their Coffee](https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k)
+- **Author:** Shubhra Pokhariya | **Published:** Dec 4 | **Read time:** 8 min
+- **Community:** 57 reactions, 30 comments -- a top post in #webdev
+- **Tags:** discuss, api, testing, webdev
+- **Summary:** The espresso machine at the café was called Gerald. It was a bean-to-cup model: you pressed a button,...
+- **Link:** https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k
+
+
 ## Backend
 
 **Added 2026-11-19**

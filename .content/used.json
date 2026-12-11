@@ -673,6 +673,7 @@
     "https://dev.to/thebitforge/top-10-productivity-hacks-every-developer-should-know-151h",
     "https://dev.to/therealmrmumba/7-best-ai-project-management-tools-for-software-development-teams-in-2026-fik",
     "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
+    "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
     "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
     "https://dev.to/thethirdcup/the-third-cup-you-dont-have-to-fly-that-high-3ehd",
     "https://dev.to/thomasbnt/passkeys-explained-simply-52jk",
@@ -3958,12 +3959,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Models & Datasets",
-      "title": "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
-      "url": "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Lobsters Picks",
       "title": "Cloudflares forced withdrawal of 1.1.1.1 from Belgium",
       "url": "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
@@ -4015,6 +4010,12 @@
       "subcat": "Show & Ask HN",
       "title": "Does YC still accept non-AI startups since most of...",
       "url": "https://news.ycombinator.com/item?id=50840177"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Web Development",
+      "title": "The Caf Replaced Its Espresso Machine. Then Nobody...",
+      "url": "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k"
     }
   ]
 }
