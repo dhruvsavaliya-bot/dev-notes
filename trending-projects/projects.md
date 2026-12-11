@@ -804,6 +804,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/xr843/fojin
 
+**Added 2026-12-11**
+
+### [ibelick/skills](https://github.com/ibelick/skills)
+- **Stats:** 2,987 stars | 120 forks | 1 open issues
+- **Language:** Markdown | **Created:** 2026-11-30 | **License:** MIT
+- **Topics:** skills
+- **What it is:** Making things with agents.
+- **Growth:** averaging ~271 stars/day since launch.
+- **Link:** https://github.com/ibelick/skills
+
 
 ## Other Cool Projects
 

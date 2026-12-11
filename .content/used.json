@@ -1306,6 +1306,7 @@
     "https://github.com/iBUHub/AIStudioToAPI",
     "https://github.com/iamajmeena/neonclipping",
     "https://github.com/iamlukethedev/Claw3D",
+    "https://github.com/ibelick/skills",
     "https://github.com/icysymmetra/tiktok-patches-for-morphe",
     "https://github.com/igorkulman/SwiftPascalInterpreter",
     "https://github.com/illegalstudio/elephc",
@@ -3959,12 +3960,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Lobsters Picks",
-      "title": "Cloudflares forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "AI & Machine Learning",
       "title": "xr843/fojin",
       "url": "https://github.com/xr843/fojin"
@@ -4016,6 +4011,12 @@
       "subcat": "Web Development",
       "title": "The Caf Replaced Its Espresso Machine. Then Nobody...",
       "url": "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "AI & Machine Learning",
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills"
     }
   ]
 }
