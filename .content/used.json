@@ -1491,6 +1491,7 @@
     "https://github.com/php/php-src/releases/tag/php-8.2.35",
     "https://github.com/piercefreeman/waymark",
     "https://github.com/piermark/omarchytv",
+    "https://github.com/pierridotite/mobile-agent-testers",
     "https://github.com/pingdotgg/t3code",
     "https://github.com/pingdotgg/ts-rust",
     "https://github.com/pipelab-org/pipelock",
@@ -3961,12 +3962,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Models & Datasets",
-      "title": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
-      "url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Lobsters Picks",
       "title": "nix quiz",
       "url": "https://lobste.rs/s/lcytmk/nix_quiz"
@@ -4018,6 +4013,12 @@
       "subcat": "Web Development",
       "title": "The Third Cup: After Everything Has a Name",
       "url": "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "AI & Machine Learning",
+      "title": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers"
     }
   ]
 }

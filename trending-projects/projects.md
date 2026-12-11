@@ -814,6 +814,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~271 stars/day since launch.
 - **Link:** https://github.com/ibelick/skills
 
+**Added 2026-12-11**
+
+### [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)
+- **Stats:** 4,308 stars | 498 forks | 11 open issues
+- **Language:** Python | **Created:** 2026-11-16 | **License:** MIT
+- **Topics:** accessibility-testing, ai-agents, ai-testing, android, android-emulator, claude
+- **What it is:** AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.
+- **Growth:** averaging ~172 stars/day since launch.
+- **Link:** https://github.com/pierridotite/mobile-agent-testers
+
 
 ## Other Cool Projects
 
