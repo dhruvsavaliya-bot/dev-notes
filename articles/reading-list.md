@@ -1555,6 +1555,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis
 - **Link:** https://www.slcyber.io/research/nemesiis-writeup
 
+**Added 2026-12-11**
+
+### [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+- **Source:** blog.cloudflare.com | **Posted:** 2026-12-10 | **By:** robalex
+- **Community:** 67 score, 18 comments on Lobsters
+- **Tags:** law, networking
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from
+- **Link:** https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+
 
 ## Security
 

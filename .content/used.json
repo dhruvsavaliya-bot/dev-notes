@@ -305,6 +305,7 @@
     "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
     "https://blocks.manifold3d.ch/",
     "https://blog.calif.io/p/iphone",
+    "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "https://blog.cloudflare.com/kitesurf/",
     "https://blog.cloudflare.com/typescript-rust-port/",
     "https://blog.codeberg.org/migrate-your-site-to-the-new-git-pages-backed-codeberg-pages-now-were-sunsetting-codeberg-pages-v2.html",
@@ -2259,6 +2260,7 @@
     "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions",
     "https://lobste.rs/s/erkjnx/gist_go_concurrency",
     "https://lobste.rs/s/ezl1sa/running_law_firm_on_free_software_2026",
+    "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from",
     "https://lobste.rs/s/f1nsnm/hacking_t_mobile_sidekick_20_years_too",
     "https://lobste.rs/s/f6u0cg/contra_glue_work_considered_harmful",
     "https://lobste.rs/s/fgbvtt/cgo_s_pointer_check_is_all_over_place",
@@ -3945,12 +3947,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "AI & Machine Learning",
-      "title": "truefoundry/trueforge",
-      "url": "https://github.com/truefoundry/trueforge"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Show & Ask HN",
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944"
@@ -4002,6 +3998,12 @@
       "subcat": "Models & Datasets",
       "title": "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
       "url": "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Lobsters Picks",
+      "title": "Cloudflares forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
     }
   ]
 }
