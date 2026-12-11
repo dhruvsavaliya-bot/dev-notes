@@ -1654,6 +1654,15 @@ no sense to think more about the problem”
 - **Summary:** Names didn't create the world. They connected us to it.     It was three in the afternoon. The café...
 - **Link:** https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14
 
+**Added 2026-12-11**
+
+### [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2)
+- **Author:** Aliaksei Zelianouski | **Published:** Nov 30 | **Read time:** 10 min
+- **Community:** 113 reactions, 165 comments -- a top post in #webdev
+- **Tags:** ai, webdev, security, privacy
+- **Summary:** Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.
+- **Link:** https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2
+
 
 ## Backend
 

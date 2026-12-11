@@ -550,6 +550,7 @@
     "https://dev.to/hemapriya_kanagala/what-happens-when-ai-outgrows-the-tests-we-use-to-measure-it-30al",
     "https://dev.to/hemapriya_kanagala/what-would-you-tell-someone-early-in-their-career-1k76",
     "https://dev.to/hiper2d/how-much-does-it-cost-to-run-a-text-game-with-llms-57o7",
+    "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
     "https://dev.to/hsbt/should-rubygemsbundler-have-a-cooldown-feature-40cp",
     "https://dev.to/infoinlet1/i-let-ai-write-100-of-my-code-for-30-days-heres-what-broke-1aa0",
     "https://dev.to/itsugo/i-didnt-stop-building-i-just-left-my-laptop-27da",
@@ -3962,12 +3963,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Lobsters Picks",
-      "title": "nix quiz",
-      "url": "https://lobste.rs/s/lcytmk/nix_quiz"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Other Cool Projects",
       "title": "wy51ai/floorplan-3d",
       "url": "https://github.com/wy51ai/floorplan-3d"
@@ -4019,6 +4014,12 @@
       "subcat": "AI & Machine Learning",
       "title": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Web Development",
+      "title": "What to do when users create multiple accounts to...",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2"
     }
   ]
 }
