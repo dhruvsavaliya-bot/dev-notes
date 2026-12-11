@@ -724,6 +724,7 @@
     "https://developer.apple.com/news/?id=1ptvdtcm",
     "https://developer.apple.com/news/?id=p6zjojqw",
     "https://developer.chrome.com/blog/jpeg-xl-in-chrome",
+    "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
     "https://devicedaw.github.io/",
     "https://devlog.creusot.rs/v0-14-0/",
     "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
@@ -3463,6 +3464,7 @@
     "https://news.ycombinator.com/item?id=50805617",
     "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
+    "https://news.ycombinator.com/item?id=50814250",
     "https://news.ycombinator.com/item?id=50820868",
     "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
@@ -3974,12 +3976,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "AI & Machine Learning",
-      "title": "pierridotite/mobile-agent-testers",
-      "url": "https://github.com/pierridotite/mobile-agent-testers"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Web Development",
       "title": "What to do when users create multiple accounts to...",
       "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2"
@@ -4031,6 +4027,12 @@
       "subcat": "Productivity",
       "title": "What Actually Determines AI Agent Runtime",
       "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Java",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://news.ycombinator.com/item?id=50814250"
     }
   ]
 }

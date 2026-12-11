@@ -584,6 +584,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me
 - **Link:** http://luaj.org/luaj/3.0/README.html
 
+**Added 2026-12-11**
+
+### [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
+- **Source:** developers.cloudflare.com | **Posted:** 2026-12-08 | **By:** qainsights
+- **Community:** 284 points, 83 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50814250
+- **Link:** https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
+
 
 ## Ruby
 
