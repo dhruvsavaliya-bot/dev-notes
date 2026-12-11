@@ -786,6 +786,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50826852
 - **Link:** https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s
 
+**Added 2026-12-11**
+
+### [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- **Source:** blog.google | **Posted:** 2026-12-10 | **By:** acossta
+- **Community:** 465 points, 255 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50841026
+- **Link:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+
 
 ## Lobsters Picks
 

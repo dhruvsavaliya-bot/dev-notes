@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2813 entries and counting** · Last updated: 2026-12-11
+**2814 entries and counting** · Last updated: 2026-12-11
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 580 |
 | [AI / LLM Notes](ai/notes.md) | 571 |
-| [Reading List](articles/reading-list.md) | 580 |
+| [Reading List](articles/reading-list.md) | 581 |
 | [Coding Tips](coding-tips/tips.md) | 575 |
 | [Language Notes](languages/notes.md) | 507 |
 
 ## Latest additions
 
+- **2026-12-11** · *Hacker News Picks* — [Gemini Transcribe 1](https://news.ycombinator.com/item?id=50841026)
 - **2026-12-11** · *Show & Ask HN* — [Show HN: Cornhole News  A Hacker News inspired site...](https://news.ycombinator.com/item?id=50561515)
 - **2026-12-11** · *Models & Datasets* — [nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K)
 - **2026-12-11** · *Web & Frontend* — [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop)
 - **2026-12-11** · *Web Development* — [What to do when users create multiple accounts to...](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2)
-- **2026-12-11** · *AI & Machine Learning* — [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)
 
 ## How it works
 

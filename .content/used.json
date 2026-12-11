@@ -318,6 +318,7 @@
     "https://blog.glyph.im/2026/10/programming-isnt-special.html",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "https://blog.google/security/chrome-stronger-with-every-update/",
     "https://blog.gradle.org/the-petty-reason-we-didnt-end-up-using-jj-at-gradle",
     "https://blog.haskell.org/foldl-and-foldr/",
@@ -3462,6 +3463,7 @@
     "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
     "https://news.ycombinator.com/item?id=50840177",
+    "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3967,12 +3969,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Java",
-      "title": "luaj, an implementation of Lua for JVM/J2ME",
-      "url": "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Show & Ask HN",
       "title": "Does YC still accept non-AI startups since most of...",
       "url": "https://news.ycombinator.com/item?id=50840177"
@@ -4024,6 +4020,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Cornhole News  A Hacker News inspired site...",
       "url": "https://news.ycombinator.com/item?id=50561515"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Hacker News Picks",
+      "title": "Gemini Transcribe 1",
+      "url": "https://news.ycombinator.com/item?id=50841026"
     }
   ]
 }
