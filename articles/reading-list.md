@@ -1645,6 +1645,15 @@ no sense to think more about the problem”
 - **Summary:** The espresso machine at the café was called Gerald. It was a bean-to-cup model: you pressed a button,...
 - **Link:** https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k
 
+**Added 2026-12-11**
+
+### [The Third Cup: After Everything Has a Name](https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14)
+- **Author:** xulingfeng | **Published:** Nov 24 | **Read time:** 7 min
+- **Community:** 89 reactions, 48 comments -- a top post in #webdev
+- **Tags:** discuss, career, programming, webdev
+- **Summary:** Names didn't create the world. They connected us to it.     It was three in the afternoon. The café...
+- **Link:** https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14
+
 
 ## Backend
 

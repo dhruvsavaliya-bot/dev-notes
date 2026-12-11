@@ -674,6 +674,7 @@
     "https://dev.to/therealmrmumba/7-best-ai-project-management-tools-for-software-development-teams-in-2026-fik",
     "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
     "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
+    "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14",
     "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
     "https://dev.to/thethirdcup/the-third-cup-you-dont-have-to-fly-that-high-3ehd",
     "https://dev.to/thomasbnt/passkeys-explained-simply-52jk",
@@ -3960,12 +3961,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "AI & Machine Learning",
-      "title": "xr843/fojin",
-      "url": "https://github.com/xr843/fojin"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Models & Datasets",
       "title": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
       "url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF"
@@ -4017,6 +4012,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Web Development",
+      "title": "The Third Cup: After Everything Has a Name",
+      "url": "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14"
     }
   ]
 }
