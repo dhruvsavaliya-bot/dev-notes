@@ -1580,6 +1580,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~249 stars/day since launch.
 - **Link:** https://github.com/havenicec/google-qr-sms-helper
 
+**Added 2026-12-11**
+
+### [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop)
+- **Stats:** 2,737 stars | 279 forks | 123 open issues
+- **Language:** Rust | **Created:** 2026-11-22 | **License:** MIT
+- **Topics:** dearrow, desktop-app, gpui, mpv, rust, sponsorblock
+- **What it is:** Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.
+- **Growth:** averaging ~144 stars/day since launch.
+- **Link:** https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop
+
 
 ## Developer Tools
 

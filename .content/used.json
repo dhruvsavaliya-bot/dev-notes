@@ -831,6 +831,7 @@
     "https://github.com/ApodexAI/FrontierAgent",
     "https://github.com/AprilNEA/OpenLogi",
     "https://github.com/AstrBotDevs/AstrBot-desktop",
+    "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
     "https://github.com/Axolotl-Launcher/Axolotl",
     "https://github.com/BOMWiki/partmode",
     "https://github.com/BaaRai/ARTEX",
@@ -3963,12 +3964,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Other Cool Projects",
-      "title": "wy51ai/floorplan-3d",
-      "url": "https://github.com/wy51ai/floorplan-3d"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Models & Datasets",
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
@@ -4020,6 +4015,12 @@
       "subcat": "Web Development",
       "title": "What to do when users create multiple accounts to...",
       "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Web & Frontend",
+      "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"
     }
   ]
 }
