@@ -137,6 +137,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/zenstory-ai/oh-story-dsh
 
+**Added 2026-12-12**
+
+### [elvarofficial/teardown](https://github.com/elvarofficial/teardown)
+- **Stats:** 5,023 stars | 729 forks | 12 open issues
+- **Language:** JavaScript | **Created:** 2026-10-30 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** A Claude Code skill that turns any machine into a 3D simulator you can take apart
+- **Growth:** averaging ~116 stars/day since launch.
+- **Link:** https://github.com/elvarofficial/teardown
+
 
 ## Rust
 

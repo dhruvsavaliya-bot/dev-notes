@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2822 entries and counting** · Last updated: 2026-12-12
+**2823 entries and counting** · Last updated: 2026-12-12
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 572 |
 | [Reading List](articles/reading-list.md) | 581 |
 | [Coding Tips](coding-tips/tips.md) | 577 |
-| [Language Notes](languages/notes.md) | 511 |
+| [Language Notes](languages/notes.md) | 512 |
 
 ## Latest additions
 
+- **2026-12-12** · *JavaScript* — [elvarofficial/teardown](https://github.com/elvarofficial/teardown)
 - **2026-12-12** · *Other Cool Projects* — [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)
 - **2026-12-12** · *Show & Ask HN* — [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 - **2026-12-12** · *Rust* — [Servo 0.9.0 (or November in Servo)](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo)
 - **2026-12-11** · *Java* — [Cloudflare CLI (cf) 1.0 is now generally available](https://news.ycombinator.com/item?id=50814250)
-- **2026-12-11** · *Productivity* — [What Actually Determines AI Agent Runtime](https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8)
 
 ## How it works
 

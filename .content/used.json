@@ -1256,6 +1256,7 @@
     "https://github.com/elie222/rakazo",
     "https://github.com/elliothux/open-compute",
     "https://github.com/elstongun/leviathan",
+    "https://github.com/elvarofficial/teardown",
     "https://github.com/elyosh/OpenTIE/",
     "https://github.com/elysia395/dsh-wallpaper-engine",
     "https://github.com/emmilco/us-tax-model",
@@ -3980,12 +3981,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Cornhole News  A Hacker News inspired site...",
-      "url": "https://news.ycombinator.com/item?id=50561515"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Hacker News Picks",
       "title": "Gemini Transcribe 1",
       "url": "https://news.ycombinator.com/item?id=50841026"
@@ -4037,6 +4032,12 @@
       "subcat": "Other Cool Projects",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "JavaScript",
+      "title": "elvarofficial/teardown",
+      "url": "https://github.com/elvarofficial/teardown"
     }
   ]
 }
