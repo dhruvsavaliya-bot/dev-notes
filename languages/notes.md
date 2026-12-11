@@ -564,6 +564,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50627726
 - **Link:** https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html
 
+**Added 2026-12-11**
+
+### [luaj, an implementation of Lua for JVM/J2ME](http://luaj.org/luaj/3.0/README.html)
+- **Source:** luaj.org | **Posted:** 2026-12-04 | **By:** two
+- **Community:** 18 score, 1 comments on Lobsters
+- **Tags:** compilers, java, lua, mobile
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me
+- **Link:** http://luaj.org/luaj/3.0/README.html
+
 
 ## Ruby
 

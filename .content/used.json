@@ -200,6 +200,7 @@
     "http://gpu.rocks/",
     "http://learn-rails.com/download-offer.html",
     "http://longbets.org/601/",
+    "http://luaj.org/luaj/3.0/README.html",
     "http://muratbuffalo.blogspot.com/2026/10/the-man-from-future-why-johnny-cant.html",
     "http://peter.eisentraut.org/blog/2026/10/09/the-reverts-will-continue-until-morale-improves",
     "http://php.net/releases/7_2_0.php",
@@ -2526,6 +2527,7 @@
     "https://lobste.rs/s/yes2hc/ideas_for_social_networks",
     "https://lobste.rs/s/ygp18d/hanami_why_model_citizens",
     "https://lobste.rs/s/yihs7m/understanding_org_s_latex_previews",
+    "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me",
     "https://lobste.rs/s/yomksa/reflections_on_rust_llm_age",
     "https://lobste.rs/s/yoywed/software_line_specialist",
     "https://lobste.rs/s/yrpo2q/paths_pieces",
@@ -3955,12 +3957,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What are the best resources/examples for...",
-      "url": "https://news.ycombinator.com/item?id=50820868"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "AI & Machine Learning",
       "title": "Fei-Craft/DS-Bot",
       "url": "https://github.com/Fei-Craft/DS-Bot"
@@ -4012,6 +4008,12 @@
       "subcat": "Lobsters Picks",
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Java",
+      "title": "luaj, an implementation of Lua for JVM/J2ME",
+      "url": "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me"
     }
   ]
 }
