@@ -1565,6 +1565,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from
 - **Link:** https://blog.cloudflare.com/1111-withdrawal-from-belgium/
 
+**Added 2026-12-11**
+
+### [nix quiz](https://figsoda.github.io/nix-quiz/)
+- **Source:** figsoda.github.io | **Posted:** 2026-12-10 | **By:** figsoda
+- **Community:** 18 score, 6 comments on Lobsters
+- **Tags:** nix
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/lcytmk/nix_quiz
+- **Link:** https://figsoda.github.io/nix-quiz/
+
 
 ## Security
 

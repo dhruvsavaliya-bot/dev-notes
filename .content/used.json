@@ -758,6 +758,7 @@
     "https://fable52.games",
     "https://fairscan.org/blog/did-ente-locker-copy-my-code-without-attribution/",
     "https://fat16.asciitweezers.com/",
+    "https://figsoda.github.io/nix-quiz/",
     "https://finance.yahoo.com/markets/article/the-intel-stock-collapse-is-getting-worse--and-the-37-trillion-chip-rout-is-spreading-212154947.html",
     "https://fireborn.mataroa.blog/blog/outside-the-scope-of-our-support/",
     "https://fireflyk64.github.io/wcmulti/",
@@ -2342,6 +2343,7 @@
     "https://lobste.rs/s/kyajp0/security_incident_follow_up",
     "https://lobste.rs/s/l6g7j1/typed_indexes_zig",
     "https://lobste.rs/s/lcldxn/rustc_codegen_jvm_rust_compiler_backend",
+    "https://lobste.rs/s/lcytmk/nix_quiz",
     "https://lobste.rs/s/leqwqu/github_actions_accepts_invalid_yaml",
     "https://lobste.rs/s/lfen2h/living_weimar_era_ruby",
     "https://lobste.rs/s/lfusbg/atom_exhaustion_is_not_footgun_it_s_one",
@@ -3949,12 +3951,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Lobsters Picks",
-      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-      "url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617"
@@ -4006,6 +4002,12 @@
       "subcat": "Models & Datasets",
       "title": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
       "url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Lobsters Picks",
+      "title": "nix quiz",
+      "url": "https://lobste.rs/s/lcytmk/nix_quiz"
     }
   ]
 }
