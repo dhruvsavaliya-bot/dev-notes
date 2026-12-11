@@ -1420,6 +1420,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50840177
 - **Link:** https://news.ycombinator.com/item?id=50840177
 
+**Added 2026-12-11**
+
+### [Show HN: Cornhole News – A Hacker News inspired site for news across the Midwest](https://cornholenews.news)
+- **Source:** cornholenews.news | **Posted:** 2026-11-19 | **By:** cornholemedia
+- **Community:** 241 points, 122 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50561515
+- **Link:** https://cornholenews.news
+
 
 ## Productivity
 

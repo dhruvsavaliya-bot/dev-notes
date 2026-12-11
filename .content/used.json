@@ -413,6 +413,7 @@
     "https://contralabs.com/frontierdesign",
     "https://copperhead.sh/",
     "https://corgi.computer/",
+    "https://cornholenews.news",
     "https://cr.yp.to/2025/fil-c.html",
     "https://cretezy.com/2026/ad-free-android-tv",
     "https://csixty4.medium.com/pick-is-a-living-fossil-of-computer-history-36d74408d557",
@@ -3363,6 +3364,7 @@
     "https://news.ycombinator.com/item?id=50556287",
     "https://news.ycombinator.com/item?id=50558559",
     "https://news.ycombinator.com/item?id=50559719",
+    "https://news.ycombinator.com/item?id=50561515",
     "https://news.ycombinator.com/item?id=50563148",
     "https://news.ycombinator.com/item?id=50574412",
     "https://news.ycombinator.com/item?id=50574968",
@@ -3965,12 +3967,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Lobsters Picks",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Java",
       "title": "luaj, an implementation of Lua for JVM/J2ME",
       "url": "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me"
@@ -4022,6 +4018,12 @@
       "subcat": "Models & Datasets",
       "title": "nvidia/USDCraft-Daily-10K",
       "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Cornhole News  A Hacker News inspired site...",
+      "url": "https://news.ycombinator.com/item?id=50561515"
     }
   ]
 }
