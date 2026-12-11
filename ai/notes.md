@@ -1483,6 +1483,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP
 
+**Added 2026-12-11**
+
+### [synthetic0x/Qwen4-35B-A3B-Heretic-GGUF](https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF)
+- **Stats:** 315 likes | 2,688,956 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-04
+- **Tags:** gguf, quantized, imatrix, qwen4, qwen4_moe, abliterated
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF
+
 
 ## LLMs
 

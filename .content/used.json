@@ -2010,6 +2010,7 @@
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-mlx-2bit",
     "https://huggingface.co/prompthero/openjourney",
     "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
     "https://huggingface.co/tencent/Hunyuan3D-2.1",
     "https://huggingface.co/tencent/Hy-Nomas",
     "https://huggingface.co/tencent/Hy3",
@@ -3948,12 +3949,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Developer Tools",
-      "title": "anomalyco/opencode-rune",
-      "url": "https://github.com/anomalyco/opencode-rune"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Lobsters Picks",
       "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
       "url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
@@ -4005,6 +4000,12 @@
       "subcat": "AI & Machine Learning",
       "title": "xr843/fojin",
       "url": "https://github.com/xr843/fojin"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Models & Datasets",
+      "title": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+      "url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF"
     }
   ]
 }
