@@ -1931,6 +1931,7 @@
     "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
     "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
     "https://huggingface.co/datasets/nvidia/USDCraft-10K",
+    "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
     "https://huggingface.co/datasets/nvidia/simready-assets",
     "https://huggingface.co/datasets/nvidia/simready-central-library",
     "https://huggingface.co/datasets/nyanko-devs/danbooru2026",
@@ -3964,12 +3965,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Models & Datasets",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Lobsters Picks",
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
@@ -4021,6 +4016,12 @@
       "subcat": "Web & Frontend",
       "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
       "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Models & Datasets",
+      "title": "nvidia/USDCraft-Daily-10K",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K"
     }
   ]
 }

@@ -1501,6 +1501,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
 
+**Added 2026-12-11**
+
+### [nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K)
+- **Stats:** 362 likes | 172,506 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-27
+- **Tags:** usd, openusd, isaac-sim, physx, simulation, deformable-objects
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+
 
 ## LLMs
 
