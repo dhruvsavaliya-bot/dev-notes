@@ -3452,6 +3452,7 @@
     "https://news.ycombinator.com/item?id=50820868",
     "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
+    "https://news.ycombinator.com/item?id=50840177",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3956,12 +3957,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-10",
-      "subcat": "AI & Machine Learning",
-      "title": "Fei-Craft/DS-Bot",
-      "url": "https://github.com/Fei-Craft/DS-Bot"
-    },
-    {
       "date": "2026-12-11",
       "subcat": "Models & Datasets",
       "title": "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
@@ -4014,6 +4009,12 @@
       "subcat": "Java",
       "title": "luaj, an implementation of Lua for JVM/J2ME",
       "url": "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Show & Ask HN",
+      "title": "Does YC still accept non-AI startups since most of...",
+      "url": "https://news.ycombinator.com/item?id=50840177"
     }
   ]
 }

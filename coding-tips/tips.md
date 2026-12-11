@@ -1411,6 +1411,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50820868
 - **Link:** https://news.ycombinator.com/item?id=50820868
 
+**Added 2026-12-11**
+
+### [Does YC still accept non-AI startups since most of the hype is all about AI?](https://news.ycombinator.com/item?id=50840177)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-10 | **By:** ilyaster
+- **Community:** 135 points, 134 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50840177
+- **Link:** https://news.ycombinator.com/item?id=50840177
+
 
 ## Productivity
 
