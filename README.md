@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2800 entries and counting** · Last updated: 2026-12-11
+**2801 entries and counting** · Last updated: 2026-12-11
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 576 |
+| [Trending Projects](trending-projects/projects.md) | 577 |
 | [AI / LLM Notes](ai/notes.md) | 569 |
 | [Reading List](articles/reading-list.md) | 576 |
 | [Coding Tips](coding-tips/tips.md) | 573 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-11** · *Other Cool Projects* — [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d)
 - **2026-12-11** · *Lobsters Picks* — [nix quiz](https://lobste.rs/s/lcytmk/nix_quiz)
 - **2026-12-11** · *Models & Datasets* — [synthetic0x/Qwen4-35B-A3B-Heretic-GGUF](https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF)
 - **2026-12-11** · *AI & Machine Learning* — [xr843/fojin](https://github.com/xr843/fojin)
 - **2026-12-11** · *Lobsters Picks* — [Cloudflares forced withdrawal of 1.1.1.1 from Belgium](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from)
-- **2026-12-11** · *Models & Datasets* — [peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP](https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP)
 
 ## How it works
 

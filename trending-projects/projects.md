@@ -1327,6 +1327,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~17 stars/day since launch.
 - **Link:** https://github.com/noctalia-dev/umbriel
 
+**Added 2026-12-11**
+
+### [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d)
+- **Stats:** 4,216 stars | 897 forks | 17 open issues
+- **Language:** HTML | **Created:** 2026-09-29 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~57 stars/day since launch.
+- **Link:** https://github.com/wy51ai/floorplan-3d
+
 
 ## Web & Frontend
 

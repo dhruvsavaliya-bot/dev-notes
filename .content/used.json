@@ -1641,6 +1641,7 @@
     "https://github.com/winstonkoh87/Athena-Public",
     "https://github.com/withmarbleapp/os-taxonomy",
     "https://github.com/wuyi2121/SCAN-Planner",
+    "https://github.com/wy51ai/floorplan-3d",
     "https://github.com/x4gKing/3x-ui",
     "https://github.com/x4gKing/X4G",
     "https://github.com/xai-org/grok-build",
@@ -3951,12 +3952,6 @@
   "recent": [
     {
       "date": "2026-12-10",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617"
-    },
-    {
-      "date": "2026-12-10",
       "subcat": "Other Cool Projects",
       "title": "noctalia-dev/umbriel",
       "url": "https://github.com/noctalia-dev/umbriel"
@@ -4008,6 +4003,12 @@
       "subcat": "Lobsters Picks",
       "title": "nix quiz",
       "url": "https://lobste.rs/s/lcytmk/nix_quiz"
+    },
+    {
+      "date": "2026-12-11",
+      "subcat": "Other Cool Projects",
+      "title": "wy51ai/floorplan-3d",
+      "url": "https://github.com/wy51ai/floorplan-3d"
     }
   ]
 }
