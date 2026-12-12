@@ -3461,6 +3461,7 @@
     "https://news.ycombinator.com/item?id=50774390",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
+    "https://news.ycombinator.com/item?id=50782864",
     "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
     "https://news.ycombinator.com/item?id=50795410",
@@ -3984,12 +3985,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Models & Datasets",
-      "title": "harness-hub/UltraTerminal",
-      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Python",
       "title": "Suffering from BUGS: How I Almost Deleted My Entire...",
       "url": "https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef"
@@ -4041,6 +4036,12 @@
       "subcat": "Research Papers",
       "title": "A Type System for Communication-Safe Hardware Design",
       "url": "http://arxiv.org/abs/2610.26599v2"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Clx 0.6  Lua native compiler passes Lua...",
+      "url": "https://news.ycombinator.com/item?id=50782864"
     }
   ]
 }

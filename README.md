@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2825 entries and counting** · Last updated: 2026-12-12
+**2826 entries and counting** · Last updated: 2026-12-12
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 581 |
 | [AI / LLM Notes](ai/notes.md) | 573 |
 | [Reading List](articles/reading-list.md) | 581 |
-| [Coding Tips](coding-tips/tips.md) | 577 |
+| [Coding Tips](coding-tips/tips.md) | 578 |
 | [Language Notes](languages/notes.md) | 513 |
 
 ## Latest additions
 
+- **2026-12-12** · *Show & Ask HN* — [Show HN: Clx 0.6  Lua native compiler passes Lua...](https://news.ycombinator.com/item?id=50782864)
 - **2026-12-12** · *Research Papers* — [A Type System for Communication-Safe Hardware Design](http://arxiv.org/abs/2610.26599v2)
 - **2026-12-12** · *Elixir* — [Formally verifying Erlang/Elixir programs with...](https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir)
 - **2026-12-12** · *JavaScript* — [elvarofficial/teardown](https://github.com/elvarofficial/teardown)
 - **2026-12-12** · *Other Cool Projects* — [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)
-- **2026-12-12** · *Show & Ask HN* — [Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)
 
 ## How it works
 
