@@ -3419,6 +3419,7 @@
     "https://news.ycombinator.com/item?id=50646108",
     "https://news.ycombinator.com/item?id=50647181",
     "https://news.ycombinator.com/item?id=50649864",
+    "https://news.ycombinator.com/item?id=50651099",
     "https://news.ycombinator.com/item?id=50652184",
     "https://news.ycombinator.com/item?id=50655664",
     "https://news.ycombinator.com/item?id=50655868",
@@ -3517,6 +3518,7 @@
     "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
     "https://ohhfishal.net/Posts/claude",
     "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/",
+    "https://olumino.app",
     "https://onurgumus.github.io/zero-csharp/index.html",
     "https://op.tngl.io/meridian/",
     "https://open.m-vave.com/fm1-workbench",
@@ -3990,12 +3992,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Rust",
-      "title": "Servo 0.9.0 (or November in Servo)",
-      "url": "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Technical Books for Learning AI?",
       "url": "https://news.ycombinator.com/item?id=50854831"
@@ -4047,6 +4043,12 @@
       "subcat": "Research Papers",
       "title": "Finitely Verifiable Segmentation: Decidability for...",
       "url": "http://arxiv.org/abs/2610.30168v2"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Olumino, a Markdown notes and spaced...",
+      "url": "https://news.ycombinator.com/item?id=50651099"
     }
   ]
 }
