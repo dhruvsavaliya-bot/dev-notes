@@ -1594,6 +1594,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities
 - **Link:** https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 
+**Added 2026-12-12**
+
+### [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
+- **Source:** eaton-works.com | **Posted:** 2026-12-10 | **By:** unlobito
+- **Community:** 80 score, 2 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global
+- **Link:** https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+
 
 ## Security
 

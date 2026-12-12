@@ -748,6 +748,7 @@
     "https://e360.yale.edu/digest/japan-depopulation-biodiversity",
     "https://eaj.no/posts/open-graph-images-with-typst/",
     "https://eaton-works.com/2026/07/27/my-eicher-hack/",
+    "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
     "https://eclipsefan.org/?v=2&t=max&layers=eclipse%2Cbesselian%2Cumbra-live%2Cshadow-3d%2Ccloud-projection%2Cosm&lat=43.4623&lon=-3.8099&opacity=besselian%3A0.2%2Cumbra-live%3A0.2&zoom=6&palier=minute",
     "https://eddie.codes/posts/pandas-should-go-extinct/",
     "https://eiln.github.io/posts/ane.html",
@@ -2233,6 +2234,7 @@
     "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent",
     "https://lobste.rs/s/brdwr2/redox_ring_buffers_project_summary",
     "https://lobste.rs/s/brrnpm/outside_scope_our_support",
+    "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global",
     "https://lobste.rs/s/c0xw18/atomvm_2025_year_review",
     "https://lobste.rs/s/c0yniy/stalwart_v1_0_fastest_mail_server_on",
     "https://lobste.rs/s/c2ouz0/2026_is_exciting_year_for_rust_compiler_me",
@@ -3985,12 +3987,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Python",
-      "title": "Suffering from BUGS: How I Almost Deleted My Entire...",
-      "url": "https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Productivity",
       "title": "What Actually Determines AI Agent Runtime",
       "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8"
@@ -4042,6 +4038,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Clx 0.6  Lua native compiler passes Lua...",
       "url": "https://news.ycombinator.com/item?id=50782864"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Lobsters Picks",
+      "title": "God Mode at the Border: Compromising Global Passport...",
+      "url": "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global"
     }
   ]
 }
