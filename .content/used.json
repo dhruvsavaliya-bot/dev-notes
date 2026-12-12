@@ -1564,6 +1564,7 @@
     "https://github.com/shihabal3amri/DiPlay",
     "https://github.com/shilapi/xcertplay",
     "https://github.com/shirudo-dev/shirudo",
+    "https://github.com/shuo4476-ship-it/muse-active-learning",
     "https://github.com/shy3130/tick-stock-panel",
     "https://github.com/siglake/siglake",
     "https://github.com/simoarpe/ziggity",
@@ -3995,12 +3996,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "JavaScript",
-      "title": "elvarofficial/teardown",
-      "url": "https://github.com/elvarofficial/teardown"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Elixir",
       "title": "Formally verifying Erlang/Elixir programs with...",
       "url": "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir"
@@ -4052,6 +4047,12 @@
       "subcat": "Models & Datasets",
       "title": "polydata5/polymarket-updown-5m-ws",
       "url": "https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Other Cool Projects",
+      "title": "shuo4476-ship-it/muse-active-learning",
+      "url": "https://github.com/shuo4476-ship-it/muse-active-learning"
     }
   ]
 }

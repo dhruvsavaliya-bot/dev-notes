@@ -1367,6 +1367,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~436 stars/day since launch.
 - **Link:** https://github.com/4lwayz/portwatch-vi
 
+**Added 2026-12-12**
+
+### [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning)
+- **Stats:** 348 stars | 37 forks | 0 open issues
+- **Language:** N/A | **Created:** 2026-12-06 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能
+- **Growth:** averaging ~58 stars/day since launch.
+- **Link:** https://github.com/shuo4476-ship-it/muse-active-learning
+
 
 ## Web & Frontend
 
