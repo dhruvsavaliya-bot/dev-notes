@@ -902,6 +902,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir
 - **Link:** https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean
 
+**Added 2026-12-12**
+
+### [Formal verification of Elixir's set-theoretic types](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types)
+- **Source:** dashbit.co | **Posted:** 2026-12-10 | **By:** thomas0
+- **Community:** 36 score, 0 comments on Lobsters
+- **Tags:** elixir, formalmethods
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set
+- **Link:** https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types
+
 
 ## C#
 

@@ -425,6 +425,7 @@
     "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
     "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
     "https://danluu.com/ambitious/",
+    "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types",
     "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
     "https://datacolada.org/138",
     "https://datagubbe.se/crt/",
@@ -2336,6 +2337,7 @@
     "https://lobste.rs/s/ily7as/programming_isn_t_special",
     "https://lobste.rs/s/imdwmj/pandas_should_go_extinct",
     "https://lobste.rs/s/inhlo2/advice_for_next_100_rust_guis",
+    "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set",
     "https://lobste.rs/s/iotaty/state_simd_rust_2026",
     "https://lobste.rs/s/ipplhe/how_are_you_dealing_with_all_negative_side",
     "https://lobste.rs/s/iqhxz6/i_was_wrong_about_dark_mode",
@@ -3987,12 +3989,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Productivity",
-      "title": "What Actually Determines AI Agent Runtime",
-      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Java",
       "title": "Cloudflare CLI (cf) 1.0 is now generally available",
       "url": "https://news.ycombinator.com/item?id=50814250"
@@ -4044,6 +4040,12 @@
       "subcat": "Lobsters Picks",
       "title": "God Mode at the Border: Compromising Global Passport...",
       "url": "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Elixir",
+      "title": "Formal verification of Elixir's set-theoretic types",
+      "url": "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set"
     }
   ]
 }
