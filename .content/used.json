@@ -1196,6 +1196,7 @@
     "https://github.com/chasmlol/SkyCraft",
     "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
+    "https://github.com/clipy-recorder/clipy",
     "https://github.com/cloudflare/kitesurf",
     "https://github.com/cloudflare/nimbus",
     "https://github.com/cloudflare/security-audit-skill",
@@ -4000,12 +4001,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Lobsters Picks",
-      "title": "God Mode at the Border: Compromising Global Passport...",
-      "url": "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Elixir",
       "title": "Formal verification of Elixir's set-theoretic types",
       "url": "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set"
@@ -4057,6 +4052,12 @@
       "subcat": "Web & Frontend",
       "title": "StarKnightt/golden-line",
       "url": "https://github.com/StarKnightt/golden-line"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "AI & Machine Learning",
+      "title": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy"
     }
   ]
 }

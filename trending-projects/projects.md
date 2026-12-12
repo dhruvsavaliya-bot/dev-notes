@@ -824,6 +824,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~172 stars/day since launch.
 - **Link:** https://github.com/pierridotite/mobile-agent-testers
 
+**Added 2026-12-12**
+
+### [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+- **Stats:** 2,588 stars | 4,466 forks | 115 open issues
+- **Language:** Rust | **Created:** 2026-11-22 | **License:** Apache-2.0
+- **Topics:** agent-readable, ai-agents, ai-screen-recorder, arec, claude-code, claude-code-plugin
+- **What it is:** Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
+- **Growth:** averaging ~129 stars/day since launch.
+- **Link:** https://github.com/clipy-recorder/clipy
+
 
 ## Other Cool Projects
 
