@@ -1539,6 +1539,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/harness-hub/UltraTerminal
 
+**Added 2026-12-12**
+
+### [polydata5/polymarket-updown-5m-ws](https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws)
+- **Stats:** 131 likes | 143,968 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-24
+- **Tags:** finance, crypto, polymarket, prediction-markets, order-book, limit-order-book
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws
+
 
 ## LLMs
 
