@@ -1406,6 +1406,7 @@
     "https://github.com/makecindy/cindy",
     "https://github.com/maomada/KubeAtlas",
     "https://github.com/marorateb/burning-studio-desktop",
+    "https://github.com/marselnenaj/tachyon",
     "https://github.com/matheuzgomes/gawain",
     "https://github.com/mattprusak/autoresearch-genealogy",
     "https://github.com/mayswind/ezbookkeeping",
@@ -3998,12 +3999,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Research Papers",
-      "title": "A Type System for Communication-Safe Hardware Design",
-      "url": "http://arxiv.org/abs/2610.26599v2"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Clx 0.6  Lua native compiler passes Lua...",
       "url": "https://news.ycombinator.com/item?id=50782864"
@@ -4055,6 +4050,12 @@
       "subcat": "Lobsters Picks",
       "title": "PEP 440 Specifiers: A messy abstraction that took >11...",
       "url": "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Backend & Infrastructure",
+      "title": "marselnenaj/tachyon",
+      "url": "https://github.com/marselnenaj/tachyon"
     }
   ]
 }

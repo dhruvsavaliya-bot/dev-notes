@@ -1826,6 +1826,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~27 stars/day since launch.
 - **Link:** https://github.com/yacuo/check-cc
 
+**Added 2026-12-12**
+
+### [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon)
+- **Stats:** 360 stars | 31 forks | 1 open issues
+- **Language:** Rust | **Created:** 2026-12-09 | **License:** MIT
+- **Topics:** autocomplete, geocoder, geocoding, gis, openstreetmap, photon
+- **What it is:** A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.
+- **Growth:** averaging ~120 stars/day since launch.
+- **Link:** https://github.com/marselnenaj/tachyon
+
 
 ## Security
 
