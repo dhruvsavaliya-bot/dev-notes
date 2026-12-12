@@ -704,6 +704,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2610.26599v2
 
+**Added 2026-12-12**
+
+### [Finitely Verifiable Segmentation: Decidability for Every Tokenizer with a Finite-State Verifier](http://arxiv.org/abs/2610.30168v2)
+- **Authors:** Nicklas Nidhögg
+- **Published:** 2026-10-16 | **Primary category:** cs.PL
+- **Categories:** cs.FL, cs.CL, cs.PL
+- **Abstract:** A segmentation policy assigns to each byte string at most one segmentation into tokens. Call it finitely verifiable when a finite automaton over marked strings, bytes paired with boundary bits, accepts exactly the policy's own segmentations. The automaton judges a proposed segmentation and need not compute one. From a supplied verifier the paper gives constructive decisions for four questions, whether a window certifies a token boundary, whether the boundary gap is bounded, whether a mask can ke...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2610.30168v2
+
 
 ## Models & Datasets
 

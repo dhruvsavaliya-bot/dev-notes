@@ -97,6 +97,7 @@
     "http://arxiv.org/abs/2610.29409v1",
     "http://arxiv.org/abs/2610.29518v1",
     "http://arxiv.org/abs/2610.30090v1",
+    "http://arxiv.org/abs/2610.30168v2",
     "http://arxiv.org/abs/2610.30946v1",
     "http://arxiv.org/abs/2610.32765v1",
     "http://arxiv.org/abs/2610.33318v1",
@@ -3988,12 +3989,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-11",
-      "subcat": "Java",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://news.ycombinator.com/item?id=50814250"
-    },
-    {
       "date": "2026-12-12",
       "subcat": "Rust",
       "title": "Servo 0.9.0 (or November in Servo)",
@@ -4046,6 +4041,12 @@
       "subcat": "Elixir",
       "title": "Formal verification of Elixir's set-theoretic types",
       "url": "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Research Papers",
+      "title": "Finitely Verifiable Segmentation: Decidability for...",
+      "url": "http://arxiv.org/abs/2610.30168v2"
     }
   ]
 }
