@@ -1610,6 +1610,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~144 stars/day since launch.
 - **Link:** https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop
 
+**Added 2026-12-12**
+
+### [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line)
+- **Stats:** 348 stars | 69 forks | 0 open issues
+- **Language:** HTML | **Created:** 2026-11-29 | **License:** MIT
+- **Topics:** 3d, cinematic, claude-code, creative-coding, github-pages, golden-hour
+- **What it is:** An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next.
+- **Growth:** averaging ~26 stars/day since launch.
+- **Link:** https://github.com/StarKnightt/golden-line
+
 
 ## Developer Tools
 

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2835 entries and counting** · Last updated: 2026-12-12
+**2836 entries and counting** · Last updated: 2026-12-12
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 583 |
+| [Trending Projects](trending-projects/projects.md) | 584 |
 | [AI / LLM Notes](ai/notes.md) | 575 |
 | [Reading List](articles/reading-list.md) | 584 |
 | [Coding Tips](coding-tips/tips.md) | 579 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-12** · *Web & Frontend* — [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line)
 - **2026-12-12** · *Backend & Infrastructure* — [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon)
 - **2026-12-12** · *Lobsters Picks* — [PEP 440 Specifiers: A messy abstraction that took >11...](https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction)
 - **2026-12-12** · *Other Cool Projects* — [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning)
 - **2026-12-12** · *Models & Datasets* — [polydata5/polymarket-updown-5m-ws](https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws)
-- **2026-12-12** · *Lobsters Picks* — [Zellij: Our position on Rex and Superlogical](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical)
 
 ## How it works
 
