@@ -892,6 +892,17 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/z8f3vz/type_inference_narrowing_with_reverse
 - **Link:** https://elixir-lang.org/blog/2026/11/10/inference-narrowing-reverse-arrows/
 
+**Added 2026-12-12**
+
+### [Formally verifying Erlang/Elixir programs with embedded Lean proofs](https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean)
+- **Source:** dashbit.co | **Posted:** 2026-12-03 | **By:** bratsche
+- **Community:** 21 score, 2 comments on Lobsters
+- **Tags:** elixir, erlang, formalmethods
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir
+- **Link:** https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean
+
+
 ## C#
 
 **Added 2026-11-23**

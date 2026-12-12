@@ -424,6 +424,7 @@
     "https://daniel.haxx.se/blog/2026/11/11/30-years-of-internet-transfers-with-curl/",
     "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
     "https://danluu.com/ambitious/",
+    "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
     "https://datacolada.org/138",
     "https://datagubbe.se/crt/",
     "https://daverupert.com/2026/08/microlighter/",
@@ -2524,6 +2525,7 @@
     "https://lobste.rs/s/x4kaac/30_years_internet_transfers_with_curl",
     "https://lobste.rs/s/xca2qj/probabilistic_data_structures_go",
     "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing",
+    "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir",
     "https://lobste.rs/s/xiq59t/linus_torvalds_on_ai_assisted_kernel",
     "https://lobste.rs/s/xmtjzq/pointer_provenance_rust_vs_c",
     "https://lobste.rs/s/xpyahx/grubby_static_site_generator_for_git",
@@ -3981,12 +3983,6 @@
   "recent": [
     {
       "date": "2026-12-11",
-      "subcat": "Hacker News Picks",
-      "title": "Gemini Transcribe 1",
-      "url": "https://news.ycombinator.com/item?id=50841026"
-    },
-    {
-      "date": "2026-12-11",
       "subcat": "Go",
       "title": "Zig, C, Rust and Go: Which One for Which Job",
       "url": "https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job"
@@ -4038,6 +4034,12 @@
       "subcat": "JavaScript",
       "title": "elvarofficial/teardown",
       "url": "https://github.com/elvarofficial/teardown"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Elixir",
+      "title": "Formally verifying Erlang/Elixir programs with...",
+      "url": "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir"
     }
   ]
 }
