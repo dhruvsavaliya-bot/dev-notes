@@ -1387,6 +1387,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~58 stars/day since launch.
 - **Link:** https://github.com/shuo4476-ship-it/muse-active-learning
 
+**Added 2026-12-12**
+
+### [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)
+- **Stats:** 7,165 stars | 605 forks | 461 open issues
+- **Language:** C++ | **Created:** 2026-11-16 | **License:** GPL-3.0
+- **Topics:** krispy-tools
+- **What it is:** Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.
+- **Growth:** averaging ~275 stars/day since launch.
+- **Link:** https://github.com/krisgfx9/Wireless-Device-Battery-Monitor
+
 
 ## Web & Frontend
 

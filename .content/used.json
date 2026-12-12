@@ -1376,6 +1376,7 @@
     "https://github.com/kkk-bot/HowToGetAlong",
     "https://github.com/klad-app/klad",
     "https://github.com/komi-store/komi-store",
+    "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
     "https://github.com/kryvora-network/kryvora-node",
     "https://github.com/kvcache-ai/AgentENV",
     "https://github.com/kvoltmer/Audionaut",
@@ -4001,12 +4002,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Elixir",
-      "title": "Formal verification of Elixir's set-theoretic types",
-      "url": "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Research Papers",
       "title": "Finitely Verifiable Segmentation: Decidability for...",
       "url": "http://arxiv.org/abs/2610.30168v2"
@@ -4058,6 +4053,12 @@
       "subcat": "AI & Machine Learning",
       "title": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Other Cool Projects",
+      "title": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
     }
   ]
 }
