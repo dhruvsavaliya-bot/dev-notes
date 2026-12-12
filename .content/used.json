@@ -2232,6 +2232,7 @@
     "https://lobste.rs/s/bk5nfs/distributed_high_performance_blob",
     "https://lobste.rs/s/bmmj1e/let_s_build_brain",
     "https://lobste.rs/s/bmrool/proof_is_checked_lean",
+    "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical",
     "https://lobste.rs/s/bqllfe/your_cryptography_conspiracy_theory_is",
     "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent",
     "https://lobste.rs/s/brdwr2/redox_ring_buffers_project_summary",
@@ -3982,6 +3983,7 @@
     "https://z.ai/blog/glm-5.3",
     "https://z1x.us/blog/four-hundred-bucks-of-e-waste",
     "https://zebra.rodeo/en/blog/marelleo/",
+    "https://zellij.dev/news/rex-closed-source",
     "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
     "https://ziglang.org/devlog/2026/#2026-08-27",
     "https://ziglang.org/devlog/2026/#2026-10-24",
@@ -3990,12 +3992,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-12",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Technical Books for Learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831"
-    },
     {
       "date": "2026-12-12",
       "subcat": "Other Cool Projects",
@@ -4049,6 +4045,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Olumino, a Markdown notes and spaced...",
       "url": "https://news.ycombinator.com/item?id=50651099"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Lobsters Picks",
+      "title": "Zellij: Our position on Rex and Superlogical",
+      "url": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"
     }
   ]
 }

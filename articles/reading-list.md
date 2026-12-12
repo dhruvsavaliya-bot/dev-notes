@@ -1604,6 +1604,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global
 - **Link:** https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 
+**Added 2026-12-12**
+
+### [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
+- **Source:** zellij.dev | **Posted:** 2026-12-11 | **By:** patrik
+- **Community:** 40 score, 9 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical
+- **Link:** https://zellij.dev/news/rex-closed-source
+
 
 ## Security
 
