@@ -694,6 +694,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.37457v1
 
+**Added 2026-12-12**
+
+### [A Type System for Communication-Safe Hardware Design](http://arxiv.org/abs/2610.26599v2)
+- **Authors:** Aditya Ranjan Jha, Jason Zhijingcheng Yu, Umang Mathur, Prateek Saxena
+- **Published:** 2026-10-19 | **Primary category:** cs.PL
+- **Categories:** cs.PL, cs.AR, cs.LO
+- **Abstract:** Hardware components communicate through clock-cycle-sensitive protocols. Hardware Description Languages (HDLs), however, provide limited support for expressing these protocols or for checking that independently developed components agree on them. When components disagree, the composed design can perform unsynchronized exchanges or stop making progress. We call these failures communication-safety violations. Communication safety is thus a global property, determined by interactions between compon...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2610.26599v2
+
 
 ## Models & Datasets
 
