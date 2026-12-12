@@ -2332,6 +2332,7 @@
     "https://lobste.rs/s/hrsyjf/11_nanoseconds_per_word_ridiculously",
     "https://lobste.rs/s/hsmtyg/security_advisories_multiple",
     "https://lobste.rs/s/hzrmwz/simple_netbsd_webserver",
+    "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction",
     "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
     "https://lobste.rs/s/iczq80/minisign_2_is_here",
     "https://lobste.rs/s/idktfu/go_turns_17",
@@ -3510,6 +3511,7 @@
     "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
     "https://nodejsdesignpatterns.com/blog/whats-new-in-nodejs-27/",
     "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
+    "https://notatallshaw.dev/specifiers/",
     "https://noteflakes.com/articles/2026-11-04-datastar",
     "https://nullpt.rs/fingerprinting-bioweapons",
     "https://nullpt.rs/reverse-engineering-adhd-test",
@@ -3996,12 +3998,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Elixir",
-      "title": "Formally verifying Erlang/Elixir programs with...",
-      "url": "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Research Papers",
       "title": "A Type System for Communication-Safe Hardware Design",
       "url": "http://arxiv.org/abs/2610.26599v2"
@@ -4053,6 +4049,12 @@
       "subcat": "Other Cool Projects",
       "title": "shuo4476-ship-it/muse-active-learning",
       "url": "https://github.com/shuo4476-ship-it/muse-active-learning"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Lobsters Picks",
+      "title": "PEP 440 Specifiers: A messy abstraction that took >11...",
+      "url": "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction"
     }
   ]
 }

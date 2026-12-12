@@ -1614,6 +1614,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical
 - **Link:** https://zellij.dev/news/rex-closed-source
 
+**Added 2026-12-12**
+
+### [PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly](https://notatallshaw.dev/specifiers/)
+- **Source:** notatallshaw.dev | **Posted:** 2026-12-10 | **By:** azhenley
+- **Community:** 19 score, 0 comments on Lobsters
+- **Tags:** python
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction
+- **Link:** https://notatallshaw.dev/specifiers/
+
 
 ## Security
 
