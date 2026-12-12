@@ -1548,6 +1548,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws
 
+**Added 2026-12-12**
+
+### [zgcagi/ZGCM-1.5-Data](https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data)
+- **Stats:** 99 likes | 493 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-03
+- **Tags:** agent, post-training, supervised-fine-tuning, tool-use, code, reasoning
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data
+
 
 ## LLMs
 

@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2838 entries and counting** · Last updated: 2026-12-12
+**2839 entries and counting** · Last updated: 2026-12-12
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 586 |
-| [AI / LLM Notes](ai/notes.md) | 575 |
+| [AI / LLM Notes](ai/notes.md) | 576 |
 | [Reading List](articles/reading-list.md) | 584 |
 | [Coding Tips](coding-tips/tips.md) | 579 |
 | [Language Notes](languages/notes.md) | 514 |
 
 ## Latest additions
 
+- **2026-12-12** · *Models & Datasets* — [zgcagi/ZGCM-1.5-Data](https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data)
 - **2026-12-12** · *Other Cool Projects* — [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)
 - **2026-12-12** · *AI & Machine Learning* — [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
 - **2026-12-12** · *Web & Frontend* — [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line)
 - **2026-12-12** · *Backend & Infrastructure* — [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon)
-- **2026-12-12** · *Lobsters Picks* — [PEP 440 Specifiers: A messy abstraction that took >11...](https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction)
 
 ## How it works
 

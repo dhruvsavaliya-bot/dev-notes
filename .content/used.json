@@ -1978,6 +1978,7 @@
     "https://huggingface.co/datasets/xlangai/osworld_v2_tasks",
     "https://huggingface.co/datasets/ystemsrx/Erotic_Literature_Collection",
     "https://huggingface.co/datasets/zgcagi/ZGCM-1-Data",
+    "https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data",
     "https://huggingface.co/datasets/zouhar/last-translation-benchmark",
     "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -4002,12 +4003,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Research Papers",
-      "title": "Finitely Verifiable Segmentation: Decidability for...",
-      "url": "http://arxiv.org/abs/2610.30168v2"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Olumino, a Markdown notes and spaced...",
       "url": "https://news.ycombinator.com/item?id=50651099"
@@ -4059,6 +4054,12 @@
       "subcat": "Other Cool Projects",
       "title": "krisgfx9/Wireless-Device-Battery-Monitor",
       "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
+    },
+    {
+      "date": "2026-12-12",
+      "subcat": "Models & Datasets",
+      "title": "zgcagi/ZGCM-1.5-Data",
+      "url": "https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"
     }
   ]
 }
