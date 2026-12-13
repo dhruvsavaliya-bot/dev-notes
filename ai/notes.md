@@ -1602,6 +1602,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4
 
+**Added 2026-12-13**
+
+### [AnewLabs/AnewDesignBench](https://huggingface.co/datasets/AnewLabs/AnewDesignBench)
+- **Stats:** 124 likes | 3,614 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-03
+- **Tags:** benchmark, drug-discovery, protein-design, antibody-design, cyclic-peptide, small-molecule
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/AnewLabs/AnewDesignBench
+
 
 ## LLMs
 

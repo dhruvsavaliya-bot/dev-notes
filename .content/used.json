@@ -1844,6 +1844,7 @@
     "https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m",
     "https://huggingface.co/datasets/ACERobotics/ACE-Data-0",
     "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2",
+    "https://huggingface.co/datasets/AnewLabs/AnewDesignBench",
     "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
     "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
     "https://huggingface.co/datasets/BodyMaps/CancerVerse",
@@ -4033,12 +4034,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Models & Datasets",
-      "title": "weightspacelabs/theta-embeddings",
-      "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Rust",
       "title": "How to Stop Generic Type Explosion in Rust",
       "url": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
@@ -4090,6 +4085,12 @@
       "subcat": "PHP",
       "title": "Prompt Injection Is a Laravel Problem Now",
       "url": "https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Models & Datasets",
+      "title": "AnewLabs/AnewDesignBench",
+      "url": "https://huggingface.co/datasets/AnewLabs/AnewDesignBench"
     }
   ]
 }

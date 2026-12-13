@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2860 entries and counting** · Last updated: 2026-12-13
+**2861 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 588 |
-| [AI / LLM Notes](ai/notes.md) | 581 |
+| [AI / LLM Notes](ai/notes.md) | 582 |
 | [Reading List](articles/reading-list.md) | 588 |
 | [Coding Tips](coding-tips/tips.md) | 583 |
 | [Language Notes](languages/notes.md) | 520 |
 
 ## Latest additions
 
+- **2026-12-13** · *Models & Datasets* — [AnewLabs/AnewDesignBench](https://huggingface.co/datasets/AnewLabs/AnewDesignBench)
 - **2026-12-13** · *PHP* — [Prompt Injection Is a Laravel Problem Now](https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005)
 - **2026-12-13** · *Lobsters Picks* — [My experience writing automated tests for a SPA](https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests)
 - **2026-12-13** · *Other Cool Projects* — [tyr0nsur/Darner](https://github.com/tyr0nsur/Darner)
 - **2026-12-13** · *Models & Datasets* — [nvidia/Nemotron-SFT-Agentic-v4](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4)
-- **2026-12-13** · *PHP* — [Why Most C++ Developers Still Misunderstand Memory...](https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4)
 
 ## How it works
 
