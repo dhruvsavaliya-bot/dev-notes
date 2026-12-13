@@ -1012,6 +1012,7 @@
     "https://github.com/PimpinPumpkin/Vela",
     "https://github.com/Player-YN/BrowserKitten",
     "https://github.com/Player-YN/PawWork_ZhuaZhua",
+    "https://github.com/Polestar-Guides/polestar",
     "https://github.com/Prismer-AI/PrismerCloud",
     "https://github.com/Ptero-ai/Ptero",
     "https://github.com/QingYunA/answer-me-with-html",
@@ -4009,12 +4010,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Lobsters Picks",
-      "title": "PEP 440 Specifiers: A messy abstraction that took >11...",
-      "url": "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Backend & Infrastructure",
       "title": "marselnenaj/tachyon",
       "url": "https://github.com/marselnenaj/tachyon"
@@ -4066,6 +4061,12 @@
       "subcat": "Hacker News Picks",
       "title": "Private equity is making pet care worse, vets and...",
       "url": "https://news.ycombinator.com/item?id=50842022"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Other Cool Projects",
+      "title": "Polestar-Guides/polestar",
+      "url": "https://github.com/Polestar-Guides/polestar"
     }
   ]
 }

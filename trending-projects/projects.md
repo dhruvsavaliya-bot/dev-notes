@@ -1397,6 +1397,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~275 stars/day since launch.
 - **Link:** https://github.com/krisgfx9/Wireless-Device-Battery-Monitor
 
+**Added 2026-12-13**
+
+### [Polestar-Guides/polestar](https://github.com/Polestar-Guides/polestar)
+- **Stats:** 423 stars | 207 forks | 599 open issues
+- **Language:** Lua | **Created:** 2026-10-13 | **License:** NOASSERTION
+- **Topics:** leveling, leveling-guide, lua, quests, route-optimization, world-of-warcraft
+- **What it is:** Leveling guides for World of Warcraft: Forever: an in-game guide addon with simulated 1-60 routes, a waypoint arrow and travel planner, plus the data pipeline and authoring toolchain.
+- **Growth:** averaging ~6 stars/day since launch.
+- **Link:** https://github.com/Polestar-Guides/polestar
+
 
 ## Web & Frontend
 
