@@ -1417,6 +1417,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~116 stars/day since launch.
 - **Link:** https://github.com/tyr0nsur/Darner
 
+**Added 2026-12-13**
+
+### [tarpetos/mimvox](https://github.com/tarpetos/mimvox)
+- **Stats:** 2,255 stars | 219 forks | 15 open issues
+- **Language:** Python | **Created:** 2026-11-12 | **License:** NOASSERTION
+- **Topics:** chatterbox, desktop, dubbing, mobile, multilingual, offline
+- **What it is:** Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.
+- **Growth:** averaging ~72 stars/day since launch.
+- **Link:** https://github.com/tarpetos/mimvox
+
 
 ## Web & Frontend
 

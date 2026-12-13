@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2861 entries and counting** · Last updated: 2026-12-13
+**2862 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 588 |
+| [Trending Projects](trending-projects/projects.md) | 589 |
 | [AI / LLM Notes](ai/notes.md) | 582 |
 | [Reading List](articles/reading-list.md) | 588 |
 | [Coding Tips](coding-tips/tips.md) | 583 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-13** · *Other Cool Projects* — [tarpetos/mimvox](https://github.com/tarpetos/mimvox)
 - **2026-12-13** · *Models & Datasets* — [AnewLabs/AnewDesignBench](https://huggingface.co/datasets/AnewLabs/AnewDesignBench)
 - **2026-12-13** · *PHP* — [Prompt Injection Is a Laravel Problem Now](https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005)
 - **2026-12-13** · *Lobsters Picks* — [My experience writing automated tests for a SPA](https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests)
 - **2026-12-13** · *Other Cool Projects* — [tyr0nsur/Darner](https://github.com/tyr0nsur/Darner)
-- **2026-12-13** · *Models & Datasets* — [nvidia/Nemotron-SFT-Agentic-v4](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4)
 
 ## How it works
 
