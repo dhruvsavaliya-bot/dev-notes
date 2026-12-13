@@ -524,6 +524,15 @@ Top community posts, organized by programming language.
 - **Summary:** Every experienced C++ developer eventually reaches a moment where performance suddenly matters. Maybe...
 - **Link:** https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4
 
+**Added 2026-12-13**
+
+### [Prompt Injection Is a Laravel Problem Now](https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005)
+- **Author:** Nazar Boyko | **Published:** Aug 10 | **Read time:** 10 min
+- **Community:** 70 reactions, 34 comments -- a top post in #php
+- **Tags:** ai, php, laravel, security
+- **Summary:** Here is a Laravel feature that takes five lines:    use Prism\Prism\Facades\Tool;  $lookupOrder =...
+- **Link:** https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005
+
 
 ## Java
 

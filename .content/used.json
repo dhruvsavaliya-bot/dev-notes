@@ -615,6 +615,7 @@
     "https://dev.to/nazar-boyko/has-ai-made-you-a-lazier-developer-be-honest-5ack",
     "https://dev.to/nazar-boyko/how-to-learn-go-fast-a-practical-roadmap-for-senior-backend-developers-18l5",
     "https://dev.to/nazar-boyko/i-added-one-key-to-a-php-array-it-cost-25-mb-of-memory-4b80",
+    "https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005",
     "https://dev.to/nazar-boyko/slopsquatting-the-supply-chain-attack-that-weaponizes-ai-hallucinations-2m2",
     "https://dev.to/nazar-boyko/the-junior-developer-pipeline-is-broken-and-ai-broke-it-1aai",
     "https://dev.to/nazar-boyko/typescript-7-went-native-what-actually-changes-and-what-doesnt-6b3",
@@ -4032,12 +4033,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Hacker News Picks",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://news.ycombinator.com/item?id=50861722"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Models & Datasets",
       "title": "weightspacelabs/theta-embeddings",
       "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings"
@@ -4089,6 +4084,12 @@
       "subcat": "Lobsters Picks",
       "title": "My experience writing automated tests for a SPA",
       "url": "https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "PHP",
+      "title": "Prompt Injection Is a Laravel Problem Now",
+      "url": "https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005"
     }
   ]
 }
