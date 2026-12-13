@@ -2437,6 +2437,7 @@
     "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on",
     "https://lobste.rs/s/odrfgk/how_speed_up_rust_compiler_september_2026",
     "https://lobste.rs/s/ogp1wf/inline_rendering_with_document",
+    "https://lobste.rs/s/ojdbod/this_month_redox_november_2026",
     "https://lobste.rs/s/okk4bg/async_rust_where_does_scheduler_live",
     "https://lobste.rs/s/ooshl8/entirety_let_over_lambda_is_now_freely",
     "https://lobste.rs/s/opqtiv/finding_panics_with_call_graph_analyzer",
@@ -3920,6 +3921,7 @@
     "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
     "https://www.redox-os.org/news/nlnet-rb-summary/",
     "https://www.redox-os.org/news/this-month-261031/",
+    "https://www.redox-os.org/news/this-month-261130/",
     "https://www.redox-os.org/news/virtualized-redox/",
     "https://www.reuters.com/world/how-texas-student-blew-whistle-rogue-ai-hacking-attempt-2026-08-20/",
     "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
@@ -4025,12 +4027,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "C#",
-      "title": "playopenz/OpenZ",
-      "url": "https://github.com/playopenz/OpenZ"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Models & Datasets",
       "title": "Lego-X/UXInteract",
       "url": "https://huggingface.co/datasets/Lego-X/UXInteract"
@@ -4082,6 +4078,12 @@
       "subcat": "Hacker News Picks",
       "title": "France24 Proves Iran Is Using Starlink to Target U.S...",
       "url": "https://news.ycombinator.com/item?id=50854844"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Rust",
+      "title": "This Month in Redox - November 2026",
+      "url": "https://lobste.rs/s/ojdbod/this_month_redox_november_2026"
     }
   ]
 }

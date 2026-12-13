@@ -354,6 +354,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust
 - **Link:** https://edvong.com/stop-generic-type-explosion/
 
+**Added 2026-12-13**
+
+### [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
+- **Source:** www.redox-os.org | **Posted:** 2026-12-09 | **By:** gnafuthegreat
+- **Community:** 27 score, 15 comments on Lobsters
+- **Tags:** osdev, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ojdbod/this_month_redox_november_2026
+- **Link:** https://www.redox-os.org/news/this-month-261130/
+
 
 ## Go
 
