@@ -1407,6 +1407,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~6 stars/day since launch.
 - **Link:** https://github.com/Polestar-Guides/polestar
 
+**Added 2026-12-13**
+
+### [tyr0nsur/Darner](https://github.com/tyr0nsur/Darner)
+- **Stats:** 2,088 stars | 249 forks | 59 open issues
+- **Language:** HLSL | **Created:** 2026-11-25 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** Darner is an emulator for Xbox Series X|S games on Windows. Mirror checked every 10 minutes.
+- **Growth:** averaging ~116 stars/day since launch.
+- **Link:** https://github.com/tyr0nsur/Darner
+
 
 ## Web & Frontend
 

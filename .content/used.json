@@ -1632,6 +1632,7 @@
     "https://github.com/trypostit/trypost",
     "https://github.com/tylertms/Stela",
     "https://github.com/typesafe-ai/skills",
+    "https://github.com/tyr0nsur/Darner",
     "https://github.com/ultracontext/ultracontext",
     "https://github.com/unicity-aos/aos-ce",
     "https://github.com/unvoiddd/Dolphy-App",
@@ -4029,12 +4030,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Models & Datasets",
-      "title": "llamaindex/ParseBench-2",
-      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-2"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are your favorite niche books?",
       "url": "https://news.ycombinator.com/item?id=50865757"
@@ -4086,6 +4081,12 @@
       "subcat": "Models & Datasets",
       "title": "nvidia/Nemotron-SFT-Agentic-v4",
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Other Cool Projects",
+      "title": "tyr0nsur/Darner",
+      "url": "https://github.com/tyr0nsur/Darner"
     }
   ]
 }
