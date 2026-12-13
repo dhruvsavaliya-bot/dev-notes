@@ -1661,6 +1661,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests
 - **Link:** https://reecoute.fr/tech_blog/2026-09-28_my-experience-writing-automated-tests-for-a-spa
 
+**Added 2026-12-13**
+
+### [Finding Bugs](https://matklad.github.io/2026/09/19/finding-bugs.html)
+- **Source:** matklad.github.io | **Posted:** 2026-09-30 | **By:** hwayne
+- **Community:** 39 score, 14 comments on Lobsters
+- **Tags:** rust, testing
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/2r2sg8/finding_bugs
+- **Link:** https://matklad.github.io/2026/09/19/finding-bugs.html
+
 
 ## Security
 
