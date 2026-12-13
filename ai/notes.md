@@ -724,6 +724,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.01540v2
 
+**Added 2026-12-13**
+
+### [Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation](http://arxiv.org/abs/2612.02543v1)
+- **Authors:** Santiago Rivadeneira Quintero, Denys Pushkin, Emmanuel Abbe
+- **Published:** 2026-12-01 | **Primary category:** cs.SE
+- **Categories:** cs.AI, cs.CL, cs.LG, cs.SE
+- **Abstract:** Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of o...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.02543v1
+
 
 ## Models & Datasets
 

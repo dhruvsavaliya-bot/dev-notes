@@ -184,6 +184,7 @@
     "http://arxiv.org/abs/2612.01151v1",
     "http://arxiv.org/abs/2612.01540v2",
     "http://arxiv.org/abs/2612.01665v1",
+    "http://arxiv.org/abs/2612.02543v1",
     "http://arxiv.org/abs/2612.02549v1",
     "http://arxiv.org/abs/2612.03686v1",
     "http://arxiv.org/abs/2612.03760v1",
@@ -4041,12 +4042,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Models & Datasets",
-      "title": "nvidia/Nemotron-SFT-Agentic-v4",
-      "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Other Cool Projects",
       "title": "tyr0nsur/Darner",
       "url": "https://github.com/tyr0nsur/Darner"
@@ -4098,6 +4093,12 @@
       "subcat": "Lobsters Picks",
       "title": "JXL Art Gallery  JPEG XL",
       "url": "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Research Papers",
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An...",
+      "url": "http://arxiv.org/abs/2612.02543v1"
     }
   ]
 }
