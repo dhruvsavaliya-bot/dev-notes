@@ -3414,6 +3414,7 @@
     "https://news.ycombinator.com/item?id=50601280",
     "https://news.ycombinator.com/item?id=50604355",
     "https://news.ycombinator.com/item?id=50611593",
+    "https://news.ycombinator.com/item?id=50623232",
     "https://news.ycombinator.com/item?id=50626413",
     "https://news.ycombinator.com/item?id=50627726",
     "https://news.ycombinator.com/item?id=50630294",
@@ -3692,6 +3693,7 @@
     "https://support.google.com/photos/thread/256212140/how-do-i-permanently-disable-google-photos-pop-up-prompt-to-backup-my-photos-i?hl=en",
     "https://supuk.ch/papers/android-natt-keepalive-vpn-bypass",
     "https://swag.htmx.org/en-cad/products/htmx-4-the-game",
+    "https://swarkentin.github.io/synth-patch-hero/",
     "https://syscall.sh/",
     "https://t3x.org/files/floodfill.pdf",
     "https://tailscale.com/ssh-investigation-update",
@@ -4005,12 +4007,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Models & Datasets",
-      "title": "polydata5/polymarket-updown-5m-ws",
-      "url": "https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Other Cool Projects",
       "title": "shuo4476-ship-it/muse-active-learning",
       "url": "https://github.com/shuo4476-ship-it/muse-active-learning"
@@ -4062,6 +4058,12 @@
       "subcat": "Models & Datasets",
       "title": "netop/AI-Agents-for-RAN-Challenge",
       "url": "https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Synth Patch Hero",
+      "url": "https://news.ycombinator.com/item?id=50623232"
     }
   ]
 }

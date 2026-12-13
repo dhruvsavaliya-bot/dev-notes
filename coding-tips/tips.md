@@ -1456,6 +1456,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50651099
 - **Link:** https://olumino.app
 
+**Added 2026-12-13**
+
+### [Show HN: Synth Patch Hero](https://swarkentin.github.io/synth-patch-hero/)
+- **Source:** swarkentin.github.io | **Posted:** 2026-11-24 | **By:** kaidon
+- **Community:** 151 points, 31 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50623232
+- **Link:** https://swarkentin.github.io/synth-patch-hero/
+
 
 ## Productivity
 
