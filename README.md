@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2851 entries and counting** · Last updated: 2026-12-13
+**2852 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 580 |
 | [Reading List](articles/reading-list.md) | 586 |
 | [Coding Tips](coding-tips/tips.md) | 582 |
-| [Language Notes](languages/notes.md) | 516 |
+| [Language Notes](languages/notes.md) | 517 |
 
 ## Latest additions
 
+- **2026-12-13** · *Rust* — [How to Stop Generic Type Explosion in Rust](https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust)
 - **2026-12-13** · *Models & Datasets* — [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings)
 - **2026-12-13** · *Hacker News Picks* — [Acorn Computers co-founder Chris Curry dies aged 80](https://news.ycombinator.com/item?id=50861722)
 - **2026-12-13** · *Show & Ask HN* — [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 - **2026-12-13** · *Models & Datasets* — [llamaindex/ParseBench-2](https://huggingface.co/datasets/llamaindex/ParseBench-2)
-- **2026-12-13** · *Show & Ask HN* — [Show HN: Unref  A Python dead code finder built on...](https://news.ycombinator.com/item?id=50517410)
 
 ## How it works
 

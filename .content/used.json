@@ -753,6 +753,7 @@
     "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
     "https://eclipsefan.org/?v=2&t=max&layers=eclipse%2Cbesselian%2Cumbra-live%2Cshadow-3d%2Ccloud-projection%2Cosm&lat=43.4623&lon=-3.8099&opacity=besselian%3A0.2%2Cumbra-live%3A0.2&zoom=6&palier=minute",
     "https://eddie.codes/posts/pandas-should-go-extinct/",
+    "https://edvong.com/stop-generic-type-explosion/",
     "https://eiln.github.io/posts/ane.html",
     "https://elementary.codes",
     "https://eliasebner.com/blog/guides/arena-allocators-in-c/",
@@ -2332,6 +2333,7 @@
     "https://lobste.rs/s/gu6yyl/polyend_releases_tracker_firmware",
     "https://lobste.rs/s/gu7bow/node_js_wednesday_october_21_2026",
     "https://lobste.rs/s/gvy5gz/why_is_this_fingerprinting_script",
+    "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust",
     "https://lobste.rs/s/gytcvn/why_externalized_proofs_cyclic_trait",
     "https://lobste.rs/s/h6webg/ladybird_is_now_alpha",
     "https://lobste.rs/s/h8tghc/cursor_pointer_on_buttons",
@@ -4019,12 +4021,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Synth Patch Hero",
-      "url": "https://news.ycombinator.com/item?id=50623232"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Hacker News Picks",
       "title": "Private equity is making pet care worse, vets and...",
       "url": "https://news.ycombinator.com/item?id=50842022"
@@ -4076,6 +4072,12 @@
       "subcat": "Models & Datasets",
       "title": "weightspacelabs/theta-embeddings",
       "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Rust",
+      "title": "How to Stop Generic Type Explosion in Rust",
+      "url": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
     }
   ]
 }

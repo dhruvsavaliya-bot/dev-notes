@@ -344,6 +344,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo
 - **Link:** https://servo.org/blog/2026/12/11/servo-0.9.0-release/
 
+**Added 2026-12-13**
+
+### [How to Stop Generic Type Explosion in Rust](https://edvong.com/stop-generic-type-explosion/)
+- **Source:** edvong.com | **Posted:** 2026-12-07 | **By:** blainehansen
+- **Community:** 21 score, 6 comments on Lobsters
+- **Tags:** compilers, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust
+- **Link:** https://edvong.com/stop-generic-type-explosion/
+
 
 ## Go
 
