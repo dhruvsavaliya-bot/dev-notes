@@ -1575,6 +1575,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Lego-X/UXInteract
 
+**Added 2026-12-13**
+
+### [llamaindex/ParseBench-2](https://huggingface.co/datasets/llamaindex/ParseBench-2)
+- **Stats:** 217 likes | 84,511 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-29
+- **Tags:** document-parsing, pdf, benchmark, evaluation, tables, charts
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/llamaindex/ParseBench-2
+
 
 ## LLMs
 
