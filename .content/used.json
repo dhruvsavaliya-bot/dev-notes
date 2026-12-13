@@ -1938,6 +1938,7 @@
     "https://huggingface.co/datasets/mithulaartigala/reasoning-corpus-4K-5M-v1",
     "https://huggingface.co/datasets/mlfoundations/MINT-1T-HTML",
     "https://huggingface.co/datasets/monology/pile-uncopyrighted",
+    "https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge",
     "https://huggingface.co/datasets/nisten/opus5-5-doctor-patient-conversations-all-human-diseases",
     "https://huggingface.co/datasets/noitomrobotics/HiPHI",
     "https://huggingface.co/datasets/nvidia/Granary-v2",
@@ -4004,12 +4005,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Lobsters Picks",
-      "title": "Zellij: Our position on Rex and Superlogical",
-      "url": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Models & Datasets",
       "title": "polydata5/polymarket-updown-5m-ws",
       "url": "https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws"
@@ -4061,6 +4056,12 @@
       "subcat": "C#",
       "title": "Smart-Paocai/VioletToolBox",
       "url": "https://github.com/Smart-Paocai/VioletToolBox"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Models & Datasets",
+      "title": "netop/AI-Agents-for-RAN-Challenge",
+      "url": "https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge"
     }
   ]
 }

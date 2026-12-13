@@ -1557,6 +1557,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data
 
+**Added 2026-12-13**
+
+### [netop/AI-Agents-for-RAN-Challenge](https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge)
+- **Stats:** 78 likes | 3,620 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-17
+- **Tags:** ai-agents, telecommunications, radio-access-network, simulation, tool-use, challenge
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge
+
 
 ## LLMs
 
