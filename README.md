@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2858 entries and counting** · Last updated: 2026-12-13
+**2859 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 588 |
 | [AI / LLM Notes](ai/notes.md) | 581 |
-| [Reading List](articles/reading-list.md) | 587 |
+| [Reading List](articles/reading-list.md) | 588 |
 | [Coding Tips](coding-tips/tips.md) | 583 |
 | [Language Notes](languages/notes.md) | 519 |
 
 ## Latest additions
 
+- **2026-12-13** · *Lobsters Picks* — [My experience writing automated tests for a SPA](https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests)
 - **2026-12-13** · *Other Cool Projects* — [tyr0nsur/Darner](https://github.com/tyr0nsur/Darner)
 - **2026-12-13** · *Models & Datasets* — [nvidia/Nemotron-SFT-Agentic-v4](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4)
 - **2026-12-13** · *PHP* — [Why Most C++ Developers Still Misunderstand Memory...](https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4)
 - **2026-12-13** · *Rust* — [This Month in Redox - November 2026](https://lobste.rs/s/ojdbod/this_month_redox_november_2026)
-- **2026-12-13** · *Hacker News Picks* — [France24 Proves Iran Is Using Starlink to Target U.S...](https://news.ycombinator.com/item?id=50854844)
 
 ## How it works
 

@@ -1651,6 +1651,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction
 - **Link:** https://notatallshaw.dev/specifiers/
 
+**Added 2026-12-13**
+
+### [My experience writing automated tests for a SPA](https://reecoute.fr/tech_blog/2026-09-28_my-experience-writing-automated-tests-for-a-spa)
+- **Source:** reecoute.fr | **Posted:** 2026-09-29 | **By:** motet-a
+- **Community:** 37 score, 12 comments on Lobsters
+- **Tags:** testing, web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests
+- **Link:** https://reecoute.fr/tech_blog/2026-09-28_my-experience-writing-automated-tests-for-a-spa
+
 
 ## Security
 

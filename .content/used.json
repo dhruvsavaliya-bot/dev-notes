@@ -2527,6 +2527,7 @@
     "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
     "https://lobste.rs/s/vjmn84/decoherence_trap_when_ai_slop_drowns_out",
     "https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your",
+    "https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests",
     "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680",
     "https://lobste.rs/s/vtjjbc/what_s_new_node_js_27",
     "https://lobste.rs/s/vulvk7/wild_version_0_11_0_released",
@@ -3624,6 +3625,7 @@
     "https://ratfactor.com/cards/hello-baochip",
     "https://rdmsr.github.io/writing/turnstiles/",
     "https://redict.io/posts/2026-11-17-redict-deprecated/",
+    "https://reecoute.fr/tech_blog/2026-09-28_my-experience-writing-automated-tests-for-a-spa",
     "https://refactoringenglish.com/blog/anti-patterns-software-blogging/",
     "https://refactoringenglish.com/blog/tech-stack-first-book/",
     "https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/",
@@ -4030,12 +4032,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What are your favorite niche books?",
-      "url": "https://news.ycombinator.com/item?id=50865757"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Hacker News Picks",
       "title": "Acorn Computers co-founder Chris Curry dies aged 80",
       "url": "https://news.ycombinator.com/item?id=50861722"
@@ -4087,6 +4083,12 @@
       "subcat": "Other Cool Projects",
       "title": "tyr0nsur/Darner",
       "url": "https://github.com/tyr0nsur/Darner"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Lobsters Picks",
+      "title": "My experience writing automated tests for a SPA",
+      "url": "https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests"
     }
   ]
 }
