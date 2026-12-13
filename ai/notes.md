@@ -714,6 +714,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2610.30168v2
 
+**Added 2026-12-13**
+
+### [MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents](http://arxiv.org/abs/2612.01540v2)
+- **Authors:** Zhaoyang Zhu, Sicong Li, Zihan Liao, Luyao Ma et al.
+- **Published:** 2026-12-01 | **Primary category:** cs.SE
+- **Categories:** cs.SE, cs.AI
+- **Abstract:** Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-level changes across languages against independent checks of scientific correctness. We introduce MedSWE-Bench, a benchmark of 81 feature-level tasks drawn from 33 open-source repositories across eight ...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.01540v2
+
 
 ## Models & Datasets
 

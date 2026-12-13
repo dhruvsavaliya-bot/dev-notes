@@ -182,6 +182,7 @@
     "http://arxiv.org/abs/2612.00417v1",
     "http://arxiv.org/abs/2612.01098v1",
     "http://arxiv.org/abs/2612.01151v1",
+    "http://arxiv.org/abs/2612.01540v2",
     "http://arxiv.org/abs/2612.01665v1",
     "http://arxiv.org/abs/2612.02549v1",
     "http://arxiv.org/abs/2612.03686v1",
@@ -4037,12 +4038,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Hacker News Picks",
-      "title": "France24 Proves Iran Is Using Starlink to Target U.S...",
-      "url": "https://news.ycombinator.com/item?id=50854844"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Rust",
       "title": "This Month in Redox - November 2026",
       "url": "https://lobste.rs/s/ojdbod/this_month_redox_november_2026"
@@ -4094,6 +4089,12 @@
       "subcat": "Lobsters Picks",
       "title": "Finding Bugs",
       "url": "https://lobste.rs/s/2r2sg8/finding_bugs"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Research Papers",
+      "title": "MedSWE-Bench: A Benchmark for Biomedical Software...",
+      "url": "http://arxiv.org/abs/2612.01540v2"
     }
   ]
 }
