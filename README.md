@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2845 entries and counting** · Last updated: 2026-12-13
+**2846 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 587 |
-| [AI / LLM Notes](ai/notes.md) | 577 |
+| [AI / LLM Notes](ai/notes.md) | 578 |
 | [Reading List](articles/reading-list.md) | 585 |
 | [Coding Tips](coding-tips/tips.md) | 580 |
 | [Language Notes](languages/notes.md) | 516 |
 
 ## Latest additions
 
+- **2026-12-13** · *Models & Datasets* — [Lego-X/UXInteract](https://huggingface.co/datasets/Lego-X/UXInteract)
 - **2026-12-13** · *C#* — [playopenz/OpenZ](https://github.com/playopenz/OpenZ)
 - **2026-12-13** · *Other Cool Projects* — [Polestar-Guides/polestar](https://github.com/Polestar-Guides/polestar)
 - **2026-12-13** · *Hacker News Picks* — [Private equity is making pet care worse, vets and...](https://news.ycombinator.com/item?id=50842022)
 - **2026-12-13** · *Show & Ask HN* — [Show HN: Synth Patch Hero](https://news.ycombinator.com/item?id=50623232)
-- **2026-12-13** · *Models & Datasets* — [netop/AI-Agents-for-RAN-Challenge](https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge)
 
 ## How it works
 

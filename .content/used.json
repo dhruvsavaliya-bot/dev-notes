@@ -1863,6 +1863,7 @@
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
     "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
+    "https://huggingface.co/datasets/Lego-X/UXInteract",
     "https://huggingface.co/datasets/LightwheelAI/EgoDemo",
     "https://huggingface.co/datasets/LightwheelAI/EgoPro",
     "https://huggingface.co/datasets/LightwheelAI/EgoStandard",
@@ -4011,12 +4012,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Web & Frontend",
-      "title": "StarKnightt/golden-line",
-      "url": "https://github.com/StarKnightt/golden-line"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "AI & Machine Learning",
       "title": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy"
@@ -4068,6 +4063,12 @@
       "subcat": "C#",
       "title": "playopenz/OpenZ",
       "url": "https://github.com/playopenz/OpenZ"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Models & Datasets",
+      "title": "Lego-X/UXInteract",
+      "url": "https://huggingface.co/datasets/Lego-X/UXInteract"
     }
   ]
 }

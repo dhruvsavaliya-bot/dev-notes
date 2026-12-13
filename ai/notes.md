@@ -1566,6 +1566,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge
 
+**Added 2026-12-13**
+
+### [Lego-X/UXInteract](https://huggingface.co/datasets/Lego-X/UXInteract)
+- **Stats:** 296 likes | 14,717 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-19
+- **Tags:** rl-environment, harbor
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Lego-X/UXInteract
+
 
 ## LLMs
 
