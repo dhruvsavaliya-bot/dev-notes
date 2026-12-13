@@ -955,6 +955,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~12 stars/day since launch.
 - **Link:** https://github.com/Lertaro/Lertaro
 
+**Added 2026-12-13**
+
+### [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)
+- **Stats:** 2,458 stars | 227 forks | 12 open issues
+- **Language:** C# | **Created:** 2026-09-11 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** 一款面向安卓开发的多功能玩机工具箱
+- **Growth:** averaging ~26 stars/day since launch.
+- **Link:** https://github.com/Smart-Paocai/VioletToolBox
+
 
 ## Swift
 

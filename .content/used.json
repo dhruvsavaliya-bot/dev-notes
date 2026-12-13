@@ -1041,6 +1041,7 @@
     "https://github.com/Shpigford/knockoff",
     "https://github.com/SimoHypers/limusic",
     "https://github.com/SimonSchubert/omalauncher",
+    "https://github.com/Smart-Paocai/VioletToolBox",
     "https://github.com/Socialpranker/deepdive",
     "https://github.com/SonicloudTech/sonicloud_opensdk",
     "https://github.com/SourceWeft/SourceWeft",
@@ -4003,12 +4004,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Olumino, a Markdown notes and spaced...",
-      "url": "https://news.ycombinator.com/item?id=50651099"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Lobsters Picks",
       "title": "Zellij: Our position on Rex and Superlogical",
       "url": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"
@@ -4060,6 +4055,12 @@
       "subcat": "Models & Datasets",
       "title": "zgcagi/ZGCM-1.5-Data",
       "url": "https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "C#",
+      "title": "Smart-Paocai/VioletToolBox",
+      "url": "https://github.com/Smart-Paocai/VioletToolBox"
     }
   ]
 }
