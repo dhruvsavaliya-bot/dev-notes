@@ -1982,6 +1982,7 @@
     "https://huggingface.co/datasets/tencent/TailorRig",
     "https://huggingface.co/datasets/tiiuae/falcon-refinedweb",
     "https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+    "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
     "https://huggingface.co/datasets/xlangai/osworld_v2_tasks",
     "https://huggingface.co/datasets/ystemsrx/Erotic_Literature_Collection",
     "https://huggingface.co/datasets/zgcagi/ZGCM-1-Data",
@@ -4018,12 +4019,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Models & Datasets",
-      "title": "netop/AI-Agents-for-RAN-Challenge",
-      "url": "https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Synth Patch Hero",
       "url": "https://news.ycombinator.com/item?id=50623232"
@@ -4075,6 +4070,12 @@
       "subcat": "Hacker News Picks",
       "title": "Acorn Computers co-founder Chris Curry dies aged 80",
       "url": "https://news.ycombinator.com/item?id=50861722"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Models & Datasets",
+      "title": "weightspacelabs/theta-embeddings",
+      "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings"
     }
   ]
 }

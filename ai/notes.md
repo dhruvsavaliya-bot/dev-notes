@@ -1584,6 +1584,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/llamaindex/ParseBench-2
 
+**Added 2026-12-13**
+
+### [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings)
+- **Stats:** 235 likes | 886 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-03
+- **Tags:** weight-space, weight-space-learning, embeddings, theta, wsl-theta
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/weightspacelabs/theta-embeddings
+
 
 ## LLMs
 
