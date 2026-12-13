@@ -515,6 +515,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50750642
 - **Link:** https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html
 
+**Added 2026-12-13**
+
+### [Why Most C++ Developers Still Misunderstand Memory (Even After Years of Coding)](https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4)
+- **Author:** Scott | **Published:** Mar 11 | **Read time:** 3 min
+- **Community:** 52 reactions, 4 comments -- a top post in #php
+- **Tags:** a11y, php, c, cpp
+- **Summary:** Every experienced C++ developer eventually reaches a moment where performance suddenly matters. Maybe...
+- **Link:** https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4
+
 
 ## Java
 

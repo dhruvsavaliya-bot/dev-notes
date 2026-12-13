@@ -446,6 +446,7 @@
     "https://dennisforbes.ca/blog/microblog/2026/10/the_accidental_12000x_sqlite_slowdown/",
     "https://desktopdocs.com/?v=2025",
     "https://dev.java/learn/jvm/tool/garbage-collection/g1gc-overview/",
+    "https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4",
     "https://dev.to/adamthedeveloper/dont-be-a-proxy-between-me-and-your-ai-mcn",
     "https://dev.to/adamthedeveloper/go-vs-java-the-minimalist-vs-the-enterprise-veteran-1gg3",
     "https://dev.to/adamthedeveloper/greatness-is-forged-by-limitation-e20",
@@ -4027,12 +4028,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Models & Datasets",
-      "title": "Lego-X/UXInteract",
-      "url": "https://huggingface.co/datasets/Lego-X/UXInteract"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Unref  A Python dead code finder built on...",
       "url": "https://news.ycombinator.com/item?id=50517410"
@@ -4084,6 +4079,12 @@
       "subcat": "Rust",
       "title": "This Month in Redox - November 2026",
       "url": "https://lobste.rs/s/ojdbod/this_month_redox_november_2026"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "PHP",
+      "title": "Why Most C++ Developers Still Misunderstand Memory...",
+      "url": "https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4"
     }
   ]
 }
