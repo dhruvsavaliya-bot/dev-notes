@@ -3495,6 +3495,7 @@
     "https://news.ycombinator.com/item?id=50826852",
     "https://news.ycombinator.com/item?id=50840177",
     "https://news.ycombinator.com/item?id=50841026",
+    "https://news.ycombinator.com/item?id=50842022",
     "https://news.ycombinator.com/item?id=50854831",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3795,6 +3796,7 @@
     "https://www.bbc.com/news/articles/c8xnwqe00v1o",
     "https://www.benjoffe.com/fast-easter",
     "https://www.benjoffe.com/fast-floordiv",
+    "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
     "https://www.blackmagicdesign.com/media/release/20260908-03",
     "https://www.bloomberg.com/news/articles/2026-09-18/to-quit-vaping-some-are-starting-to-smoke",
     "https://www.brangus.io/survival-llm",
@@ -4007,12 +4009,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Other Cool Projects",
-      "title": "shuo4476-ship-it/muse-active-learning",
-      "url": "https://github.com/shuo4476-ship-it/muse-active-learning"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Lobsters Picks",
       "title": "PEP 440 Specifiers: A messy abstraction that took >11...",
       "url": "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction"
@@ -4064,6 +4060,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Synth Patch Hero",
       "url": "https://news.ycombinator.com/item?id=50623232"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Hacker News Picks",
+      "title": "Private equity is making pet care worse, vets and...",
+      "url": "https://news.ycombinator.com/item?id=50842022"
     }
   ]
 }

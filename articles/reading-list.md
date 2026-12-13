@@ -795,6 +795,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50841026
 - **Link:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
 
+**Added 2026-12-13**
+
+### [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care)
+- **Source:** www.berkeleyside.org | **Posted:** 2026-12-10 | **By:** anigbrowl
+- **Community:** 612 points, 442 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50842022
+- **Link:** https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care
+
 
 ## Lobsters Picks
 
