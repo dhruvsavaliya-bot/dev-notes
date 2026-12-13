@@ -813,6 +813,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50861722
 - **Link:** https://www.bbc.co.uk/news/articles/cw62p1pevy79o
 
+**Added 2026-12-13**
+
+### [France24 Proves Iran Is Using Starlink to Target U.S. Troops](https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/)
+- **Source:** www.techdirt.com | **Posted:** 2026-12-11 | **By:** speckx
+- **Community:** 244 points, 114 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50854844
+- **Link:** https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
+
 
 ## Lobsters Picks
 
