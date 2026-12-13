@@ -3503,6 +3503,7 @@
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
     "https://news.ycombinator.com/item?id=50854831",
+    "https://news.ycombinator.com/item?id=50861722",
     "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -3798,6 +3799,7 @@
     "https://www.artima.com/insidejvm/whyCAFEBABE.html",
     "https://www.axelmagn.com/blog/202610-zig-traits/",
     "https://www.baldurbjarnason.com/2026/05-software-developers-are-not-okay/",
+    "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
     "https://www.bbc.com/news/articles/c1l1r1zne1ro",
     "https://www.bbc.com/news/articles/c8ly49w9g1edo",
     "https://www.bbc.com/news/articles/c8xnwqe00v1o",
@@ -4016,12 +4018,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "C#",
-      "title": "Smart-Paocai/VioletToolBox",
-      "url": "https://github.com/Smart-Paocai/VioletToolBox"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Models & Datasets",
       "title": "netop/AI-Agents-for-RAN-Challenge",
       "url": "https://huggingface.co/datasets/netop/AI-Agents-for-RAN-Challenge"
@@ -4073,6 +4069,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are your favorite niche books?",
       "url": "https://news.ycombinator.com/item?id=50865757"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Hacker News Picks",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://news.ycombinator.com/item?id=50861722"
     }
   ]
 }

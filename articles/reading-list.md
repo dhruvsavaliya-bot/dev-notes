@@ -804,6 +804,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50842022
 - **Link:** https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care
 
+**Added 2026-12-13**
+
+### [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
+- **Source:** www.bbc.co.uk | **Posted:** 2026-12-12 | **By:** ninjascotsman
+- **Community:** 168 points, 38 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50861722
+- **Link:** https://www.bbc.co.uk/news/articles/cw62p1pevy79o
+
 
 ## Lobsters Picks
 
