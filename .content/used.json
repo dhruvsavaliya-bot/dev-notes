@@ -839,6 +839,7 @@
     "https://github.com/Amansingh-afk/milli.nvim",
     "https://github.com/AndrewDryga/emisar",
     "https://github.com/AndroidCSIDE/ACSIDE",
+    "https://github.com/Apakottur/unref",
     "https://github.com/ApodexAI/FrontierAgent",
     "https://github.com/AprilNEA/OpenLogi",
     "https://github.com/AstrBotDevs/AstrBot-desktop",
@@ -3367,6 +3368,7 @@
     "https://news.ycombinator.com/item?id=50510042",
     "https://news.ycombinator.com/item?id=50511718",
     "https://news.ycombinator.com/item?id=50513451",
+    "https://news.ycombinator.com/item?id=50517410",
     "https://news.ycombinator.com/item?id=50520076",
     "https://news.ycombinator.com/item?id=50522980",
     "https://news.ycombinator.com/item?id=50523377",
@@ -4012,12 +4014,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "AI & Machine Learning",
-      "title": "clipy-recorder/clipy",
-      "url": "https://github.com/clipy-recorder/clipy"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Other Cool Projects",
       "title": "krisgfx9/Wireless-Device-Battery-Monitor",
       "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
@@ -4069,6 +4065,12 @@
       "subcat": "Models & Datasets",
       "title": "Lego-X/UXInteract",
       "url": "https://huggingface.co/datasets/Lego-X/UXInteract"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Unref  A Python dead code finder built on...",
+      "url": "https://news.ycombinator.com/item?id=50517410"
     }
   ]
 }
