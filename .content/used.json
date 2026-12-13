@@ -1515,6 +1515,7 @@
     "https://github.com/pingdotgg/t3code",
     "https://github.com/pingdotgg/ts-rust",
     "https://github.com/pipelab-org/pipelock",
+    "https://github.com/playopenz/OpenZ",
     "https://github.com/pollen-robotics/microduck",
     "https://github.com/postmanlabs/postman-app-support/issues/14370",
     "https://github.com/privastead/privastead",
@@ -4010,12 +4011,6 @@
   "recent": [
     {
       "date": "2026-12-12",
-      "subcat": "Backend & Infrastructure",
-      "title": "marselnenaj/tachyon",
-      "url": "https://github.com/marselnenaj/tachyon"
-    },
-    {
-      "date": "2026-12-12",
       "subcat": "Web & Frontend",
       "title": "StarKnightt/golden-line",
       "url": "https://github.com/StarKnightt/golden-line"
@@ -4067,6 +4062,12 @@
       "subcat": "Other Cool Projects",
       "title": "Polestar-Guides/polestar",
       "url": "https://github.com/Polestar-Guides/polestar"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "C#",
+      "title": "playopenz/OpenZ",
+      "url": "https://github.com/playopenz/OpenZ"
     }
   ]
 }

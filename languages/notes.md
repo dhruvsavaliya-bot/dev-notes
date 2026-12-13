@@ -965,6 +965,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~26 stars/day since launch.
 - **Link:** https://github.com/Smart-Paocai/VioletToolBox
 
+**Added 2026-12-13**
+
+### [playopenz/OpenZ](https://github.com/playopenz/OpenZ)
+- **Stats:** 423 stars | 22 forks | 3 open issues
+- **Language:** C# | **Created:** 2026-10-12 | **License:** GPL-3.0
+- **Topics:** fan-game, open-source, pc-game, real-time-strategy, remake, retro-gaming
+- **What it is:** OpenZ: the faithful open-source 3D fan remake of Z (The Bitmap Brothers, 1996) for its 30th anniversary. Free, never sold, 100% original assets.
+- **Growth:** averaging ~6 stars/day since launch.
+- **Link:** https://github.com/playopenz/OpenZ
+
 
 ## Swift
 
