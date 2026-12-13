@@ -1951,6 +1951,7 @@
     "https://huggingface.co/datasets/nvidia/Granary-v2",
     "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Germany",
     "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Vietnam",
+    "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4",
     "https://huggingface.co/datasets/nvidia/Open-H-RF",
     "https://huggingface.co/datasets/nvidia/Open-SWE-Traces",
     "https://huggingface.co/datasets/nvidia/OpenH-RF",
@@ -4028,12 +4029,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Unref  A Python dead code finder built on...",
-      "url": "https://news.ycombinator.com/item?id=50517410"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Models & Datasets",
       "title": "llamaindex/ParseBench-2",
       "url": "https://huggingface.co/datasets/llamaindex/ParseBench-2"
@@ -4085,6 +4080,12 @@
       "subcat": "PHP",
       "title": "Why Most C++ Developers Still Misunderstand Memory...",
       "url": "https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Models & Datasets",
+      "title": "nvidia/Nemotron-SFT-Agentic-v4",
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4"
     }
   ]
 }

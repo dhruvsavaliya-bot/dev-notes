@@ -1593,6 +1593,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/weightspacelabs/theta-embeddings
 
+**Added 2026-12-13**
+
+### [nvidia/Nemotron-SFT-Agentic-v4](https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4)
+- **Stats:** 50 likes | 7,672 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-14
+- **Tags:** none listed
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4
+
 
 ## LLMs
 
