@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2848 entries and counting** · Last updated: 2026-12-13
+**2849 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 587 |
 | [AI / LLM Notes](ai/notes.md) | 579 |
 | [Reading List](articles/reading-list.md) | 585 |
-| [Coding Tips](coding-tips/tips.md) | 581 |
+| [Coding Tips](coding-tips/tips.md) | 582 |
 | [Language Notes](languages/notes.md) | 516 |
 
 ## Latest additions
 
+- **2026-12-13** · *Show & Ask HN* — [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
 - **2026-12-13** · *Models & Datasets* — [llamaindex/ParseBench-2](https://huggingface.co/datasets/llamaindex/ParseBench-2)
 - **2026-12-13** · *Show & Ask HN* — [Show HN: Unref  A Python dead code finder built on...](https://news.ycombinator.com/item?id=50517410)
 - **2026-12-13** · *Models & Datasets* — [Lego-X/UXInteract](https://huggingface.co/datasets/Lego-X/UXInteract)
 - **2026-12-13** · *C#* — [playopenz/OpenZ](https://github.com/playopenz/OpenZ)
-- **2026-12-13** · *Other Cool Projects* — [Polestar-Guides/polestar](https://github.com/Polestar-Guides/polestar)
 
 ## How it works
 

@@ -3503,6 +3503,7 @@
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
     "https://news.ycombinator.com/item?id=50854831",
+    "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4014,12 +4015,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-12",
-      "subcat": "Models & Datasets",
-      "title": "zgcagi/ZGCM-1.5-Data",
-      "url": "https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"
-    },
-    {
       "date": "2026-12-13",
       "subcat": "C#",
       "title": "Smart-Paocai/VioletToolBox",
@@ -4072,6 +4067,12 @@
       "subcat": "Models & Datasets",
       "title": "llamaindex/ParseBench-2",
       "url": "https://huggingface.co/datasets/llamaindex/ParseBench-2"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757"
     }
   ]
 }

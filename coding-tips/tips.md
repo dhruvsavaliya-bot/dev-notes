@@ -1474,6 +1474,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50517410
 - **Link:** https://github.com/Apakottur/unref
 
+**Added 2026-12-13**
+
+### [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-12 | **By:** Rocka24
+- **Community:** 259 points, 339 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50865757
+- **Link:** https://news.ycombinator.com/item?id=50865757
+
 
 ## Productivity
 
