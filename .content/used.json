@@ -2424,6 +2424,7 @@
     "https://lobste.rs/s/nbjo0i/creepy_crawlies",
     "https://lobste.rs/s/nbxnh7/inside_intel_8087_chip_floating_point",
     "https://lobste.rs/s/ncclwy/switch_lowering_gcc",
+    "https://lobste.rs/s/nfy9ny/l4_small_pieces",
     "https://lobste.rs/s/nne5uh/netherlands_is_building_its_own_linux_os",
     "https://lobste.rs/s/nuepys/what_requirements_don_t_you_have",
     "https://lobste.rs/s/nuoce5/next_level_benchmarking_overfitting",
@@ -3737,6 +3738,7 @@
     "https://tinysfo.com/",
     "https://tinyvalencia.com/",
     "https://titleart.dvy.io/",
+    "https://tk.inc/blog/l4-in-small-pieces/",
     "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks",
     "https://transactional.blog/talk/please-implement-a-quorum-database",
     "https://tratt.net/laurie/blog/2026/adapting_cpython_for_yk.html",
@@ -4021,12 +4023,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Hacker News Picks",
-      "title": "Private equity is making pet care worse, vets and...",
-      "url": "https://news.ycombinator.com/item?id=50842022"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Other Cool Projects",
       "title": "Polestar-Guides/polestar",
       "url": "https://github.com/Polestar-Guides/polestar"
@@ -4078,6 +4074,12 @@
       "subcat": "Rust",
       "title": "How to Stop Generic Type Explosion in Rust",
       "url": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Lobsters Picks",
+      "title": "L4 In Small Pieces",
+      "url": "https://lobste.rs/s/nfy9ny/l4_small_pieces"
     }
   ]
 }

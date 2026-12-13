@@ -442,6 +442,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book
 - **Link:** https://refactoringenglish.com/blog/tech-stack-first-book/
 
+**Added 2026-12-13**
+
+### [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
+- **Source:** tk.inc | **Posted:** 2026-12-11 | **By:** GrayGnome
+- **Community:** 39 score, 0 comments on Lobsters
+- **Tags:** osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/nfy9ny/l4_small_pieces
+- **Link:** https://tk.inc/blog/l4-in-small-pieces/
+
 
 ## Show & Ask HN
 
