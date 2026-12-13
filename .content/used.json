@@ -2118,6 +2118,7 @@
     "https://joshua.hu/magic-switch-easily-switch-magic-keyboard-trackpad-mouse-between-mac-macbook-macos",
     "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
     "https://journaloflostspecies.org/index.php/jls/article/view/37/33",
+    "https://jpegxl.info/art/",
     "https://jrcpl.us/contrib/2020/gardening-for-engineers/",
     "https://julialang.org/blog/2026/09/julia-1.13-highlights/",
     "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
@@ -2488,6 +2489,7 @@
     "https://lobste.rs/s/rwdufq/anti_patterns_software_blogging",
     "https://lobste.rs/s/rwubks/oldest_gui_application_still_runs_on",
     "https://lobste.rs/s/s7mejx/how_rust_changed_me_as_developer",
+    "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl",
     "https://lobste.rs/s/se6wbx/how_fast_is_python_3_15",
     "https://lobste.rs/s/sfdf3h/platform_independent_simd_go",
     "https://lobste.rs/s/siebde/my_favourite_powermac_is_nintendo_wii",
@@ -4039,12 +4041,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "PHP",
-      "title": "Why Most C++ Developers Still Misunderstand Memory...",
-      "url": "https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Models & Datasets",
       "title": "nvidia/Nemotron-SFT-Agentic-v4",
       "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Agentic-v4"
@@ -4096,6 +4092,12 @@
       "subcat": "AI & Machine Learning",
       "title": "microsoft/FreeHand",
       "url": "https://github.com/microsoft/FreeHand"
+    },
+    {
+      "date": "2026-12-13",
+      "subcat": "Lobsters Picks",
+      "title": "JXL Art Gallery  JPEG XL",
+      "url": "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"
     }
   ]
 }

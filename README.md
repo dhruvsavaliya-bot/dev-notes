@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2865 entries and counting** · Last updated: 2026-12-13
+**2866 entries and counting** · Last updated: 2026-12-13
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 590 |
 | [AI / LLM Notes](ai/notes.md) | 583 |
-| [Reading List](articles/reading-list.md) | 589 |
+| [Reading List](articles/reading-list.md) | 590 |
 | [Coding Tips](coding-tips/tips.md) | 583 |
 | [Language Notes](languages/notes.md) | 520 |
 
 ## Latest additions
 
+- **2026-12-13** · *Lobsters Picks* — [JXL Art Gallery  JPEG XL](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl)
 - **2026-12-13** · *AI & Machine Learning* — [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 - **2026-12-13** · *Research Papers* — [MedSWE-Bench: A Benchmark for Biomedical Software...](http://arxiv.org/abs/2612.01540v2)
 - **2026-12-13** · *Lobsters Picks* — [Finding Bugs](https://lobste.rs/s/2r2sg8/finding_bugs)
 - **2026-12-13** · *Other Cool Projects* — [tarpetos/mimvox](https://github.com/tarpetos/mimvox)
-- **2026-12-13** · *Models & Datasets* — [AnewLabs/AnewDesignBench](https://huggingface.co/datasets/AnewLabs/AnewDesignBench)
 
 ## How it works
 

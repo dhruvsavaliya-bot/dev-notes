@@ -1671,6 +1671,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/2r2sg8/finding_bugs
 - **Link:** https://matklad.github.io/2026/09/19/finding-bugs.html
 
+**Added 2026-12-13**
+
+### [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
+- **Source:** jpegxl.info | **Posted:** 2026-12-12 | **By:** jrwren
+- **Community:** 65 score, 3 comments on Lobsters
+- **Tags:** art
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl
+- **Link:** https://jpegxl.info/art/
+
 
 ## Security
 
