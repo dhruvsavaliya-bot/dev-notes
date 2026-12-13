@@ -834,6 +834,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~129 stars/day since launch.
 - **Link:** https://github.com/clipy-recorder/clipy
 
+**Added 2026-12-13**
+
+### [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+- **Stats:** 11,279 stars | 875 forks | 385 open issues
+- **Language:** Python | **Created:** 2026-11-17 | **License:** MIT
+- **Topics:** agent-harness, agentopt, ai-agents, cli, coding-agent, llm-agents
+- **What it is:** The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
+- **Growth:** averaging ~433 stars/day since launch.
+- **Link:** https://github.com/microsoft/FreeHand
+
 
 ## Other Cool Projects
 
