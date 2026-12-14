@@ -1711,6 +1711,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x
 - **Link:** https://www.forester-notes.org/K9UX/
 
+**Added 2026-12-14**
+
+### [Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly](https://kerkour.com/rust-fast-cryptography)
+- **Source:** kerkour.com | **Posted:** 2026-12-07 | **By:** blainehansen
+- **Community:** 16 score, 24 comments on Lobsters
+- **Tags:** cryptography, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no
+- **Link:** https://kerkour.com/rust-fast-cryptography
+
 
 ## Security
 

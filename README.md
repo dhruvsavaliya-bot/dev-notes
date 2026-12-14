@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2885 entries and counting** · Last updated: 2026-12-14
+**2886 entries and counting** · Last updated: 2026-12-14
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 593 |
 | [AI / LLM Notes](ai/notes.md) | 589 |
-| [Reading List](articles/reading-list.md) | 593 |
+| [Reading List](articles/reading-list.md) | 594 |
 | [Coding Tips](coding-tips/tips.md) | 588 |
 | [Language Notes](languages/notes.md) | 522 |
 
 ## Latest additions
 
+- **2026-12-14** · *Lobsters Picks* — [Modern cryptography is fast, so you have no excuse...](https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no)
 - **2026-12-14** · *Models & Datasets* — [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized)
 - **2026-12-14** · *Show & Ask HN* — [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
 - **2026-12-14** · *Research Papers* — [A Historical Evaluation of Main Memory Acquisition...](http://arxiv.org/abs/2612.14015v1)
 - **2026-12-14** · *Show & Ask HN* — [Show HN: Underlay, Arch Linux full screen on a Mac...](https://news.ycombinator.com/item?id=50848651)
-- **2026-12-14** · *TypeScript* — [Self-Healing Playwright: building a locator-healing...](https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip)
 
 ## How it works
 
