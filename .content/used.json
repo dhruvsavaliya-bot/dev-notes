@@ -982,6 +982,7 @@
     "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
     "https://github.com/MiaAI-Lab/sparkDash",
     "https://github.com/MikuLeaks/MikuSB",
+    "https://github.com/MiniMax-AI/MFlashKV",
     "https://github.com/MiniMax-AI/MiniMax-H3",
     "https://github.com/Minireel/HGhub",
     "https://github.com/Miuzarte/ScrcpyForAndroid",
@@ -4051,12 +4052,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Research Papers",
-      "title": "MedSWE-Bench: A Benchmark for Biomedical Software...",
-      "url": "http://arxiv.org/abs/2612.01540v2"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "AI & Machine Learning",
       "title": "microsoft/FreeHand",
       "url": "https://github.com/microsoft/FreeHand"
@@ -4108,6 +4103,12 @@
       "subcat": "Models & Datasets",
       "title": "melissapan/harnesstax",
       "url": "https://huggingface.co/datasets/melissapan/harnesstax"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Other Cool Projects",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
     }
   ]
 }

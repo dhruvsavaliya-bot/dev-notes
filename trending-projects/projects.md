@@ -1437,6 +1437,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~72 stars/day since launch.
 - **Link:** https://github.com/tarpetos/mimvox
 
+**Added 2026-12-14**
+
+### [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+- **Stats:** 3,170 stars | 325 forks | 21 open issues
+- **Language:** C++ | **Created:** 2026-12-05 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~352 stars/day since launch.
+- **Link:** https://github.com/MiniMax-AI/MFlashKV
+
 
 ## Web & Frontend
 
