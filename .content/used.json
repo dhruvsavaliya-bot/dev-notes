@@ -3488,6 +3488,7 @@
     "https://news.ycombinator.com/item?id=50686688",
     "https://news.ycombinator.com/item?id=50687448",
     "https://news.ycombinator.com/item?id=50690049",
+    "https://news.ycombinator.com/item?id=50690132",
     "https://news.ycombinator.com/item?id=50693207",
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
@@ -3596,6 +3597,7 @@
     "https://oss.lsantos.dev/proton-drive-linux-fs/",
     "https://osw-alliance.net/en/",
     "https://outcrop.rocks/",
+    "https://p.migdal.pl/kanly/",
     "https://p.migdal.pl/warsaw-vibe-voxel/",
     "https://parallel-rust-cpp.github.io/introduction.html",
     "https://parsimony.lasu.dev/",
@@ -4054,12 +4056,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-13",
-      "subcat": "Research Papers",
-      "title": "Answer-Only Accuracy Measures the Wrong Construct: An...",
-      "url": "http://arxiv.org/abs/2612.02543v1"
-    },
-    {
       "date": "2026-12-14",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Peat, a fork of Neon's serverless Postgres...",
@@ -4112,6 +4108,12 @@
       "subcat": "TypeScript",
       "title": "API Calls Done Right: From Messy Fetch to Clean Data...",
       "url": "https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Learn Japanese kanji by understanding their...",
+      "url": "https://news.ycombinator.com/item?id=50690132"
     }
   ]
 }

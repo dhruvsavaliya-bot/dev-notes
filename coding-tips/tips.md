@@ -1511,6 +1511,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50798894
 - **Link:** https://wheretoretire.app
 
+**Added 2026-12-14**
+
+### [Show HN: Learn Japanese kanji by understanding their parts](https://p.migdal.pl/kanly/)
+- **Source:** p.migdal.pl | **Posted:** 2026-11-29 | **By:** stared
+- **Community:** 216 points, 82 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50690132
+- **Link:** https://p.migdal.pl/kanly/
+
 
 ## Productivity
 
