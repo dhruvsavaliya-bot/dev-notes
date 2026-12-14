@@ -734,6 +734,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.02543v1
 
+**Added 2026-12-14**
+
+### [Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders](http://arxiv.org/abs/2612.14013v1)
+- **Authors:** Brady D. Lund, Andrew Holmes, Bryan Anderson, Hector Valdes et al.
+- **Published:** 2026-12-08 | **Primary category:** cs.CR
+- **Categories:** cs.CY, cs.CR
+- **Abstract:** This study examines post-quantum cryptography (PQC) awareness, threat perception and anxiety among higher education IT and cybersecurity leaders, whose understanding shapes institutional preparation for quantum cybersecurity risks. Semi-structured interviews with 13 leaders at US colleges and universities, conducted in Summer 2026, were analyzed using inductive thematic analysis. A ten-item state anxiety measure adapted from the State-Trait Anxiety Inventory was summarized descriptively. Knowled...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.14013v1
+
 
 ## Models & Datasets
 

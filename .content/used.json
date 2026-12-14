@@ -192,6 +192,7 @@
     "http://arxiv.org/abs/2612.05459v1",
     "http://arxiv.org/abs/2612.05484v1",
     "http://arxiv.org/abs/2612.06556v1",
+    "http://arxiv.org/abs/2612.14013v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4057,12 +4058,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres...",
-      "url": "https://news.ycombinator.com/item?id=50682897"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Models & Datasets",
       "title": "Lego-X/ProgramGen",
       "url": "https://huggingface.co/datasets/Lego-X/ProgramGen"
@@ -4114,6 +4109,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Learn Japanese kanji by understanding their...",
       "url": "https://news.ycombinator.com/item?id=50690132"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Research Papers",
+      "title": "Post-quantum cryptography (PQC) in higher education...",
+      "url": "http://arxiv.org/abs/2612.14013v1"
     }
   ]
 }
