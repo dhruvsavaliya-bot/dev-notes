@@ -1687,6 +1687,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF
 
+**Added 2026-12-14**
+
+### [MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3)
+- **Stats:** 7,268 likes | 5,971,605 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-video | **Created:** 2026-07-28
+- **Tags:** minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/MiniMaxAI/MiniMax-H3
+
 
 ## LLMs
 
