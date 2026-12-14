@@ -1835,6 +1835,7 @@
     "https://huggingface.co/XHToken/Spark-X2.6-4B",
     "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
     "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA",
+    "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
     "https://huggingface.co/almanach/camembert-base",
     "https://huggingface.co/antirez/deepseek-v4.1-flash-gguf",
     "https://huggingface.co/audeering/wav2vec2-large-robust-24-ft-age-gender",
@@ -4070,12 +4071,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Research Papers",
-      "title": "Post-quantum cryptography (PQC) in higher education...",
-      "url": "http://arxiv.org/abs/2612.14013v1"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Lobsters Picks",
       "title": "How we sped up Forester by 10x",
       "url": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x"
@@ -4127,6 +4122,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are you optimistic about?",
       "url": "https://news.ycombinator.com/item?id=50872798"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Models & Datasets",
+      "title": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
+      "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF"
     }
   ]
 }

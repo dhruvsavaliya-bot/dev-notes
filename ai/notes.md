@@ -1678,6 +1678,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
 
+**Added 2026-12-14**
+
+### [alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF](https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF)
+- **Stats:** 398 likes | 268,340 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-06
+- **Tags:** gguf, qwen4, gsq-rco, control-vector, abliteration, uncensored
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF
+
 
 ## LLMs
 
