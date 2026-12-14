@@ -1721,6 +1721,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no
 - **Link:** https://kerkour.com/rust-fast-cryptography
 
+**Added 2026-12-14**
+
+### [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data)
+- **Source:** blacklight.science | **Posted:** 2026-12-11 | **By:** evmar
+- **Community:** 141 score, 29 comments on Lobsters
+- **Tags:** science
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly
+- **Link:** https://blacklight.science/posts/papers-report-rng-data
+
 
 ## Security
 
