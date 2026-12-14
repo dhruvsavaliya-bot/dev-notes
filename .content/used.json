@@ -3546,6 +3546,7 @@
     "https://news.ycombinator.com/item?id=50854844",
     "https://news.ycombinator.com/item?id=50861722",
     "https://news.ycombinator.com/item?id=50865757",
+    "https://news.ycombinator.com/item?id=50872798",
     "https://news.ycombinator.com/item?id=50880426",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -4069,12 +4070,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Learn Japanese kanji by understanding their...",
-      "url": "https://news.ycombinator.com/item?id=50690132"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Research Papers",
       "title": "Post-quantum cryptography (PQC) in higher education...",
       "url": "http://arxiv.org/abs/2612.14013v1"
@@ -4126,6 +4121,12 @@
       "subcat": "Lobsters Picks",
       "title": "Modern cryptography is fast, so you have no excuse...",
       "url": "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798"
     }
   ]
 }
