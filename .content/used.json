@@ -3547,6 +3547,7 @@
     "https://news.ycombinator.com/item?id=50848651",
     "https://news.ycombinator.com/item?id=50854831",
     "https://news.ycombinator.com/item?id=50854844",
+    "https://news.ycombinator.com/item?id=50859956",
     "https://news.ycombinator.com/item?id=50861722",
     "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=50872798",
@@ -4073,12 +4074,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "AI & Machine Learning",
-      "title": "ersinkoc/phonebox",
-      "url": "https://github.com/ersinkoc/phonebox"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "TypeScript",
       "title": "Self-Healing Playwright: building a locator-healing...",
       "url": "https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip"
@@ -4130,6 +4125,12 @@
       "subcat": "Lobsters Picks",
       "title": "Hundreds of papers report randomly generated numbers...",
       "url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956"
     }
   ]
 }

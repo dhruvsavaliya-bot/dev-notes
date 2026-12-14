@@ -1547,6 +1547,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50872798
 - **Link:** https://news.ycombinator.com/item?id=50872798
 
+**Added 2026-12-14**
+
+### [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-11 | **By:** memjay
+- **Community:** 107 points, 141 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50859956
+- **Link:** https://news.ycombinator.com/item?id=50859956
+
 
 ## Productivity
 
