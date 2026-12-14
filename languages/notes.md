@@ -837,6 +837,15 @@ Top community posts, organized by programming language.
 - **Summary:** I've seen this file in almost every frontend project I've ever touched.  It's usually called api.js...
 - **Link:** https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i
 
+**Added 2026-12-14**
+
+### [Self-Healing Playwright: building a locator-healing wrapper with AI (Part 1)](https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip)
+- **Author:** Alicia Marianne Gonçalves | **Published:** Jul 23 | **Read time:** 5 min
+- **Community:** 101 reactions, 2 comments -- a top post in #typescript
+- **Tags:** ai, testing, automation, typescript
+- **Summary:** This is part one of the project.  In this new era of AI, I confess that sometimes I don't feel like...
+- **Link:** https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip
+
 
 ## C++
 

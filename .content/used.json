@@ -598,6 +598,7 @@
     "https://dev.to/m4rri4nne/building-a-database-performance-testing-tool-with-ai-the-honest-breakdown-3c0c",
     "https://dev.to/m4rri4nne/from-genin-to-kage-understanding-the-test-pyramid-with-naruto-jbk",
     "https://dev.to/m4rri4nne/rewriting-my-first-nunit-api-tests-cleaner-faster-better-24fa",
+    "https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip",
     "https://dev.to/maame-codes/devops-from-scratch-a-students-diary-entry-00-5b71",
     "https://dev.to/maame-codes/i-fixed-the-bug-then-my-pipeline-refused-to-run-4c7i",
     "https://dev.to/maame-codes/localhost-is-a-lie-everything-uni-missed-about-real-world-tech-66n",
@@ -4061,12 +4062,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Lobsters Picks",
-      "title": "Rust needs to decentralize",
-      "url": "https://lobste.rs/s/y0zb5t/rust_needs_decentralize"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Show & Ask HN",
       "title": "Show HN: A map of where your savings would last a...",
       "url": "https://news.ycombinator.com/item?id=50798894"
@@ -4118,6 +4113,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ersinkoc/phonebox",
       "url": "https://github.com/ersinkoc/phonebox"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "TypeScript",
+      "title": "Self-Healing Playwright: building a locator-healing...",
+      "url": "https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip"
     }
   ]
 }
