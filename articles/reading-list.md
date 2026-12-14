@@ -1681,6 +1681,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl
 - **Link:** https://jpegxl.info/art/
 
+**Added 2026-12-14**
+
+### [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
+- **Source:** jyn.dev | **Posted:** 2026-12-13 | **By:** wrs
+- **Community:** 25 score, 10 comments on Lobsters
+- **Tags:** culture, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/y0zb5t/rust_needs_decentralize
+- **Link:** https://jyn.dev/rust-needs-to-decentralize/
+
 
 ## Security
 

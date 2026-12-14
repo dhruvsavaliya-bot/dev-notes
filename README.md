@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2870 entries and counting** · Last updated: 2026-12-14
+**2871 entries and counting** · Last updated: 2026-12-14
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 591 |
 | [AI / LLM Notes](ai/notes.md) | 585 |
-| [Reading List](articles/reading-list.md) | 590 |
+| [Reading List](articles/reading-list.md) | 591 |
 | [Coding Tips](coding-tips/tips.md) | 584 |
 | [Language Notes](languages/notes.md) | 520 |
 
 ## Latest additions
 
+- **2026-12-14** · *Lobsters Picks* — [Rust needs to decentralize](https://lobste.rs/s/y0zb5t/rust_needs_decentralize)
 - **2026-12-14** · *Developer Tools* — [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
 - **2026-12-14** · *Models & Datasets* — [Lego-X/ProgramGen](https://huggingface.co/datasets/Lego-X/ProgramGen)
 - **2026-12-14** · *Show & Ask HN* — [Show HN: Peat, a fork of Neon's serverless Postgres...](https://news.ycombinator.com/item?id=50682897)
 - **2026-12-13** · *Research Papers* — [Answer-Only Accuracy Measures the Wrong Construct: An...](http://arxiv.org/abs/2612.02543v1)
-- **2026-12-13** · *Lobsters Picks* — [JXL Art Gallery  JPEG XL](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl)
 
 ## How it works
 

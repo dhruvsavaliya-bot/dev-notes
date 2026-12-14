@@ -2126,6 +2126,7 @@
     "https://jrcpl.us/contrib/2020/gardening-for-engineers/",
     "https://julialang.org/blog/2026/09/julia-1.13-highlights/",
     "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
+    "https://jyn.dev/rust-needs-to-decentralize/",
     "https://kaba.cx/posts/20261020_Tor/",
     "https://kapteko.com/15-million-webservers/",
     "https://karthinks.com/software/understanding-org-latex-preview/",
@@ -2580,6 +2581,7 @@
     "https://lobste.rs/s/xv6z4r/python_iceberg",
     "https://lobste.rs/s/xxdda9/what_are_you_doing_this_week",
     "https://lobste.rs/s/xxgezw/illiterate_programming",
+    "https://lobste.rs/s/y0zb5t/rust_needs_decentralize",
     "https://lobste.rs/s/y3hvme/inside_github_s_new_git_storage",
     "https://lobste.rs/s/y56k2b/beyond_linux_journey_through_open_source",
     "https://lobste.rs/s/y9vqdq/document_everything",
@@ -4046,12 +4048,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Models & Datasets",
-      "title": "AnewLabs/AnewDesignBench",
-      "url": "https://huggingface.co/datasets/AnewLabs/AnewDesignBench"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Other Cool Projects",
       "title": "tarpetos/mimvox",
       "url": "https://github.com/tarpetos/mimvox"
@@ -4103,6 +4099,12 @@
       "subcat": "Developer Tools",
       "title": "l0ng-ai/openidea",
       "url": "https://github.com/l0ng-ai/openidea"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Lobsters Picks",
+      "title": "Rust needs to decentralize",
+      "url": "https://lobste.rs/s/y0zb5t/rust_needs_decentralize"
     }
   ]
 }
