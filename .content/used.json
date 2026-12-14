@@ -1282,6 +1282,7 @@
     "https://github.com/enesozturk/dimensional-drawing",
     "https://github.com/erkamyaman/rust-anything",
     "https://github.com/erkamyaman/unslop-anything",
+    "https://github.com/ersinkoc/phonebox",
     "https://github.com/eternity4719/HowToLiveBetter",
     "https://github.com/eternityspring/shuohao-skills",
     "https://github.com/expo/exact",
@@ -4060,12 +4061,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Developer Tools",
-      "title": "l0ng-ai/openidea",
-      "url": "https://github.com/l0ng-ai/openidea"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Lobsters Picks",
       "title": "Rust needs to decentralize",
       "url": "https://lobste.rs/s/y0zb5t/rust_needs_decentralize"
@@ -4117,6 +4112,12 @@
       "subcat": "Lobsters Picks",
       "title": "How we sped up Forester by 10x",
       "url": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "AI & Machine Learning",
+      "title": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox"
     }
   ]
 }

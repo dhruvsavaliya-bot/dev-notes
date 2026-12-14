@@ -844,6 +844,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~433 stars/day since launch.
 - **Link:** https://github.com/microsoft/FreeHand
 
+**Added 2026-12-14**
+
+### [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+- **Stats:** 16,190 stars | 1,622 forks | 27 open issues
+- **Language:** JavaScript | **Created:** 2026-11-07 | **License:** MIT
+- **Topics:** android, claude-code, codex, dashboard, desk-panel, dotnet
+- **What it is:** Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
+- **Growth:** averaging ~437 stars/day since launch.
+- **Link:** https://github.com/ersinkoc/phonebox
+
 
 ## Other Cool Projects
 
