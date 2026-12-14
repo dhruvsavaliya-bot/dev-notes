@@ -1640,6 +1640,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Lego-X/ProgramGen
 
+**Added 2026-12-14**
+
+### [melissapan/harnesstax](https://huggingface.co/datasets/melissapan/harnesstax)
+- **Stats:** 149 likes | 1,098 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-19
+- **Tags:** agents, coding-agents, agent-traces, trajectories, terminal-bench, swe-bench
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/melissapan/harnesstax
+
 
 ## LLMs
 
