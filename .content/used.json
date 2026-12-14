@@ -3543,6 +3543,7 @@
     "https://news.ycombinator.com/item?id=50854844",
     "https://news.ycombinator.com/item?id=50861722",
     "https://news.ycombinator.com/item?id=50865757",
+    "https://news.ycombinator.com/item?id=50880426",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4065,12 +4066,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Other Cool Projects",
-      "title": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Lobsters Picks",
       "title": "Common Lisp data structures",
       "url": "https://lobste.rs/s/3pawso/common_lisp_data_structures"
@@ -4122,6 +4117,12 @@
       "subcat": "Research Papers",
       "title": "A Historical Evaluation of Main Memory Acquisition...",
       "url": "http://arxiv.org/abs/2612.14015v1"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426"
     }
   ]
 }

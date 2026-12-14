@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2883 entries and counting** · Last updated: 2026-12-14
+**2884 entries and counting** · Last updated: 2026-12-14
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 593 |
 | [AI / LLM Notes](ai/notes.md) | 588 |
 | [Reading List](articles/reading-list.md) | 593 |
-| [Coding Tips](coding-tips/tips.md) | 587 |
+| [Coding Tips](coding-tips/tips.md) | 588 |
 | [Language Notes](languages/notes.md) | 522 |
 
 ## Latest additions
 
+- **2026-12-14** · *Show & Ask HN* — [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
 - **2026-12-14** · *Research Papers* — [A Historical Evaluation of Main Memory Acquisition...](http://arxiv.org/abs/2612.14015v1)
 - **2026-12-14** · *Show & Ask HN* — [Show HN: Underlay, Arch Linux full screen on a Mac...](https://news.ycombinator.com/item?id=50848651)
 - **2026-12-14** · *TypeScript* — [Self-Healing Playwright: building a locator-healing...](https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip)
 - **2026-12-14** · *AI & Machine Learning* — [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-- **2026-12-14** · *Lobsters Picks* — [How we sped up Forester by 10x](https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x)
 
 ## How it works
 

@@ -1529,6 +1529,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50848651
 - **Link:** https://seg6.space/underlay/
 
+**Added 2026-12-14**
+
+### [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-13 | **By:** david927
+- **Community:** 275 points, 896 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50880426
+- **Link:** https://news.ycombinator.com/item?id=50880426
+
 
 ## Productivity
 
