@@ -828,6 +828,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~16 stars/day since launch.
 - **Link:** https://github.com/OpenBMB/StaffDeck
 
+**Added 2026-12-14**
+
+### [API Calls Done Right: From Messy Fetch to Clean Data Layer](https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i)
+- **Author:** Gavin Cettolo | **Published:** May 19 | **Read time:** 10 min
+- **Community:** 61 reactions, 53 comments -- a top post in #typescript
+- **Tags:** typescript, javascript, webdev, beginners
+- **Summary:** I've seen this file in almost every frontend project I've ever touched.  It's usually called api.js...
+- **Link:** https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i
+
 
 ## C++
 

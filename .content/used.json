@@ -520,6 +520,7 @@
     "https://dev.to/francistrdev/how-would-you-decide-whether-the-content-is-good-or-bad-295p",
     "https://dev.to/francistrdev/networking-is-hard-but-easy-to-think-about-dc1",
     "https://dev.to/gamya_m/i-deleted-200-lines-of-code-i-didnt-write-and-learned-more-than-when-i-wrote-it-18dd",
+    "https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i",
     "https://dev.to/georgekobaidze/georgian-language-benchmark-two-biggest-ai-labs-clash-in-a-language-that-doesnt-play-by-anyones-5b22",
     "https://dev.to/georgekobaidze/scared-to-publish-your-first-technical-article-dont-be-ill-be-there-to-read-it-1gg2",
     "https://dev.to/georgekobaidze/vibe-coding-isnt-the-problem-calling-it-engineering-is-lm1",
@@ -4054,12 +4055,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Lobsters Picks",
-      "title": "JXL Art Gallery  JPEG XL",
-      "url": "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Research Papers",
       "title": "Answer-Only Accuracy Measures the Wrong Construct: An...",
       "url": "http://arxiv.org/abs/2612.02543v1"
@@ -4111,6 +4106,12 @@
       "subcat": "Lobsters Picks",
       "title": "Common Lisp data structures",
       "url": "https://lobste.rs/s/3pawso/common_lisp_data_structures"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "TypeScript",
+      "title": "API Calls Done Right: From Messy Fetch to Clean Data...",
+      "url": "https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i"
     }
   ]
 }
