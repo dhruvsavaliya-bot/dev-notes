@@ -1874,6 +1874,7 @@
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
     "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
+    "https://huggingface.co/datasets/Lego-X/ProgramGen",
     "https://huggingface.co/datasets/Lego-X/UXInteract",
     "https://huggingface.co/datasets/LightwheelAI/EgoDemo",
     "https://huggingface.co/datasets/LightwheelAI/EgoPro",
@@ -4044,12 +4045,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "Lobsters Picks",
-      "title": "My experience writing automated tests for a SPA",
-      "url": "https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "PHP",
       "title": "Prompt Injection Is a Laravel Problem Now",
       "url": "https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005"
@@ -4101,6 +4096,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Peat, a fork of Neon's serverless Postgres...",
       "url": "https://news.ycombinator.com/item?id=50682897"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Models & Datasets",
+      "title": "Lego-X/ProgramGen",
+      "url": "https://huggingface.co/datasets/Lego-X/ProgramGen"
     }
   ]
 }

@@ -1631,6 +1631,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/AnewLabs/AnewDesignBench
 
+**Added 2026-12-14**
+
+### [Lego-X/ProgramGen](https://huggingface.co/datasets/Lego-X/ProgramGen)
+- **Stats:** 169 likes | 17,304 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-27
+- **Tags:** code, agents, software-engineering, harbor
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Lego-X/ProgramGen
+
 
 ## LLMs
 
