@@ -744,6 +744,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.14013v1
 
+**Added 2026-12-14**
+
+### [A Historical Evaluation of Main Memory Acquisition across Two Generations of Hardware and Software](http://arxiv.org/abs/2612.14015v1)
+- **Authors:** Florian Ramming, Victor Völzow, Felix Freiling
+- **Published:** 2026-12-08 | **Primary category:** cs.CR
+- **Categories:** cs.CR, cs.CY, cs.OS
+- **Abstract:** The acquisition of volatile main memory on desktop or server systems is a standard procedure in the context of digital forensics and threat hunting. In 2016, Gruhn and Freiling evaluated popular acquisition methods (cold boot, virtualization, DMA, kernel-level acquisition software) with respect to the quality criteria of atomicity and integrity on hardware (DDR3 RAM) and software (Windows 7) that entered the market around 2010. We replicate the original study and compare the results with experim...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.14015v1
+
 
 ## Models & Datasets
 
