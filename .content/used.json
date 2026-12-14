@@ -1851,6 +1851,7 @@
     "https://huggingface.co/briaai/Fibo-2.0-dev",
     "https://huggingface.co/bytedance-research/Lance",
     "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+    "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2",
     "https://huggingface.co/datalab-to/surya-ocr-2",
     "https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m",
@@ -4066,12 +4067,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Lobsters Picks",
-      "title": "Common Lisp data structures",
-      "url": "https://lobste.rs/s/3pawso/common_lisp_data_structures"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "TypeScript",
       "title": "API Calls Done Right: From Messy Fetch to Clean Data...",
       "url": "https://dev.to/gavincettolo/api-calls-done-right-from-messy-fetch-to-clean-data-layer-419i"
@@ -4123,6 +4118,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are you working on? (December 2026)",
       "url": "https://news.ycombinator.com/item?id=50880426"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Models & Datasets",
+      "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+      "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
     }
   ]
 }

@@ -1669,6 +1669,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/melissapan/harnesstax
 
+**Added 2026-12-14**
+
+### [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized)
+- **Stats:** 1,707 likes | 1,351,394 downloads
+- **Kind:** Hugging Face model | **Task:** text-to-image | **Created:** 2026-11-03
+- **Tags:** diffusers, safetensors, gguf, qwen-image, qwen-image-2.1, text-to-image
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
+
 
 ## LLMs
 
