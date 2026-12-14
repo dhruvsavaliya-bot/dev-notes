@@ -1701,6 +1701,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/3pawso/common_lisp_data_structures
 - **Link:** https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/
 
+**Added 2026-12-14**
+
+### [How we sped up Forester by 10x](https://www.forester-notes.org/K9UX/)
+- **Source:** www.forester-notes.org | **Posted:** 2026-12-06 | **By:** edwintorok
+- **Community:** 22 score, 6 comments on Lobsters
+- **Tags:** ml, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x
+- **Link:** https://www.forester-notes.org/K9UX/
+
 
 ## Security
 

@@ -2315,6 +2315,7 @@
     "https://lobste.rs/s/e201eb/ubuntu_26_04_rust_sudo_is_not_compatible",
     "https://lobste.rs/s/e5vf6k/don_t_couple_your_go_code_github",
     "https://lobste.rs/s/e7rvsp/we_re_sunsetting_codeberg_pages_v2",
+    "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
     "https://lobste.rs/s/eccbci/shared_password_manager_for_families",
     "https://lobste.rs/s/ecrqpy/how_speed_up_rust_compiler_november_2026",
     "https://lobste.rs/s/ecxril/lineageos_24_0_released",
@@ -3876,6 +3877,7 @@
     "https://www.fastmail.com/blog/fastmail-offers-eu-data-region/",
     "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
     "https://www.foldableflight.com",
+    "https://www.forester-notes.org/K9UX/",
     "https://www.freebsd.org/status/report-2023-04-2023-06/",
     "https://www.friedgil.com/vpvnp/",
     "https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878",
@@ -4058,12 +4060,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Models & Datasets",
-      "title": "Lego-X/ProgramGen",
-      "url": "https://huggingface.co/datasets/Lego-X/ProgramGen"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Developer Tools",
       "title": "l0ng-ai/openidea",
       "url": "https://github.com/l0ng-ai/openidea"
@@ -4115,6 +4111,12 @@
       "subcat": "Research Papers",
       "title": "Post-quantum cryptography (PQC) in higher education...",
       "url": "http://arxiv.org/abs/2612.14013v1"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Lobsters Picks",
+      "title": "How we sped up Forester by 10x",
+      "url": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x"
     }
   ]
 }
