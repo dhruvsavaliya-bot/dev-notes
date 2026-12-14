@@ -1493,6 +1493,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50865757
 - **Link:** https://news.ycombinator.com/item?id=50865757
 
+**Added 2026-12-14**
+
+### [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+- **Source:** github.com | **Posted:** 2026-11-28 | **By:** uptownhr
+- **Community:** 92 points, 19 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50682897
+- **Link:** https://github.com/Zabaca/peat
+
 
 ## Productivity
 
