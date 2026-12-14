@@ -1691,6 +1691,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/y0zb5t/rust_needs_decentralize
 - **Link:** https://jyn.dev/rust-needs-to-decentralize/
 
+**Added 2026-12-14**
+
+### [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
+- **Source:** scotto.me | **Posted:** 2026-12-12 | **By:** silcoon
+- **Community:** 23 score, 11 comments on Lobsters
+- **Tags:** lisp
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/3pawso/common_lisp_data_structures
+- **Link:** https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/
+
 
 ## Security
 

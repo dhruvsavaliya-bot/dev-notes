@@ -2197,6 +2197,7 @@
     "https://lobste.rs/s/2zsjwt/gitlab_security_incident_attempted",
     "https://lobste.rs/s/3gikyb/bevy_0_20",
     "https://lobste.rs/s/3gw2f4/hello_baochip",
+    "https://lobste.rs/s/3pawso/common_lisp_data_structures",
     "https://lobste.rs/s/3vfu09/missing_piece_rust_error_handling",
     "https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job",
     "https://lobste.rs/s/42zgmq/jepsen_orkes_conductor_5_3_2",
@@ -3670,6 +3671,7 @@
     "https://scottaaronson.blog/?p=10169",
     "https://scottaaronson.blog/?p=10379",
     "https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds/",
+    "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
     "https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/",
     "https://scriptor-pro.github.io/luciole-mono/",
     "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
@@ -4052,12 +4054,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "AI & Machine Learning",
-      "title": "microsoft/FreeHand",
-      "url": "https://github.com/microsoft/FreeHand"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Lobsters Picks",
       "title": "JXL Art Gallery  JPEG XL",
       "url": "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl"
@@ -4109,6 +4105,12 @@
       "subcat": "Other Cool Projects",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Lobsters Picks",
+      "title": "Common Lisp data structures",
+      "url": "https://lobste.rs/s/3pawso/common_lisp_data_structures"
     }
   ]
 }
