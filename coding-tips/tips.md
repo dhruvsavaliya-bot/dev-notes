@@ -1520,6 +1520,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50690132
 - **Link:** https://p.migdal.pl/kanly/
 
+**Added 2026-12-14**
+
+### [Show HN: Underlay, Arch Linux full screen on a Mac without dual booting](https://seg6.space/underlay/)
+- **Source:** seg6.space | **Posted:** 2026-12-11 | **By:** seg6
+- **Community:** 107 points, 54 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50848651
+- **Link:** https://seg6.space/underlay/
+
 
 ## Productivity
 

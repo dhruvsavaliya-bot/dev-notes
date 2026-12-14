@@ -3537,6 +3537,7 @@
     "https://news.ycombinator.com/item?id=50840177",
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
+    "https://news.ycombinator.com/item?id=50848651",
     "https://news.ycombinator.com/item?id=50854831",
     "https://news.ycombinator.com/item?id=50854844",
     "https://news.ycombinator.com/item?id=50861722",
@@ -3685,6 +3686,7 @@
     "https://sebsite.pw/w/20260728-cow.html",
     "https://sebsite.pw/w/20260925-errno.html",
     "https://sebsite.pw/w/20261009-strtod.html",
+    "https://seg6.space/underlay/",
     "https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace",
     "https://servo.org/blog/2026/11/05/september-in-servo/",
     "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
@@ -4062,12 +4064,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: A map of where your savings would last a...",
-      "url": "https://news.ycombinator.com/item?id=50798894"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Models & Datasets",
       "title": "melissapan/harnesstax",
       "url": "https://huggingface.co/datasets/melissapan/harnesstax"
@@ -4119,6 +4115,12 @@
       "subcat": "TypeScript",
       "title": "Self-Healing Playwright: building a locator-healing...",
       "url": "https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac...",
+      "url": "https://news.ycombinator.com/item?id=50848651"
     }
   ]
 }
