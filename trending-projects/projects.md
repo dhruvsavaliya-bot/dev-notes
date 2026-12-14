@@ -1793,6 +1793,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~71 stars/day since launch.
 - **Link:** https://github.com/anomalyco/opencode-rune
 
+**Added 2026-12-14**
+
+### [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
+- **Stats:** 14,597 stars | 1,418 forks | 516 open issues
+- **Language:** TypeScript | **Created:** 2026-10-21 | **License:** Apache-2.0
+- **Topics:** code-editor, cross-platform, dap, database-client, debugger, desktop-app
+- **What it is:** The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
+- **Growth:** averaging ~270 stars/day since launch.
+- **Link:** https://github.com/l0ng-ai/openidea
+
 
 ## Backend & Infrastructure
 

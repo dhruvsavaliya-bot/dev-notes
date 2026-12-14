@@ -1389,6 +1389,7 @@
     "https://github.com/kryvora-network/kryvora-node",
     "https://github.com/kvcache-ai/AgentENV",
     "https://github.com/kvoltmer/Audionaut",
+    "https://github.com/l0ng-ai/openidea",
     "https://github.com/langchain-ai/openwiki",
     "https://github.com/laogou717/dogsc",
     "https://github.com/laoma528/awesome-zhuiju-free",
@@ -4045,12 +4046,6 @@
   "recent": [
     {
       "date": "2026-12-13",
-      "subcat": "PHP",
-      "title": "Prompt Injection Is a Laravel Problem Now",
-      "url": "https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005"
-    },
-    {
-      "date": "2026-12-13",
       "subcat": "Models & Datasets",
       "title": "AnewLabs/AnewDesignBench",
       "url": "https://huggingface.co/datasets/AnewLabs/AnewDesignBench"
@@ -4102,6 +4097,12 @@
       "subcat": "Models & Datasets",
       "title": "Lego-X/ProgramGen",
       "url": "https://huggingface.co/datasets/Lego-X/ProgramGen"
+    },
+    {
+      "date": "2026-12-14",
+      "subcat": "Developer Tools",
+      "title": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea"
     }
   ]
 }
