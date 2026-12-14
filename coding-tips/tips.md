@@ -1502,6 +1502,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50682897
 - **Link:** https://github.com/Zabaca/peat
 
+**Added 2026-12-14**
+
+### [Show HN: A map of where your savings would last a lifetime](https://wheretoretire.app)
+- **Source:** wheretoretire.app | **Posted:** 2026-12-07 | **By:** theMamu
+- **Community:** 133 points, 102 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50798894
+- **Link:** https://wheretoretire.app
+
 
 ## Productivity
 
