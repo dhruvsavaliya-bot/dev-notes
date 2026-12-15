@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2894 entries and counting** · Last updated: 2026-12-15
+**2895 entries and counting** · Last updated: 2026-12-15
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 593 |
+| [Trending Projects](trending-projects/projects.md) | 594 |
 | [AI / LLM Notes](ai/notes.md) | 592 |
 | [Reading List](articles/reading-list.md) | 595 |
 | [Coding Tips](coding-tips/tips.md) | 591 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-15** · *Developer Tools* — [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher)
 - **2026-12-15** · *Models & Datasets* — [ccore/CCORE-Web-Designs](https://huggingface.co/datasets/ccore/CCORE-Web-Designs)
 - **2026-12-15** · *Show & Ask HN* — [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 - **2026-12-15** · *C++* — [I'm 13 and I'm building my first C++ app](https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3)
 - **2026-12-14** · *Models & Datasets* — [MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3)
-- **2026-12-14** · *Show & Ask HN* — [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956)
 
 ## How it works
 

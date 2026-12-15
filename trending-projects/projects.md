@@ -1823,6 +1823,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~270 stars/day since launch.
 - **Link:** https://github.com/l0ng-ai/openidea
 
+**Added 2026-12-15**
+
+### [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher)
+- **Stats:** 3,304 stars | 281 forks | 20 open issues
+- **Language:** C# | **Created:** 2026-11-25 | **License:** GPL-3.0
+- **Topics:** launcher, port, windows, xbox
+- **What it is:** A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.
+- **Growth:** averaging ~165 stars/day since launch.
+- **Link:** https://github.com/isaac-btw/AmericasLauncher
+
 
 ## Backend & Infrastructure
 
