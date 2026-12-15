@@ -1705,6 +1705,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/ccore/CCORE-Web-Designs
 
+**Added 2026-12-15**
+
+### [facedev0/cs2-chat-toxicity-5m](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m)
+- **Stats:** 417 likes | 1,616 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-29
+- **Tags:** toxicity, content-moderation, hate-speech, gaming, counter-strike, chat
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m
+
 
 ## LLMs
 

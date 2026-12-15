@@ -1943,6 +1943,7 @@
     "https://huggingface.co/datasets/espnet/yodas2",
     "https://huggingface.co/datasets/espnet/yodas3",
     "https://huggingface.co/datasets/espnet/yodas3.1",
+    "https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m",
     "https://huggingface.co/datasets/fka/prompts.chat",
     "https://huggingface.co/datasets/garage-bAInd/Open-Platypus",
     "https://huggingface.co/datasets/genrobot2025/Gen-HumanEgo",
@@ -4081,12 +4082,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Models & Datasets",
-      "title": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
-      "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Lobsters Picks",
       "title": "Hundreds of papers report randomly generated numbers...",
       "url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"
@@ -4138,6 +4133,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What IDE are you using?",
       "url": "https://news.ycombinator.com/item?id=50883318"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Models & Datasets",
+      "title": "facedev0/cs2-chat-toxicity-5m",
+      "url": "https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m"
     }
   ]
 }
