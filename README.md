@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2904 entries and counting** · Last updated: 2026-12-15
+**2905 entries and counting** · Last updated: 2026-12-15
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 596 |
-| [AI / LLM Notes](ai/notes.md) | 594 |
+| [AI / LLM Notes](ai/notes.md) | 595 |
 | [Reading List](articles/reading-list.md) | 597 |
 | [Coding Tips](coding-tips/tips.md) | 594 |
 | [Language Notes](languages/notes.md) | 523 |
 
 ## Latest additions
 
+- **2026-12-15** · *Models & Datasets* — [LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc)
 - **2026-12-15** · *Show & Ask HN* — [Show HN: Low-Poly Version of Helsinki](https://news.ycombinator.com/item?id=50792969)
 - **2026-12-15** · *Hacker News Picks* — [Hurried Announcement: Alessandro Masullo GRH](https://news.ycombinator.com/item?id=50579568)
 - **2026-12-15** · *Other Cool Projects* — [jesdga95/basalt](https://github.com/jesdga95/basalt)
 - **2026-12-15** · *Models & Datasets* — [Writer/IntentBench](https://huggingface.co/datasets/Writer/IntentBench)
-- **2026-12-15** · *Show & Ask HN* — [Show HN: Egron, an open-source macOS firewall in the...](https://news.ycombinator.com/item?id=50865651)
 
 ## How it works
 

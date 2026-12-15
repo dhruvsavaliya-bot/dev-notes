@@ -1723,6 +1723,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Writer/IntentBench
 
+**Added 2026-12-15**
+
+### [LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc)
+- **Stats:** 423 likes | 2,624 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-02
+- **Tags:** audio, function-calling, tool-use
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/LiquidAI/audio-fc
+
 
 ## LLMs
 

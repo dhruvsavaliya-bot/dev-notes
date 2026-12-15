@@ -1897,6 +1897,7 @@
     "https://huggingface.co/datasets/LightwheelAI/EgoDemo",
     "https://huggingface.co/datasets/LightwheelAI/EgoPro",
     "https://huggingface.co/datasets/LightwheelAI/EgoStandard",
+    "https://huggingface.co/datasets/LiquidAI/audio-fc",
     "https://huggingface.co/datasets/LocalLLaMA/typed-decisions",
     "https://huggingface.co/datasets/Manusagents/GPT-5.5-Gemini-3.1-Pro-Grok-4-Claude-Fable-5-Mythos-5-Qwen-3.7-Max-and-more-Distillation-Dataset",
     "https://huggingface.co/datasets/Maxwell-Jia/AIME_2024",
@@ -4091,12 +4092,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Developer Tools",
-      "title": "isaac-btw/AmericasLauncher",
-      "url": "https://github.com/isaac-btw/AmericasLauncher"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "DevOps & Cloud",
       "title": "Our Product Hunt Demo Took Blender, Claude, Four...",
       "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30"
@@ -4148,6 +4143,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Low-Poly Version of Helsinki",
       "url": "https://news.ycombinator.com/item?id=50792969"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Models & Datasets",
+      "title": "LiquidAI/audio-fc",
+      "url": "https://huggingface.co/datasets/LiquidAI/audio-fc"
     }
   ]
 }
