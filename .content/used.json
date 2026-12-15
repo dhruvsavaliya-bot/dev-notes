@@ -1316,6 +1316,7 @@
     "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
     "https://github.com/google-research/harness2",
     "https://github.com/google-research/tabfm",
+    "https://github.com/google/anneal",
     "https://github.com/google/elephant-goldfish-model",
     "https://github.com/gufo-org/gufo",
     "https://github.com/guillaumemeyer/watermarks-remover",
@@ -4082,12 +4083,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Lobsters Picks",
-      "title": "Hundreds of papers report randomly generated numbers...",
-      "url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
       "url": "https://news.ycombinator.com/item?id=50859956"
@@ -4139,6 +4134,12 @@
       "subcat": "Models & Datasets",
       "title": "facedev0/cs2-chat-toxicity-5m",
       "url": "https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Other Cool Projects",
+      "title": "google/anneal",
+      "url": "https://github.com/google/anneal"
     }
   ]
 }

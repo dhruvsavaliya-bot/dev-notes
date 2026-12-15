@@ -1457,6 +1457,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~352 stars/day since launch.
 - **Link:** https://github.com/MiniMax-AI/MFlashKV
 
+**Added 2026-12-15**
+
+### [google/anneal](https://github.com/google/anneal)
+- **Stats:** 4,617 stars | 148 forks | 552 open issues
+- **Language:** Lean | **Created:** 2026-11-24 | **License:** Apache-2.0
+- **Topics:** formal-verification, lean4, rust, verification
+- **What it is:** Formal verification for Rust programs in Lean 4
+- **Growth:** averaging ~219 stars/day since launch.
+- **Link:** https://github.com/google/anneal
+
 
 ## Web & Frontend
 
