@@ -1556,6 +1556,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50859956
 - **Link:** https://news.ycombinator.com/item?id=50859956
 
+**Added 2026-12-15**
+
+### [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-14 | **By:** JacquesLRB
+- **Community:** 599 points, 682 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50890747
+- **Link:** https://news.ycombinator.com/item?id=50890747
+
 
 ## Productivity
 
