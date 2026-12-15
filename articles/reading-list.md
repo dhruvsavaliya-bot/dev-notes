@@ -831,6 +831,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50579568
 - **Link:** https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
 
+**Added 2026-12-15**
+
+### [I'll never buy Framework hardware again](https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/)
+- **Source:** poolp.org | **Posted:** 2026-11-20 | **By:** unchar1
+- **Community:** 843 points, 646 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50576855
+- **Link:** https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/
+
 
 ## Lobsters Picks
 

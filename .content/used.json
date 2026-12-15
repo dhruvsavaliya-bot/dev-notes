@@ -3455,6 +3455,7 @@
     "https://news.ycombinator.com/item?id=50563148",
     "https://news.ycombinator.com/item?id=50574412",
     "https://news.ycombinator.com/item?id=50574968",
+    "https://news.ycombinator.com/item?id=50576855",
     "https://news.ycombinator.com/item?id=50577613",
     "https://news.ycombinator.com/item?id=50579568",
     "https://news.ycombinator.com/item?id=50581260",
@@ -3658,6 +3659,7 @@
     "https://ploum.net/2026-11-12-anti-marketing-gemini.html",
     "https://po-ru.com/2026/07/29/it-doesnt-matter-whether-matz-is-nice",
     "https://po-ru.com/2026/10/18/why-im-no-longer-updating-this-repository",
+    "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
     "https://postalemployeenetwork.com/news/2026/09/26/u-s-postal-inspectors-shut-down-website-selling-millions-of-counterfeit-postage-labels/",
     "https://posthog.com/blog/moving-off-duckdb",
     "https://pranitha.dev/posts/rwlock-vs-lockfree/",
@@ -4093,12 +4095,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What IDE are you using?",
-      "url": "https://news.ycombinator.com/item?id=50883318"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Models & Datasets",
       "title": "facedev0/cs2-chat-toxicity-5m",
       "url": "https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m"
@@ -4150,6 +4146,12 @@
       "subcat": "Other Cool Projects",
       "title": "elripalda/RecompLauncher",
       "url": "https://github.com/elripalda/RecompLauncher"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Hacker News Picks",
+      "title": "I'll never buy Framework hardware again",
+      "url": "https://news.ycombinator.com/item?id=50576855"
     }
   ]
 }
