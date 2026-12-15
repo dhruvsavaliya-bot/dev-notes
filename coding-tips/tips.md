@@ -1574,6 +1574,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50883318
 - **Link:** https://news.ycombinator.com/item?id=50883318
 
+**Added 2026-12-15**
+
+### [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
+- **Source:** github.com | **Posted:** 2026-12-12 | **By:** azzurriii
+- **Community:** 100 points, 41 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50865651
+- **Link:** https://github.com/Azzurriii/egron
+
 
 ## Productivity
 
