@@ -1766,6 +1766,7 @@
     "https://hauleth.dev/post/guards-guards/",
     "https://hauleth.dev/post/writing-tests/",
     "https://help.duckduckgo.com/duckduckgo-help-pages/features/non-javascript/",
+    "https://helsinki.catjam.fi/",
     "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/",
     "https://herdr.dev/blog/herdr-is-joining-y-combinator/",
     "https://herecomesthemoon.net/2026/10/async-rust-where-does-the-scheduler-live/",
@@ -3541,6 +3542,7 @@
     "https://news.ycombinator.com/item?id=50782864",
     "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
+    "https://news.ycombinator.com/item?id=50792969",
     "https://news.ycombinator.com/item?id=50795410",
     "https://news.ycombinator.com/item?id=50796504",
     "https://news.ycombinator.com/item?id=50797973",
@@ -4089,12 +4091,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Models & Datasets",
-      "title": "ccore/CCORE-Web-Designs",
-      "url": "https://huggingface.co/datasets/ccore/CCORE-Web-Designs"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Developer Tools",
       "title": "isaac-btw/AmericasLauncher",
       "url": "https://github.com/isaac-btw/AmericasLauncher"
@@ -4146,6 +4142,12 @@
       "subcat": "Hacker News Picks",
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://news.ycombinator.com/item?id=50579568"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://news.ycombinator.com/item?id=50792969"
     }
   ]
 }

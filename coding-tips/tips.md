@@ -1583,6 +1583,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50865651
 - **Link:** https://github.com/Azzurriii/egron
 
+**Added 2026-12-15**
+
+### [Show HN: Low-Poly Version of Helsinki](https://helsinki.catjam.fi/)
+- **Source:** helsinki.catjam.fi | **Posted:** 2026-12-07 | **By:** wyozi
+- **Community:** 158 points, 52 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50792969
+- **Link:** https://helsinki.catjam.fi/
+
 
 ## Productivity
 

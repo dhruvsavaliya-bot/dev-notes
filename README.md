@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2903 entries and counting** · Last updated: 2026-12-15
+**2904 entries and counting** · Last updated: 2026-12-15
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 596 |
 | [AI / LLM Notes](ai/notes.md) | 594 |
 | [Reading List](articles/reading-list.md) | 597 |
-| [Coding Tips](coding-tips/tips.md) | 593 |
+| [Coding Tips](coding-tips/tips.md) | 594 |
 | [Language Notes](languages/notes.md) | 523 |
 
 ## Latest additions
 
+- **2026-12-15** · *Show & Ask HN* — [Show HN: Low-Poly Version of Helsinki](https://news.ycombinator.com/item?id=50792969)
 - **2026-12-15** · *Hacker News Picks* — [Hurried Announcement: Alessandro Masullo GRH](https://news.ycombinator.com/item?id=50579568)
 - **2026-12-15** · *Other Cool Projects* — [jesdga95/basalt](https://github.com/jesdga95/basalt)
 - **2026-12-15** · *Models & Datasets* — [Writer/IntentBench](https://huggingface.co/datasets/Writer/IntentBench)
 - **2026-12-15** · *Show & Ask HN* — [Show HN: Egron, an open-source macOS firewall in the...](https://news.ycombinator.com/item?id=50865651)
-- **2026-12-15** · *Other Cool Projects* — [google/anneal](https://github.com/google/anneal)
 
 ## How it works
 
