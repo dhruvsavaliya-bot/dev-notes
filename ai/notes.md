@@ -1714,6 +1714,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m
 
+**Added 2026-12-15**
+
+### [Writer/IntentBench](https://huggingface.co/datasets/Writer/IntentBench)
+- **Stats:** 183 likes | 5,953 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-29
+- **Tags:** ai-safety, alignment, benchmark, enterprise, instruction-following, evaluation
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Writer/IntentBench
+
 
 ## LLMs
 
