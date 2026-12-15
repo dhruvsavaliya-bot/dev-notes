@@ -1926,6 +1926,7 @@
     "https://huggingface.co/datasets/bakrianoo/jabarti-llm-dataset",
     "https://huggingface.co/datasets/basis-ai/basis-conversations-1500",
     "https://huggingface.co/datasets/bigcode/the-stack-v2",
+    "https://huggingface.co/datasets/ccore/CCORE-Web-Designs",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
@@ -4077,12 +4078,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Models & Datasets",
       "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
@@ -4134,6 +4129,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Models & Datasets",
+      "title": "ccore/CCORE-Web-Designs",
+      "url": "https://huggingface.co/datasets/ccore/CCORE-Web-Designs"
     }
   ]
 }
