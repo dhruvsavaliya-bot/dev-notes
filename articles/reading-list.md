@@ -1851,6 +1851,16 @@ no sense to think more about the problem”
 - **Summary:** Passing raw git diffs to LLMs produces plausible but hallucinated changelogs. Here is why extracting the real "why" requires linked issues and counterfactual evals.
 - **Link:** https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0
 
+**Added 2026-12-15**
+
+### [Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30)
+- **Author:** Athreya aka Maneshwar | **Published:** Dec 13 | **Read time:** 13 min
+- **Community:** 54 reactions, 9 comments -- a top post in #devops
+- **Tags:** blender, ai, devops, showdev
+- **Summary:** Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...
+- **Link:** https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30
+
+
 ## Open Source
 
 **Added 2026-11-27**

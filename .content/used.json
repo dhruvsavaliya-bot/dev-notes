@@ -597,6 +597,7 @@
     "https://dev.to/lovestaco/cheap-rag-in-go-with-gemini-file-search-no-vector-db-two-calls-one-hosted-store-4kb5",
     "https://dev.to/lovestaco/error-handling-in-go-stop-panicking-start-wrapping-351d",
     "https://dev.to/lovestaco/how-terminal-sharing-tools-put-your-shell-in-a-browser-328",
+    "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
     "https://dev.to/luisnadachi/o-que-sao-essas-letrinhas-acid-i4e",
     "https://dev.to/m4rri4nne/building-a-database-performance-testing-tool-with-ai-the-honest-breakdown-3c0c",
     "https://dev.to/m4rri4nne/from-genin-to-kage-understanding-the-test-pyramid-with-naruto-jbk",
@@ -4079,12 +4080,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Lobsters Picks",
-      "title": "Modern cryptography is fast, so you have no excuse...",
-      "url": "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What are you optimistic about?",
       "url": "https://news.ycombinator.com/item?id=50872798"
@@ -4136,6 +4131,12 @@
       "subcat": "Developer Tools",
       "title": "isaac-btw/AmericasLauncher",
       "url": "https://github.com/isaac-btw/AmericasLauncher"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "DevOps & Cloud",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four...",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30"
     }
   ]
 }
