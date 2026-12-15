@@ -1477,6 +1477,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~102 stars/day since launch.
 - **Link:** https://github.com/jesdga95/basalt
 
+**Added 2026-12-15**
+
+### [elripalda/RecompLauncher](https://github.com/elripalda/RecompLauncher)
+- **Stats:** 6,072 stars | 161 forks | 233 open issues
+- **Language:** Rust | **Created:** 2026-10-29 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.
+- **Growth:** averaging ~129 stars/day since launch.
+- **Link:** https://github.com/elripalda/RecompLauncher
+
 
 ## Web & Frontend
 
