@@ -1565,6 +1565,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50890747
 - **Link:** https://news.ycombinator.com/item?id=50890747
 
+**Added 2026-12-15**
+
+### [Ask HN: What IDE are you using?](https://news.ycombinator.com/item?id=50883318)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-14 | **By:** thewillander
+- **Community:** 61 points, 129 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50883318
+- **Link:** https://news.ycombinator.com/item?id=50883318
+
 
 ## Productivity
 

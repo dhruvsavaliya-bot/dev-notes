@@ -3557,6 +3557,7 @@
     "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=50872798",
     "https://news.ycombinator.com/item?id=50880426",
+    "https://news.ycombinator.com/item?id=50883318",
     "https://news.ycombinator.com/item?id=50890747",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -4080,12 +4081,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Models & Datasets",
       "title": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
       "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF"
@@ -4137,6 +4132,12 @@
       "subcat": "DevOps & Cloud",
       "title": "Our Product Hunt Demo Took Blender, Claude, Four...",
       "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318"
     }
   ]
 }
