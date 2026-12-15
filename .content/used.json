@@ -1367,6 +1367,7 @@
     "https://github.com/jasonxu114514/opencode2api",
     "https://github.com/jbranchaud/til",
     "https://github.com/jeffhajewski/latticedb",
+    "https://github.com/jesdga95/basalt",
     "https://github.com/jev-chat/jev-chat-jarvis",
     "https://github.com/jhaizhou-ops/S2Arm",
     "https://github.com/jhaizhou-ops/d2r-mobile",
@@ -4086,12 +4087,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "C++",
-      "title": "I'm 13 and I'm building my first C++ app",
-      "url": "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do you deal with AI anxiety?",
       "url": "https://news.ycombinator.com/item?id=50890747"
@@ -4143,6 +4138,12 @@
       "subcat": "Models & Datasets",
       "title": "Writer/IntentBench",
       "url": "https://huggingface.co/datasets/Writer/IntentBench"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Other Cool Projects",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt"
     }
   ]
 }

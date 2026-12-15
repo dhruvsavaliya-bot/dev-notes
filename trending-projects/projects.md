@@ -1467,6 +1467,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~219 stars/day since launch.
 - **Link:** https://github.com/google/anneal
 
+**Added 2026-12-15**
+
+### [jesdga95/basalt](https://github.com/jesdga95/basalt)
+- **Stats:** 7,172 stars | 1,182 forks | 522 open issues
+- **Language:** C++ | **Created:** 2026-10-06 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Local inference engine optimized for NVIDIA Blackwell
+- **Growth:** averaging ~102 stars/day since launch.
+- **Link:** https://github.com/jesdga95/basalt
+
 
 ## Web & Frontend
 
