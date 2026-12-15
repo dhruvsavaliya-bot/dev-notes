@@ -822,6 +822,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50854844
 - **Link:** https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/
 
+**Added 2026-12-15**
+
+### [Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/)
+- **Source:** math216.wordpress.com | **Posted:** 2026-11-20 | **By:** jasondavies
+- **Community:** 2454 points, 1227 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50579568
+- **Link:** https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/
+
 
 ## Lobsters Picks
 

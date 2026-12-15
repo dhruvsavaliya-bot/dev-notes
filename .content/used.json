@@ -2664,6 +2664,7 @@
     "https://mastodon.social/@pervognsen/117668394962974183",
     "https://matduggan.com/otel-isnt-going-well-and-i-made-a-spreadsheet-about-it/",
     "https://matduggan.com/what-does-my-dream-os-ui-look-like/",
+    "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
     "https://matklad.github.io/2026/09/19/finding-bugs.html",
     "https://matklad.github.io/2026/10/29/pub-calls-pub.html",
     "https://mattbee.mataroa.blog/p/someones-impersonating-this-blog/",
@@ -3452,6 +3453,7 @@
     "https://news.ycombinator.com/item?id=50574412",
     "https://news.ycombinator.com/item?id=50574968",
     "https://news.ycombinator.com/item?id=50577613",
+    "https://news.ycombinator.com/item?id=50579568",
     "https://news.ycombinator.com/item?id=50581260",
     "https://news.ycombinator.com/item?id=50581403",
     "https://news.ycombinator.com/item?id=50583761",
@@ -4087,12 +4089,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Models & Datasets",
       "title": "ccore/CCORE-Web-Designs",
       "url": "https://huggingface.co/datasets/ccore/CCORE-Web-Designs"
@@ -4144,6 +4140,12 @@
       "subcat": "Other Cool Projects",
       "title": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "Hacker News Picks",
+      "title": "Hurried Announcement: Alessandro Masullo GRH",
+      "url": "https://news.ycombinator.com/item?id=50579568"
     }
   ]
 }
