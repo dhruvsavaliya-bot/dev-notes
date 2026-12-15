@@ -935,6 +935,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~156 stars/day since launch.
 - **Link:** https://github.com/Eglantine-Community/Eglantine
 
+**Added 2026-12-15**
+
+### [I'm 13 and I'm building my first C++ app 🥹](https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3)
+- **Author:** Akhouri Anmol Kumar | **Published:** Dec 10 | **Read time:** 3 min
+- **Community:** 91 reactions, 102 comments -- a top post in #cpp
+- **Tags:** cpp, showdev, beginners, opensource
+- **Summary:** Hi everyone!! 👋  I'm Anmol Akhouri, I'm 13 years old, and today I want to tell you something that is...
+- **Link:** https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3
+
 
 ## Elixir
 

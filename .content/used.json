@@ -458,6 +458,7 @@
     "https://dev.to/adamthedeveloper/understanding-over-origin-4685",
     "https://dev.to/adamthedeveloper/understanding-over-origin-the-missing-friction-55ag",
     "https://dev.to/addwebsolutionpvtltd/common-mistakes-laravel-developers-make-and-how-to-avoid-them-3oem",
+    "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3",
     "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
     "https://dev.to/ale3oula/what-do-you-build-when-you-can-build-anything-4eg0",
     "https://dev.to/anchildress1/i-asked-for-a-portfolio-but-got-a-filing-cabinet-4ef8",
@@ -4075,12 +4076,6 @@
   "recent": [
     {
       "date": "2026-12-14",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Underlay, Arch Linux full screen on a Mac...",
-      "url": "https://news.ycombinator.com/item?id=50848651"
-    },
-    {
-      "date": "2026-12-14",
       "subcat": "Research Papers",
       "title": "A Historical Evaluation of Main Memory Acquisition...",
       "url": "http://arxiv.org/abs/2612.14015v1"
@@ -4132,6 +4127,12 @@
       "subcat": "Models & Datasets",
       "title": "MiniMaxAI/MiniMax-H3",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+    },
+    {
+      "date": "2026-12-15",
+      "subcat": "C++",
+      "title": "I'm 13 and I'm building my first C++ app",
+      "url": "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3"
     }
   ]
 }
