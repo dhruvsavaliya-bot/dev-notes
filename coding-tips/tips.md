@@ -1684,6 +1684,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50730725
 - **Link:** https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/
 
+**Added 2026-12-17**
+
+### [Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers)
+- **Source:** github.com | **Posted:** 2026-11-26 | **By:** gary23w
+- **Community:** 262 points, 60 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50658191
+- **Link:** https://github.com/gary23w/f-ck_data_brokers
+
 
 ## Productivity
 
