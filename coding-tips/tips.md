@@ -1601,6 +1601,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50906074
 - **Link:** https://news.ycombinator.com/item?id=50906074
 
+**Added 2026-12-16**
+
+### [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-13 | **By:** adriancooney
+- **Community:** 469 points, 523 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50876124
+- **Link:** https://news.ycombinator.com/item?id=50876124
+
 
 ## Productivity
 

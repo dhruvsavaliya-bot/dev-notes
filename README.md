@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2912 entries and counting** · Last updated: 2026-12-16
+**2913 entries and counting** · Last updated: 2026-12-16
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 598 |
 | [AI / LLM Notes](ai/notes.md) | 596 |
 | [Reading List](articles/reading-list.md) | 598 |
-| [Coding Tips](coding-tips/tips.md) | 595 |
+| [Coding Tips](coding-tips/tips.md) | 596 |
 | [Language Notes](languages/notes.md) | 525 |
 
 ## Latest additions
 
+- **2026-12-16** · *Show & Ask HN* — [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
 - **2026-12-16** · *JavaScript* — [nhovongoc0-max/meme-radar](https://github.com/nhovongoc0-max/meme-radar)
 - **2026-12-16** · *AI & Machine Learning* — [TIGER-AI-Lab/OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher)
 - **2026-12-16** · *Models & Datasets* — [0ppxnhximxr/snapref-v3](https://huggingface.co/0ppxnhximxr/snapref-v3)
 - **2026-12-16** · *Show & Ask HN* — [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
-- **2026-12-16** · *JavaScript* — [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)
 
 ## How it works
 
