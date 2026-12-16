@@ -764,6 +764,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.24446v1
 
+**Added 2026-12-16**
+
+### [VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images](http://arxiv.org/abs/2612.24740v1)
+- **Authors:** Ashkan Mirzaei, Ximing Lu, Muhammad Khalifa, Aviral Kumar et al.
+- **Published:** 2026-12-15 | **Primary category:** cs.CL
+- **Categories:** cs.AI, cs.CL, cs.CV, cs.LG
+- **Abstract:** We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning o...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.24740v1
+
 
 ## Models & Datasets
 
