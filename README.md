@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2936 entries and counting** · Last updated: 2026-12-16
+**2937 entries and counting** · Last updated: 2026-12-16
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 602 |
 | [AI / LLM Notes](ai/notes.md) | 601 |
 | [Reading List](articles/reading-list.md) | 602 |
-| [Coding Tips](coding-tips/tips.md) | 601 |
+| [Coding Tips](coding-tips/tips.md) | 602 |
 | [Language Notes](languages/notes.md) | 530 |
 
 ## Latest additions
 
+- **2026-12-16** · *Show & Ask HN* — [Ask HN: Is the mood tense?](https://news.ycombinator.com/item?id=50914832)
 - **2026-12-16** · *Research Papers* — [VisualReasoningGym: Adaptive and Verifiable RLVR...](http://arxiv.org/abs/2612.24740v1)
 - **2026-12-16** · *Go* — [Is xsync.Map Still Worth It After Go's sync.Map...](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync)
 - **2026-12-16** · *Lobsters Picks* — [building a query system](https://lobste.rs/s/yoxodf/building_query_system)
 - **2026-12-16** · *AI & Machine Learning* — [DataDog/pup](https://github.com/DataDog/pup)
-- **2026-12-16** · *Show & Ask HN* — [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
 
 ## How it works
 

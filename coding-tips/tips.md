@@ -1657,6 +1657,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50908326
 - **Link:** https://news.ycombinator.com/item?id=50908326
 
+**Added 2026-12-16**
+
+### [Ask HN: Is the mood tense?](https://news.ycombinator.com/item?id=50914832)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-16 | **By:** asdfsa32
+- **Community:** 61 points, 50 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50914832
+- **Link:** https://news.ycombinator.com/item?id=50914832
+
 
 ## Productivity
 

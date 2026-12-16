@@ -3608,6 +3608,7 @@
     "https://news.ycombinator.com/item?id=50908326",
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
+    "https://news.ycombinator.com/item?id=50914832",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4135,12 +4136,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: I Did Sales at Cursor, MongoDB, Rubrik  AMA",
-      "url": "https://news.ycombinator.com/item?id=50840629"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Rust",
       "title": "UTF-8 vs. ASCII validation in Rust",
       "url": "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust"
@@ -4192,6 +4187,12 @@
       "subcat": "Research Papers",
       "title": "VisualReasoningGym: Adaptive and Verifiable RLVR...",
       "url": "http://arxiv.org/abs/2612.24740v1"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Is the mood tense?",
+      "url": "https://news.ycombinator.com/item?id=50914832"
     }
   ]
 }
