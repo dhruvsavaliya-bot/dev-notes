@@ -3606,6 +3606,7 @@
     "https://news.ycombinator.com/item?id=50906074",
     "https://news.ycombinator.com/item?id=50906969",
     "https://news.ycombinator.com/item?id=50908326",
+    "https://news.ycombinator.com/item?id=50911359",
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=50914832",
@@ -4072,6 +4073,7 @@
     "https://www.theatlantic.com/technology/2026/05/ai-wearable-surveillance-countermeasures/687203/",
     "https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/",
     "https://www.theguardian.com/music/2026/aug/25/dolly-parton-country-singer-dead",
+    "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
     "https://www.theranos.world/",
     "https://www.theregister.com/networks/2026/11/01/landline-phones-will-switch-off-across-britland-in-100-days-no-extensions-openreach/5306673",
     "https://www.theverge.com/electric-cars/655527/slate-electric-truck-price-paint-radio-bezos",
@@ -4136,12 +4138,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Rust",
-      "title": "UTF-8 vs. ASCII validation in Rust",
-      "url": "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Hacker News Picks",
       "title": "Gemini Decision 2",
       "url": "https://news.ycombinator.com/item?id=50911482"
@@ -4193,6 +4189,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is the mood tense?",
       "url": "https://news.ycombinator.com/item?id=50914832"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Hacker News Picks",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://news.ycombinator.com/item?id=50911359"
     }
   ]
 }

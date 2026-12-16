@@ -867,6 +867,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50911482
 - **Link:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
 
+**Added 2026-12-16**
+
+### [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+- **Source:** www.thepricer.org | **Posted:** 2026-12-15 | **By:** syntheticheart
+- **Community:** 297 points, 333 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50911359
+- **Link:** https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
+
 
 ## Lobsters Picks
 
