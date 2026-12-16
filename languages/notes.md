@@ -517,6 +517,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/3dxee8/go_contributions_llm_era
 - **Link:** https://go.dev/blog/llm-era
 
+**Added 2026-12-16**
+
+### [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite)
+- **Source:** puzpuzpuz.dev | **Posted:** 2026-12-13 | **By:** carlana
+- **Community:** 15 score, 1 comments on Lobsters
+- **Tags:** go
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync
+- **Link:** https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite
+
 
 ## PHP
 

@@ -2332,6 +2332,7 @@
     "https://lobste.rs/s/ckfcg1/advent_code_2026",
     "https://lobste.rs/s/cljmxt/last_human_release_sqlite",
     "https://lobste.rs/s/cpf8w6/rust_for_cpython_python_language_summit",
+    "https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync",
     "https://lobste.rs/s/cquwex/flow_typing_new_lens_on_linearity",
     "https://lobste.rs/s/cqzwwg/london_meetup_nov_2026",
     "https://lobste.rs/s/crqz1g/what_are_you_doing_this_weekend",
@@ -3706,6 +3707,7 @@
     "https://purplesyringa.moe/blog/superoptimizing-an-fpu-emulator/",
     "https://purplesyringa.moe/blog/who-is-vfmaddrnd231pd/",
     "https://puszke.itch.io/asepritemodelmaker",
+    "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
     "https://pydantic.dev/articles/dynamic-shredding-2026-01-26",
     "https://quebec.yarn.so",
     "https://queue.acm.org/detail.cfm?id=3807963",
@@ -4132,12 +4134,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Rust",
-      "title": "apfmt: A Pretty Expressive Rust formatter",
-      "url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Hacker News Picks",
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://news.ycombinator.com/item?id=50914441"
@@ -4189,6 +4185,12 @@
       "subcat": "Lobsters Picks",
       "title": "building a query system",
       "url": "https://lobste.rs/s/yoxodf/building_query_system"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Go",
+      "title": "Is xsync.Map Still Worth It After Go's sync.Map...",
+      "url": "https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync"
     }
   ]
 }
