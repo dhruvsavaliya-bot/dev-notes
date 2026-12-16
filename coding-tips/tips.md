@@ -1666,6 +1666,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50914832
 - **Link:** https://news.ycombinator.com/item?id=50914832
 
+**Added 2026-12-16**
+
+### [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)
+- **Source:** postbirdapp.com | **Posted:** 2026-12-08 | **By:** pavelevst
+- **Community:** 84 points, 22 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50803342
+- **Link:** https://postbirdapp.com/
+
 
 ## Productivity
 
