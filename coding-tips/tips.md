@@ -462,6 +462,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/jtfdpl/mnt_research_ai_policy
 - **Link:** https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html
 
+**Added 2026-12-16**
+
+### [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
+- **Source:** www.freebsd.org | **Posted:** 2026-12-15 | **By:** dgv
+- **Community:** 31 score, 1 comments on Lobsters
+- **Tags:** freebsd, release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/1djqez/freebsd_15_2
+- **Link:** https://www.freebsd.org/releases/15.2R/relnotes/
+
 
 ## Show & Ask HN
 

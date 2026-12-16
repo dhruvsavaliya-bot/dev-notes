@@ -2209,6 +2209,7 @@
     "https://lobste.rs/s/0rmq2f/link_previews_you",
     "https://lobste.rs/s/0yxkvs/postgres_19_is_late_it_s_ai_s_fault",
     "https://lobste.rs/s/1dj9w1/actual_curl_rewrites_rust",
+    "https://lobste.rs/s/1djqez/freebsd_15_2",
     "https://lobste.rs/s/1h5kuj/pharo_14_released",
     "https://lobste.rs/s/1pmuy7/how_hard_is_it_check_for_whitespace",
     "https://lobste.rs/s/1s3dve/superoptimizing_fpu_emulator",
@@ -3925,6 +3926,7 @@
     "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
     "https://www.foldableflight.com",
     "https://www.forester-notes.org/K9UX/",
+    "https://www.freebsd.org/releases/15.2R/relnotes/",
     "https://www.freebsd.org/status/report-2023-04-2023-06/",
     "https://www.friedgil.com/vpvnp/",
     "https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878",
@@ -4107,12 +4109,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Models & Datasets",
       "title": "0ppxnhximxr/snapref-v3",
       "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
@@ -4164,6 +4160,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Lobsters Picks",
+      "title": "FreeBSD 15.2",
+      "url": "https://lobste.rs/s/1djqez/freebsd_15_2"
     }
   ]
 }
