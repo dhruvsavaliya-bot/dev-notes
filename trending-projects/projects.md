@@ -1893,6 +1893,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~165 stars/day since launch.
 - **Link:** https://github.com/isaac-btw/AmericasLauncher
 
+**Added 2026-12-16**
+
+### [jasonc00person/fewchat](https://github.com/jasonc00person/fewchat)
+- **Stats:** 350 stars | 83 forks | 7 open issues
+- **Language:** TypeScript | **Created:** 2026-11-24 | **License:** MIT
+- **Topics:** claude, cloudflare-workers, comment-to-dm, dm-automation, instagram, instagram-automation
+- **What it is:** Open-source, self-hosted Instagram DM automation: comment-to-DM and story automations, a visual flow builder, inbox and metrics. A Manychat alternative you run on your own Cloudflare account.
+- **Growth:** averaging ~15 stars/day since launch.
+- **Link:** https://github.com/jasonc00person/fewchat
+
 
 ## Backend & Infrastructure
 

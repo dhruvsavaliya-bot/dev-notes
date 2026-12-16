@@ -1369,6 +1369,7 @@
     "https://github.com/jaredpalmer/kev",
     "https://github.com/jaredpalmer/kev/tree/main",
     "https://github.com/jarrodwatts/jev-trader",
+    "https://github.com/jasonc00person/fewchat",
     "https://github.com/jasonxu114514/opencode2api",
     "https://github.com/jbranchaud/til",
     "https://github.com/jeffhajewski/latticedb",
@@ -4110,12 +4111,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "AI & Machine Learning",
-      "title": "TIGER-AI-Lab/OpenResearcher",
-      "url": "https://github.com/TIGER-AI-Lab/OpenResearcher"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "JavaScript",
       "title": "nhovongoc0-max/meme-radar",
       "url": "https://github.com/nhovongoc0-max/meme-radar"
@@ -4167,6 +4162,12 @@
       "subcat": "Models & Datasets",
       "title": "InternRobotics/GameRealm",
       "url": "https://huggingface.co/datasets/InternRobotics/GameRealm"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Developer Tools",
+      "title": "jasonc00person/fewchat",
+      "url": "https://github.com/jasonc00person/fewchat"
     }
   ]
 }
