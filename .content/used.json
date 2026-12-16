@@ -1490,6 +1490,7 @@
     "https://github.com/nexu-io/opengame",
     "https://github.com/nhovongoc0-max/meme-radar",
     "https://github.com/nightly-labs/openbot",
+    "https://github.com/nihui/h3-ncnn-vulkan",
     "https://github.com/nirholas/cryptocurrency.cv",
     "https://github.com/noahdunnagan/mcopt",
     "https://github.com/noctalia-dev/noctalia-greeter",
@@ -4140,12 +4141,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Go",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Research Papers",
       "title": "Towards Lexical-Diversity-Centric Language Resources",
       "url": "http://arxiv.org/abs/2612.24446v1"
@@ -4197,6 +4192,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Postbird  Lightweight Postgres GUI for Mac...",
       "url": "https://news.ycombinator.com/item?id=50803342"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Other Cool Projects",
+      "title": "nihui/h3-ncnn-vulkan",
+      "url": "https://github.com/nihui/h3-ncnn-vulkan"
     }
   ]
 }

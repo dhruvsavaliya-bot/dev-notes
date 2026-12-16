@@ -1527,6 +1527,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~129 stars/day since launch.
 - **Link:** https://github.com/elripalda/RecompLauncher
 
+**Added 2026-12-16**
+
+### [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)
+- **Stats:** 2,500 stars | 280 forks | 39 open issues
+- **Language:** C++ | **Created:** 2026-11-19 | **License:** Apache-2.0
+- **Topics:** amd, apple, h3, intel, linux, macos
+- **What it is:** ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references
+- **Growth:** averaging ~92 stars/day since launch.
+- **Link:** https://github.com/nihui/h3-ncnn-vulkan
+
 
 ## Web & Frontend
 
