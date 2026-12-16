@@ -1068,6 +1068,7 @@
     "https://github.com/Supermedo/uncharted_pc",
     "https://github.com/Swayingleaves/novanova-studio",
     "https://github.com/SynkraAI/aiox-core",
+    "https://github.com/TIGER-AI-Lab/OpenResearcher",
     "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "https://github.com/TNTcraftHIM/Piik",
     "https://github.com/TableProApp/TablePro",
@@ -4098,12 +4099,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Models & Datasets",
-      "title": "Writer/IntentBench",
-      "url": "https://huggingface.co/datasets/Writer/IntentBench"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Other Cool Projects",
       "title": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt"
@@ -4155,6 +4150,12 @@
       "subcat": "Models & Datasets",
       "title": "0ppxnhximxr/snapref-v3",
       "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "AI & Machine Learning",
+      "title": "TIGER-AI-Lab/OpenResearcher",
+      "url": "https://github.com/TIGER-AI-Lab/OpenResearcher"
     }
   ]
 }

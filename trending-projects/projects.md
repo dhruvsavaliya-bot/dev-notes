@@ -854,6 +854,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~437 stars/day since launch.
 - **Link:** https://github.com/ersinkoc/phonebox
 
+**Added 2026-12-16**
+
+### [TIGER-AI-Lab/OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher)
+- **Stats:** 1,303 stars | 128 forks | 8 open issues
+- **Language:** Python | **Created:** 2026-02-03 | **License:** None
+- **Topics:** deep-research, llm, retrieval
+- **What it is:** OpenResearcher: A Fully Open Pipeline for Long-Horizon Deep Research Trajectory Synthesis
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/TIGER-AI-Lab/OpenResearcher
+
 
 ## Other Cool Projects
 
