@@ -404,6 +404,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter
 - **Link:** https://spirali.github.io/blog/apfmt/
 
+**Added 2026-12-16**
+
+### [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
+- **Source:** gendx.dev | **Posted:** 2026-12-14 | **By:** gendx
+- **Community:** 27 score, 1 comments on Lobsters
+- **Tags:** performance, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust
+- **Link:** https://gendx.dev/blog/2026/12/14/ascii-validation.html
+
 
 ## Go
 

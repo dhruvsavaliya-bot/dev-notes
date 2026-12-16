@@ -814,6 +814,7 @@
     "https://gatezh.com/posts/macos-secure-enclave-ssh-keys/",
     "https://gaultier.github.io/blog/you_inherited_a_legacy_cpp_codebase_now_what.html",
     "https://gegell.github.io/posts/factorio-rng/",
+    "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
     "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
     "https://george.mand.is/2026/11/lets-meet-in-the-middle/",
     "https://ghostty.org/docs/install/release-notes/1-4-0",
@@ -2295,6 +2296,7 @@
     "https://lobste.rs/s/b36ixw/context",
     "https://lobste.rs/s/b6oxoj/bastion_turbofish",
     "https://lobste.rs/s/bag41j/hanami_why_introductions",
+    "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust",
     "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
     "https://lobste.rs/s/bcfzer/hacking_nameof",
     "https://lobste.rs/s/bhfexs/freebsd_gus",
@@ -4121,12 +4123,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "AI & Machine Learning",
-      "title": "Covex-Code/covex-neuron",
-      "url": "https://github.com/Covex-Code/covex-neuron"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Lobsters Picks",
       "title": "FreeBSD 15.2",
       "url": "https://lobste.rs/s/1djqez/freebsd_15_2"
@@ -4178,6 +4174,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: I Did Sales at Cursor, MongoDB, Rubrik  AMA",
       "url": "https://news.ycombinator.com/item?id=50840629"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Rust",
+      "title": "UTF-8 vs. ASCII validation in Rust",
+      "url": "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust"
     }
   ]
 }
