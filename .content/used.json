@@ -2068,6 +2068,7 @@
     "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
     "https://huggingface.co/mudler/locate-anything.cpp-gguf",
     "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF",
+    "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
     "https://huggingface.co/nvidia/Alpamayo2-Edge",
     "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
     "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
@@ -4101,12 +4102,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Low-Poly Version of Helsinki",
-      "url": "https://news.ycombinator.com/item?id=50792969"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Models & Datasets",
       "title": "LiquidAI/audio-fc",
       "url": "https://huggingface.co/datasets/LiquidAI/audio-fc"
@@ -4158,6 +4153,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Best podcasts of 2026?",
       "url": "https://news.ycombinator.com/item?id=50876124"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Models & Datasets",
+      "title": "nokeepai/Qwen4-35B-A3B-Unbound",
+      "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound"
     }
   ]
 }

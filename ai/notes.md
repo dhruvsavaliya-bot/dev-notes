@@ -1741,6 +1741,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/0ppxnhximxr/snapref-v3
 
+**Added 2026-12-16**
+
+### [nokeepai/Qwen4-35B-A3B-Unbound](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound)
+- **Stats:** 295 likes | 4,607 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-05
+- **Tags:** safetensors, qwen4_moe, qwen4, moe, unbound, uncensored
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound
+
 
 ## LLMs
 
