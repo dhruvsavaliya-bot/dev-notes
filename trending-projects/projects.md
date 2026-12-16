@@ -1790,6 +1790,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~11 stars/day since launch.
 - **Link:** https://github.com/jimuzhe/tiez-clipboard
 
+**Added 2026-12-17**
+
+### [hyscaler/HyCanvas](https://github.com/hyscaler/HyCanvas)
+- **Stats:** 400 stars | 57 forks | 2 open issues
+- **Language:** TypeScript | **Created:** 2026-06-21 | **License:** AGPL-3.0
+- **Topics:** agpl, alternative-to-canva, canva-alternative, collaboration, design-editor, design-tool
+- **What it is:** Open-source Canva alternative you can self-host: graphics, slides, video, whiteboards and docs. AGPL-3.0.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/hyscaler/HyCanvas
+
 
 ## Developer Tools
 

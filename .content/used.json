@@ -1353,6 +1353,7 @@
     "https://github.com/humanitas-labs/quill",
     "https://github.com/hyphatech/spindle",
     "https://github.com/hypit-ai/hypit",
+    "https://github.com/hyscaler/HyCanvas",
     "https://github.com/hyscaler/HyScribe",
     "https://github.com/iBUHub/AIStudioToAPI",
     "https://github.com/iamajmeena/neonclipping",
@@ -4152,12 +4153,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Hacker News Picks",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://news.ycombinator.com/item?id=50911359"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Postbird  Lightweight Postgres GUI for Mac...",
       "url": "https://news.ycombinator.com/item?id=50803342"
@@ -4209,6 +4204,12 @@
       "subcat": "Go",
       "title": "unreallabsai/unreal-agent",
       "url": "https://github.com/unreallabsai/unreal-agent"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Web & Frontend",
+      "title": "hyscaler/HyCanvas",
+      "url": "https://github.com/hyscaler/HyCanvas"
     }
   ]
 }

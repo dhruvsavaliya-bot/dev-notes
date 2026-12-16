@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2947 entries and counting** · Last updated: 2026-12-17
+**2948 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 604 |
+| [Trending Projects](trending-projects/projects.md) | 605 |
 | [AI / LLM Notes](ai/notes.md) | 601 |
 | [Reading List](articles/reading-list.md) | 605 |
 | [Coding Tips](coding-tips/tips.md) | 605 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-17** · *Web & Frontend* — [hyscaler/HyCanvas](https://github.com/hyscaler/HyCanvas)
 - **2026-12-17** · *Go* — [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent)
 - **2026-12-17** · *Show & Ask HN* — [Show HN: Fuck_data_brokers.py](https://news.ycombinator.com/item?id=50658191)
 - **2026-12-17** · *Lobsters Picks* — [Own Your Phone initiative](https://lobste.rs/s/m1joiz/own_your_phone_initiative)
 - **2026-12-17** · *Web & Frontend* — [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard)
-- **2026-12-17** · *Go* — [GrowlyX/tailmux](https://github.com/GrowlyX/tailmux)
 
 ## How it works
 
