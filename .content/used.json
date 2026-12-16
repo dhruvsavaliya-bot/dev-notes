@@ -1893,6 +1893,7 @@
     "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train",
     "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
     "https://huggingface.co/datasets/HumynLabs/airline-customersupport-Hinglish-audio",
+    "https://huggingface.co/datasets/InternRobotics/GameRealm",
     "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill",
     "https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data",
     "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1",
@@ -4109,12 +4110,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Models & Datasets",
-      "title": "0ppxnhximxr/snapref-v3",
-      "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "AI & Machine Learning",
       "title": "TIGER-AI-Lab/OpenResearcher",
       "url": "https://github.com/TIGER-AI-Lab/OpenResearcher"
@@ -4166,6 +4161,12 @@
       "subcat": "Lobsters Picks",
       "title": "FreeBSD 15.2",
       "url": "https://lobste.rs/s/1djqez/freebsd_15_2"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Models & Datasets",
+      "title": "InternRobotics/GameRealm",
+      "url": "https://huggingface.co/datasets/InternRobotics/GameRealm"
     }
   ]
 }
