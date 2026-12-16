@@ -1776,6 +1776,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly
 - **Link:** https://blacklight.science/posts/papers-report-rng-data
 
+**Added 2026-12-16**
+
+### [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
+- **Source:** bal-e.org | **Posted:** 2026-12-15 | **By:** mrnossiom
+- **Community:** 32 score, 1 comments on Lobsters
+- **Tags:** compilers, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/yoxodf/building_query_system
+- **Link:** https://bal-e.org/speed/krabby/2026/building-a-query-system/
+
 
 ## Security
 

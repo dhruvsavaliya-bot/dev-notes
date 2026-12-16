@@ -296,6 +296,7 @@
     "https://astral.sh/blog/uv-ty-integration",
     "https://atgreen.github.io/repl-yell/posts/openldk-java-in-common-lisp/",
     "https://backstage.polyend.com/t/tracker-the-biggest-update-yet/25120",
+    "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
     "https://baldino.dev/blog/there-are-only-twelve-4x4-sudokus/",
     "https://bastardica.mitpit.com",
     "https://bd103.dev/blog/2026-10-07-c-for-rust-programmers/",
@@ -2644,6 +2645,7 @@
     "https://lobste.rs/s/yihs7m/understanding_org_s_latex_previews",
     "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me",
     "https://lobste.rs/s/yomksa/reflections_on_rust_llm_age",
+    "https://lobste.rs/s/yoxodf/building_query_system",
     "https://lobste.rs/s/yoywed/software_line_specialist",
     "https://lobste.rs/s/yrpo2q/paths_pieces",
     "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post",
@@ -4130,12 +4132,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Stripe closed our account, keeping $226k we...",
-      "url": "https://news.ycombinator.com/item?id=50855370"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Rust",
       "title": "apfmt: A Pretty Expressive Rust formatter",
       "url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter"
@@ -4187,6 +4183,12 @@
       "subcat": "AI & Machine Learning",
       "title": "DataDog/pup",
       "url": "https://github.com/DataDog/pup"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Lobsters Picks",
+      "title": "building a query system",
+      "url": "https://lobste.rs/s/yoxodf/building_query_system"
     }
   ]
 }
