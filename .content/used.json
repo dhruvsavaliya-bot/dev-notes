@@ -3576,6 +3576,7 @@
     "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
     "https://news.ycombinator.com/item?id=50840177",
+    "https://news.ycombinator.com/item?id=50840629",
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
     "https://news.ycombinator.com/item?id=50848651",
@@ -4120,12 +4121,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Models & Datasets",
-      "title": "hkkkpang/EgoProbe",
-      "url": "https://huggingface.co/datasets/hkkkpang/EgoProbe"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "AI & Machine Learning",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron"
@@ -4177,6 +4172,12 @@
       "subcat": "Hacker News Picks",
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: I Did Sales at Cursor, MongoDB, Rubrik  AMA",
+      "url": "https://news.ycombinator.com/item?id=50840629"
     }
   ]
 }
