@@ -452,6 +452,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/nfy9ny/l4_small_pieces
 - **Link:** https://tk.inc/blog/l4-in-small-pieces/
 
+**Added 2026-12-16**
+
+### [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
+- **Source:** mntre.com | **Posted:** 2026-12-15 | **By:** dgv
+- **Community:** 98 score, 34 comments on Lobsters
+- **Tags:** practices
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/jtfdpl/mnt_research_ai_policy
+- **Link:** https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html
+
 
 ## Show & Ask HN
 

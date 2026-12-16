@@ -2419,6 +2419,7 @@
     "https://lobste.rs/s/jgull9/hacky_fucked_up_way_portably_access_errno",
     "https://lobste.rs/s/jlja1a/jdk_27_has_been_released",
     "https://lobste.rs/s/jmbjlu/future_trait_has_missing_state",
+    "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
     "https://lobste.rs/s/ju4q1u/i_built_garbage_collector_for_rust_2023",
     "https://lobste.rs/s/jxhi2i/sustainable_web_career_for_when_all_this",
     "https://lobste.rs/s/jz8fmz/systemio_conflicts_are_not_firmware_bugs",
@@ -2691,6 +2692,7 @@
     "https://mistral.ai/news/voxtral-3/",
     "https://mitchellh.com/writing/libghostty-1-0",
     "https://mjtsai.com/blog/2026/10/15/passkeys-attestation-trap/",
+    "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
     "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
     "https://momentic.ai/",
     "https://monkeyisland.pages.dev/",
@@ -4103,12 +4105,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Other Cool Projects",
-      "title": "elripalda/RecompLauncher",
-      "url": "https://github.com/elripalda/RecompLauncher"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Hacker News Picks",
       "title": "I'll never buy Framework hardware again",
       "url": "https://news.ycombinator.com/item?id=50576855"
@@ -4160,6 +4156,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Rizzo-AI-Academy/rizzo-pii",
       "url": "https://github.com/Rizzo-AI-Academy/rizzo-pii"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Lobsters Picks",
+      "title": "MNT Research: AI Policy",
+      "url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"
     }
   ]
 }
