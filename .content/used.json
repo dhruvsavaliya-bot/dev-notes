@@ -1439,6 +1439,7 @@
     "https://github.com/looplj/reveric",
     "https://github.com/loopx-project/loopx",
     "https://github.com/lopopolo/harness-engineering",
+    "https://github.com/lostfnm/hotd0g",
     "https://github.com/lukks/like-webrtc",
     "https://github.com/lxe/phoneuse",
     "https://github.com/magnitudedev/magnitude",
@@ -3606,6 +3607,7 @@
     "https://news.ycombinator.com/item?id=50883318",
     "https://news.ycombinator.com/item?id=50890747",
     "https://news.ycombinator.com/item?id=50906074",
+    "https://news.ycombinator.com/item?id=50906571",
     "https://news.ycombinator.com/item?id=50906969",
     "https://news.ycombinator.com/item?id=50908326",
     "https://news.ycombinator.com/item?id=50911359",
@@ -4141,12 +4143,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Research Papers",
-      "title": "Towards Lexical-Diversity-Centric Language Resources",
-      "url": "http://arxiv.org/abs/2612.24446v1"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Are you using your co-workers vibecoded tools?",
       "url": "https://news.ycombinator.com/item?id=50908326"
@@ -4198,6 +4194,12 @@
       "subcat": "Other Cool Projects",
       "title": "nihui/h3-ncnn-vulkan",
       "url": "https://github.com/nihui/h3-ncnn-vulkan"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Hacker News Picks",
+      "title": "Researcher releases iOS zero-day after no response...",
+      "url": "https://news.ycombinator.com/item?id=50906571"
     }
   ]
 }

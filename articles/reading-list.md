@@ -876,6 +876,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50911359
 - **Link:** https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
 
+**Added 2026-12-16**
+
+### [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- **Source:** github.com | **Posted:** 2026-12-15 | **By:** edent
+- **Community:** 2297 points, 1148 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50906571
+- **Link:** https://github.com/lostfnm/hotd0g
+
 
 ## Lobsters Picks
 
