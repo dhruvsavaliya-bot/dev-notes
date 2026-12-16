@@ -3600,6 +3600,7 @@
     "https://news.ycombinator.com/item?id=50890747",
     "https://news.ycombinator.com/item?id=50906074",
     "https://news.ycombinator.com/item?id=50906969",
+    "https://news.ycombinator.com/item?id=50908326",
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4128,12 +4129,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Rust",
-      "title": "And now we are Rust",
-      "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Hacker News Picks",
       "title": "Sprites 2",
       "url": "https://news.ycombinator.com/item?id=50906969"
@@ -4185,6 +4180,12 @@
       "subcat": "Research Papers",
       "title": "Towards Lexical-Diversity-Centric Language Resources",
       "url": "http://arxiv.org/abs/2612.24446v1"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326"
     }
   ]
 }

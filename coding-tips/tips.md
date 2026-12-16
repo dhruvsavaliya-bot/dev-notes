@@ -1648,6 +1648,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50840629
 - **Link:** https://news.ycombinator.com/item?id=50840629
 
+**Added 2026-12-16**
+
+### [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-15 | **By:** ex-aws-dude
+- **Community:** 371 points, 294 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50908326
+- **Link:** https://news.ycombinator.com/item?id=50908326
+
 
 ## Productivity
 
