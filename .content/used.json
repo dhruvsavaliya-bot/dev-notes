@@ -888,6 +888,7 @@
     "https://github.com/Dodaios/ste80-humanizer",
     "https://github.com/Draculabo/AntigravityManager",
     "https://github.com/Droid-Deck/DroidDeck",
+    "https://github.com/DuarteSantos8/openGym",
     "https://github.com/EL4CTEO/fast-anything",
     "https://github.com/Edge0-AI/Edge0",
     "https://github.com/Eglantine-Community/Eglantine",
@@ -4095,12 +4096,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Models & Datasets",
-      "title": "facedev0/cs2-chat-toxicity-5m",
-      "url": "https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Other Cool Projects",
       "title": "google/anneal",
       "url": "https://github.com/google/anneal"
@@ -4152,6 +4147,12 @@
       "subcat": "Hacker News Picks",
       "title": "I'll never buy Framework hardware again",
       "url": "https://news.ycombinator.com/item?id=50576855"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "JavaScript",
+      "title": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym"
     }
   ]
 }

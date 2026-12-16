@@ -147,6 +147,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~116 stars/day since launch.
 - **Link:** https://github.com/elvarofficial/teardown
 
+**Added 2026-12-16**
+
+### [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)
+- **Stats:** 26,770 stars | 3,672 forks | 382 open issues
+- **Language:** JavaScript | **Created:** 2026-07-18 | **License:** AGPL-3.0
+- **Topics:** apple-watch, bodyweight, docker, fitness, fitness-tracker, gym
+- **What it is:** Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.
+- **Growth:** averaging ~177 stars/day since launch.
+- **Link:** https://github.com/DuarteSantos8/openGym
+
 
 ## Rust
 
