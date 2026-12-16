@@ -858,6 +858,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50914441
 - **Link:** https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
 
+**Added 2026-12-16**
+
+### [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+- **Source:** blog.google | **Posted:** 2026-12-15 | **By:** ravenical
+- **Community:** 367 points, 105 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50911482
+- **Link:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+
 
 ## Lobsters Picks
 
