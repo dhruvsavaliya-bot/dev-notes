@@ -1750,6 +1750,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound
 
+**Added 2026-12-16**
+
+### [hkkkpang/EgoProbe](https://huggingface.co/datasets/hkkkpang/EgoProbe)
+- **Stats:** 193 likes | 221 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-03
+- **Tags:** benchmark, egocentric-video, streaming-video, memory
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/hkkkpang/EgoProbe
+
 
 ## LLMs
 

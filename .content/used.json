@@ -1968,6 +1968,7 @@
     "https://huggingface.co/datasets/harborframework/terminal-bench-2.0",
     "https://huggingface.co/datasets/harness-hub/UltraTerminal",
     "https://huggingface.co/datasets/harness-hub/automation-adapter-envs",
+    "https://huggingface.co/datasets/hkkkpang/EgoProbe",
     "https://huggingface.co/datasets/hongzhuyi/VDEBench",
     "https://huggingface.co/datasets/huggingface/badges",
     "https://huggingface.co/datasets/inclusionAI/ConceptEdit-12M",
@@ -4104,12 +4105,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-15",
-      "subcat": "Hacker News Picks",
-      "title": "I'll never buy Framework hardware again",
-      "url": "https://news.ycombinator.com/item?id=50576855"
-    },
-    {
       "date": "2026-12-16",
       "subcat": "JavaScript",
       "title": "DuarteSantos8/openGym",
@@ -4162,6 +4157,12 @@
       "subcat": "Lobsters Picks",
       "title": "MNT Research: AI Policy",
       "url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Models & Datasets",
+      "title": "hkkkpang/EgoProbe",
+      "url": "https://huggingface.co/datasets/hkkkpang/EgoProbe"
     }
   ]
 }
