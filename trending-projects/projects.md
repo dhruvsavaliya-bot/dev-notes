@@ -874,6 +874,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/Rizzo-AI-Academy/rizzo-pii
 
+**Added 2026-12-16**
+
+### [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)
+- **Stats:** 3,475 stars | 1,804 forks | 15 open issues
+- **Language:** Python | **Created:** 2026-12-05 | **License:** Apache-2.0
+- **Topics:** aws-trainium, llm-inference, mixture-of-experts, neuron-sdk, nki, pytorch
+- **What it is:** Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+- **Growth:** averaging ~315 stars/day since launch.
+- **Link:** https://github.com/Covex-Code/covex-neuron
+
 
 ## Other Cool Projects
 

@@ -879,6 +879,7 @@
     "https://github.com/CopilotKit/OpenBot",
     "https://github.com/CopilotKit/openmuse",
     "https://github.com/CoreyKaylor/diffbandit.nvim",
+    "https://github.com/Covex-Code/covex-neuron",
     "https://github.com/CryptDB/cryptdb",
     "https://github.com/Dataherald/dataherald",
     "https://github.com/DavidHDev/canvas-ui",
@@ -4106,12 +4107,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "JavaScript",
-      "title": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074"
@@ -4163,6 +4158,12 @@
       "subcat": "Models & Datasets",
       "title": "hkkkpang/EgoProbe",
       "url": "https://huggingface.co/datasets/hkkkpang/EgoProbe"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "AI & Machine Learning",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron"
     }
   ]
 }
