@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2930 entries and counting** · Last updated: 2026-12-16
+**2931 entries and counting** · Last updated: 2026-12-16
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 601 |
-| [AI / LLM Notes](ai/notes.md) | 599 |
+| [AI / LLM Notes](ai/notes.md) | 600 |
 | [Reading List](articles/reading-list.md) | 601 |
 | [Coding Tips](coding-tips/tips.md) | 600 |
 | [Language Notes](languages/notes.md) | 529 |
 
 ## Latest additions
 
+- **2026-12-16** · *Research Papers* — [Towards Lexical-Diversity-Centric Language Resources](http://arxiv.org/abs/2612.24446v1)
 - **2026-12-16** · *Go* — [Go Contributions in the LLM Era](https://lobste.rs/s/3dxee8/go_contributions_llm_era)
 - **2026-12-16** · *Hacker News Picks* — [Gemini Decision 2](https://news.ycombinator.com/item?id=50911482)
 - **2026-12-16** · *Rust* — [UTF-8 vs. ASCII validation in Rust](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust)
 - **2026-12-16** · *Show & Ask HN* — [Tell HN: I Did Sales at Cursor, MongoDB, Rubrik  AMA](https://news.ycombinator.com/item?id=50840629)
-- **2026-12-16** · *Hacker News Picks* — [AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)
 
 ## How it works
 

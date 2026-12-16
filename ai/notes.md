@@ -754,6 +754,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.14015v1
 
+**Added 2026-12-16**
+
+### [Towards Lexical-Diversity-Centric Language Resources](http://arxiv.org/abs/2612.24446v1)
+- **Authors:** Hadi Khalilia
+- **Published:** 2026-12-15 | **Primary category:** cs.CL
+- **Categories:** cs.CL
+- **Abstract:** Lexical-semantic resources are fundamental to multilingual natural language processing (NLP), yet existing resources often inadequately represent linguistic diversity due to incomplete lexical coverage, English-centric construction practices, and the limited representation of language- and culture-specific concepts and cross-lingual lexical gaps. This paper introduces a lexical-diversity-centric approach to multilingual resource development that explicitly models both lexical equivalence and unt...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.24446v1
+
 
 ## Models & Datasets
 

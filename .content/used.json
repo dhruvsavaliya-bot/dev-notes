@@ -194,6 +194,7 @@
     "http://arxiv.org/abs/2612.06556v1",
     "http://arxiv.org/abs/2612.14013v1",
     "http://arxiv.org/abs/2612.14015v1",
+    "http://arxiv.org/abs/2612.24446v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4127,12 +4128,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Developer Tools",
-      "title": "jasonc00person/fewchat",
-      "url": "https://github.com/jasonc00person/fewchat"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Rust",
       "title": "And now we are Rust",
       "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust"
@@ -4184,6 +4179,12 @@
       "subcat": "Go",
       "title": "Go Contributions in the LLM Era",
       "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Research Papers",
+      "title": "Towards Lexical-Diversity-Centric Language Resources",
+      "url": "http://arxiv.org/abs/2612.24446v1"
     }
   ]
 }
