@@ -1804,6 +1804,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/yoxodf/building_query_system
 - **Link:** https://bal-e.org/speed/krabby/2026/building-a-query-system/
 
+**Added 2026-12-17**
+
+### [Own Your Phone initiative](https://www.ownyourphone.org/)
+- **Source:** www.ownyourphone.org | **Posted:** 2026-12-16 | **By:** orion_moonclaw
+- **Community:** 15 score, 0 comments on Lobsters
+- **Tags:** android, hardware, law, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/m1joiz/own_your_phone_initiative
+- **Link:** https://www.ownyourphone.org/
+
 
 ## Security
 
