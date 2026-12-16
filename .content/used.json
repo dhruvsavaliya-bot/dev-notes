@@ -3558,6 +3558,7 @@
     "https://news.ycombinator.com/item?id=50716606",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=50728302",
+    "https://news.ycombinator.com/item?id=50730725",
     "https://news.ycombinator.com/item?id=50732593",
     "https://news.ycombinator.com/item?id=50733552",
     "https://news.ycombinator.com/item?id=50735795",
@@ -3706,6 +3707,7 @@
     "https://postbirdapp.com/",
     "https://posthog.com/blog/moving-off-duckdb",
     "https://pranitha.dev/posts/rwlock-vs-lockfree/",
+    "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
     "https://precastreinforced.co.uk/2026/08/16/new-worlds/",
     "https://progrium.github.io/9ux/",
     "https://progrium.xyz/articles/2026/single-binary-postgres",
@@ -4143,12 +4145,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "AI & Machine Learning",
       "title": "DataDog/pup",
       "url": "https://github.com/DataDog/pup"
@@ -4200,6 +4196,12 @@
       "subcat": "Hacker News Picks",
       "title": "Researcher releases iOS zero-day after no response...",
       "url": "https://news.ycombinator.com/item?id=50906571"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Warpspec  TLA+ model checking on a GPU...",
+      "url": "https://news.ycombinator.com/item?id=50730725"
     }
   ]
 }

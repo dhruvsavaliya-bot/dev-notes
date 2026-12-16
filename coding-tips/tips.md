@@ -1675,6 +1675,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50803342
 - **Link:** https://postbirdapp.com/
 
+**Added 2026-12-16**
+
+### [Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC](https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/)
+- **Source:** praveenperera.com | **Posted:** 2026-12-02 | **By:** praveenperera
+- **Community:** 111 points, 21 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50730725
+- **Link:** https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/
+
 
 ## Productivity
 
