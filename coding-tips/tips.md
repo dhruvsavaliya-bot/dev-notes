@@ -1592,6 +1592,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50792969
 - **Link:** https://helsinki.catjam.fi/
 
+**Added 2026-12-16**
+
+### [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-15 | **By:** akapadia4
+- **Community:** 565 points, 420 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50906074
+- **Link:** https://news.ycombinator.com/item?id=50906074
+
 
 ## Productivity
 
