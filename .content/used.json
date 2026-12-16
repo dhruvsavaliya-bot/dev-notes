@@ -926,6 +926,7 @@
     "https://github.com/GoogleChrome/modern-web-guidance",
     "https://github.com/GordenSun/GordenPPTSkill",
     "https://github.com/Graphicle-AI/graphicle",
+    "https://github.com/GrowlyX/tailmux",
     "https://github.com/HD838A/remote-mic-app",
     "https://github.com/HEJustinSun/my-girlfriend-jingtian-latex",
     "https://github.com/HKUDS/CLI-Anything",
@@ -4145,12 +4146,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "AI & Machine Learning",
-      "title": "DataDog/pup",
-      "url": "https://github.com/DataDog/pup"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Lobsters Picks",
       "title": "building a query system",
       "url": "https://lobste.rs/s/yoxodf/building_query_system"
@@ -4202,6 +4197,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Warpspec  TLA+ model checking on a GPU...",
       "url": "https://news.ycombinator.com/item?id=50730725"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Go",
+      "title": "GrowlyX/tailmux",
+      "url": "https://github.com/GrowlyX/tailmux"
     }
   ]
 }

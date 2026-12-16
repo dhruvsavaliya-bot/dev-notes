@@ -527,6 +527,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync
 - **Link:** https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite
 
+**Added 2026-12-17**
+
+### [GrowlyX/tailmux](https://github.com/GrowlyX/tailmux)
+- **Stats:** 539 stars | 19 forks | 1 open issues
+- **Language:** Go | **Created:** 2026-09-28 | **License:** BSD-3-Clause
+- **Topics:** homebrew-tap
+- **What it is:** Stay on multiple Tailscale tailnets at once!
+- **Growth:** averaging ~6 stars/day since launch.
+- **Link:** https://github.com/GrowlyX/tailmux
+
 
 ## PHP
 
