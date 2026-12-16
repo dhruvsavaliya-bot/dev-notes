@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2943 entries and counting** · Last updated: 2026-12-17
+**2944 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 603 |
+| [Trending Projects](trending-projects/projects.md) | 604 |
 | [AI / LLM Notes](ai/notes.md) | 601 |
 | [Reading List](articles/reading-list.md) | 604 |
 | [Coding Tips](coding-tips/tips.md) | 604 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-17** · *Web & Frontend* — [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard)
 - **2026-12-17** · *Go* — [GrowlyX/tailmux](https://github.com/GrowlyX/tailmux)
 - **2026-12-16** · *Show & Ask HN* — [Show HN: Warpspec  TLA+ model checking on a GPU...](https://news.ycombinator.com/item?id=50730725)
 - **2026-12-16** · *Hacker News Picks* — [Researcher releases iOS zero-day after no response...](https://news.ycombinator.com/item?id=50906571)
 - **2026-12-16** · *Other Cool Projects* — [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)
-- **2026-12-16** · *Show & Ask HN* — [Show HN: Postbird  Lightweight Postgres GUI for Mac...](https://news.ycombinator.com/item?id=50803342)
 
 ## How it works
 

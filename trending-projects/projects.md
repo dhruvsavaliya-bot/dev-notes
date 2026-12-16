@@ -1780,6 +1780,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~26 stars/day since launch.
 - **Link:** https://github.com/StarKnightt/golden-line
 
+**Added 2026-12-17**
+
+### [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard)
+- **Stats:** 3,205 stars | 165 forks | 70 open issues
+- **Language:** Rust | **Created:** 2026-03-09 | **License:** GPL-3.0
+- **Topics:** clipboard-manager, desktop-app, macos, mqtt, react, rust
+- **What it is:** TieZ 是一款基于 Tauri 的跨平台剪贴板管理器 / A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows.
+- **Growth:** averaging ~11 stars/day since launch.
+- **Link:** https://github.com/jimuzhe/tiez-clipboard
+
 
 ## Developer Tools
 

@@ -1386,6 +1386,7 @@
     "https://github.com/jhaizhou-ops/S2Arm",
     "https://github.com/jhaizhou-ops/d2r-mobile",
     "https://github.com/jiayx/d2r-mobile-build",
+    "https://github.com/jimuzhe/tiez-clipboard",
     "https://github.com/jiwoochris/artex-global",
     "https://github.com/johncassil/dontallow",
     "https://github.com/jonwiggins/optio",
@@ -4146,12 +4147,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Lobsters Picks",
-      "title": "building a query system",
-      "url": "https://lobste.rs/s/yoxodf/building_query_system"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Go",
       "title": "Is xsync.Map Still Worth It After Go's sync.Map...",
       "url": "https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync"
@@ -4203,6 +4198,12 @@
       "subcat": "Go",
       "title": "GrowlyX/tailmux",
       "url": "https://github.com/GrowlyX/tailmux"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Web & Frontend",
+      "title": "jimuzhe/tiez-clipboard",
+      "url": "https://github.com/jimuzhe/tiez-clipboard"
     }
   ]
 }
