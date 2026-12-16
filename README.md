@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2925 entries and counting** · Last updated: 2026-12-16
+**2926 entries and counting** · Last updated: 2026-12-16
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 601 |
 | [AI / LLM Notes](ai/notes.md) | 599 |
-| [Reading List](articles/reading-list.md) | 599 |
+| [Reading List](articles/reading-list.md) | 600 |
 | [Coding Tips](coding-tips/tips.md) | 599 |
 | [Language Notes](languages/notes.md) | 527 |
 
 ## Latest additions
 
+- **2026-12-16** · *Hacker News Picks* — [AI attack tools are making margin calls on tech debt](https://news.ycombinator.com/item?id=50914441)
 - **2026-12-16** · *Rust* — [apfmt: A Pretty Expressive Rust formatter](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter)
 - **2026-12-16** · *Show & Ask HN* — [Tell HN: Stripe closed our account, keeping $226k we...](https://news.ycombinator.com/item?id=50855370)
 - **2026-12-16** · *Hacker News Picks* — [Sprites 2](https://news.ycombinator.com/item?id=50906969)
 - **2026-12-16** · *Rust* — [And now we are Rust](https://lobste.rs/s/fo3c2p/now_we_are_rust)
-- **2026-12-16** · *Developer Tools* — [jasonc00person/fewchat](https://github.com/jasonc00person/fewchat)
 
 ## How it works
 

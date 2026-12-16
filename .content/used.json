@@ -2173,6 +2173,7 @@
     "https://koi.rest",
     "https://krebsonsecurity.com/2026/07/read-this-before-you-buy-that-tv-streaming-stick/",
     "https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "https://krthr.co/paper-folds-and-whats-new-in-fanzines-app/",
     "https://kuber.studio/blog/Reflections/Humanising-LLM-Outputs-is-Actually-Dumb",
     "https://labs.ycombinator.com/projects/games/index.html",
@@ -3592,6 +3593,7 @@
     "https://news.ycombinator.com/item?id=50890747",
     "https://news.ycombinator.com/item?id=50906074",
     "https://news.ycombinator.com/item?id=50906969",
+    "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4118,12 +4120,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Lobsters Picks",
-      "title": "MNT Research: AI Policy",
-      "url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Models & Datasets",
       "title": "hkkkpang/EgoProbe",
       "url": "https://huggingface.co/datasets/hkkkpang/EgoProbe"
@@ -4175,6 +4171,12 @@
       "subcat": "Rust",
       "title": "apfmt: A Pretty Expressive Rust formatter",
       "url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Hacker News Picks",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://news.ycombinator.com/item?id=50914441"
     }
   ]
 }

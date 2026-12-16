@@ -849,6 +849,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50906969
 - **Link:** https://docs.fly.io/sprites/sprites-2/overview
 
+**Added 2026-12-16**
+
+### [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+- **Source:** krebsonsecurity.com | **Posted:** 2026-12-16 | **By:** notfried
+- **Community:** 146 points, 94 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50914441
+- **Link:** https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+
 
 ## Lobsters Picks
 
