@@ -2367,6 +2367,7 @@
     "https://lobste.rs/s/fgucra/observations_from_running",
     "https://lobste.rs/s/fllb0m/let_me_let_you_own_your_data",
     "https://lobste.rs/s/fmawla/enlightenment_0_28_0_release",
+    "https://lobste.rs/s/fo3c2p/now_we_are_rust",
     "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
     "https://lobste.rs/s/fygpme/release_roto_v0_14_0",
     "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
@@ -3990,6 +3991,7 @@
     "https://www.openbsd.org/80.html",
     "https://www.openwall.com/lists/oss-security/2026/11/25/9",
     "https://www.opsian.com/blog/javas-new-zgc-is-very-exciting/",
+    "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
     "https://www.patrick-breyer.de/en/eu-parliament-greenlights-chat-control-1-0-breyer-our-children-lose-out/",
     "https://www.pgedge.com/blog/burnt-toast",
     "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
@@ -4111,12 +4113,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "JavaScript",
-      "title": "nhovongoc0-max/meme-radar",
-      "url": "https://github.com/nhovongoc0-max/meme-radar"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Best podcasts of 2026?",
       "url": "https://news.ycombinator.com/item?id=50876124"
@@ -4168,6 +4164,12 @@
       "subcat": "Developer Tools",
       "title": "jasonc00person/fewchat",
       "url": "https://github.com/jasonc00person/fewchat"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Rust",
+      "title": "And now we are Rust",
+      "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust"
     }
   ]
 }

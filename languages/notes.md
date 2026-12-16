@@ -384,6 +384,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/ojdbod/this_month_redox_november_2026
 - **Link:** https://www.redox-os.org/news/this-month-261130/
 
+**Added 2026-12-16**
+
+### [And now we are Rust](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
+- **Source:** www.patreon.com | **Posted:** 2026-12-13 | **By:** diktomat
+- **Community:** 73 score, 32 comments on Lobsters
+- **Tags:** release, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/fo3c2p/now_we_are_rust
+- **Link:** https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089
+
 
 ## Go
 
