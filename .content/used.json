@@ -746,6 +746,7 @@
     "https://discourse.imfreedom.org/t/pidgin-3-0-alpha-4-2-98-0-has-been-released/445",
     "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
     "https://divagr.com/blog/qwenputer",
+    "https://docs.fly.io/sprites/sprites-2/overview",
     "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/",
     "https://doeken.org/blog/coroutines-in-php",
     "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
@@ -3588,6 +3589,7 @@
     "https://news.ycombinator.com/item?id=50883318",
     "https://news.ycombinator.com/item?id=50890747",
     "https://news.ycombinator.com/item?id=50906074",
+    "https://news.ycombinator.com/item?id=50906969",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4113,12 +4115,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Best podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Models & Datasets",
       "title": "nokeepai/Qwen4-35B-A3B-Unbound",
       "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound"
@@ -4170,6 +4166,12 @@
       "subcat": "Rust",
       "title": "And now we are Rust",
       "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Hacker News Picks",
+      "title": "Sprites 2",
+      "url": "https://news.ycombinator.com/item?id=50906969"
     }
   ]
 }
