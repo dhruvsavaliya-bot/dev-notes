@@ -157,6 +157,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~177 stars/day since launch.
 - **Link:** https://github.com/DuarteSantos8/openGym
 
+**Added 2026-12-16**
+
+### [nhovongoc0-max/meme-radar](https://github.com/nhovongoc0-max/meme-radar)
+- **Stats:** 594 stars | 221 forks | 5 open issues
+- **Language:** JavaScript | **Created:** 2026-09-11 | **License:** AGPL-3.0
+- **Topics:** bsc, crypto, gmgn, meme, security, solana
+- **What it is:** Meme雷达开源版：本地只读、多链 Meme 候选扫描与人工复核工具
+- **Growth:** averaging ~6 stars/day since launch.
+- **Link:** https://github.com/nhovongoc0-max/meme-radar
+
 
 ## Rust
 

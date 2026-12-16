@@ -1478,6 +1478,7 @@
     "https://github.com/newliver666/apk-reverse",
     "https://github.com/nextlevelbuilder/goclaw",
     "https://github.com/nexu-io/opengame",
+    "https://github.com/nhovongoc0-max/meme-radar",
     "https://github.com/nightly-labs/openbot",
     "https://github.com/nirholas/cryptocurrency.cv",
     "https://github.com/noahdunnagan/mcopt",
@@ -4099,12 +4100,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Other Cool Projects",
-      "title": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Hacker News Picks",
       "title": "Hurried Announcement: Alessandro Masullo GRH",
       "url": "https://news.ycombinator.com/item?id=50579568"
@@ -4156,6 +4151,12 @@
       "subcat": "AI & Machine Learning",
       "title": "TIGER-AI-Lab/OpenResearcher",
       "url": "https://github.com/TIGER-AI-Lab/OpenResearcher"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "JavaScript",
+      "title": "nhovongoc0-max/meme-radar",
+      "url": "https://github.com/nhovongoc0-max/meme-radar"
     }
   ]
 }
