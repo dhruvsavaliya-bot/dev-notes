@@ -2319,6 +2319,7 @@
     "https://lobste.rs/s/cezfqe/my_emacs_31_contributions",
     "https://lobste.rs/s/cf8mdy/openldk_bringing_java_world_into_common",
     "https://lobste.rs/s/chypzr/death_comes_for_xslt",
+    "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
     "https://lobste.rs/s/ckfcg1/advent_code_2026",
     "https://lobste.rs/s/cljmxt/last_human_release_sqlite",
     "https://lobste.rs/s/cpf8w6/rust_for_cpython_python_language_summit",
@@ -3767,6 +3768,7 @@
     "https://sofiabelen.github.io/projects/pointer-provenance-in-rust-vs-cpp/",
     "https://spacedaily.com/sd-v-astronauts-returning-from-six-month-missions-describe-a-persistent-observer-sensation-the-feeling-of-watching-their-own-lives-from-a-half-step-outside-the-frame-weeks-after-theyr/",
     "https://spectrum.ieee.org/are-self-driving-cars-safe",
+    "https://spirali.github.io/blog/apfmt/",
     "https://spritely.institute/news/end-to-end-encrypted-relays-for-ocapn.html",
     "https://sprocketfox.io/xssfox/2026/07/01/cricut-unlock/",
     "https://squeak.org/release_notes/6.1/",
@@ -4116,12 +4118,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "AI & Machine Learning",
-      "title": "Rizzo-AI-Academy/rizzo-pii",
-      "url": "https://github.com/Rizzo-AI-Academy/rizzo-pii"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Lobsters Picks",
       "title": "MNT Research: AI Policy",
       "url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy"
@@ -4173,6 +4169,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Stripe closed our account, keeping $226k we...",
       "url": "https://news.ycombinator.com/item?id=50855370"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Rust",
+      "title": "apfmt: A Pretty Expressive Rust formatter",
+      "url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter"
     }
   ]
 }

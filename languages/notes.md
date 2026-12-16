@@ -394,6 +394,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/fo3c2p/now_we_are_rust
 - **Link:** https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089
 
+**Added 2026-12-16**
+
+### [apfmt: A Pretty Expressive Rust formatter](https://spirali.github.io/blog/apfmt/)
+- **Source:** spirali.github.io | **Posted:** 2026-12-14 | **By:** epidemian
+- **Community:** 37 score, 8 comments on Lobsters
+- **Tags:** rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter
+- **Link:** https://spirali.github.io/blog/apfmt/
+
 
 ## Go
 
