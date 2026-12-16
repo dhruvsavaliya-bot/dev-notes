@@ -507,6 +507,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job
 - **Link:** https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/
 
+**Added 2026-12-16**
+
+### [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
+- **Source:** go.dev | **Posted:** 2026-12-14 | **By:** op
+- **Community:** 129 score, 34 comments on Lobsters
+- **Tags:** go
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/3dxee8/go_contributions_llm_era
+- **Link:** https://go.dev/blog/llm-era
+
 
 ## PHP
 

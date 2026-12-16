@@ -1753,6 +1753,7 @@
     "https://go.dev/blog/http-connection-reuse",
     "https://go.dev/blog/interactive-refactoring",
     "https://go.dev/blog/jsonv2",
+    "https://go.dev/blog/llm-era",
     "https://go.dev/blog/simd-experiment",
     "https://go.dev/doc/asm",
     "https://goliath32.com/blog/z80.html",
@@ -2233,6 +2234,7 @@
     "https://lobste.rs/s/2tspe2/beam_metrics_clickhouse",
     "https://lobste.rs/s/2ym3yg/why_0xcafebabe",
     "https://lobste.rs/s/2zsjwt/gitlab_security_incident_attempted",
+    "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
     "https://lobste.rs/s/3gikyb/bevy_0_20",
     "https://lobste.rs/s/3gw2f4/hello_baochip",
     "https://lobste.rs/s/3pawso/common_lisp_data_structures",
@@ -4125,12 +4127,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Models & Datasets",
-      "title": "InternRobotics/GameRealm",
-      "url": "https://huggingface.co/datasets/InternRobotics/GameRealm"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Developer Tools",
       "title": "jasonc00person/fewchat",
       "url": "https://github.com/jasonc00person/fewchat"
@@ -4182,6 +4178,12 @@
       "subcat": "Hacker News Picks",
       "title": "Gemini Decision 2",
       "url": "https://news.ycombinator.com/item?id=50911482"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Go",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era"
     }
   ]
 }
