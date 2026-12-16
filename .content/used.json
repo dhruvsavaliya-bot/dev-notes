@@ -1042,6 +1042,7 @@
     "https://github.com/RevylAI/greenlight",
     "https://github.com/Rion-Wu-tech/wechat-intelligence-hub",
     "https://github.com/Rizzo-AI-Academy/rizzo-flow",
+    "https://github.com/Rizzo-AI-Academy/rizzo-pii",
     "https://github.com/RoutineMiku/apkstart",
     "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
     "https://github.com/SFG5453/Orchard",
@@ -4102,12 +4103,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Models & Datasets",
-      "title": "LiquidAI/audio-fc",
-      "url": "https://huggingface.co/datasets/LiquidAI/audio-fc"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Other Cool Projects",
       "title": "elripalda/RecompLauncher",
       "url": "https://github.com/elripalda/RecompLauncher"
@@ -4159,6 +4154,12 @@
       "subcat": "Models & Datasets",
       "title": "nokeepai/Qwen4-35B-A3B-Unbound",
       "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "AI & Machine Learning",
+      "title": "Rizzo-AI-Academy/rizzo-pii",
+      "url": "https://github.com/Rizzo-AI-Academy/rizzo-pii"
     }
   ]
 }

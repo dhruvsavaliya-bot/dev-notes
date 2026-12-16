@@ -864,6 +864,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/TIGER-AI-Lab/OpenResearcher
 
+**Added 2026-12-16**
+
+### [Rizzo-AI-Academy/rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii)
+- **Stats:** 1,358 stars | 109 forks | 106 open issues
+- **Language:** Python | **Created:** 2026-06-28 | **License:** MIT
+- **Topics:** anonymization, gdpr, italian, legal-tech, llm, local-first
+- **What it is:** Local-first privacy guard: anonymize your documents before sharing with LLMs.
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/Rizzo-AI-Academy/rizzo-pii
+
 
 ## Other Cool Projects
 
