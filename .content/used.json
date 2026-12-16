@@ -1674,6 +1674,7 @@
     "https://github.com/tyr0nsur/Darner",
     "https://github.com/ultracontext/ultracontext",
     "https://github.com/unicity-aos/aos-ce",
+    "https://github.com/unreallabsai/unreal-agent",
     "https://github.com/unvoiddd/Dolphy-App",
     "https://github.com/useopendesk/opendesk",
     "https://github.com/usewhale/Whale",
@@ -4151,12 +4152,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Is the mood tense?",
-      "url": "https://news.ycombinator.com/item?id=50914832"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Hacker News Picks",
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://news.ycombinator.com/item?id=50911359"
@@ -4208,6 +4203,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Fuck_data_brokers.py",
       "url": "https://news.ycombinator.com/item?id=50658191"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Go",
+      "title": "unreallabsai/unreal-agent",
+      "url": "https://github.com/unreallabsai/unreal-agent"
     }
   ]
 }

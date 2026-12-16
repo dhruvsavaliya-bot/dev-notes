@@ -537,6 +537,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~6 stars/day since launch.
 - **Link:** https://github.com/GrowlyX/tailmux
 
+**Added 2026-12-17**
+
+### [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent)
+- **Stats:** 2,249 stars | 131 forks | 19 open issues
+- **Language:** Go | **Created:** 2026-09-21 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Async-first agent harness
+- **Growth:** averaging ~25 stars/day since launch.
+- **Link:** https://github.com/unreallabsai/unreal-agent
+
 
 ## PHP
 
