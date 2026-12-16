@@ -885,6 +885,7 @@
     "https://github.com/CoreyKaylor/diffbandit.nvim",
     "https://github.com/Covex-Code/covex-neuron",
     "https://github.com/CryptDB/cryptdb",
+    "https://github.com/DataDog/pup",
     "https://github.com/Dataherald/dataherald",
     "https://github.com/DavidHDev/canvas-ui",
     "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
@@ -4129,12 +4130,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Hacker News Picks",
-      "title": "Sprites 2",
-      "url": "https://news.ycombinator.com/item?id=50906969"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Stripe closed our account, keeping $226k we...",
       "url": "https://news.ycombinator.com/item?id=50855370"
@@ -4186,6 +4181,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Are you using your co-workers vibecoded tools?",
       "url": "https://news.ycombinator.com/item?id=50908326"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "AI & Machine Learning",
+      "title": "DataDog/pup",
+      "url": "https://github.com/DataDog/pup"
     }
   ]
 }

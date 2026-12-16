@@ -884,6 +884,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~315 stars/day since launch.
 - **Link:** https://github.com/Covex-Code/covex-neuron
 
+**Added 2026-12-16**
+
+### [DataDog/pup](https://github.com/DataDog/pup)
+- **Stats:** 1,058 stars | 145 forks | 19 open issues
+- **Language:** Rust | **Created:** 2026-02-03 | **License:** Apache-2.0
+- **Topics:** cli, client, datadog, observability
+- **What it is:** Give your AI agent a Pup — a CLI companion with 200+ commands across 33+ Datadog products.
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/DataDog/pup
+
 
 ## Other Cool Projects
 
