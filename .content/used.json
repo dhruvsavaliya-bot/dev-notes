@@ -1787,6 +1787,7 @@
     "https://htmx.org/essays/yes-and/",
     "https://hue.tools",
     "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "https://huggingface.co/0ppxnhximxr/snapref-v3",
     "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
     "https://huggingface.co/Amazon-FMR/Ergo",
@@ -4097,12 +4098,6 @@
   "recent": [
     {
       "date": "2026-12-15",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Egron, an open-source macOS firewall in the...",
-      "url": "https://news.ycombinator.com/item?id=50865651"
-    },
-    {
-      "date": "2026-12-15",
       "subcat": "Models & Datasets",
       "title": "Writer/IntentBench",
       "url": "https://huggingface.co/datasets/Writer/IntentBench"
@@ -4154,6 +4149,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074"
+    },
+    {
+      "date": "2026-12-16",
+      "subcat": "Models & Datasets",
+      "title": "0ppxnhximxr/snapref-v3",
+      "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
     }
   ]
 }

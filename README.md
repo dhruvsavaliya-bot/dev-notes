@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2909 entries and counting** · Last updated: 2026-12-16
+**2910 entries and counting** · Last updated: 2026-12-16
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 597 |
-| [AI / LLM Notes](ai/notes.md) | 595 |
+| [AI / LLM Notes](ai/notes.md) | 596 |
 | [Reading List](articles/reading-list.md) | 598 |
 | [Coding Tips](coding-tips/tips.md) | 595 |
 | [Language Notes](languages/notes.md) | 524 |
 
 ## Latest additions
 
+- **2026-12-16** · *Models & Datasets* — [0ppxnhximxr/snapref-v3](https://huggingface.co/0ppxnhximxr/snapref-v3)
 - **2026-12-16** · *Show & Ask HN* — [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 - **2026-12-16** · *JavaScript* — [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)
 - **2026-12-15** · *Hacker News Picks* — [I'll never buy Framework hardware again](https://news.ycombinator.com/item?id=50576855)
 - **2026-12-15** · *Other Cool Projects* — [elripalda/RecompLauncher](https://github.com/elripalda/RecompLauncher)
-- **2026-12-15** · *Models & Datasets* — [LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc)
 
 ## How it works
 

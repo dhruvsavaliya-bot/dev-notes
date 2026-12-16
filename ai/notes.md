@@ -1732,6 +1732,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/LiquidAI/audio-fc
 
+**Added 2026-12-16**
+
+### [0ppxnhximxr/snapref-v3](https://huggingface.co/0ppxnhximxr/snapref-v3)
+- **Stats:** 60 likes | 7,554 downloads
+- **Kind:** Hugging Face model | **Task:** text-to-image | **Created:** 2026-12-12
+- **Tags:** diffusers, anima, comfyui, reference-image, character-consistency, multi-character
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/0ppxnhximxr/snapref-v3
+
 
 ## LLMs
 
