@@ -1901,6 +1901,15 @@ no sense to think more about the problem”
 - **Summary:** SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.
 - **Link:** https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00
 
+**Added 2026-12-17**
+
+### [is-kit Joins Standard Schema!!! 🎉🐈🚪](https://dev.to/necoz/is-kit-joins-standard-schema-5o4)
+- **Author:** nyaomaru | **Published:** Dec 16 | **Read time:** 5 min
+- **Community:** 79 reactions, 17 comments -- a top post in #webdev
+- **Tags:** typescript, opensource, webdev, necoz
+- **Summary:** Hoi hoi! 😸  YAY!!! 🎉🎉🎉  is-kit is now listed on the official Standard Schema website!!!              ...
+- **Link:** https://dev.to/necoz/is-kit-joins-standard-schema-5o4
+
 
 ## Backend
 

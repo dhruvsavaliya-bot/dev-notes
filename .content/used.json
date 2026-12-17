@@ -634,6 +634,7 @@
     "https://dev.to/nazar-boyko/slopsquatting-the-supply-chain-attack-that-weaponizes-ai-hallucinations-2m2",
     "https://dev.to/nazar-boyko/the-junior-developer-pipeline-is-broken-and-ai-broke-it-1aai",
     "https://dev.to/nazar-boyko/typescript-7-went-native-what-actually-changes-and-what-doesnt-6b3",
+    "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
     "https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l",
     "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
     "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
@@ -4159,12 +4160,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Lobsters Picks",
-      "title": "Own Your Phone initiative",
-      "url": "https://lobste.rs/s/m1joiz/own_your_phone_initiative"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Fuck_data_brokers.py",
       "url": "https://news.ycombinator.com/item?id=50658191"
@@ -4216,6 +4211,12 @@
       "subcat": "Research Papers",
       "title": "What a KV-Cache Trace Must Preserve for Replay",
       "url": "http://arxiv.org/abs/2612.07778v2"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Web Development",
+      "title": "is-kit Joins Standard Schema!!!",
+      "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4"
     }
   ]
 }
