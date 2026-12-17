@@ -1121,6 +1121,7 @@
     "https://github.com/Younesfdj/gitfut",
     "https://github.com/Yu9191/wloc",
     "https://github.com/Zabaca/peat",
+    "https://github.com/Zagitta/gpu-unlock",
     "https://github.com/Zeejay0/gathered-scenes-zine-skill",
     "https://github.com/Zesty0wl/mac-performance-monitor",
     "https://github.com/ZiChuanLan/freebie-radar",
@@ -4155,12 +4156,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Warpspec  TLA+ model checking on a GPU...",
-      "url": "https://news.ycombinator.com/item?id=50730725"
-    },
-    {
       "date": "2026-12-17",
       "subcat": "Go",
       "title": "GrowlyX/tailmux",
@@ -4213,6 +4208,12 @@
       "subcat": "Web Development",
       "title": "How I Run Two Free Products With 25k+ Users on a $20...",
       "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "AI & Machine Learning",
+      "title": "Zagitta/gpu-unlock",
+      "url": "https://github.com/Zagitta/gpu-unlock"
     }
   ]
 }

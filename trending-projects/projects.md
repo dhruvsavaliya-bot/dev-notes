@@ -894,6 +894,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/DataDog/pup
 
+**Added 2026-12-17**
+
+### [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)
+- **Stats:** 24,142 stars | 2,504 forks | 173 open issues
+- **Language:** C | **Created:** 2026-10-18 | **License:** None
+- **Topics:** none listed
+- **What it is:** Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
+- **Growth:** averaging ~402 stars/day since launch.
+- **Link:** https://github.com/Zagitta/gpu-unlock
+
 
 ## Other Cool Projects
 
