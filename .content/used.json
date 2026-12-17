@@ -1608,6 +1608,7 @@
     "https://github.com/rushiranpise/morphe-patches",
     "https://github.com/rust-lang/rust/blob/main/tests/ui/parser/bastion-of-the-turbofish.rs",
     "https://github.com/s1dashu/ip-as-logo-skill",
+    "https://github.com/saadkamal/opensky",
     "https://github.com/safijari/openpuck",
     "https://github.com/samuelit0davila/fifa-street-pc-port",
     "https://github.com/sandbox-quantum/switch",
@@ -4190,12 +4191,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Python",
-      "title": "alexgaoth/awesome-reverse-engineered",
-      "url": "https://github.com/alexgaoth/awesome-reverse-engineered"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "JavaScript",
       "title": "Multiple Return Values, Without Boxing",
       "url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing"
@@ -4247,6 +4242,12 @@
       "subcat": "Models & Datasets",
       "title": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
       "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "AI & Machine Learning",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky"
     }
   ]
 }

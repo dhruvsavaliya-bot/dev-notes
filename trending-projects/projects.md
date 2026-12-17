@@ -924,6 +924,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~112 stars/day since launch.
 - **Link:** https://github.com/miuuyy/codex-chatgpt-web
 
+**Added 2026-12-17**
+
+### [saadkamal/opensky](https://github.com/saadkamal/opensky)
+- **Stats:** 4,449 stars | 628 forks | 131 open issues
+- **Language:** JavaScript | **Created:** 2026-12-14 | **License:** MIT
+- **Topics:** ai-agent, chatgpt, codex, computer-use, desktop-agent, desktop-automation
+- **What it is:** The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+- **Growth:** averaging ~1,483 stars/day since launch.
+- **Link:** https://github.com/saadkamal/opensky
+
 
 ## Other Cool Projects
 

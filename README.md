@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2977 entries and counting** · Last updated: 2026-12-17
+**2978 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 609 |
+| [Trending Projects](trending-projects/projects.md) | 610 |
 | [AI / LLM Notes](ai/notes.md) | 608 |
 | [Reading List](articles/reading-list.md) | 609 |
 | [Coding Tips](coding-tips/tips.md) | 611 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-17** · *AI & Machine Learning* — [saadkamal/opensky](https://github.com/saadkamal/opensky)
 - **2026-12-17** · *Models & Datasets* — [0xSero/DeepSeek-V4.1-Flash-1214-Obliterated](https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated)
 - **2026-12-17** · *Lobsters Picks* — [Internet Friends](https://lobste.rs/s/zxir67/internet_friends)
 - **2026-12-17** · *Web & Frontend* — [mofan6/Moect](https://github.com/mofan6/Moect)
 - **2026-12-17** · *Models & Datasets* — [ukisai/Swift-Qwen4-35B-A3B-Basalt](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt)
-- **2026-12-17** · *Show & Ask HN* — [Ask HN: Anyone nervous we'll see an explosion in...](https://news.ycombinator.com/item?id=50933620)
 
 ## How it works
 
