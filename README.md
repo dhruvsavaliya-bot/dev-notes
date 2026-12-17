@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2975 entries and counting** · Last updated: 2026-12-17
+**2976 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 609 |
 | [AI / LLM Notes](ai/notes.md) | 607 |
 | [Reading List](articles/reading-list.md) | 609 |
-| [Coding Tips](coding-tips/tips.md) | 610 |
+| [Coding Tips](coding-tips/tips.md) | 611 |
 | [Language Notes](languages/notes.md) | 540 |
 
 ## Latest additions
 
+- **2026-12-17** · *Lobsters Picks* — [Internet Friends](https://lobste.rs/s/zxir67/internet_friends)
 - **2026-12-17** · *Web & Frontend* — [mofan6/Moect](https://github.com/mofan6/Moect)
 - **2026-12-17** · *Models & Datasets* — [ukisai/Swift-Qwen4-35B-A3B-Basalt](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt)
 - **2026-12-17** · *Show & Ask HN* — [Ask HN: Anyone nervous we'll see an explosion in...](https://news.ycombinator.com/item?id=50933620)
 - **2026-12-17** · *JavaScript* — [T+973 by p01](https://lobste.rs/s/dm2el7/t_973_by_p01)
-- **2026-12-17** · *Hacker News Picks* — [AI made self-hosting fun again](https://news.ycombinator.com/item?id=50660180)
 
 ## How it works
 

@@ -2696,6 +2696,7 @@
     "https://lobste.rs/s/zlhyss/mathocalypse",
     "https://lobste.rs/s/zozcwa/virtualized_redox_from_virtio_fs_cloud",
     "https://lobste.rs/s/zubabn/unison_cloud_is_now_open_source",
+    "https://lobste.rs/s/zxir67/internet_friends",
     "https://lobste.rs/s/zy4p7f/using_voltage_glitching_unleash_a100_my",
     "https://lobste.rs/s/zziknb/arena_allocators_c",
     "https://loficities.com/",
@@ -4161,6 +4162,7 @@
     "https://xcancel.com/__alpoge__/status/2079028340955197566",
     "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
     "https://xenodium.com/my-emacs-31-contributions",
+    "https://xkcd.com/3338/",
     "https://xoranth.net/gcc-switch/",
     "https://xpipe.io/blog/java-aot-cache",
     "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
@@ -4185,12 +4187,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-17",
-      "subcat": "AI & Machine Learning",
-      "title": "miuuyy/codex-chatgpt-web",
-      "url": "https://github.com/miuuyy/codex-chatgpt-web"
-    },
     {
       "date": "2026-12-17",
       "subcat": "Show & Ask HN",
@@ -4244,6 +4240,12 @@
       "subcat": "Web & Frontend",
       "title": "mofan6/Moect",
       "url": "https://github.com/mofan6/Moect"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Lobsters Picks",
+      "title": "Internet Friends",
+      "url": "https://lobste.rs/s/zxir67/internet_friends"
     }
   ]
 }

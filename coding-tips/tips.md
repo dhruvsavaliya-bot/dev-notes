@@ -472,6 +472,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/1djqez/freebsd_15_2
 - **Link:** https://www.freebsd.org/releases/15.2R/relnotes/
 
+**Added 2026-12-17**
+
+### [Internet Friends](https://xkcd.com/3338/)
+- **Source:** xkcd.com | **Posted:** 2026-12-16 | **By:** gmem
+- **Community:** 505 score, 84 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/zxir67/internet_friends
+- **Link:** https://xkcd.com/3338/
+
 
 ## Show & Ask HN
 
