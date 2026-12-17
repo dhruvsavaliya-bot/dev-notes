@@ -1826,6 +1826,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt
 
+**Added 2026-12-17**
+
+### [0xSero/DeepSeek-V4.1-Flash-1214-Obliterated](https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated)
+- **Stats:** 87 likes | 1,258 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-15
+- **Tags:** vllm, safetensors, deepseek_v41, deepseek, deepseek-v4.1, obliteratus
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated
+
 
 ## LLMs
 

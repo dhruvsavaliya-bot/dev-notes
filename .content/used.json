@@ -1824,6 +1824,7 @@
     "https://hue.tools",
     "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "https://huggingface.co/0ppxnhximxr/snapref-v3",
+    "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
     "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
     "https://huggingface.co/Amazon-FMR/Ergo",
@@ -4189,12 +4190,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Show & Ask HN",
-      "title": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Python",
       "title": "alexgaoth/awesome-reverse-engineered",
       "url": "https://github.com/alexgaoth/awesome-reverse-engineered"
@@ -4246,6 +4241,12 @@
       "subcat": "Lobsters Picks",
       "title": "Internet Friends",
       "url": "https://lobste.rs/s/zxir67/internet_friends"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Models & Datasets",
+      "title": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+      "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated"
     }
   ]
 }
