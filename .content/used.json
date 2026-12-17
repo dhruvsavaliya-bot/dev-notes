@@ -3637,6 +3637,7 @@
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=50914832",
+    "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4170,12 +4171,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "PHP",
-      "title": "freedns-my/freedns",
-      "url": "https://github.com/freedns-my/freedns"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Research Papers",
       "title": "What a KV-Cache Trace Must Preserve for Replay",
       "url": "http://arxiv.org/abs/2612.07778v2"
@@ -4227,6 +4222,12 @@
       "subcat": "AI & Machine Learning",
       "title": "felipebasurto/unslop-ui",
       "url": "https://github.com/felipebasurto/unslop-ui"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill...",
+      "url": "https://news.ycombinator.com/item?id=50927980"
     }
   ]
 }
