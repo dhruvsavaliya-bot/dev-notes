@@ -1899,6 +1899,7 @@
     "https://huggingface.co/black-forest-labs/flux-3-image-klein",
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
     "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+    "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
     "https://huggingface.co/briaai/Fibo-2.0-dev",
     "https://huggingface.co/bytedance-research/Lance",
     "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
@@ -4194,12 +4195,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Hacker News Picks",
-      "title": "AI made self-hosting fun again",
-      "url": "https://news.ycombinator.com/item?id=50660180"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "JavaScript",
       "title": "T+973 by p01",
       "url": "https://lobste.rs/s/dm2el7/t_973_by_p01"
@@ -4251,6 +4246,12 @@
       "subcat": "Models & Datasets",
       "title": "sensenova/SenseNova-Realita-V1.0",
       "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Models & Datasets",
+      "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B"
     }
   ]
 }

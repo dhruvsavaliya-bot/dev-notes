@@ -1844,6 +1844,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/sensenova/SenseNova-Realita-V1.0
 
+**Added 2026-12-18**
+
+### [bottlecapai/ThinkingCap-Qwen4-35B-A3B](https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B)
+- **Stats:** 182 likes | 1,227 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-09
+- **Tags:** transformers, safetensors, qwen4_moe, image-text-to-text, qwen4_35b_a3b, token-efficient
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B
+
 
 ## LLMs
 
