@@ -1356,6 +1356,16 @@ Top community posts, organized by programming language.
 - **Summary:** You know that iconic DJ Khaled album, "Suffering from Success"? The one where he looks overwhelmed by...
 - **Link:** https://dev.to/maame-codes/suffering-from-bugs-how-i-almost-deleted-my-entire-project-1eef
 
+**Added 2026-12-17**
+
+### [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered)
+- **Stats:** 1,901 stars | 291 forks | 1 open issues
+- **Language:** Python | **Created:** 2026-10-11 | **License:** MIT
+- **Topics:** agent-skills, ai-agents, awesome, awesome-list, claude-code, decompilation
+- **What it is:** Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.
+- **Growth:** averaging ~28 stars/day since launch.
+- **Link:** https://github.com/alexgaoth/awesome-reverse-engineered
+
 
 ## SQL & Databases
 

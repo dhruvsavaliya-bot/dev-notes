@@ -1159,6 +1159,7 @@
     "https://github.com/akitaonrails/ai-memory",
     "https://github.com/alchaincyf/huashu-motion",
     "https://github.com/aleixrodriala/newtube",
+    "https://github.com/alexgaoth/awesome-reverse-engineered",
     "https://github.com/alexrlocke/neorex",
     "https://github.com/aliyun/ai-agent-handbook",
     "https://github.com/amagine-ai/Amagine3D",
@@ -4176,12 +4177,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Models & Datasets",
-      "title": "harness-hub/UltraCyber",
-      "url": "https://huggingface.co/datasets/harness-hub/UltraCyber"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Show & Ask HN",
       "title": "Show HN: A logic puzzle game where you guide lasers...",
       "url": "https://news.ycombinator.com/item?id=50854572"
@@ -4233,6 +4228,12 @@
       "subcat": "Show & Ask HN",
       "title": "I don't want your goddamn Claude output",
       "url": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Python",
+      "title": "alexgaoth/awesome-reverse-engineered",
+      "url": "https://github.com/alexgaoth/awesome-reverse-engineered"
     }
   ]
 }
