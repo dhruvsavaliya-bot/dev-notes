@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2961 entries and counting** · Last updated: 2026-12-17
+**2962 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 606 |
+| [Trending Projects](trending-projects/projects.md) | 607 |
 | [AI / LLM Notes](ai/notes.md) | 605 |
 | [Reading List](articles/reading-list.md) | 607 |
 | [Coding Tips](coding-tips/tips.md) | 606 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-17** · *AI & Machine Learning* — [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui)
 - **2026-12-17** · *AI Engineering* — [The Third Cup: My AI Fixed the Test by Skipping It](https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5)
 - **2026-12-17** · *PHP* — [Phrack 73](https://news.ycombinator.com/item?id=50535992)
 - **2026-12-17** · *Show & Ask HN* — [Show HN: A logic puzzle game where you guide lasers...](https://news.ycombinator.com/item?id=50854572)
 - **2026-12-17** · *Models & Datasets* — [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber)
-- **2026-12-17** · *PHP* — [NSF  Accelerated Bachelor's to PhD (AccelPhD)](https://news.ycombinator.com/item?id=50780292)
 
 ## How it works
 

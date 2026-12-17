@@ -904,6 +904,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~402 stars/day since launch.
 - **Link:** https://github.com/Zagitta/gpu-unlock
 
+**Added 2026-12-17**
+
+### [felipebasurto/unslop-ui](https://github.com/felipebasurto/unslop-ui)
+- **Stats:** 1,227 stars | 28 forks | 1 open issues
+- **Language:** TypeScript | **Created:** 2026-10-27 | **License:** MIT
+- **Topics:** agent-skills, ai-slop, claude-code, claude-skills, codex, cursor
+- **What it is:** Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.
+- **Growth:** averaging ~24 stars/day since launch.
+- **Link:** https://github.com/felipebasurto/unslop-ui
+
 
 ## Other Cool Projects
 
