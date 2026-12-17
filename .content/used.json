@@ -583,6 +583,7 @@
     "https://dev.to/james_anderson_h/the-7-walls-javascript-hits-and-how-webassembly-gets-past-them-3khk",
     "https://dev.to/james_anderson_h/the-quiet-weight-of-working-in-tech-in-the-ai-era-551g",
     "https://dev.to/jasmin/an-llm-api-call-in-4-gifs-33b1",
+    "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j",
     "https://dev.to/javz/ai-is-getting-better-here-is-my-plan-to-stay-ahead-2822",
     "https://dev.to/javz/thank-you-dev-community-the-thinking-engineer-toolkit-is-live-3762",
     "https://dev.to/jenlooper/surviving-as-a-human-in-the-age-of-ai-1p1b",
@@ -4173,12 +4174,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Web Development",
-      "title": "is-kit Joins Standard Schema!!!",
-      "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "C#",
       "title": "ahwootech/BRUTAL",
       "url": "https://github.com/ahwootech/BRUTAL"
@@ -4230,6 +4225,12 @@
       "subcat": "Lobsters Picks",
       "title": "When OCaml can be \"faster\" than C in another virtual...",
       "url": "https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "AI Engineering",
+      "title": "A Practical Guide to Engineering with AI Agents",
+      "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j"
     }
   ]
 }

@@ -1912,6 +1912,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the...
 - **Link:** https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5
 
+**Added 2026-12-17**
+
+### [A Practical Guide to Engineering with AI Agents](https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j)
+- **Author:** Julien Avezou | **Published:** Dec 1 | **Read time:** 6 min
+- **Community:** 57 reactions, 56 comments -- a top post in #ai
+- **Tags:** ai, agents, learning, programming
+- **Summary:** My job as a software engineer has changed drastically over the last five years.   I feel that the...
+- **Link:** https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j
+
 
 ## Machine Learning
 
