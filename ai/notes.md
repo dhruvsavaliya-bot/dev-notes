@@ -774,6 +774,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.24740v1
 
+**Added 2026-12-17**
+
+### [Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency Department Surge Periods](http://arxiv.org/abs/2612.08284v1)
+- **Authors:** Nitin Sikri
+- **Published:** 2026-12-04 | **Primary category:** cs.DC
+- **Categories:** cs.DC, cs.LG
+- **Abstract:** Emergency department operations face critical challenges in aligning nursing capacity with volatile patient volumes, particularly during unanticipated surge events. This study introduces a two-tier predictive analytics architecture that forecasts demand at both long-range (base) and short-notice (surge) decision points, enabling real-time staffing optimization. A machine learning-driven decision support tool was deployed over a four-month pilot in a high-volume adult ED, integrating live census ...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.08284v1
+
 
 ## Models & Datasets
 

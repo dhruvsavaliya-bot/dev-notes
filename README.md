@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2949 entries and counting** · Last updated: 2026-12-17
+**2950 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 605 |
-| [AI / LLM Notes](ai/notes.md) | 601 |
+| [AI / LLM Notes](ai/notes.md) | 602 |
 | [Reading List](articles/reading-list.md) | 605 |
 | [Coding Tips](coding-tips/tips.md) | 605 |
 | [Language Notes](languages/notes.md) | 533 |
 
 ## Latest additions
 
+- **2026-12-17** · *Research Papers* — [Volume-Adaptive Machine Learning Framework for...](http://arxiv.org/abs/2612.08284v1)
 - **2026-12-17** · *PHP* — [madong-code/workflow-engine](https://github.com/madong-code/workflow-engine)
 - **2026-12-17** · *Web & Frontend* — [hyscaler/HyCanvas](https://github.com/hyscaler/HyCanvas)
 - **2026-12-17** · *Go* — [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent)
 - **2026-12-17** · *Show & Ask HN* — [Show HN: Fuck_data_brokers.py](https://news.ycombinator.com/item?id=50658191)
-- **2026-12-17** · *Lobsters Picks* — [Own Your Phone initiative](https://lobste.rs/s/m1joiz/own_your_phone_initiative)
 
 ## How it works
 

@@ -192,6 +192,7 @@
     "http://arxiv.org/abs/2612.05459v1",
     "http://arxiv.org/abs/2612.05484v1",
     "http://arxiv.org/abs/2612.06556v1",
+    "http://arxiv.org/abs/2612.08284v1",
     "http://arxiv.org/abs/2612.14013v1",
     "http://arxiv.org/abs/2612.14015v1",
     "http://arxiv.org/abs/2612.24446v1",
@@ -4154,12 +4155,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Other Cool Projects",
-      "title": "nihui/h3-ncnn-vulkan",
-      "url": "https://github.com/nihui/h3-ncnn-vulkan"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Hacker News Picks",
       "title": "Researcher releases iOS zero-day after no response...",
       "url": "https://news.ycombinator.com/item?id=50906571"
@@ -4211,6 +4206,12 @@
       "subcat": "PHP",
       "title": "madong-code/workflow-engine",
       "url": "https://github.com/madong-code/workflow-engine"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Research Papers",
+      "title": "Volume-Adaptive Machine Learning Framework for...",
+      "url": "http://arxiv.org/abs/2612.08284v1"
     }
   ]
 }
