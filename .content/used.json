@@ -1317,6 +1317,7 @@
     "https://github.com/fossaryhq/catalog",
     "https://github.com/foxhui/WebAI2API",
     "https://github.com/free-dam-man/agent-deploy-memory-muse",
+    "https://github.com/freedns-my/freedns",
     "https://github.com/furkankly/zoetrope",
     "https://github.com/fuxicodex/Fuxi",
     "https://github.com/fyzugx/DEsk",
@@ -4157,12 +4158,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Go",
-      "title": "GrowlyX/tailmux",
-      "url": "https://github.com/GrowlyX/tailmux"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Web & Frontend",
       "title": "jimuzhe/tiez-clipboard",
       "url": "https://github.com/jimuzhe/tiez-clipboard"
@@ -4214,6 +4209,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Zagitta/gpu-unlock",
       "url": "https://github.com/Zagitta/gpu-unlock"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "PHP",
+      "title": "freedns-my/freedns",
+      "url": "https://github.com/freedns-my/freedns"
     }
   ]
 }

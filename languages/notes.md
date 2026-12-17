@@ -633,6 +633,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/madong-code/workflow-engine
 
+**Added 2026-12-17**
+
+### [freedns-my/freedns](https://github.com/freedns-my/freedns)
+- **Stats:** 1,978 stars | 50 forks | 8 open issues
+- **Language:** PHP | **Created:** 2026-11-24 | **License:** NOASSERTION
+- **Topics:** domain, domains, freedns, freedomain, freedomains
+- **What it is:** Free second-level domain registry - plain PHP 8.2 + MySQL
+- **Growth:** averaging ~86 stars/day since launch.
+- **Link:** https://github.com/freedns-my/freedns
+
 
 ## Java
 
