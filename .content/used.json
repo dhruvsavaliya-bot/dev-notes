@@ -3653,6 +3653,7 @@
     "https://news.ycombinator.com/item?id=50906571",
     "https://news.ycombinator.com/item?id=50906969",
     "https://news.ycombinator.com/item?id=50908326",
+    "https://news.ycombinator.com/item?id=50910683",
     "https://news.ycombinator.com/item?id=50911359",
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
@@ -4196,12 +4197,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Anyone nervous we'll see an explosion in...",
-      "url": "https://news.ycombinator.com/item?id=50933620"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Models & Datasets",
       "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt"
@@ -4253,6 +4248,12 @@
       "subcat": "AI & Machine Learning",
       "title": "gitroomhq/postiz-agent",
       "url": "https://github.com/gitroomhq/postiz-agent"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683"
     }
   ]
 }
