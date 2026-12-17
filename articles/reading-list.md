@@ -1814,6 +1814,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/m1joiz/own_your_phone_initiative
 - **Link:** https://www.ownyourphone.org/
 
+**Added 2026-12-17**
+
+### [When OCaml can be "faster" than C in another virtual memory space](https://blog.robur.coop/articles/2026-12-14-mnet-offload.html)
+- **Source:** blog.robur.coop | **Posted:** 2026-12-16 | **By:** dinosaure
+- **Community:** 20 score, 0 comments on Lobsters
+- **Tags:** virtualization
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another
+- **Link:** https://blog.robur.coop/articles/2026-12-14-mnet-offload.html
+
 
 ## Security
 
