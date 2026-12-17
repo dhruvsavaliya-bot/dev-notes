@@ -643,6 +643,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~86 stars/day since launch.
 - **Link:** https://github.com/freedns-my/freedns
 
+**Added 2026-12-17**
+
+### [NSF – Accelerated Bachelor's to PhD (AccelPhD)](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)
+- **Source:** www.nsf.gov | **Posted:** 2026-12-06 | **By:** aanet
+- **Community:** 94 points, 133 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50780292
+- **Link:** https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd
+
 
 ## Java
 

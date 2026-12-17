@@ -3588,6 +3588,7 @@
     "https://news.ycombinator.com/item?id=50774390",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
+    "https://news.ycombinator.com/item?id=50780292",
     "https://news.ycombinator.com/item?id=50782864",
     "https://news.ycombinator.com/item?id=50784883",
     "https://news.ycombinator.com/item?id=50787397",
@@ -4024,6 +4025,7 @@
     "https://www.not-ship.com/how-amazon-pushes-up-prices-all-across-the-internet/",
     "https://www.notion.com/blog/how-notion-handles-concurrent-editing-with-crdts",
     "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
     "https://www.ntik.me/posts/voice-agent",
     "https://www.nytimes.com/2019/02/20/us/politics/civil-asset-forfeiture-supreme-court.html",
     "https://www.nytimes.com/2026/07/29/business/economy/data-center-electricians-training.html",
@@ -4161,12 +4163,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Go",
-      "title": "unreallabsai/unreal-agent",
-      "url": "https://github.com/unreallabsai/unreal-agent"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Web & Frontend",
       "title": "hyscaler/HyCanvas",
       "url": "https://github.com/hyscaler/HyCanvas"
@@ -4218,6 +4214,12 @@
       "subcat": "C#",
       "title": "ahwootech/BRUTAL",
       "url": "https://github.com/ahwootech/BRUTAL"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "PHP",
+      "title": "NSF  Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://news.ycombinator.com/item?id=50780292"
     }
   ]
 }
