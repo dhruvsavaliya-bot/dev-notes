@@ -2177,6 +2177,7 @@
     "https://jepsen.io/analyses/particledb-1.1.4",
     "https://jerf.org/iri/post/2026/func_args_are_not_colors/",
     "https://jmmv.dev/2026/11/zkeys-intro.html",
+    "https://jnkr.tech/blog/unboxed-multiple-returns",
     "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
     "https://jointhefreeworld.org/blog/articles/emacs/emacs-folding-kirigami/",
     "https://jordi.inversethought.com/blog/the-kluever-maneuver/",
@@ -2418,6 +2419,7 @@
     "https://lobste.rs/s/gm4vao/quality_imap_part_1_your_mailbox_is",
     "https://lobste.rs/s/gmnqhj/valen_s_memory_safety_new_kind_borrow",
     "https://lobste.rs/s/gqyvn5/protecting_firefox_users_following",
+    "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing",
     "https://lobste.rs/s/gtc9rg/held_together_by_spare_time_reviving_wiki",
     "https://lobste.rs/s/gtvx0w/how_cheriot_provides_strong_usable",
     "https://lobste.rs/s/gu6yyl/polyend_releases_tracker_firmware",
@@ -4177,12 +4179,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: A logic puzzle game where you guide lasers...",
-      "url": "https://news.ycombinator.com/item?id=50854572"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "PHP",
       "title": "Phrack 73",
       "url": "https://news.ycombinator.com/item?id=50535992"
@@ -4234,6 +4230,12 @@
       "subcat": "Python",
       "title": "alexgaoth/awesome-reverse-engineered",
       "url": "https://github.com/alexgaoth/awesome-reverse-engineered"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "JavaScript",
+      "title": "Multiple Return Values, Without Boxing",
+      "url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing"
     }
   ]
 }

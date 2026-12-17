@@ -167,6 +167,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~6 stars/day since launch.
 - **Link:** https://github.com/nhovongoc0-max/meme-radar
 
+**Added 2026-12-17**
+
+### [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
+- **Source:** jnkr.tech | **Posted:** 2026-12-13 | **By:** josephjnk
+- **Community:** 21 score, 6 comments on Lobsters
+- **Tags:** javascript, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing
+- **Link:** https://jnkr.tech/blog/unboxed-multiple-returns
+
 
 ## Rust
 
