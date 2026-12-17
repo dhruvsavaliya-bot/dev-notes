@@ -1147,6 +1147,7 @@
     "https://github.com/agno-agi/agno",
     "https://github.com/agupta07505/SmartIsland",
     "https://github.com/ahmetomerv/photoc",
+    "https://github.com/ahwootech/BRUTAL",
     "https://github.com/ai-sucks-butt/ai-sucks-butt",
     "https://github.com/aicodeking/leanrea",
     "https://github.com/aimeoa/hanshuang-codex",
@@ -4160,12 +4161,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Fuck_data_brokers.py",
-      "url": "https://news.ycombinator.com/item?id=50658191"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Go",
       "title": "unreallabsai/unreal-agent",
       "url": "https://github.com/unreallabsai/unreal-agent"
@@ -4217,6 +4212,12 @@
       "subcat": "Web Development",
       "title": "is-kit Joins Standard Schema!!!",
       "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "C#",
+      "title": "ahwootech/BRUTAL",
+      "url": "https://github.com/ahwootech/BRUTAL"
     }
   ]
 }

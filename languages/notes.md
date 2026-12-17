@@ -1150,6 +1150,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~6 stars/day since launch.
 - **Link:** https://github.com/playopenz/OpenZ
 
+**Added 2026-12-17**
+
+### [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL)
+- **Stats:** 2,726 stars | 190 forks | 32 open issues
+- **Language:** C# | **Created:** 2026-10-14 | **License:** NOASSERTION
+- **Topics:** csharp, dotnet, game-engine, gamedev, vulkan
+- **What it is:** A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, with the low-level libraries around them. The foundation under Kitten Space Agency and RimWorld's Waylith engine.
+- **Growth:** averaging ~42 stars/day since launch.
+- **Link:** https://github.com/ahwootech/BRUTAL
+
 
 ## Swift
 
