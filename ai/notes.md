@@ -1817,6 +1817,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/harness-hub/UltraCyber
 
+**Added 2026-12-17**
+
+### [ukisai/Swift-Qwen4-35B-A3B-Basalt](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt)
+- **Stats:** 198 likes | 227,462 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-11
+- **Tags:** basalt, nvfp4, mxfp8, blackwell, qwen4, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt
+
 
 ## LLMs
 

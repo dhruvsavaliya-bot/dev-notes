@@ -2136,6 +2136,7 @@
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "https://huggingface.co/thinkingmachines/Inkling-Small",
+    "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/LFM2.5-24B-A2B-GGUF",
     "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
@@ -4185,12 +4186,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Lobsters Picks",
-      "title": "When OCaml can be \"faster\" than C in another virtual...",
-      "url": "https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "AI Engineering",
       "title": "A Practical Guide to Engineering with AI Agents",
       "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j"
@@ -4242,6 +4237,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Anyone nervous we'll see an explosion in...",
       "url": "https://news.ycombinator.com/item?id=50933620"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Models & Datasets",
+      "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt"
     }
   ]
 }
