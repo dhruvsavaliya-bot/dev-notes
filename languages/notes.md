@@ -623,6 +623,16 @@ Top community posts, organized by programming language.
 - **Summary:** Here is a Laravel feature that takes five lines:    use Prism\Prism\Facades\Tool;  $lookupOrder =...
 - **Link:** https://dev.to/nazar-boyko/prompt-injection-is-a-laravel-problem-now-1005
 
+**Added 2026-12-17**
+
+### [madong-code/workflow-engine](https://github.com/madong-code/workflow-engine)
+- **Stats:** 448 stars | 36 forks | 0 open issues
+- **Language:** PHP | **Created:** 2026-09-14 | **License:** Apache-2.0
+- **Topics:** engine, ingenious, laravel, madong-admin, madong-admin-saas, open-source
+- **What it is:** Ingenious v3：A lightweight workflow engine library for the Madong Admin ecosystem, framework-agnostic, not a plugin, supports both single-tenant and multi-tenant SaaS backends.
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/madong-code/workflow-engine
+
 
 ## Java
 

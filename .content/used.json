@@ -1446,6 +1446,7 @@
     "https://github.com/lostfnm/hotd0g",
     "https://github.com/lukks/like-webrtc",
     "https://github.com/lxe/phoneuse",
+    "https://github.com/madong-code/workflow-engine",
     "https://github.com/magnitudedev/magnitude",
     "https://github.com/makecindy/cindy",
     "https://github.com/maomada/KubeAtlas",
@@ -4153,12 +4154,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Postbird  Lightweight Postgres GUI for Mac...",
-      "url": "https://news.ycombinator.com/item?id=50803342"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Other Cool Projects",
       "title": "nihui/h3-ncnn-vulkan",
       "url": "https://github.com/nihui/h3-ncnn-vulkan"
@@ -4210,6 +4205,12 @@
       "subcat": "Web & Frontend",
       "title": "hyscaler/HyCanvas",
       "url": "https://github.com/hyscaler/HyCanvas"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "PHP",
+      "title": "madong-code/workflow-engine",
+      "url": "https://github.com/madong-code/workflow-engine"
     }
   ]
 }
