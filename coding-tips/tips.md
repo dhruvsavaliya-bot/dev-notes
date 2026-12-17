@@ -1729,6 +1729,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50922488
 - **Link:** https://news.ycombinator.com/item?id=50922488
 
+**Added 2026-12-17**
+
+### [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-17 | **By:** bibabaloo
+- **Community:** 111 points, 134 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50933620
+- **Link:** https://news.ycombinator.com/item?id=50933620
+
 
 ## Productivity
 

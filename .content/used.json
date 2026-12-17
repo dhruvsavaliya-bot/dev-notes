@@ -3651,6 +3651,7 @@
     "https://news.ycombinator.com/item?id=50922488",
     "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
+    "https://news.ycombinator.com/item?id=50933620",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4184,12 +4185,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill...",
-      "url": "https://news.ycombinator.com/item?id=50927980"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Lobsters Picks",
       "title": "When OCaml can be \"faster\" than C in another virtual...",
       "url": "https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another"
@@ -4241,6 +4236,12 @@
       "subcat": "JavaScript",
       "title": "T+973 by p01",
       "url": "https://lobste.rs/s/dm2el7/t_973_by_p01"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in...",
+      "url": "https://news.ycombinator.com/item?id=50933620"
     }
   ]
 }
