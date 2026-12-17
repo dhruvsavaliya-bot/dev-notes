@@ -1833,6 +1833,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another
 - **Link:** https://blog.robur.coop/articles/2026-12-14-mnet-offload.html
 
+**Added 2026-12-18**
+
+### [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
+- **Source:** arxiv.org | **Posted:** 2026-12-16 | **By:** typesanitizer
+- **Community:** 24 score, 8 comments on Lobsters
+- **Tags:** linux, performance
+- **Summary:** Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process ...
+- **Discussion:** https://lobste.rs/s/csoobw/faster_program_loading_on_linux
+- **Link:** https://arxiv.org/abs/2612.23814
+
 
 ## Security
 

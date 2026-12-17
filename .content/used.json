@@ -294,6 +294,7 @@
     "https://arxiv.org/abs/2608.13759",
     "https://arxiv.org/abs/2608.23691",
     "https://arxiv.org/abs/2609.18842",
+    "https://arxiv.org/abs/2612.23814",
     "https://asm-editor.specy.app/",
     "https://astral.sh/blog/tar-codec",
     "https://astral.sh/blog/ty-1.0",
@@ -2372,6 +2373,7 @@
     "https://lobste.rs/s/cquwex/flow_typing_new_lens_on_linearity",
     "https://lobste.rs/s/cqzwwg/london_meetup_nov_2026",
     "https://lobste.rs/s/crqz1g/what_are_you_doing_this_weekend",
+    "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
     "https://lobste.rs/s/culsub/intellij_idea_goes_lsp_java_kotlin",
     "https://lobste.rs/s/cxdpiu/our_response_emudhra_key_disclosure",
     "https://lobste.rs/s/d09iy3/compile_time_dependent_types",
@@ -4199,12 +4201,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Lobsters Picks",
-      "title": "Internet Friends",
-      "url": "https://lobste.rs/s/zxir67/internet_friends"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Models & Datasets",
       "title": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
       "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated"
@@ -4256,6 +4252,12 @@
       "subcat": "AI & Machine Learning",
       "title": "modem-dev/hunk",
       "url": "https://github.com/modem-dev/hunk"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Lobsters Picks",
+      "title": "Faster Program Loading on Linux",
+      "url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux"
     }
   ]
 }
