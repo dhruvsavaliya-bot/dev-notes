@@ -177,6 +177,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing
 - **Link:** https://jnkr.tech/blog/unboxed-multiple-returns
 
+**Added 2026-12-17**
+
+### [T+973 by p01](http://www.p01.org/T%2B973/)
+- **Source:** www.p01.org | **Posted:** 2026-12-15 | **By:** HugoDaniel
+- **Community:** 15 score, 2 comments on Lobsters
+- **Tags:** graphics, javascript, web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dm2el7/t_973_by_p01
+- **Link:** http://www.p01.org/T%2B973/
+
 
 ## Rust
 

@@ -221,6 +221,7 @@
     "http://spotthedrowningchild.com",
     "http://themouseless.dev/vim/",
     "http://www.ianlandsman.com/2012/02/22/laravel",
+    "http://www.p01.org/T%2B973/",
     "http://www.youtube.com/playlist?list=PLAkHRk3lgU_Q",
     "http://yummymelon.com/devnull/malleable-computing-emacs-and-you.html",
     "https://00f.net/2026/10/06/zeroization-1/",
@@ -2372,6 +2373,7 @@
     "https://lobste.rs/s/dfieqa/bringing_uv_ty_together",
     "https://lobste.rs/s/dgvb5g/what_is_w2rt6byl5nf1opmc_com",
     "https://lobste.rs/s/dldhpw/rust_s_derive_often_implies_inline",
+    "https://lobste.rs/s/dm2el7/t_973_by_p01",
     "https://lobste.rs/s/dmpdid/burnt_toast",
     "https://lobste.rs/s/dodzdb/highlights_from_i_spent_6_years",
     "https://lobste.rs/s/dpfpr3/goroutine_leak_profiles",
@@ -4182,12 +4184,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "AI & Machine Learning",
-      "title": "felipebasurto/unslop-ui",
-      "url": "https://github.com/felipebasurto/unslop-ui"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Canada just passed privacy-destroying Bill...",
       "url": "https://news.ycombinator.com/item?id=50927980"
@@ -4239,6 +4235,12 @@
       "subcat": "Hacker News Picks",
       "title": "AI made self-hosting fun again",
       "url": "https://news.ycombinator.com/item?id=50660180"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "JavaScript",
+      "title": "T+973 by p01",
+      "url": "https://lobste.rs/s/dm2el7/t_973_by_p01"
     }
   ]
 }
