@@ -934,6 +934,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1,483 stars/day since launch.
 - **Link:** https://github.com/saadkamal/opensky
 
+**Added 2026-12-18**
+
+### [gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent)
+- **Stats:** 624 stars | 140 forks | 14 open issues
+- **Language:** TypeScript | **Created:** 2026-02-14 | **License:** NOASSERTION
+- **Topics:** agent-skills, agentic-ai, agents, claude, claude-code, deepseek-harness
+- **What it is:** Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social media posts 🤖
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/gitroomhq/postiz-agent
+
 
 ## Other Cool Projects
 

@@ -1336,6 +1336,7 @@
     "https://github.com/genspark-ai/genoffice",
     "https://github.com/getmydia/mydia",
     "https://github.com/gfire-sigs/gvx",
+    "https://github.com/gitroomhq/postiz-agent",
     "https://github.com/glanderness/BeefTV",
     "https://github.com/gmkurtzer/ginux",
     "https://github.com/golang/go/issues/45624",
@@ -4195,12 +4196,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "JavaScript",
-      "title": "T+973 by p01",
-      "url": "https://lobste.rs/s/dm2el7/t_973_by_p01"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Anyone nervous we'll see an explosion in...",
       "url": "https://news.ycombinator.com/item?id=50933620"
@@ -4252,6 +4247,12 @@
       "subcat": "Models & Datasets",
       "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
       "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "AI & Machine Learning",
+      "title": "gitroomhq/postiz-agent",
+      "url": "https://github.com/gitroomhq/postiz-agent"
     }
   ]
 }
