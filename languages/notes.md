@@ -652,6 +652,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50780292
 - **Link:** https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd
 
+**Added 2026-12-17**
+
+### [Phrack 73](https://phrack.org/issues/73/introduction_md)
+- **Source:** phrack.org | **Posted:** 2026-11-17 | **By:** notmine1337
+- **Community:** 477 points, 79 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50535992
+- **Link:** https://phrack.org/issues/73/introduction_md
+
 
 ## Java
 

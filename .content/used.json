@@ -3483,6 +3483,7 @@
     "https://news.ycombinator.com/item?id=50532191",
     "https://news.ycombinator.com/item?id=50532385",
     "https://news.ycombinator.com/item?id=50532515",
+    "https://news.ycombinator.com/item?id=50535992",
     "https://news.ycombinator.com/item?id=50536565",
     "https://news.ycombinator.com/item?id=50538303",
     "https://news.ycombinator.com/item?id=50541047",
@@ -3711,6 +3712,7 @@
     "https://phoboslab.org/log/2026/11/n64-ulc-codec",
     "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
     "https://phptherightway.com/",
+    "https://phrack.org/issues/73/introduction_md",
     "https://phrack.org/issues/73/introduction_md.html",
     "https://phreak.ing/",
     "https://phunky.cafe/my-homelab-got-hacked/",
@@ -4166,12 +4168,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Research Papers",
-      "title": "Volume-Adaptive Machine Learning Framework for...",
-      "url": "http://arxiv.org/abs/2612.08284v1"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Web Development",
       "title": "How I Run Two Free Products With 25k+ Users on a $20...",
       "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00"
@@ -4223,6 +4219,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: A logic puzzle game where you guide lasers...",
       "url": "https://news.ycombinator.com/item?id=50854572"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "PHP",
+      "title": "Phrack 73",
+      "url": "https://news.ycombinator.com/item?id=50535992"
     }
   ]
 }
