@@ -1808,6 +1808,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/InternRobotics/GameRealm
 
+**Added 2026-12-17**
+
+### [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber)
+- **Stats:** 390 likes | 4,540 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-02
+- **Tags:** agents, cybersecurity, defensive-repair, vulnerability-triage, harbor, reinforcement-learning
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/harness-hub/UltraCyber
+
 
 ## LLMs
 

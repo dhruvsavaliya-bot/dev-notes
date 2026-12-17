@@ -1992,6 +1992,7 @@
     "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
     "https://huggingface.co/datasets/greghavens/kimi-k3-coding-and-debugging-traces",
     "https://huggingface.co/datasets/harborframework/terminal-bench-2.0",
+    "https://huggingface.co/datasets/harness-hub/UltraCyber",
     "https://huggingface.co/datasets/harness-hub/UltraTerminal",
     "https://huggingface.co/datasets/harness-hub/automation-adapter-envs",
     "https://huggingface.co/datasets/hkkkpang/EgoProbe",
@@ -4163,12 +4164,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Web & Frontend",
-      "title": "hyscaler/HyCanvas",
-      "url": "https://github.com/hyscaler/HyCanvas"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "PHP",
       "title": "madong-code/workflow-engine",
       "url": "https://github.com/madong-code/workflow-engine"
@@ -4220,6 +4215,12 @@
       "subcat": "PHP",
       "title": "NSF  Accelerated Bachelor's to PhD (AccelPhD)",
       "url": "https://news.ycombinator.com/item?id=50780292"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Models & Datasets",
+      "title": "harness-hub/UltraCyber",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraCyber"
     }
   ]
 }
