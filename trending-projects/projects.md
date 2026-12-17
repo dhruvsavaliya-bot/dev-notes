@@ -944,6 +944,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/gitroomhq/postiz-agent
 
+**Added 2026-12-18**
+
+### [modem-dev/hunk](https://github.com/modem-dev/hunk)
+- **Stats:** 10,055 stars | 363 forks | 197 open issues
+- **Language:** TypeScript | **Created:** 2026-03-17 | **License:** MIT
+- **Topics:** agents, cli, code-review, diff, git, jj
+- **What it is:** Review-first terminal diff viewer for agentic coders
+- **Growth:** averaging ~36 stars/day since launch.
+- **Link:** https://github.com/modem-dev/hunk
+
 
 ## Other Cool Projects
 

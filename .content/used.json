@@ -1492,6 +1492,7 @@
     "https://github.com/mmparko/dsh-purge",
     "https://github.com/mnfst/awesome-free-llm-apis",
     "https://github.com/modelflare-ai/AnyModelBot",
+    "https://github.com/modem-dev/hunk",
     "https://github.com/mofan6/Moect",
     "https://github.com/momusdigital/fnv_decomp",
     "https://github.com/moonoops/Droy",
@@ -4198,12 +4199,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Web & Frontend",
-      "title": "mofan6/Moect",
-      "url": "https://github.com/mofan6/Moect"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Lobsters Picks",
       "title": "Internet Friends",
       "url": "https://lobste.rs/s/zxir67/internet_friends"
@@ -4255,6 +4250,12 @@
       "subcat": "Models & Datasets",
       "title": "Aleph-Alpha/Bienenelfe-Mini",
       "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "AI & Machine Learning",
+      "title": "modem-dev/hunk",
+      "url": "https://github.com/modem-dev/hunk"
     }
   ]
 }

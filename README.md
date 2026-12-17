@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2984 entries and counting** · Last updated: 2026-12-18
+**2985 entries and counting** · Last updated: 2026-12-18
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 611 |
+| [Trending Projects](trending-projects/projects.md) | 612 |
 | [AI / LLM Notes](ai/notes.md) | 611 |
 | [Reading List](articles/reading-list.md) | 609 |
 | [Coding Tips](coding-tips/tips.md) | 613 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-18** · *AI & Machine Learning* — [modem-dev/hunk](https://github.com/modem-dev/hunk)
 - **2026-12-18** · *Models & Datasets* — [Aleph-Alpha/Bienenelfe-Mini](https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini)
 - **2026-12-18** · *Show & Ask HN* — [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 - **2026-12-18** · *AI & Machine Learning* — [gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent)
 - **2026-12-18** · *Models & Datasets* — [bottlecapai/ThinkingCap-Qwen4-35B-A3B](https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B)
-- **2026-12-17** · *Models & Datasets* — [sensenova/SenseNova-Realita-V1.0](https://huggingface.co/sensenova/SenseNova-Realita-V1.0)
 
 ## How it works
 
