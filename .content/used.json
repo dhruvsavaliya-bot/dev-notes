@@ -3644,6 +3644,7 @@
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=50914832",
+    "https://news.ycombinator.com/item?id=50922488",
     "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4179,12 +4180,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "PHP",
-      "title": "Phrack 73",
-      "url": "https://news.ycombinator.com/item?id=50535992"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "AI Engineering",
       "title": "The Third Cup: My AI Fixed the Test by Skipping It",
       "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5"
@@ -4236,6 +4231,12 @@
       "subcat": "JavaScript",
       "title": "Multiple Return Values, Without Boxing",
       "url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Why is there such glee for AI subsuming...",
+      "url": "https://news.ycombinator.com/item?id=50922488"
     }
   ]
 }
