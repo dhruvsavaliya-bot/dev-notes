@@ -2129,6 +2129,7 @@
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-mlx-2bit",
     "https://huggingface.co/prompthero/openjourney",
+    "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
     "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
     "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
     "https://huggingface.co/tencent/Hunyuan3D-2.1",
@@ -4193,12 +4194,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Why is there such glee for AI subsuming...",
-      "url": "https://news.ycombinator.com/item?id=50922488"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Hacker News Picks",
       "title": "AI made self-hosting fun again",
       "url": "https://news.ycombinator.com/item?id=50660180"
@@ -4250,6 +4245,12 @@
       "subcat": "Lobsters Picks",
       "title": "X.Org Server 26.1 Released (First Major In Five Years)",
       "url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Models & Datasets",
+      "title": "sensenova/SenseNova-Realita-V1.0",
+      "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
     }
   ]
 }
