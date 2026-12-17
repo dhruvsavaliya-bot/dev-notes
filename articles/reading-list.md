@@ -885,6 +885,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50906571
 - **Link:** https://github.com/lostfnm/hotd0g
 
+**Added 2026-12-17**
+
+### [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting)
+- **Source:** janlukas.blog | **Posted:** 2026-11-26 | **By:** jlelse
+- **Community:** 1185 points, 562 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50660180
+- **Link:** https://janlukas.blog/posts/ai-self-hosting
+
 
 ## Lobsters Picks
 

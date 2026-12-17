@@ -2169,6 +2169,7 @@
     "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
     "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855858",
     "https://jank-lang.org/",
+    "https://janlukas.blog/posts/ai-self-hosting",
     "https://japannews.yomiuri.co.jp/science-nature/science/20260908-347742/",
     "https://jaredforsyth.com/posts/papers-we-love-lens-on-linearity/",
     "https://jelly-ui.com/",
@@ -3557,6 +3558,7 @@
     "https://news.ycombinator.com/item?id=50658191",
     "https://news.ycombinator.com/item?id=50658193",
     "https://news.ycombinator.com/item?id=50659841",
+    "https://news.ycombinator.com/item?id=50660180",
     "https://news.ycombinator.com/item?id=50663261",
     "https://news.ycombinator.com/item?id=50663595",
     "https://news.ycombinator.com/item?id=50667452",
@@ -4180,12 +4182,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "AI Engineering",
-      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
-      "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "AI & Machine Learning",
       "title": "felipebasurto/unslop-ui",
       "url": "https://github.com/felipebasurto/unslop-ui"
@@ -4237,6 +4233,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Why is there such glee for AI subsuming...",
       "url": "https://news.ycombinator.com/item?id=50922488"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Hacker News Picks",
+      "title": "AI made self-hosting fun again",
+      "url": "https://news.ycombinator.com/item?id=50660180"
     }
   ]
 }
