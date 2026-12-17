@@ -482,6 +482,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/zxir67/internet_friends
 - **Link:** https://xkcd.com/3338/
 
+**Added 2026-12-17**
+
+### [X.Org Server 26.1 Released (First Major In Five Years)](https://www.phoronix.com/news/X.Org-Server-26.1)
+- **Source:** www.phoronix.com | **Posted:** 2026-12-16 | **By:** alemi
+- **Community:** 35 score, 0 comments on Lobsters
+- **Tags:** linux
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five
+- **Link:** https://www.phoronix.com/news/X.Org-Server-26.1
+
 
 ## Show & Ask HN
 

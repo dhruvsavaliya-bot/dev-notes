@@ -2510,6 +2510,7 @@
     "https://lobste.rs/s/m43bas/how_do_you_actually_self_host_securely",
     "https://lobste.rs/s/m6fw0x/netbsd_adds_new_emacs_like_text_editor",
     "https://lobste.rs/s/m7gqr6/per_vognsen_on_effect_avx_512_on_lexing",
+    "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
     "https://lobste.rs/s/maqsgl/what_are_you_doing_this_week",
     "https://lobste.rs/s/me75ey/jailbreaking_switch_2",
     "https://lobste.rs/s/mfserj/unikernels_ocaml",
@@ -4070,6 +4071,7 @@
     "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
     "https://www.patrick-breyer.de/en/eu-parliament-greenlights-chat-control-1-0-breyer-our-children-lose-out/",
     "https://www.pgedge.com/blog/burnt-toast",
+    "https://www.phoronix.com/news/X.Org-Server-26.1",
     "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
     "https://www.php.net/archive/2026.php#2026-10-21-5",
     "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
@@ -4191,12 +4193,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "JavaScript",
-      "title": "Multiple Return Values, Without Boxing",
-      "url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Why is there such glee for AI subsuming...",
       "url": "https://news.ycombinator.com/item?id=50922488"
@@ -4248,6 +4244,12 @@
       "subcat": "AI & Machine Learning",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Lobsters Picks",
+      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+      "url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five"
     }
   ]
 }

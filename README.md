@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2978 entries and counting** · Last updated: 2026-12-17
+**2979 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 610 |
 | [AI / LLM Notes](ai/notes.md) | 608 |
 | [Reading List](articles/reading-list.md) | 609 |
-| [Coding Tips](coding-tips/tips.md) | 611 |
+| [Coding Tips](coding-tips/tips.md) | 612 |
 | [Language Notes](languages/notes.md) | 540 |
 
 ## Latest additions
 
+- **2026-12-17** · *Lobsters Picks* — [X.Org Server 26.1 Released (First Major In Five Years)](https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five)
 - **2026-12-17** · *AI & Machine Learning* — [saadkamal/opensky](https://github.com/saadkamal/opensky)
 - **2026-12-17** · *Models & Datasets* — [0xSero/DeepSeek-V4.1-Flash-1214-Obliterated](https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated)
 - **2026-12-17** · *Lobsters Picks* — [Internet Friends](https://lobste.rs/s/zxir67/internet_friends)
 - **2026-12-17** · *Web & Frontend* — [mofan6/Moect](https://github.com/mofan6/Moect)
-- **2026-12-17** · *Models & Datasets* — [ukisai/Swift-Qwen4-35B-A3B-Basalt](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt)
 
 ## How it works
 
