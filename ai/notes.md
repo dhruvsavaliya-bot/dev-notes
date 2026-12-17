@@ -1903,6 +1903,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** Know When to Walk Away  The Thirty-Six Stratagems, Stratagem 36               Open as Usual   When...
 - **Link:** https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh
 
+**Added 2026-12-17**
+
+### [The Third Cup: My AI Fixed the Test by Skipping It](https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5)
+- **Author:** CatNight A | **Published:** Dec 15 | **Read time:** 8 min
+- **Community:** 69 reactions, 83 comments -- a top post in #ai
+- **Tags:** ai, programming, beginners, discuss
+- **Summary:** Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the...
+- **Link:** https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5
+
 
 ## Machine Learning
 

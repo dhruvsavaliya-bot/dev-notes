@@ -702,6 +702,7 @@
     "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
     "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
     "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14",
+    "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
     "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
     "https://dev.to/thethirdcup/the-third-cup-you-dont-have-to-fly-that-high-3ehd",
     "https://dev.to/thomasbnt/passkeys-explained-simply-52jk",
@@ -4168,12 +4169,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Web Development",
-      "title": "How I Run Two Free Products With 25k+ Users on a $20...",
-      "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "AI & Machine Learning",
       "title": "Zagitta/gpu-unlock",
       "url": "https://github.com/Zagitta/gpu-unlock"
@@ -4225,6 +4220,12 @@
       "subcat": "PHP",
       "title": "Phrack 73",
       "url": "https://news.ycombinator.com/item?id=50535992"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "AI Engineering",
+      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+      "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5"
     }
   ]
 }
