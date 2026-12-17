@@ -2204,6 +2204,7 @@
     "https://lambdacreate.com/posts/held-together-by-spare-time",
     "https://lapcatsoftware.com/articles/2026/9/1.html",
     "https://larstofus.com/2025/11/16/how-to-run-a-city-builder-on-12-5-mhz/",
+    "https://lasergrid.app/?from=rd-hn2",
     "https://lastcomplication.com/",
     "https://layer3intel.com/blog/residential-proxies-white-house-network",
     "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
@@ -3612,6 +3613,7 @@
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
     "https://news.ycombinator.com/item?id=50848651",
+    "https://news.ycombinator.com/item?id=50854572",
     "https://news.ycombinator.com/item?id=50854831",
     "https://news.ycombinator.com/item?id=50854844",
     "https://news.ycombinator.com/item?id=50855370",
@@ -4164,12 +4166,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "PHP",
-      "title": "madong-code/workflow-engine",
-      "url": "https://github.com/madong-code/workflow-engine"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Research Papers",
       "title": "Volume-Adaptive Machine Learning Framework for...",
       "url": "http://arxiv.org/abs/2612.08284v1"
@@ -4221,6 +4217,12 @@
       "subcat": "Models & Datasets",
       "title": "harness-hub/UltraCyber",
       "url": "https://huggingface.co/datasets/harness-hub/UltraCyber"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: A logic puzzle game where you guide lasers...",
+      "url": "https://news.ycombinator.com/item?id=50854572"
     }
   ]
 }

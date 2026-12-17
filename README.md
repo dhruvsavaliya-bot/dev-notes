@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2958 entries and counting** · Last updated: 2026-12-17
+**2959 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 606 |
 | [AI / LLM Notes](ai/notes.md) | 604 |
 | [Reading List](articles/reading-list.md) | 607 |
-| [Coding Tips](coding-tips/tips.md) | 605 |
+| [Coding Tips](coding-tips/tips.md) | 606 |
 | [Language Notes](languages/notes.md) | 536 |
 
 ## Latest additions
 
+- **2026-12-17** · *Show & Ask HN* — [Show HN: A logic puzzle game where you guide lasers...](https://news.ycombinator.com/item?id=50854572)
 - **2026-12-17** · *Models & Datasets* — [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber)
 - **2026-12-17** · *PHP* — [NSF  Accelerated Bachelor's to PhD (AccelPhD)](https://news.ycombinator.com/item?id=50780292)
 - **2026-12-17** · *C#* — [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL)
 - **2026-12-17** · *Web Development* — [is-kit Joins Standard Schema!!!](https://dev.to/necoz/is-kit-joins-standard-schema-5o4)
-- **2026-12-17** · *Research Papers* — [What a KV-Cache Trace Must Preserve for Replay](http://arxiv.org/abs/2612.07778v2)
 
 ## How it works
 
