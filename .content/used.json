@@ -1491,6 +1491,7 @@
     "https://github.com/mmparko/dsh-purge",
     "https://github.com/mnfst/awesome-free-llm-apis",
     "https://github.com/modelflare-ai/AnyModelBot",
+    "https://github.com/mofan6/Moect",
     "https://github.com/momusdigital/fnv_decomp",
     "https://github.com/moonoops/Droy",
     "https://github.com/morganlinton/BeautifulRust",
@@ -4186,12 +4187,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "AI Engineering",
-      "title": "A Practical Guide to Engineering with AI Agents",
-      "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "AI & Machine Learning",
       "title": "miuuyy/codex-chatgpt-web",
       "url": "https://github.com/miuuyy/codex-chatgpt-web"
@@ -4243,6 +4238,12 @@
       "subcat": "Models & Datasets",
       "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Web & Frontend",
+      "title": "mofan6/Moect",
+      "url": "https://github.com/mofan6/Moect"
     }
   ]
 }

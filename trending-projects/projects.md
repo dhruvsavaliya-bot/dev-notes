@@ -1830,6 +1830,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/hyscaler/HyCanvas
 
+**Added 2026-12-17**
+
+### [mofan6/Moect](https://github.com/mofan6/Moect)
+- **Stats:** 2,274 stars | 551 forks | 4 open issues
+- **Language:** Python | **Created:** 2026-10-31 | **License:** GPL-3.0
+- **Topics:** archive, chat-archive, chat-backup, chat-export, chat-history, data-export
+- **What it is:** Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter & backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件、链接、小程序、引用回复和合并转发；支持 HTML、JSON、JSONL、TXT、CSV、Markdown 导出、批量任务、消息搜索及时间筛选，提供一键安装包。
+- **Growth:** averaging ~48 stars/day since launch.
+- **Link:** https://github.com/mofan6/Moect
+
 
 ## Developer Tools
 
