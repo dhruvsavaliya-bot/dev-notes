@@ -3641,6 +3641,7 @@
     "https://news.ycombinator.com/item?id=50911482",
     "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=50914832",
+    "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -4175,12 +4176,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "PHP",
-      "title": "NSF  Accelerated Bachelor's to PhD (AccelPhD)",
-      "url": "https://news.ycombinator.com/item?id=50780292"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Models & Datasets",
       "title": "harness-hub/UltraCyber",
       "url": "https://huggingface.co/datasets/harness-hub/UltraCyber"
@@ -4232,6 +4227,12 @@
       "subcat": "AI & Machine Learning",
       "title": "miuuyy/codex-chatgpt-web",
       "url": "https://github.com/miuuyy/codex-chatgpt-web"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Show & Ask HN",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814"
     }
   ]
 }

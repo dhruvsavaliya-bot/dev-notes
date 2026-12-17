@@ -1711,6 +1711,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50927980
 - **Link:** https://news.ycombinator.com/item?id=50927980
 
+**Added 2026-12-17**
+
+### [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-16 | **By:** pupppet
+- **Community:** 1530 points, 687 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50927814
+- **Link:** https://news.ycombinator.com/item?id=50927814
+
 
 ## Productivity
 
