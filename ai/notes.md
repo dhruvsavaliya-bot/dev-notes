@@ -1853,6 +1853,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B
 
+**Added 2026-12-18**
+
+### [Aleph-Alpha/Bienenelfe-Mini](https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini)
+- **Stats:** 123 likes | 3,215 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-11-24
+- **Tags:** vllm, safetensors, bienenelfe1, moe, text-generation, conversational
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+
 
 ## LLMs
 

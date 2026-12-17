@@ -1827,6 +1827,7 @@
     "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "https://huggingface.co/0ppxnhximxr/snapref-v3",
     "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+    "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
     "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
     "https://huggingface.co/Amazon-FMR/Ergo",
@@ -4197,12 +4198,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Models & Datasets",
-      "title": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Web & Frontend",
       "title": "mofan6/Moect",
       "url": "https://github.com/mofan6/Moect"
@@ -4254,6 +4249,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is Hacker News getting slower?",
       "url": "https://news.ycombinator.com/item?id=50910683"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Models & Datasets",
+      "title": "Aleph-Alpha/Bienenelfe-Mini",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
     }
   ]
 }
