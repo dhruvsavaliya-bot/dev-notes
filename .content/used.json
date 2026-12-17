@@ -192,6 +192,7 @@
     "http://arxiv.org/abs/2612.05459v1",
     "http://arxiv.org/abs/2612.05484v1",
     "http://arxiv.org/abs/2612.06556v1",
+    "http://arxiv.org/abs/2612.07778v2",
     "http://arxiv.org/abs/2612.08284v1",
     "http://arxiv.org/abs/2612.14013v1",
     "http://arxiv.org/abs/2612.14015v1",
@@ -4158,12 +4159,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Web & Frontend",
-      "title": "jimuzhe/tiez-clipboard",
-      "url": "https://github.com/jimuzhe/tiez-clipboard"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Lobsters Picks",
       "title": "Own Your Phone initiative",
       "url": "https://lobste.rs/s/m1joiz/own_your_phone_initiative"
@@ -4215,6 +4210,12 @@
       "subcat": "PHP",
       "title": "freedns-my/freedns",
       "url": "https://github.com/freedns-my/freedns"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Research Papers",
+      "title": "What a KV-Cache Trace Must Preserve for Replay",
+      "url": "http://arxiv.org/abs/2612.07778v2"
     }
   ]
 }

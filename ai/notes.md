@@ -784,6 +784,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.08284v1
 
+**Added 2026-12-17**
+
+### [What a KV-Cache Trace Must Preserve for Replay](http://arxiv.org/abs/2612.07778v2)
+- **Authors:** Zixin Jia, Chengzhu Zhang, Siwei Chen, Qianyi Zhou et al.
+- **Published:** 2026-12-04 | **Primary category:** cs.DC
+- **Categories:** cs.DC
+- **Abstract:** One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial replay under label-equivariant transitions. Across six public traces, source and decoded releases agree on aggregate counts and parsed-hole digests in twelve x86 PrefixSim comparisons, each policy covering 1,113,046 requests and 1,293,782,180 complete-block occurre...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.07778v2
+
 
 ## Models & Datasets
 
