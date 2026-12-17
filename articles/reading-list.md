@@ -1892,6 +1892,15 @@ no sense to think more about the problem”
 - **Summary:** Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.
 - **Link:** https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2
 
+**Added 2026-12-17**
+
+### [How I Run Two Free Products With 25k+ Users on a $20 Bill](https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00)
+- **Author:** Varshith V Hegde | **Published:** Dec 14 | **Read time:** 15 min
+- **Community:** 69 reactions, 52 comments -- a top post in #webdev
+- **Tags:** webdev, productivity, opensource, beginners
+- **Summary:** SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.
+- **Link:** https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00
+
 
 ## Backend
 

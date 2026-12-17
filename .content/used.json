@@ -707,6 +707,7 @@
     "https://dev.to/tlorent/junior-devs-arent-disappearing-theyre-just-getting-started-5fob",
     "https://dev.to/tooljet/how-to-integrate-tooljet-with-servicenow-for-enhanced-operations-1h1j",
     "https://dev.to/valyuai/how-to-use-jev-a-practical-guide-to-typesafes-system-one-model-g5e",
+    "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
     "https://dev.to/varshithvhegde/i-built-a-chat-app-that-rewrites-its-own-ui-in-real-time-21m5",
     "https://dev.to/varshithvhegde/i-built-a-notebook-for-sharing-notes-that-doesnt-ask-you-to-sign-up-first-2ldd",
     "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
@@ -4155,12 +4156,6 @@
   "recent": [
     {
       "date": "2026-12-16",
-      "subcat": "Hacker News Picks",
-      "title": "Researcher releases iOS zero-day after no response...",
-      "url": "https://news.ycombinator.com/item?id=50906571"
-    },
-    {
-      "date": "2026-12-16",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Warpspec  TLA+ model checking on a GPU...",
       "url": "https://news.ycombinator.com/item?id=50730725"
@@ -4212,6 +4207,12 @@
       "subcat": "Research Papers",
       "title": "Volume-Adaptive Machine Learning Framework for...",
       "url": "http://arxiv.org/abs/2612.08284v1"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "Web Development",
+      "title": "How I Run Two Free Products With 25k+ Users on a $20...",
+      "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00"
     }
   ]
 }

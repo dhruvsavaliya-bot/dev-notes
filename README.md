@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2950 entries and counting** · Last updated: 2026-12-17
+**2951 entries and counting** · Last updated: 2026-12-17
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 605 |
 | [AI / LLM Notes](ai/notes.md) | 602 |
-| [Reading List](articles/reading-list.md) | 605 |
+| [Reading List](articles/reading-list.md) | 606 |
 | [Coding Tips](coding-tips/tips.md) | 605 |
 | [Language Notes](languages/notes.md) | 533 |
 
 ## Latest additions
 
+- **2026-12-17** · *Web Development* — [How I Run Two Free Products With 25k+ Users on a $20...](https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00)
 - **2026-12-17** · *Research Papers* — [Volume-Adaptive Machine Learning Framework for...](http://arxiv.org/abs/2612.08284v1)
 - **2026-12-17** · *PHP* — [madong-code/workflow-engine](https://github.com/madong-code/workflow-engine)
 - **2026-12-17** · *Web & Frontend* — [hyscaler/HyCanvas](https://github.com/hyscaler/HyCanvas)
 - **2026-12-17** · *Go* — [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent)
-- **2026-12-17** · *Show & Ask HN* — [Show HN: Fuck_data_brokers.py](https://news.ycombinator.com/item?id=50658191)
 
 ## How it works
 
