@@ -1481,6 +1481,7 @@
     "https://github.com/miqdadbadjuber/anti-slop",
     "https://github.com/missuo/kumone",
     "https://github.com/miumiupy98-art/miuread-koreader",
+    "https://github.com/miuuyy/codex-chatgpt-web",
     "https://github.com/mizorewww/gdirect",
     "https://github.com/mizorewww/laya-mlx",
     "https://github.com/mizorewww/x_gift_bot",
@@ -4174,12 +4175,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "C#",
-      "title": "ahwootech/BRUTAL",
-      "url": "https://github.com/ahwootech/BRUTAL"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "PHP",
       "title": "NSF  Accelerated Bachelor's to PhD (AccelPhD)",
       "url": "https://news.ycombinator.com/item?id=50780292"
@@ -4231,6 +4226,12 @@
       "subcat": "AI Engineering",
       "title": "A Practical Guide to Engineering with AI Agents",
       "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j"
+    },
+    {
+      "date": "2026-12-17",
+      "subcat": "AI & Machine Learning",
+      "title": "miuuyy/codex-chatgpt-web",
+      "url": "https://github.com/miuuyy/codex-chatgpt-web"
     }
   ]
 }

@@ -914,6 +914,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~24 stars/day since launch.
 - **Link:** https://github.com/felipebasurto/unslop-ui
 
+**Added 2026-12-17**
+
+### [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web)
+- **Stats:** 16,209 stars | 1,254 forks | 14 open issues
+- **Language:** TypeScript | **Created:** 2026-07-26 | **License:** MIT
+- **Topics:** chatgpt, chatgpt-pro, codex, free-ai, mcp, openai
+- **What it is:** Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.
+- **Growth:** averaging ~112 stars/day since launch.
+- **Link:** https://github.com/miuuyy/codex-chatgpt-web
+
 
 ## Other Cool Projects
 
