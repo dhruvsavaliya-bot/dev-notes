@@ -1173,6 +1173,7 @@
     "https://github.com/amosblomqvist/learn",
     "https://github.com/amosblomqvist/learnharness",
     "https://github.com/anderspitman/awesome-tunneling",
+    "https://github.com/andrew-babo/muse4ai",
     "https://github.com/andrewboldi/tmux-restore",
     "https://github.com/andrewyng/openworker",
     "https://github.com/android/ndk/issues/2260",
@@ -4220,12 +4221,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Rust",
-      "title": "Weft-Rust/Weft",
-      "url": "https://github.com/Weft-Rust/Weft"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Lobsters Picks",
       "title": "Rewriting Paperback in Rust, mostly by hand",
       "url": "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand"
@@ -4277,6 +4272,12 @@
       "subcat": "Hacker News Picks",
       "title": "Claude Conjectures",
       "url": "https://news.ycombinator.com/item?id=50938868"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "AI & Machine Learning",
+      "title": "andrew-babo/muse4ai",
+      "url": "https://github.com/andrew-babo/muse4ai"
     }
   ]
 }

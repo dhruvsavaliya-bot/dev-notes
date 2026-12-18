@@ -964,6 +964,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~179 stars/day since launch.
 - **Link:** https://github.com/xikhar/papercraft
 
+**Added 2026-12-18**
+
+### [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai)
+- **Stats:** 2,716 stars | 154 forks | 11 open issues
+- **Language:** TypeScript | **Created:** 2026-11-03 | **License:** MIT
+- **Topics:** agent-skills, ai-agents, ai-employees, ai-workforce, automation, cli
+- **What it is:** Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.
+- **Growth:** averaging ~60 stars/day since launch.
+- **Link:** https://github.com/andrew-babo/muse4ai
+
 
 ## Other Cool Projects
 
