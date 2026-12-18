@@ -263,6 +263,7 @@
     "https://andre.arko.net/2026/07/30/ruby-centrals-destructive-legacy/",
     "https://andrealeopardi.com/posts/beam-metrics-in-clickhouse/",
     "https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code/",
+    "https://annas-archive.gl/",
     "https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html",
     "https://antithesis.com/blog/2026/nethack/",
     "https://antonz.org/go-concurrency-distilled/",
@@ -2542,6 +2543,7 @@
     "https://lobste.rs/s/mldt0o/finding_90_000_remote_code_execution",
     "https://lobste.rs/s/mmvhup/arp_tell_your_network_explain_itself",
     "https://lobste.rs/s/mp8yqt/protecting_against_cve_2026_98432",
+    "https://lobste.rs/s/mpr6jg/end_anna_s_archive",
     "https://lobste.rs/s/mpytbn/one_hash_bloom_filters",
     "https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling",
     "https://lobste.rs/s/n8reli/building_networking_switch_asic_chip",
@@ -4230,12 +4232,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Dedalus Machines  Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "OpenPhysics-Bench/openphysics-bench",
       "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench"
@@ -4287,6 +4283,12 @@
       "subcat": "Lobsters Picks",
       "title": "Using a Terminal Built in 1983 Showed Me systemd Is...",
       "url": "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Lobsters Picks",
+      "title": "The end of Anna's Archive",
+      "url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive"
     }
   ]
 }

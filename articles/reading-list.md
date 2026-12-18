@@ -1881,6 +1881,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev
 - **Link:** https://www.youtube.com/watch?v=LctBimd4ewk
 
+**Added 2026-12-18**
+
+### [The end of Anna's Archive](https://annas-archive.gl/)
+- **Source:** annas-archive.gl | **Posted:** 2026-12-16 | **By:** abrambleninja
+- **Community:** 212 score, 26 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/mpr6jg/end_anna_s_archive
+- **Link:** https://annas-archive.gl/
+
 
 ## Security
 
