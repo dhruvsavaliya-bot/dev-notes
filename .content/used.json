@@ -3695,6 +3695,7 @@
     "https://news.ycombinator.com/item?id=50922488",
     "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
+    "https://news.ycombinator.com/item?id=50933107",
     "https://news.ycombinator.com/item?id=50933620",
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4239,12 +4240,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Lobsters Picks",
-      "title": "Devine Lu Linvega - Computers in Amber | redev 2026",
-      "url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
@@ -4296,6 +4291,12 @@
       "subcat": "Other Cool Projects",
       "title": "Cyletix/CyIME",
       "url": "https://github.com/Cyletix/CyIME"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about...",
+      "url": "https://news.ycombinator.com/item?id=50933107"
     }
   ]
 }
