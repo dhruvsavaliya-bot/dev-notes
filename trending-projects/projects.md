@@ -984,6 +984,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~227 stars/day since launch.
 - **Link:** https://github.com/xikhar/pixelcore
 
+**Added 2026-12-19**
+
+### [StartLuxLabs/StartLux-Decision](https://github.com/StartLuxLabs/StartLux-Decision)
+- **Stats:** 1,837 stars | 175 forks | 21 open issues
+- **Language:** Python | **Created:** 2026-09-29 | **License:** Apache-2.0
+- **Topics:** agents, calibration, classification, decision-making, gguf, inference
+- **What it is:** Open decision models from 0.8B to 27B: a calibrated probability for every option in one pass, and a short thought only when unsure. Engine for vLLM, llama.cpp and MLX.
+- **Growth:** averaging ~22 stars/day since launch.
+- **Link:** https://github.com/StartLuxLabs/StartLux-Decision
+
 
 ## Other Cool Projects
 
