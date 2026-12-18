@@ -1872,6 +1872,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
 
+**Added 2026-12-18**
+
+### [AxiomicLabs/DCLM-X](https://huggingface.co/datasets/AxiomicLabs/DCLM-X)
+- **Stats:** 275 likes | 2,926 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-05
+- **Tags:** none listed
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/AxiomicLabs/DCLM-X
+
 
 ## LLMs
 
