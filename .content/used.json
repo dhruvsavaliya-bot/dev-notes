@@ -159,6 +159,7 @@
     "http://arxiv.org/abs/2611.22905v1",
     "http://arxiv.org/abs/2611.23967v1",
     "http://arxiv.org/abs/2611.24844v1",
+    "http://arxiv.org/abs/2611.24984v1",
     "http://arxiv.org/abs/2611.26349v1",
     "http://arxiv.org/abs/2611.26525v1",
     "http://arxiv.org/abs/2611.26824v1",
@@ -4247,12 +4248,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Models & Datasets",
-      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Web & Frontend",
       "title": "ELY-Open-Source/ElyOffice",
       "url": "https://github.com/ELY-Open-Source/ElyOffice"
@@ -4304,6 +4299,12 @@
       "subcat": "Lobsters Picks",
       "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve...",
       "url": "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Research Papers",
+      "title": "Mode Inference for Substructural Adjoint Types",
+      "url": "http://arxiv.org/abs/2611.24984v1"
     }
   ]
 }

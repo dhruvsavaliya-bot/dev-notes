@@ -804,6 +804,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.20485v1
 
+**Added 2026-12-19**
+
+### [Mode Inference for Substructural Adjoint Types](http://arxiv.org/abs/2611.24984v1)
+- **Authors:** Sophia Roshal, Frank Pfenning
+- **Published:** 2026-11-18 | **Primary category:** cs.PL
+- **Categories:** cs.PL
+- **Abstract:** Adjoint types [Jang et al. 2024] provide a method of mixing substructural modes (for example, linear, affine, strict, or unrestricted) in a type system while preserving the proof-theoretic and computational properties of each mode. Uses of such a system include performing compiler optimizations or providing safety guarantees on parts of a program whose modes support them, while not restricting the programmer's ability to write other code as they usually do. However, Jang et al.'s algorithmic typ...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.24984v1
+
 
 ## Models & Datasets
 
