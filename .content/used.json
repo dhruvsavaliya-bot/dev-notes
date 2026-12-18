@@ -2299,6 +2299,7 @@
     "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift",
     "https://lobste.rs/s/54xwm8/novellas_with_groff",
     "https://lobste.rs/s/5cwnpu/pushing_limits_with_getaddrinfo",
+    "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev",
     "https://lobste.rs/s/5kmyma/big_list_slop",
     "https://lobste.rs/s/5yga7r/gem_for_linux_provides_classic_graphical",
     "https://lobste.rs/s/62loik/systemd_loves_rust",
@@ -4190,6 +4191,7 @@
     "https://www.wsj.com/tech/steve-jobs-apple-next-cia-161b65f9?st=NWWds1&reflink=desktopwebshare_permalink",
     "https://www.youtube.com/watch?v=25x0UuSCKuU",
     "https://www.youtube.com/watch?v=5D7QPOIZ7gY",
+    "https://www.youtube.com/watch?v=LctBimd4ewk",
     "https://www.youtube.com/watch?v=P5eO7BNyJao",
     "https://www.youtube.com/watch?v=jWCQXBVIyrY",
     "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
@@ -4222,12 +4224,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-18",
-      "subcat": "AI & Machine Learning",
-      "title": "xikhar/papercraft",
-      "url": "https://github.com/xikhar/papercraft"
-    },
     {
       "date": "2026-12-18",
       "subcat": "Show & Ask HN",
@@ -4281,6 +4277,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: German Enigma Machine Walkthrough",
       "url": "https://news.ycombinator.com/item?id=50788058"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Lobsters Picks",
+      "title": "Devine Lu Linvega - Computers in Amber | redev 2026",
+      "url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"
     }
   ]
 }

@@ -1871,6 +1871,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand
 - **Link:** https://quin.fyi/posts/paperback-rust.html
 
+**Added 2026-12-18**
+
+### [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
+- **Source:** www.youtube.com | **Posted:** 2026-12-17 | **By:** tumdum
+- **Community:** 43 score, 0 comments on Lobsters
+- **Tags:** games, retrocomputing, video
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev
+- **Link:** https://www.youtube.com/watch?v=LctBimd4ewk
+
 
 ## Security
 
