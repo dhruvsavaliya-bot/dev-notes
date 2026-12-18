@@ -1917,6 +1917,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 
+**Added 2026-12-18**
+
+### [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
+- **Stats:** 4,187 likes | 14,535,156 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-04
+- **Tags:** gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+
 
 ## LLMs
 

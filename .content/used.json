@@ -1844,6 +1844,7 @@
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
     "https://huggingface.co/Amazon-FMR/Ergo",
     "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
     "https://huggingface.co/Cloudflare/clairic",
     "https://huggingface.co/Cloudflare/clef",
@@ -4232,12 +4233,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Models & Datasets",
-      "title": "OpenPhysics-Bench/openphysics-bench",
-      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Hacker News Picks",
       "title": "Claude Conjectures",
       "url": "https://news.ycombinator.com/item?id=50938868"
@@ -4289,6 +4284,12 @@
       "subcat": "Lobsters Picks",
       "title": "The end of Anna's Archive",
       "url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Models & Datasets",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     }
   ]
 }
