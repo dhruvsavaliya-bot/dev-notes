@@ -1776,6 +1776,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50856923
 - **Link:** https://news.ycombinator.com/item?id=50856923
 
+**Added 2026-12-18**
+
+### [Show HN: Three Linux VMs in a browser tab, each running a different browser](https://michidk.github.io/sidebyside/)
+- **Source:** michidk.github.io | **Posted:** 2026-11-26 | **By:** michidk
+- **Community:** 155 points, 34 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50656036
+- **Link:** https://michidk.github.io/sidebyside/
+
 
 ## Productivity
 

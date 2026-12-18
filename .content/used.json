@@ -2758,6 +2758,7 @@
     "https://meowdisplay.app/",
     "https://michael.bacarella.com/2026/11/16/janet-reno-vs-my-friend-coolio/",
     "https://michael.stapelberg.ch/posts/2026-09-06-dcs-fast-turbopfor-go-simd/",
+    "https://michidk.github.io/sidebyside/",
     "https://minimaxir.com/2026/10/cheap-llms/",
     "https://mistral.ai/news/voxtral-3/",
     "https://mitchellh.com/writing/libghostty-1-0",
@@ -3575,6 +3576,7 @@
     "https://news.ycombinator.com/item?id=50652184",
     "https://news.ycombinator.com/item?id=50655664",
     "https://news.ycombinator.com/item?id=50655868",
+    "https://news.ycombinator.com/item?id=50656036",
     "https://news.ycombinator.com/item?id=50656763",
     "https://news.ycombinator.com/item?id=50657957",
     "https://news.ycombinator.com/item?id=50658191",
@@ -4212,12 +4214,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Lobsters Picks",
-      "title": "Faster Program Loading on Linux",
-      "url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Rust",
       "title": "superultrainc/pods",
       "url": "https://github.com/superultrainc/pods"
@@ -4269,6 +4265,12 @@
       "subcat": "AI & Machine Learning",
       "title": "xikhar/papercraft",
       "url": "https://github.com/xikhar/papercraft"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Three Linux VMs in a browser tab, each...",
+      "url": "https://news.ycombinator.com/item?id=50656036"
     }
   ]
 }
