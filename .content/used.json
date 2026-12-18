@@ -1952,6 +1952,7 @@
     "https://huggingface.co/datasets/LightwheelAI/EgoStandard",
     "https://huggingface.co/datasets/LiquidAI/audio-fc",
     "https://huggingface.co/datasets/LocalLLaMA/typed-decisions",
+    "https://huggingface.co/datasets/LouisGeist/MALiBU3D",
     "https://huggingface.co/datasets/Manusagents/GPT-5.5-Gemini-3.1-Pro-Grok-4-Claude-Fable-5-Mythos-5-Qwen-3.7-Max-and-more-Distillation-Dataset",
     "https://huggingface.co/datasets/Maxwell-Jia/AIME_2024",
     "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023",
@@ -4214,12 +4215,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Rust",
-      "title": "superultrainc/pods",
-      "url": "https://github.com/superultrainc/pods"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Hacker News Picks",
       "title": "GPT-6.3 Astra",
       "url": "https://news.ycombinator.com/item?id=50857431"
@@ -4271,6 +4266,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Three Linux VMs in a browser tab, each...",
       "url": "https://news.ycombinator.com/item?id=50656036"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Models & Datasets",
+      "title": "LouisGeist/MALiBU3D",
+      "url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D"
     }
   ]
 }

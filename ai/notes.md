@@ -1881,6 +1881,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/AxiomicLabs/DCLM-X
 
+**Added 2026-12-18**
+
+### [LouisGeist/MALiBU3D](https://huggingface.co/datasets/LouisGeist/MALiBU3D)
+- **Stats:** 106 likes | 5,852 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-09-08
+- **Tags:** point-cloud, 3d, geospatial, point-cloud-segmentation, lidar, remote-sensing
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/LouisGeist/MALiBU3D
+
 
 ## LLMs
 
