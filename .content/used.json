@@ -2087,6 +2087,7 @@
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://huggingface.co/destined/hurston-1",
     "https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
     "https://huggingface.co/drowzeys/keys-DeepSeek-V4.1-Flash-1017-Abliterated",
@@ -4226,12 +4227,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Three Linux VMs in a browser tab, each...",
-      "url": "https://news.ycombinator.com/item?id=50656036"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "LouisGeist/MALiBU3D",
       "url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D"
@@ -4283,6 +4278,12 @@
       "subcat": "Lobsters Picks",
       "title": "Devine Lu Linvega - Computers in Amber | redev 2026",
       "url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Models & Datasets",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     }
   ]
 }
