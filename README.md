@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**2987 entries and counting** · Last updated: 2026-12-18
+**2988 entries and counting** · Last updated: 2026-12-18
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 612 |
 | [AI / LLM Notes](ai/notes.md) | 611 |
-| [Reading List](articles/reading-list.md) | 610 |
+| [Reading List](articles/reading-list.md) | 611 |
 | [Coding Tips](coding-tips/tips.md) | 613 |
 | [Language Notes](languages/notes.md) | 541 |
 
 ## Latest additions
 
+- **2026-12-18** · *Hacker News Picks* — [GPT-6.3 Astra](https://news.ycombinator.com/item?id=50857431)
 - **2026-12-18** · *Rust* — [superultrainc/pods](https://github.com/superultrainc/pods)
 - **2026-12-18** · *Lobsters Picks* — [Faster Program Loading on Linux](https://lobste.rs/s/csoobw/faster_program_loading_on_linux)
 - **2026-12-18** · *AI & Machine Learning* — [modem-dev/hunk](https://github.com/modem-dev/hunk)
 - **2026-12-18** · *Models & Datasets* — [Aleph-Alpha/Bienenelfe-Mini](https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini)
-- **2026-12-18** · *Show & Ask HN* — [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
 
 ## How it works
 

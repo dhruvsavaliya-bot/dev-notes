@@ -894,6 +894,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50660180
 - **Link:** https://janlukas.blog/posts/ai-self-hosting
 
+**Added 2026-12-18**
+
+### [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- **Source:** openai.com | **Posted:** 2026-12-11 | **By:** sfkgtbor
+- **Community:** 1779 points, 1009 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50857431
+- **Link:** https://openai.com/index/introducing-gpt-6-3-astra/
+
 
 ## Lobsters Picks
 

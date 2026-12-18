@@ -3645,6 +3645,7 @@
     "https://news.ycombinator.com/item?id=50854831",
     "https://news.ycombinator.com/item?id=50854844",
     "https://news.ycombinator.com/item?id=50855370",
+    "https://news.ycombinator.com/item?id=50857431",
     "https://news.ycombinator.com/item?id=50859956",
     "https://news.ycombinator.com/item?id=50861722",
     "https://news.ycombinator.com/item?id=50865651",
@@ -3709,6 +3710,7 @@
     "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
     "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
     "https://openai.com/index/introducing-images-2-6/",
     "https://openai.com/index/navier-stokes-solution/",
     "https://openai.com/index/openai-models-google-cloud/",
@@ -4202,12 +4204,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "AI & Machine Learning",
-      "title": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Lobsters Picks",
       "title": "X.Org Server 26.1 Released (First Major In Five Years)",
       "url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five"
@@ -4259,6 +4255,12 @@
       "subcat": "Rust",
       "title": "superultrainc/pods",
       "url": "https://github.com/superultrainc/pods"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Hacker News Picks",
+      "title": "GPT-6.3 Astra",
+      "url": "https://news.ycombinator.com/item?id=50857431"
     }
   ]
 }
