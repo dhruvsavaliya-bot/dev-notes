@@ -867,6 +867,7 @@
     "https://github.com/Amansingh-afk/milli.nvim",
     "https://github.com/AndrewDryga/emisar",
     "https://github.com/AndroidCSIDE/ACSIDE",
+    "https://github.com/AnkioTomas/moon",
     "https://github.com/Apakottur/unref",
     "https://github.com/ApodexAI/FrontierAgent",
     "https://github.com/AprilNEA/OpenLogi",
@@ -4204,12 +4205,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-17",
-      "subcat": "Models & Datasets",
-      "title": "sensenova/SenseNova-Realita-V1.0",
-      "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
-    },
-    {
       "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
@@ -4262,6 +4257,12 @@
       "subcat": "Research Papers",
       "title": "One Concept, Three Vectors: How the Contrast Format...",
       "url": "http://arxiv.org/abs/2612.20485v1"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Other Cool Projects",
+      "title": "AnkioTomas/moon",
+      "url": "https://github.com/AnkioTomas/moon"
     }
   ]
 }

@@ -1597,6 +1597,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~92 stars/day since launch.
 - **Link:** https://github.com/nihui/h3-ncnn-vulkan
 
+**Added 2026-12-18**
+
+### [AnkioTomas/moon](https://github.com/AnkioTomas/moon)
+- **Stats:** 567 stars | 39 forks | 29 open issues
+- **Language:** Lua | **Created:** 2026-08-10 | **License:** GPL-3.0
+- **Topics:** kindle, kobo, koreader, koreader-dictionary, koreader-formatting, koreader-kindle
+- **What it is:** 把 KOReader 变成真正属于你的阅读系统
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/AnkioTomas/moon
+
 
 ## Web & Frontend
 
