@@ -1794,6 +1794,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50905886
 - **Link:** https://news.ycombinator.com/item?id=50905886
 
+**Added 2026-12-18**
+
+### [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
+- **Source:** raemond.com | **Posted:** 2026-12-06 | **By:** stingrae
+- **Community:** 177 points, 20 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50788058
+- **Link:** https://raemond.com/enigma/
+
 
 ## Productivity
 
