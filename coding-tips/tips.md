@@ -492,6 +492,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five
 - **Link:** https://www.phoronix.com/news/X.Org-Server-26.1
 
+**Added 2026-12-18**
+
+### [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
+- **Source:** changelog.complete.org | **Posted:** 2026-12-18 | **By:** gioele
+- **Community:** 20 score, 9 comments on Lobsters
+- **Tags:** systemd
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me
+- **Link:** https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information
+
 
 ## Show & Ask HN
 

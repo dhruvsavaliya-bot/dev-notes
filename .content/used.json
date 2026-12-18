@@ -407,6 +407,7 @@
     "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
     "https://chalmovsky.com/posts/wtf-ubuntu",
     "https://changelog.complete.org/archives/44456-celebrating-45-years-of-kermit-with-the-first-new-c-kermit-release-in-15-years-and-working-with-a-decades-old-c-codebase",
+    "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
     "https://char.lt/blog/2026/09/sorcery-repo-viewer/",
     "https://cheapfoodmap.com/",
     "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
@@ -2684,6 +2685,7 @@
     "https://lobste.rs/s/xiq59t/linus_torvalds_on_ai_assisted_kernel",
     "https://lobste.rs/s/xmtjzq/pointer_provenance_rust_vs_c",
     "https://lobste.rs/s/xpyahx/grubby_static_site_generator_for_git",
+    "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me",
     "https://lobste.rs/s/xsz9sc/docker_is_weird",
     "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde",
     "https://lobste.rs/s/xu4ajj/phrack_73",
@@ -4228,12 +4230,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Web & Frontend",
-      "title": "biolend83/tubehaus",
-      "url": "https://github.com/biolend83/tubehaus"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Dedalus Machines  Putting the E back in EC2",
       "url": "https://news.ycombinator.com/item?id=50905886"
@@ -4285,6 +4281,12 @@
       "subcat": "Other Cool Projects",
       "title": "ninjahawk/livenerf",
       "url": "https://github.com/ninjahawk/livenerf"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Lobsters Picks",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is...",
+      "url": "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me"
     }
   ]
 }
