@@ -512,6 +512,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line
 - **Link:** https://offpunk.net/index.html
 
+**Added 2026-12-19**
+
+### [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
+- **Source:** crowdhailer.me | **Posted:** 2026-12-18 | **By:** aggsol
+- **Community:** 48 score, 3 comments on Lobsters
+- **Tags:** gleam
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/rhejhq/8_years_with_gleam
+- **Link:** https://crowdhailer.me/2026-12-17/8-years-with-gleam/
+
 
 ## Show & Ask HN
 

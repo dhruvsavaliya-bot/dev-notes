@@ -437,6 +437,7 @@
     "https://cornholenews.news",
     "https://cr.yp.to/2025/fil-c.html",
     "https://cretezy.com/2026/ad-free-android-tv",
+    "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
     "https://csixty4.medium.com/pick-is-a-living-fossil-of-computer-history-36d74408d557",
     "https://css-tricks.com/css-tricks-has-a-new-owner/",
     "https://cursor.com/blog/agent-swarm-model-economics",
@@ -2604,6 +2605,7 @@
     "https://lobste.rs/s/rb2ulg/oh_apparently_it_s_not_possible_portably",
     "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
     "https://lobste.rs/s/rfcgkx/security_incident_on_hex_pm",
+    "https://lobste.rs/s/rhejhq/8_years_with_gleam",
     "https://lobste.rs/s/rhoopo/migrating_from_github_codeberg",
     "https://lobste.rs/s/rlrfew/balloting_has_completed_for_c_26",
     "https://lobste.rs/s/rpiu3w/kluever_maneuver",
@@ -4248,12 +4250,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Web & Frontend",
-      "title": "ELY-Open-Source/ElyOffice",
-      "url": "https://github.com/ELY-Open-Source/ElyOffice"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Lobsters Picks",
       "title": "Offpunk, an offline-first command-line browser",
       "url": "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line"
@@ -4305,6 +4301,12 @@
       "subcat": "Research Papers",
       "title": "Mode Inference for Substructural Adjoint Types",
       "url": "http://arxiv.org/abs/2611.24984v1"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Lobsters Picks",
+      "title": "8 years with Gleam",
+      "url": "https://lobste.rs/s/rhejhq/8_years_with_gleam"
     }
   ]
 }
