@@ -1829,6 +1829,7 @@
     "https://herecomesthemoon.net/2026/11/cpp26-failed-the-national-bodies/",
     "https://hex.pm/blog/security-incident-follow-up",
     "https://hex.pm/blog/security-incident-on-hexpm",
+    "https://hexagonmath.org/pdf/2612.02490v1",
     "https://heyjonny.dev/posts/rss-to-eink-newspaper/",
     "https://heynote.com/",
     "https://heyopenspot.com/",
@@ -2417,6 +2418,7 @@
     "https://lobste.rs/s/dxxvek/datetime_library_for_rust",
     "https://lobste.rs/s/dzvt0w/type_inference_all_constructs_next_15",
     "https://lobste.rs/s/e201eb/ubuntu_26_04_rust_sudo_is_not_compatible",
+    "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic",
     "https://lobste.rs/s/e5vf6k/don_t_couple_your_go_code_github",
     "https://lobste.rs/s/e7rvsp/we_re_sunsetting_codeberg_pages_v2",
     "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
@@ -4245,12 +4247,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Lobsters Picks",
-      "title": "The end of Anna's Archive",
-      "url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
@@ -4302,6 +4298,12 @@
       "subcat": "C#",
       "title": "Rust (game) is being rewritten in C#",
       "url": "https://news.ycombinator.com/item?id=50765213"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Lobsters Picks",
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve...",
+      "url": "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic"
     }
   ]
 }

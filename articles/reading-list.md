@@ -1909,6 +1909,18 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/mpr6jg/end_anna_s_archive
 - **Link:** https://annas-archive.gl/
 
+**Added 2026-12-19**
+
+### [Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms](https://hexagonmath.org/pdf/2612.02490v1)
+- **Source:** hexagonmath.org | **Posted:** 2026-12-16 | **By:** nk_kolja
+- **Community:** 15 score, 5 comments on Lobsters
+- **Tags:** ai, cryptography, math
+- **Summary:** The algorithm still has galactic constants, but unlike the previous "subexponential" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics.
+
+Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional en...
+- **Discussion:** https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic
+- **Link:** https://hexagonmath.org/pdf/2612.02490v1
+
 
 ## Security
 
