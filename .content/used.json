@@ -2635,6 +2635,7 @@
     "https://lobste.rs/s/v3uidx/lock_your_github_actions",
     "https://lobste.rs/s/vbx0g4/look_at_datastar",
     "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for",
+    "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand",
     "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override",
     "https://lobste.rs/s/vghqe8/terminal2shell_critical_flaw_grants",
     "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
@@ -3782,6 +3783,7 @@
     "https://queue.acm.org/detail.cfm?id=3807963",
     "https://queue.acm.org/doi/10.1145/3831361",
     "https://quin.fyi/posts/how-winhelp-files-work.html",
+    "https://quin.fyi/posts/paperback-rust.html",
     "https://radicle.dev/2026/09/23/disclosure-of-vulnerability-in-network-protocol.html",
     "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
     "https://raphaelkabo.com/blog/social-network-ideas",
@@ -4208,12 +4210,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "url": "https://news.ycombinator.com/item?id=50910683"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "Aleph-Alpha/Bienenelfe-Mini",
       "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
@@ -4265,6 +4261,12 @@
       "subcat": "Rust",
       "title": "Weft-Rust/Weft",
       "url": "https://github.com/Weft-Rust/Weft"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Lobsters Picks",
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "url": "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand"
     }
   ]
 }

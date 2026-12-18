@@ -1852,6 +1852,16 @@ no sense to think more about the problem”
 - **Discussion:** https://lobste.rs/s/csoobw/faster_program_loading_on_linux
 - **Link:** https://arxiv.org/abs/2612.23814
 
+**Added 2026-12-18**
+
+### [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
+- **Source:** quin.fyi | **Posted:** 2026-12-16 | **By:** Quin
+- **Community:** 24 score, 12 comments on Lobsters
+- **Tags:** rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand
+- **Link:** https://quin.fyi/posts/paperback-rust.html
+
 
 ## Security
 
