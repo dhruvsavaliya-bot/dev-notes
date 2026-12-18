@@ -3681,6 +3681,7 @@
     "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=50933620",
+    "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -3979,6 +3980,7 @@
     "https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497",
     "https://www.aljazeera.com/economy/2026/9/25/japan-moves-to-tighten-rules-for-foreigners-throwing-futures-into-doubt",
     "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+    "https://www.anthropic.com/conjectures",
     "https://www.anthropic.com/research/claude-black-hole-physics",
     "https://www.anthropic.com/threat-intelligence-report-september-2026",
     "https://www.apple.com/iphone-duo/",
@@ -4218,12 +4220,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Show & Ask HN",
-      "title": "Dark Mode for HN (Request)",
-      "url": "https://news.ycombinator.com/item?id=50856923"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Rust",
       "title": "Weft-Rust/Weft",
       "url": "https://github.com/Weft-Rust/Weft"
@@ -4275,6 +4271,12 @@
       "subcat": "Models & Datasets",
       "title": "OpenPhysics-Bench/openphysics-bench",
       "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Hacker News Picks",
+      "title": "Claude Conjectures",
+      "url": "https://news.ycombinator.com/item?id=50938868"
     }
   ]
 }

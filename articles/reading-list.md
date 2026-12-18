@@ -903,6 +903,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50857431
 - **Link:** https://openai.com/index/introducing-gpt-6-3-astra/
 
+**Added 2026-12-18**
+
+### [Claude Conjectures](https://www.anthropic.com/conjectures)
+- **Source:** www.anthropic.com | **Posted:** 2026-12-17 | **By:** acossta
+- **Community:** 563 points, 332 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50938868
+- **Link:** https://www.anthropic.com/conjectures
+
 
 ## Lobsters Picks
 
