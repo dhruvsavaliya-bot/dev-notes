@@ -1520,6 +1520,7 @@
     "https://github.com/nhovongoc0-max/meme-radar",
     "https://github.com/nightly-labs/openbot",
     "https://github.com/nihui/h3-ncnn-vulkan",
+    "https://github.com/ninjahawk/livenerf",
     "https://github.com/nirholas/cryptocurrency.cv",
     "https://github.com/noahdunnagan/mcopt",
     "https://github.com/noctalia-dev/noctalia-greeter",
@@ -4227,12 +4228,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Models & Datasets",
-      "title": "LouisGeist/MALiBU3D",
-      "url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Web & Frontend",
       "title": "biolend83/tubehaus",
       "url": "https://github.com/biolend83/tubehaus"
@@ -4284,6 +4279,12 @@
       "subcat": "Models & Datasets",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Other Cool Projects",
+      "title": "ninjahawk/livenerf",
+      "url": "https://github.com/ninjahawk/livenerf"
     }
   ]
 }

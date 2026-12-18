@@ -1627,6 +1627,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/AnkioTomas/moon
 
+**Added 2026-12-18**
+
+### [ninjahawk/livenerf](https://github.com/ninjahawk/livenerf)
+- **Stats:** 2,219 stars | 27 forks | 5 open issues
+- **Language:** Python | **Created:** 2026-09-22 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Benchmark for tracking model capability after release.
+- **Growth:** averaging ~25 stars/day since launch.
+- **Link:** https://github.com/ninjahawk/livenerf
+
 
 ## Web & Frontend
 
