@@ -1920,6 +1920,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~52 stars/day since launch.
 - **Link:** https://github.com/biolend83/tubehaus
 
+**Added 2026-12-18**
+
+### [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice)
+- **Stats:** 2,129 stars | 118 forks | 14 open issues
+- **Language:** Rust | **Created:** 2026-10-19 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Ely Office: offline-first desktop apps in Rust and GPUI
+- **Growth:** averaging ~35 stars/day since launch.
+- **Link:** https://github.com/ELY-Open-Source/ElyOffice
+
 
 ## Developer Tools
 

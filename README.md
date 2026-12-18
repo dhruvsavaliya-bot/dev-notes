@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3010 entries and counting** · Last updated: 2026-12-18
+**3011 entries and counting** · Last updated: 2026-12-18
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 617 |
+| [Trending Projects](trending-projects/projects.md) | 618 |
 | [AI / LLM Notes](ai/notes.md) | 618 |
 | [Reading List](articles/reading-list.md) | 615 |
 | [Coding Tips](coding-tips/tips.md) | 618 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-18** · *Web & Frontend* — [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice)
 - **2026-12-18** · *Models & Datasets* — [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
 - **2026-12-18** · *Lobsters Picks* — [The end of Anna's Archive](https://lobste.rs/s/mpr6jg/end_anna_s_archive)
 - **2026-12-18** · *Lobsters Picks* — [Using a Terminal Built in 1983 Showed Me systemd Is...](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me)
 - **2026-12-18** · *Other Cool Projects* — [ninjahawk/livenerf](https://github.com/ninjahawk/livenerf)
-- **2026-12-18** · *Models & Datasets* — [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
 
 ## How it works
 

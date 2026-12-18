@@ -911,6 +911,7 @@
     "https://github.com/Droid-Deck/DroidDeck",
     "https://github.com/DuarteSantos8/openGym",
     "https://github.com/EL4CTEO/fast-anything",
+    "https://github.com/ELY-Open-Source/ElyOffice",
     "https://github.com/Edge0-AI/Edge0",
     "https://github.com/Eglantine-Community/Eglantine",
     "https://github.com/EpicGames/lore",
@@ -4233,12 +4234,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Hacker News Picks",
-      "title": "Claude Conjectures",
-      "url": "https://news.ycombinator.com/item?id=50938868"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "AI & Machine Learning",
       "title": "andrew-babo/muse4ai",
       "url": "https://github.com/andrew-babo/muse4ai"
@@ -4290,6 +4285,12 @@
       "subcat": "Models & Datasets",
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Web & Frontend",
+      "title": "ELY-Open-Source/ElyOffice",
+      "url": "https://github.com/ELY-Open-Source/ElyOffice"
     }
   ]
 }
