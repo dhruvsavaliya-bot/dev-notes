@@ -1217,6 +1217,7 @@
     "https://github.com/benfred/py-spy",
     "https://github.com/bherbruck/solidcraft",
     "https://github.com/bikini/exploitarium",
+    "https://github.com/biolend83/tubehaus",
     "https://github.com/bizspring-open/BizSpring-Java-Mall",
     "https://github.com/bjarneo/flux",
     "https://github.com/bjarneo/ku",
@@ -4215,12 +4216,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Hacker News Picks",
-      "title": "GPT-6.3 Astra",
-      "url": "https://news.ycombinator.com/item?id=50857431"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Research Papers",
       "title": "One Concept, Three Vectors: How the Contrast Format...",
       "url": "http://arxiv.org/abs/2612.20485v1"
@@ -4272,6 +4267,12 @@
       "subcat": "Models & Datasets",
       "title": "LouisGeist/MALiBU3D",
       "url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Web & Frontend",
+      "title": "biolend83/tubehaus",
+      "url": "https://github.com/biolend83/tubehaus"
     }
   ]
 }

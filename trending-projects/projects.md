@@ -1890,6 +1890,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~48 stars/day since launch.
 - **Link:** https://github.com/mofan6/Moect
 
+**Added 2026-12-18**
+
+### [biolend83/tubehaus](https://github.com/biolend83/tubehaus)
+- **Stats:** 3,227 stars | 241 forks | 62 open issues
+- **Language:** JavaScript | **Created:** 2026-10-18 | **License:** AGPL-3.0
+- **Topics:** alternative-frontend, android, android-tv, compose-multiplatform, degoogle, docker
+- **What it is:** A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.
+- **Growth:** averaging ~52 stars/day since launch.
+- **Link:** https://github.com/biolend83/tubehaus
+
 
 ## Developer Tools
 
