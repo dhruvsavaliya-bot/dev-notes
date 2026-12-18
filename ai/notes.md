@@ -1890,6 +1890,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/LouisGeist/MALiBU3D
 
+**Added 2026-12-18**
+
+### [OpenPhysics-Bench/openphysics-bench](https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench)
+- **Stats:** 77 likes | 14,301 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-30
+- **Tags:** physics, quantum-information, benchmark, agents, harbor, open-problems
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench
+
 
 ## LLMs
 
