@@ -900,6 +900,7 @@
     "https://github.com/CoreyKaylor/diffbandit.nvim",
     "https://github.com/Covex-Code/covex-neuron",
     "https://github.com/CryptDB/cryptdb",
+    "https://github.com/Cyletix/CyIME",
     "https://github.com/DataDog/pup",
     "https://github.com/Dataherald/dataherald",
     "https://github.com/DavidHDev/canvas-ui",
@@ -4238,12 +4239,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "url": "https://news.ycombinator.com/item?id=50788058"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Lobsters Picks",
       "title": "Devine Lu Linvega - Computers in Amber | redev 2026",
       "url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"
@@ -4295,6 +4290,12 @@
       "subcat": "Hacker News Picks",
       "title": "Disappearing White Christmas",
       "url": "https://news.ycombinator.com/item?id=50874752"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Other Cool Projects",
+      "title": "Cyletix/CyIME",
+      "url": "https://github.com/Cyletix/CyIME"
     }
   ]
 }

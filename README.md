@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3013 entries and counting** · Last updated: 2026-12-18
+**3014 entries and counting** · Last updated: 2026-12-18
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 618 |
+| [Trending Projects](trending-projects/projects.md) | 619 |
 | [AI / LLM Notes](ai/notes.md) | 618 |
 | [Reading List](articles/reading-list.md) | 616 |
 | [Coding Tips](coding-tips/tips.md) | 619 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-18** · *Other Cool Projects* — [Cyletix/CyIME](https://github.com/Cyletix/CyIME)
 - **2026-12-18** · *Hacker News Picks* — [Disappearing White Christmas](https://news.ycombinator.com/item?id=50874752)
 - **2026-12-18** · *Lobsters Picks* — [Offpunk, an offline-first command-line browser](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line)
 - **2026-12-18** · *Web & Frontend* — [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice)
 - **2026-12-18** · *Models & Datasets* — [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
-- **2026-12-18** · *Lobsters Picks* — [The end of Anna's Archive](https://lobste.rs/s/mpr6jg/end_anna_s_archive)
 
 ## How it works
 

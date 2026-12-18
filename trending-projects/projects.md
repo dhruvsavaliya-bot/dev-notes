@@ -1637,6 +1637,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~25 stars/day since launch.
 - **Link:** https://github.com/ninjahawk/livenerf
 
+**Added 2026-12-18**
+
+### [Cyletix/CyIME](https://github.com/Cyletix/CyIME)
+- **Stats:** 3,332 stars | 183 forks | 438 open issues
+- **Language:** Kotlin | **Created:** 2026-09-22 | **License:** GPL-3.0
+- **Topics:** android-keyboard, chinese-input-method, cyime, ime, input-method, jetpack-compose
+- **What it is:** CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
+- **Growth:** averaging ~38 stars/day since launch.
+- **Link:** https://github.com/Cyletix/CyIME
+
 
 ## Web & Frontend
 
