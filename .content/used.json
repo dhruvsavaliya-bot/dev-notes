@@ -1875,6 +1875,7 @@
     "https://huggingface.co/Octen/Octen-WebGR-4B",
     "https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM",
     "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT",
+    "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/PrunaAI/P-H3-Image",
     "https://huggingface.co/Qwen/Qwen-Image-2.1",
     "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-AWQ",
@@ -4221,12 +4222,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Lobsters Picks",
-      "title": "Rewriting Paperback in Rust, mostly by hand",
-      "url": "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "AxiomicLabs/DCLM-X",
       "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X"
@@ -4278,6 +4273,12 @@
       "subcat": "AI & Machine Learning",
       "title": "andrew-babo/muse4ai",
       "url": "https://github.com/andrew-babo/muse4ai"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Models & Datasets",
+      "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
     }
   ]
 }

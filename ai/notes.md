@@ -1899,6 +1899,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench
 
+**Added 2026-12-18**
+
+### [OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF)
+- **Stats:** 690 likes | 7,720,794 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-04
+- **Tags:** gguf, uncensored, abliterated, qwen4, moe, llama.cpp
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
+
 
 ## LLMs
 
