@@ -954,6 +954,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~36 stars/day since launch.
 - **Link:** https://github.com/modem-dev/hunk
 
+**Added 2026-12-18**
+
+### [xikhar/papercraft](https://github.com/xikhar/papercraft)
+- **Stats:** 4,840 stars | 475 forks | 3 open issues
+- **Language:** JavaScript | **Created:** 2026-11-21 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
+- **Growth:** averaging ~179 stars/day since launch.
+- **Link:** https://github.com/xikhar/papercraft
+
 
 ## Other Cool Projects
 
