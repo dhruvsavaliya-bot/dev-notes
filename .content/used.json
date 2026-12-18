@@ -1662,6 +1662,7 @@
     "https://github.com/storytold/wordcraft",
     "https://github.com/strelov1/freehire",
     "https://github.com/sunny-glow/Auto-BenchMax",
+    "https://github.com/superultrainc/pods",
     "https://github.com/swamimalode07/rare-ui",
     "https://github.com/swoole/typephp",
     "https://github.com/synthetic-sciences/openscience",
@@ -4201,12 +4202,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Models & Datasets",
-      "title": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
-      "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "AI & Machine Learning",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky"
@@ -4258,6 +4253,12 @@
       "subcat": "Lobsters Picks",
       "title": "Faster Program Loading on Linux",
       "url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Rust",
+      "title": "superultrainc/pods",
+      "url": "https://github.com/superultrainc/pods"
     }
   ]
 }

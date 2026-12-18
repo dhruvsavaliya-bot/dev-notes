@@ -434,6 +434,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust
 - **Link:** https://gendx.dev/blog/2026/12/14/ascii-validation.html
 
+**Added 2026-12-18**
+
+### [superultrainc/pods](https://github.com/superultrainc/pods)
+- **Stats:** 435 stars | 17 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-11-27 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~20 stars/day since launch.
+- **Link:** https://github.com/superultrainc/pods
+
 
 ## Go
 
