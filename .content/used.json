@@ -1119,6 +1119,7 @@
     "https://github.com/Vincentwei1021/video-shotcraft",
     "https://github.com/Waishnav/devspace",
     "https://github.com/WeblateOrg/weblate",
+    "https://github.com/Weft-Rust/Weft",
     "https://github.com/WhiteBr1ck/agy-powertools",
     "https://github.com/WhiteDNS/WhiteVPN-Desktop",
     "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
@@ -4207,12 +4208,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "AI & Machine Learning",
-      "title": "gitroomhq/postiz-agent",
-      "url": "https://github.com/gitroomhq/postiz-agent"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is Hacker News getting slower?",
       "url": "https://news.ycombinator.com/item?id=50910683"
@@ -4264,6 +4259,12 @@
       "subcat": "Show & Ask HN",
       "title": "Dark Mode for HN (Request)",
       "url": "https://news.ycombinator.com/item?id=50856923"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Rust",
+      "title": "Weft-Rust/Weft",
+      "url": "https://github.com/Weft-Rust/Weft"
     }
   ]
 }

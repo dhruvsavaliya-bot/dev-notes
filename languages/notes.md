@@ -444,6 +444,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~20 stars/day since launch.
 - **Link:** https://github.com/superultrainc/pods
 
+**Added 2026-12-18**
+
+### [Weft-Rust/Weft](https://github.com/Weft-Rust/Weft)
+- **Stats:** 410 stars | 41 forks | 25 open issues
+- **Language:** Rust | **Created:** 2026-10-29 | **License:** MPL-2.0
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/Weft-Rust/Weft
+
 
 ## Go
 
