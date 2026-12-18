@@ -912,6 +912,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50938868
 - **Link:** https://www.anthropic.com/conjectures
 
+**Added 2026-12-18**
+
+### [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
+- **Source:** www.adriankrebs.ch | **Posted:** 2026-12-13 | **By:** hubraumhugo
+- **Community:** 484 points, 303 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50874752
+- **Link:** https://www.adriankrebs.ch/blog/white-christmas/
+
 
 ## Lobsters Picks
 
