@@ -921,6 +921,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50874752
 - **Link:** https://www.adriankrebs.ch/blog/white-christmas/
 
+**Added 2026-12-18**
+
+### [Farewell](https://github.com/p-e-w/heretic/issues/601)
+- **Source:** github.com | **Posted:** 2026-11-28 | **By:** nolist_policy
+- **Community:** 1183 points, 463 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50676672
+- **Link:** https://github.com/p-e-w/heretic/issues/601
+
 
 ## Lobsters Picks
 

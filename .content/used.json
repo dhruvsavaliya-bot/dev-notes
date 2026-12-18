@@ -1563,6 +1563,7 @@
     "https://github.com/oso95/scroll-world",
     "https://github.com/outsourc-e/hermes-workspace",
     "https://github.com/oxydizer/rediwm",
+    "https://github.com/p-e-w/heretic/issues/601",
     "https://github.com/p1neappleXpress/OpenFlux",
     "https://github.com/pablostanley/yoinks",
     "https://github.com/paipiange/nvzhuang",
@@ -3605,6 +3606,7 @@
     "https://news.ycombinator.com/item?id=50667726",
     "https://news.ycombinator.com/item?id=50669673",
     "https://news.ycombinator.com/item?id=50670443",
+    "https://news.ycombinator.com/item?id=50676672",
     "https://news.ycombinator.com/item?id=50677091",
     "https://news.ycombinator.com/item?id=50678901",
     "https://news.ycombinator.com/item?id=50678938",
@@ -4240,12 +4242,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Models & Datasets",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Other Cool Projects",
       "title": "ninjahawk/livenerf",
       "url": "https://github.com/ninjahawk/livenerf"
@@ -4297,6 +4293,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about...",
       "url": "https://news.ycombinator.com/item?id=50933107"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Hacker News Picks",
+      "title": "Farewell",
+      "url": "https://news.ycombinator.com/item?id=50676672"
     }
   ]
 }
