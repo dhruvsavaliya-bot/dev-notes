@@ -3641,6 +3641,7 @@
     "https://news.ycombinator.com/item?id=50750642",
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
+    "https://news.ycombinator.com/item?id=50765213",
     "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50774390",
     "https://news.ycombinator.com/item?id=50776982",
@@ -3838,6 +3839,7 @@
     "https://runarcn.no/android-to-linux/",
     "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
     "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+    "https://rust.facepunch.com/news/skin-deep#RustEngine",
     "https://sable.moe/en/blog/link-previews-and-you/",
     "https://sael.net/flatpack/",
     "https://sam.gov/workspace/contract/opp/8948e8601e964c6aba9c801eee16b1be/view",
@@ -4244,12 +4246,6 @@
     {
       "date": "2026-12-18",
       "subcat": "Lobsters Picks",
-      "title": "Using a Terminal Built in 1983 Showed Me systemd Is...",
-      "url": "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me"
-    },
-    {
-      "date": "2026-12-18",
-      "subcat": "Lobsters Picks",
       "title": "The end of Anna's Archive",
       "url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive"
     },
@@ -4300,6 +4296,12 @@
       "subcat": "AI & Machine Learning",
       "title": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "C#",
+      "title": "Rust (game) is being rewritten in C#",
+      "url": "https://news.ycombinator.com/item?id=50765213"
     }
   ]
 }

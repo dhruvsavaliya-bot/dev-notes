@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3017 entries and counting** · Last updated: 2026-12-18
+**3018 entries and counting** · Last updated: 2026-12-19
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 618 |
 | [Reading List](articles/reading-list.md) | 617 |
 | [Coding Tips](coding-tips/tips.md) | 620 |
-| [Language Notes](languages/notes.md) | 542 |
+| [Language Notes](languages/notes.md) | 543 |
 
 ## Latest additions
 
+- **2026-12-19** · *C#* — [Rust (game) is being rewritten in C#](https://news.ycombinator.com/item?id=50765213)
 - **2026-12-18** · *AI & Machine Learning* — [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
 - **2026-12-18** · *Hacker News Picks* — [Farewell](https://news.ycombinator.com/item?id=50676672)
 - **2026-12-18** · *Show & Ask HN* — [Tell HN: Opus5.5 safeguards trigger when asking about...](https://news.ycombinator.com/item?id=50933107)
 - **2026-12-18** · *Other Cool Projects* — [Cyletix/CyIME](https://github.com/Cyletix/CyIME)
-- **2026-12-18** · *Hacker News Picks* — [Disappearing White Christmas](https://news.ycombinator.com/item?id=50874752)
 
 ## How it works
 

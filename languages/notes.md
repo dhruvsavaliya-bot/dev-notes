@@ -1218,6 +1218,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~42 stars/day since launch.
 - **Link:** https://github.com/ahwootech/BRUTAL
 
+**Added 2026-12-19**
+
+### [Rust (game) is being rewritten in C#](https://rust.facepunch.com/news/skin-deep#RustEngine)
+- **Source:** rust.facepunch.com | **Posted:** 2026-12-04 | **By:** flykespice
+- **Community:** 155 points, 220 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50765213
+- **Link:** https://rust.facepunch.com/news/skin-deep#RustEngine
+
 
 ## Swift
 
