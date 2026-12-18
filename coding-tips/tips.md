@@ -502,6 +502,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me
 - **Link:** https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information
 
+**Added 2026-12-18**
+
+### [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
+- **Source:** offpunk.net | **Posted:** 2026-12-17 | **By:** sloanelybutsurely
+- **Community:** 39 score, 8 comments on Lobsters
+- **Tags:** browsers
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line
+- **Link:** https://offpunk.net/index.html
+
 
 ## Show & Ask HN
 

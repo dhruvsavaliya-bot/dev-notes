@@ -2585,6 +2585,7 @@
     "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary",
     "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
+    "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
     "https://lobste.rs/s/qcgjpu/kolibri_sovereign_open_weight_model",
     "https://lobste.rs/s/qi1bxu/tinygo_0_42_recover_is_real",
     "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort",
@@ -3726,6 +3727,7 @@
     "https://nypost.com/2026/10/24/business/google-illegally-tore-down-250k-trees-for-finland-data-center-infuriating-locals-report/",
     "https://obscura.com/#faq-technical",
     "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/",
+    "https://offpunk.net/index.html",
     "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
     "https://ohhfishal.net/Posts/claude",
     "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/",
@@ -4234,12 +4236,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "AI & Machine Learning",
-      "title": "andrew-babo/muse4ai",
-      "url": "https://github.com/andrew-babo/muse4ai"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Models & Datasets",
       "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
@@ -4291,6 +4287,12 @@
       "subcat": "Web & Frontend",
       "title": "ELY-Open-Source/ElyOffice",
       "url": "https://github.com/ELY-Open-Source/ElyOffice"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Lobsters Picks",
+      "title": "Offpunk, an offline-first command-line browser",
+      "url": "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line"
     }
   ]
 }
