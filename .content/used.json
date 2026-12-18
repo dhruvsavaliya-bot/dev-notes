@@ -196,6 +196,7 @@
     "http://arxiv.org/abs/2612.08284v1",
     "http://arxiv.org/abs/2612.14013v1",
     "http://arxiv.org/abs/2612.14015v1",
+    "http://arxiv.org/abs/2612.20485v1",
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
@@ -4204,12 +4205,6 @@
   "recent": [
     {
       "date": "2026-12-17",
-      "subcat": "Lobsters Picks",
-      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
-      "url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five"
-    },
-    {
-      "date": "2026-12-17",
       "subcat": "Models & Datasets",
       "title": "sensenova/SenseNova-Realita-V1.0",
       "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
@@ -4261,6 +4256,12 @@
       "subcat": "Hacker News Picks",
       "title": "GPT-6.3 Astra",
       "url": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Research Papers",
+      "title": "One Concept, Three Vectors: How the Contrast Format...",
+      "url": "http://arxiv.org/abs/2612.20485v1"
     }
   ]
 }

@@ -794,6 +794,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.07778v2
 
+**Added 2026-12-18**
+
+### [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](http://arxiv.org/abs/2612.20485v1)
+- **Authors:** Shuhe Wang, Yulia Otmakhova, Jey Han Lau, Eduard Hovy
+- **Published:** 2026-12-13 | **Primary category:** cs.CL
+- **Categories:** cs.CL, cs.AI
+- **Abstract:** A steering vector is as good as the contrastive prompts it is constructed from, but how those prompts are designed is rarely treated as a choice in its own right. We compare three contrast formats on the same source-target concept pairs: multiple-choice questions (MCQ), which varies a committed answer label; the Hangman format, which varies a list of related words; and Winograd-style contrasts, which we introduce, where the two prompts differ only in one event-structural variable such as the age...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.20485v1
+
 
 ## Models & Datasets
 
