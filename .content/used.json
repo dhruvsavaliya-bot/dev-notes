@@ -3647,6 +3647,7 @@
     "https://news.ycombinator.com/item?id=50854831",
     "https://news.ycombinator.com/item?id=50854844",
     "https://news.ycombinator.com/item?id=50855370",
+    "https://news.ycombinator.com/item?id=50856923",
     "https://news.ycombinator.com/item?id=50857431",
     "https://news.ycombinator.com/item?id=50859956",
     "https://news.ycombinator.com/item?id=50861722",
@@ -4206,12 +4207,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Models & Datasets",
-      "title": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "AI & Machine Learning",
       "title": "gitroomhq/postiz-agent",
       "url": "https://github.com/gitroomhq/postiz-agent"
@@ -4263,6 +4258,12 @@
       "subcat": "Other Cool Projects",
       "title": "AnkioTomas/moon",
       "url": "https://github.com/AnkioTomas/moon"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Show & Ask HN",
+      "title": "Dark Mode for HN (Request)",
+      "url": "https://news.ycombinator.com/item?id=50856923"
     }
   ]
 }

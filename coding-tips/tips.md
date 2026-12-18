@@ -1767,6 +1767,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50910683
 - **Link:** https://news.ycombinator.com/item?id=50910683
 
+**Added 2026-12-18**
+
+### [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-11 | **By:** jeomon
+- **Community:** 273 points, 144 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50856923
+- **Link:** https://news.ycombinator.com/item?id=50856923
+
 
 ## Productivity
 
