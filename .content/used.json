@@ -3666,6 +3666,7 @@
     "https://news.ycombinator.com/item?id=50880426",
     "https://news.ycombinator.com/item?id=50883318",
     "https://news.ycombinator.com/item?id=50890747",
+    "https://news.ycombinator.com/item?id=50905886",
     "https://news.ycombinator.com/item?id=50906074",
     "https://news.ycombinator.com/item?id=50906571",
     "https://news.ycombinator.com/item?id=50906969",
@@ -4216,12 +4217,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Research Papers",
-      "title": "One Concept, Three Vectors: How the Contrast Format...",
-      "url": "http://arxiv.org/abs/2612.20485v1"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Other Cool Projects",
       "title": "AnkioTomas/moon",
       "url": "https://github.com/AnkioTomas/moon"
@@ -4273,6 +4268,12 @@
       "subcat": "Web & Frontend",
       "title": "biolend83/tubehaus",
       "url": "https://github.com/biolend83/tubehaus"
+    },
+    {
+      "date": "2026-12-18",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Dedalus Machines  Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886"
     }
   ]
 }

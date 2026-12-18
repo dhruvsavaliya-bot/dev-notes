@@ -1785,6 +1785,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50656036
 - **Link:** https://michidk.github.io/sidebyside/
 
+**Added 2026-12-18**
+
+### [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-15 | **By:** windsor
+- **Community:** 129 points, 62 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50905886
+- **Link:** https://news.ycombinator.com/item?id=50905886
+
 
 ## Productivity
 
