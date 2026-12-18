@@ -974,6 +974,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~60 stars/day since launch.
 - **Link:** https://github.com/andrew-babo/muse4ai
 
+**Added 2026-12-18**
+
+### [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
+- **Stats:** 3,191 stars | 244 forks | 6 open issues
+- **Language:** JavaScript | **Created:** 2026-12-04 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** An Agent Skill for making pixel art games and animations
+- **Growth:** averaging ~227 stars/day since launch.
+- **Link:** https://github.com/xikhar/pixelcore
+
 
 ## Other Cool Projects
 
