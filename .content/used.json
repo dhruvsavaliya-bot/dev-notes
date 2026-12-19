@@ -3710,6 +3710,7 @@
     "https://news.ycombinator.com/item?id=50857431",
     "https://news.ycombinator.com/item?id=50859956",
     "https://news.ycombinator.com/item?id=50861722",
+    "https://news.ycombinator.com/item?id=50865101",
     "https://news.ycombinator.com/item?id=50865651",
     "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=50872798",
@@ -3754,6 +3755,7 @@
     "https://nitter.click/AikidoSecurity/status/2113759110625906950?__galadriel=lPmlGl9id4oAd5UeBwMhlYKArHyr6lR2IDGujPwB5HV2kQ1aLoPWFd5A9sGuzNcmrp8fUso8qygmHcKTDZ8MNHWqQ3bDJcycV87xp_0VypzQLYj6O_RRHlZuQqj33oASGY2YLSoAiMjeOZN40h7Stf8AG7DPrGZbAPVKUXy36HoMudRbvwF3_r2uYNmfJMhpKzywQDM6Ab8",
     "https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html",
     "https://nnethercote.github.io/2026/11/04/how-to-speed-up-the-rust-compiler-in-november-2026.html",
+    "https://no-slop-ui.dev/",
     "https://nochan.net/b/Internet-Crap/20260606-How-To-Block-Some-Of-The-Bots/",
     "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
     "https://nodejsdesignpatterns.com/blog/whats-new-in-nodejs-27/",
@@ -4283,12 +4285,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Lobsters Picks",
-      "title": "I Already Had OpenSSH",
-      "url": "https://lobste.rs/s/ag8brs/i_already_had_openssh"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Models & Datasets",
       "title": "tiagozip/bilibili",
       "url": "https://huggingface.co/datasets/tiagozip/bilibili"
@@ -4340,6 +4336,12 @@
       "subcat": "Go",
       "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
       "url": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Hacker News Picks",
+      "title": "Show HN: No Slop UI",
+      "url": "https://news.ycombinator.com/item?id=50865101"
     }
   ]
 }

@@ -930,6 +930,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50676672
 - **Link:** https://github.com/p-e-w/heretic/issues/601
 
+**Added 2026-12-20**
+
+### [Show HN: No Slop UI](https://no-slop-ui.dev/)
+- **Source:** no-slop-ui.dev | **Posted:** 2026-12-12 | **By:** LeoStehlik
+- **Community:** 221 points, 146 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50865101
+- **Link:** https://no-slop-ui.dev/
+
 
 ## Lobsters Picks
 
