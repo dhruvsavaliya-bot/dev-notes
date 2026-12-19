@@ -994,6 +994,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~22 stars/day since launch.
 - **Link:** https://github.com/StartLuxLabs/StartLux-Decision
 
+**Added 2026-12-19**
+
+### [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd)
+- **Stats:** 2,699 stars | 232 forks | 13 open issues
+- **Language:** Python | **Created:** 2026-06-24 | **License:** MIT
+- **Topics:** mcts-rl, meta-agents, meta-optimization, runtime-supervision, tree-rl, workflow-automation
+- **What it is:** A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run. Couples agent and environments in a copy-on-write fork ~5x faster than docker commit, with ~95% KV-cache reuse on replay. Framework built for meta-agents to supervise, optimize, and train other agents
+- **Growth:** averaging ~15 stars/day since launch.
+- **Link:** https://github.com/shepherd-agents/shepherd
+
 
 ## Other Cool Projects
 

@@ -1643,6 +1643,7 @@
     "https://github.com/shanselman/gputaskman",
     "https://github.com/shaobeichen/dsh-pocket",
     "https://github.com/shellhub-io/shellhub",
+    "https://github.com/shepherd-agents/shepherd",
     "https://github.com/sheprd-labs/sheprd",
     "https://github.com/shihabal3amri/DiPlay",
     "https://github.com/shilapi/xcertplay",
@@ -4254,12 +4255,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about...",
-      "url": "https://news.ycombinator.com/item?id=50933107"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "Hacker News Picks",
       "title": "Farewell",
       "url": "https://news.ycombinator.com/item?id=50676672"
@@ -4311,6 +4306,12 @@
       "subcat": "Models & Datasets",
       "title": "nex-agi/Nex-N3-266B-Base-PretrainData",
       "url": "https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "AI & Machine Learning",
+      "title": "shepherd-agents/shepherd",
+      "url": "https://github.com/shepherd-agents/shepherd"
     }
   ]
 }
