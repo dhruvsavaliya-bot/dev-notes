@@ -1024,6 +1024,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~90 stars/day since launch.
 - **Link:** https://github.com/s1dashu/quiet-md
 
+**Added 2026-12-19**
+
+### [alexknowshtml/api2cli](https://github.com/alexknowshtml/api2cli)
+- **Stats:** 457 stars | 20 forks | 0 open issues
+- **Language:** N/A | **Created:** 2026-02-19 | **License:** MIT
+- **Topics:** ai-agent, api, claude-code, cli-generator, commander-js, nodejs
+- **What it is:** Audience-aware CLI patterns for Node.js + Commander.js. Build CLIs for humans, AI agents, or both.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/alexknowshtml/api2cli
+
 
 ## Other Cool Projects
 

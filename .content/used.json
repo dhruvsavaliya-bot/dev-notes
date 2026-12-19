@@ -1176,6 +1176,7 @@
     "https://github.com/alchaincyf/huashu-motion",
     "https://github.com/aleixrodriala/newtube",
     "https://github.com/alexgaoth/awesome-reverse-engineered",
+    "https://github.com/alexknowshtml/api2cli",
     "https://github.com/alexrlocke/neorex",
     "https://github.com/aliyun/ai-agent-handbook",
     "https://github.com/amagine-ai/Amagine3D",
@@ -4278,12 +4279,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Lobsters Picks",
-      "title": "macOS securityd hands the System keychain master key...",
-      "url": "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Research Papers",
       "title": "DeFormer: Latent-Based Music Source Separation Beyond...",
       "url": "http://arxiv.org/abs/2612.27220v1"
@@ -4335,6 +4330,12 @@
       "subcat": "AI Engineering",
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "AI & Machine Learning",
+      "title": "alexknowshtml/api2cli",
+      "url": "https://github.com/alexknowshtml/api2cli"
     }
   ]
 }
