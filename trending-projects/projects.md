@@ -1004,6 +1004,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~15 stars/day since launch.
 - **Link:** https://github.com/shepherd-agents/shepherd
 
+**Added 2026-12-19**
+
+### [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill)
+- **Stats:** 2,542 stars | 234 forks | 0 open issues
+- **Language:** N/A | **Created:** 2026-01-15 | **License:** NOASSERTION
+- **Topics:** agent-skills, best-practices, claude-code, claude-skills, devops, infrastructure-as-code
+- **What it is:** Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/antonbabenko/terraform-skill
+
 
 ## Other Cool Projects
 
