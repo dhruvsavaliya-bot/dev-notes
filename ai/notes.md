@@ -1936,6 +1936,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
 
+**Added 2026-12-19**
+
+### [nex-agi/Nex-N3-266B-Base-PretrainData](https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData)
+- **Stats:** 267 likes | 5,950 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-06
+- **Tags:** pretraining, reasoning, long-cot, math, code-repo-list, parquet
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData
+
 
 ## LLMs
 
