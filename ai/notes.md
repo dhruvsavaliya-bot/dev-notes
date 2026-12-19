@@ -2077,6 +2077,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** My job as a software engineer has changed drastically over the last five years.   I feel that the...
 - **Link:** https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j
 
+**Added 2026-12-19**
+
+### [The Keynote Had Me at Hello](https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk)
+- **Author:** Earl Grey | **Published:** Dec 13 | **Read time:** 9 min
+- **Community:** 81 reactions, 65 comments -- a top post in #ai
+- **Tags:** ai, google, agents, discuss
+- **Summary:** DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest...
+- **Link:** https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk
+
 
 ## Machine Learning
 
