@@ -3716,6 +3716,7 @@
     "https://news.ycombinator.com/item?id=50865651",
     "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=50872798",
+    "https://news.ycombinator.com/item?id=50873078",
     "https://news.ycombinator.com/item?id=50874752",
     "https://news.ycombinator.com/item?id=50876124",
     "https://news.ycombinator.com/item?id=50880426",
@@ -3879,6 +3880,7 @@
     "https://rust.facepunch.com/news/skin-deep#RustEngine",
     "https://sable.moe/en/blog/link-previews-and-you/",
     "https://sael.net/flatpack/",
+    "https://safe-c-project.github.io/",
     "https://sam.gov/workspace/contract/opp/8948e8601e964c6aba9c801eee16b1be/view",
     "https://sandstorm.org/news/2023-12-05-osm-on-sandstorm",
     "https://savedotorg.org/",
@@ -4287,12 +4289,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Lobsters Picks",
-      "title": "I think City Wikis could make the internet kinda fun...",
-      "url": "https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "AI & Machine Learning",
       "title": "s1dashu/quiet-md",
       "url": "https://github.com/s1dashu/quiet-md"
@@ -4344,6 +4340,12 @@
       "subcat": "Lobsters Picks",
       "title": "byhand.website",
       "url": "https://lobste.rs/s/vm4z4s/byhand_website"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "C++",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://news.ycombinator.com/item?id=50873078"
     }
   ]
 }

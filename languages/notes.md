@@ -1140,6 +1140,15 @@ Top community posts, organized by programming language.
 - **Summary:** Hi everyone!! 👋  I'm Anmol Akhouri, I'm 13 years old, and today I want to tell you something that is...
 - **Link:** https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3
 
+**Added 2026-12-20**
+
+### [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
+- **Source:** safe-c-project.github.io | **Posted:** 2026-12-13 | **By:** rurban
+- **Community:** 355 points, 296 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50873078
+- **Link:** https://safe-c-project.github.io/
+
 
 ## Elixir
 
