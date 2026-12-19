@@ -2602,6 +2602,7 @@
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
     "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
     "https://lobste.rs/s/qcgjpu/kolibri_sovereign_open_weight_model",
+    "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain",
     "https://lobste.rs/s/qi1bxu/tinygo_0_42_recover_is_real",
     "https://lobste.rs/s/qi2lni/c_quicksort_faster_than_std_sort",
     "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
@@ -3874,6 +3875,7 @@
     "https://sebsite.pw/w/20261009-strtod.html",
     "https://seg6.space/underlay/",
     "https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace",
+    "https://seriot.ch/security/macos_securityd_system.html",
     "https://servo.org/blog/2026/11/05/september-in-servo/",
     "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
     "https://sethmlarson.dev/when-str-lower-is-a-security-vulnerability",
@@ -4263,12 +4265,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Lobsters Picks",
-      "title": "8 years with Gleam",
-      "url": "https://lobste.rs/s/rhejhq/8_years_with_gleam"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "AI & Machine Learning",
       "title": "StartLuxLabs/StartLux-Decision",
       "url": "https://github.com/StartLuxLabs/StartLux-Decision"
@@ -4320,6 +4316,12 @@
       "subcat": "AI & Machine Learning",
       "title": "antonbabenko/terraform-skill",
       "url": "https://github.com/antonbabenko/terraform-skill"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Lobsters Picks",
+      "title": "macOS securityd hands the System keychain master key...",
+      "url": "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"
     }
   ]
 }

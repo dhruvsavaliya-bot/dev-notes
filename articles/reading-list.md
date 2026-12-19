@@ -1941,6 +1941,16 @@ Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having addition
 - **Discussion:** https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle
 - **Link:** https://modulovalue.com/blog/bugs-in-a-verified-parser/
 
+**Added 2026-12-19**
+
+### [macOS securityd hands the System keychain master key to any process](https://seriot.ch/security/macos_securityd_system.html)
+- **Source:** seriot.ch | **Posted:** 2026-12-17 | **By:** videah
+- **Community:** 41 score, 4 comments on Lobsters
+- **Tags:** mac, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain
+- **Link:** https://seriot.ch/security/macos_securityd_system.html
+
 
 ## Security
 
