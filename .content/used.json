@@ -1806,6 +1806,7 @@
     "https://global.fujitsu/en-global/pr/news/2026/09/14-02",
     "https://go.dev/blog/17years",
     "https://go.dev/blog/emudhra-incident",
+    "https://go.dev/blog/go-256ecc-pqc",
     "https://go.dev/blog/goroutine-leak-profiles",
     "https://go.dev/blog/http-connection-reuse",
     "https://go.dev/blog/interactive-refactoring",
@@ -2645,6 +2646,7 @@
     "https://lobste.rs/s/spv7tb/rationale_for_filtering_llm_usage_links",
     "https://lobste.rs/s/sqftld/next_gen_borrow_checker_drop_replacement",
     "https://lobste.rs/s/srb0dp/marginalia_search_money_c_rust_ai_stuff",
+    "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography",
     "https://lobste.rs/s/sxlf4a/goodbye_google",
     "https://lobste.rs/s/ta2ojd/letter_from_machine_learning_engineer",
     "https://lobste.rs/s/tfjoxv/actual_budget",
@@ -4281,12 +4283,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "TypeScript",
-      "title": "Building a theorem prover in pure TypeScript Types...",
-      "url": "https://news.ycombinator.com/item?id=50802686"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Lobsters Picks",
       "title": "I Already Had OpenSSH",
       "url": "https://lobste.rs/s/ag8brs/i_already_had_openssh"
@@ -4338,6 +4334,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://news.ycombinator.com/item?id=50838363"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Go",
+      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "url": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
     }
   ]
 }

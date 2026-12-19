@@ -596,6 +596,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~25 stars/day since launch.
 - **Link:** https://github.com/unreallabsai/unreal-agent
 
+**Added 2026-12-20**
+
+### [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc)
+- **Source:** go.dev | **Posted:** 2026-12-17 | **By:** alurm
+- **Community:** 22 score, 0 comments on Lobsters
+- **Tags:** cryptography, go
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography
+- **Link:** https://go.dev/blog/go-256ecc-pqc
+
 
 ## PHP
 
