@@ -532,6 +532,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet
 - **Link:** https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
 
+**Added 2026-12-20**
+
+### [byhand.website](https://byhand.website/)
+- **Source:** byhand.website | **Posted:** 2026-12-18 | **By:** FedericoSchonborn
+- **Community:** 16 score, 2 comments on Lobsters
+- **Tags:** web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vm4z4s/byhand_website
+- **Link:** https://byhand.website/
+
 
 ## Show & Ask HN
 

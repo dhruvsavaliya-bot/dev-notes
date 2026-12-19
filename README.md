@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3044 entries and counting** · Last updated: 2026-12-20
+**3045 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 625 |
 | [AI / LLM Notes](ai/notes.md) | 624 |
 | [Reading List](articles/reading-list.md) | 624 |
-| [Coding Tips](coding-tips/tips.md) | 624 |
+| [Coding Tips](coding-tips/tips.md) | 625 |
 | [Language Notes](languages/notes.md) | 547 |
 
 ## Latest additions
 
+- **2026-12-20** · *Lobsters Picks* — [byhand.website](https://lobste.rs/s/vm4z4s/byhand_website)
 - **2026-12-20** · *Hacker News Picks* — [Show HN: No Slop UI](https://news.ycombinator.com/item?id=50865101)
 - **2026-12-20** · *Go* — [Go, 256-bit ECC, and Post-Quantum Cryptography](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography)
 - **2026-12-20** · *Show & Ask HN* — [Show HN: I built a retro game console for my kids](https://news.ycombinator.com/item?id=50838363)
 - **2026-12-19** · *AI & Machine Learning* — [alexknowshtml/api2cli](https://github.com/alexknowshtml/api2cli)
-- **2026-12-19** · *AI Engineering* — [The Keynote Had Me at Hello](https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk)
 
 ## How it works
 

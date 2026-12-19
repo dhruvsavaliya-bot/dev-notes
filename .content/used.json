@@ -395,6 +395,7 @@
     "https://burntsushi.net/jiff/",
     "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/",
     "https://bw.swerdlow.dev/report",
+    "https://byhand.website/",
     "https://cachebag.sh/journal/palindrome/",
     "https://cacm.acm.org/opinion/now-is-the-time-to-give-llms-access-to-the-acm-digital-library/",
     "https://cactuscompute.com/needle",
@@ -2688,6 +2689,7 @@
     "https://lobste.rs/s/vjmn84/decoherence_trap_when_ai_slop_drowns_out",
     "https://lobste.rs/s/vldbcn/signal_is_serious_about_protecting_your",
     "https://lobste.rs/s/vlywx2/my_experience_writing_automated_tests",
+    "https://lobste.rs/s/vm4z4s/byhand_website",
     "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680",
     "https://lobste.rs/s/vtjjbc/what_s_new_node_js_27",
     "https://lobste.rs/s/vulvk7/wild_version_0_11_0_released",
@@ -4285,12 +4287,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Models & Datasets",
-      "title": "tiagozip/bilibili",
-      "url": "https://huggingface.co/datasets/tiagozip/bilibili"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Lobsters Picks",
       "title": "I think City Wikis could make the internet kinda fun...",
       "url": "https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet"
@@ -4342,6 +4338,12 @@
       "subcat": "Hacker News Picks",
       "title": "Show HN: No Slop UI",
       "url": "https://news.ycombinator.com/item?id=50865101"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Lobsters Picks",
+      "title": "byhand.website",
+      "url": "https://lobste.rs/s/vm4z4s/byhand_website"
     }
   ]
 }
