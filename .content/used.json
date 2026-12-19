@@ -2203,6 +2203,7 @@
     "https://indigene.app/",
     "https://isometricsf.com/",
     "https://it-notes.dragas.net/2026/11/17/beyond-linux-a-journey-through-the-open-source-ecosystem/",
+    "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
     "https://itsallaboutthebit.com/i-am-sorry-but-you-still-have-to-think/",
     "https://j11g.com/the-mythical-man-month-in-the-age-of-ai",
     "https://jack.cab/blog/siterate.html",
@@ -2364,6 +2365,7 @@
     "https://lobste.rs/s/aasanp/reverts_will_continue_until_morale",
     "https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for",
     "https://lobste.rs/s/ad5vwg/radicle_disclosure_vulnerability",
+    "https://lobste.rs/s/ag8brs/i_already_had_openssh",
     "https://lobste.rs/s/al3yyf/this_week_s_node2shell_brotli",
     "https://lobste.rs/s/alijyg/faster_easter_date_function",
     "https://lobste.rs/s/and6ld/freebsd_status_report_2023_q2",
@@ -4268,12 +4270,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Models & Datasets",
-      "title": "nex-agi/Nex-N3-266B-Base-PretrainData",
-      "url": "https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "AI & Machine Learning",
       "title": "shepherd-agents/shepherd",
       "url": "https://github.com/shepherd-agents/shepherd"
@@ -4325,6 +4321,12 @@
       "subcat": "TypeScript",
       "title": "Building a theorem prover in pure TypeScript Types...",
       "url": "https://news.ycombinator.com/item?id=50802686"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Lobsters Picks",
+      "title": "I Already Had OpenSSH",
+      "url": "https://lobste.rs/s/ag8brs/i_already_had_openssh"
     }
   ]
 }

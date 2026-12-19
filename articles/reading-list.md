@@ -1951,6 +1951,16 @@ Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having addition
 - **Discussion:** https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain
 - **Link:** https://seriot.ch/security/macos_securityd_system.html
 
+**Added 2026-12-19**
+
+### [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
+- **Source:** it-notes.dragas.net | **Posted:** 2026-12-15 | **By:** diktomat
+- **Community:** 48 score, 9 comments on Lobsters
+- **Tags:** devops
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ag8brs/i_already_had_openssh
+- **Link:** https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/
+
 
 ## Security
 
