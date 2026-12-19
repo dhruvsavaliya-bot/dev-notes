@@ -1014,6 +1014,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/antonbabenko/terraform-skill
 
+**Added 2026-12-19**
+
+### [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md)
+- **Stats:** 4,335 stars | 367 forks | 103 open issues
+- **Language:** Rust | **Created:** 2026-11-01 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.
+- **Growth:** averaging ~90 stars/day since launch.
+- **Link:** https://github.com/s1dashu/quiet-md
+
 
 ## Other Cool Projects
 

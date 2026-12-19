@@ -1629,6 +1629,7 @@
     "https://github.com/rushiranpise/morphe-patches",
     "https://github.com/rust-lang/rust/blob/main/tests/ui/parser/bastion-of-the-turbofish.rs",
     "https://github.com/s1dashu/ip-as-logo-skill",
+    "https://github.com/s1dashu/quiet-md",
     "https://github.com/saadkamal/opensky",
     "https://github.com/safijari/openpuck",
     "https://github.com/samuelit0davila/fifa-street-pc-port",
@@ -4273,12 +4274,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Lobsters Picks",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Models & Datasets",
       "title": "fidel1234/Krea2",
       "url": "https://huggingface.co/fidel1234/Krea2"
@@ -4330,6 +4325,12 @@
       "subcat": "Lobsters Picks",
       "title": "I think City Wikis could make the internet kinda fun...",
       "url": "https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "AI & Machine Learning",
+      "title": "s1dashu/quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md"
     }
   ]
 }
