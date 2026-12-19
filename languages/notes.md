@@ -1014,6 +1014,15 @@ Top community posts, organized by programming language.
 - **Summary:** This is part one of the project.  In this new era of AI, I confess that sometimes I don't feel like...
 - **Link:** https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip
 
+**Added 2026-12-19**
+
+### [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis)
+- **Source:** github.com | **Posted:** 2026-12-08 | **By:** FrickHazard
+- **Community:** 86 points, 34 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50802686
+- **Link:** https://github.com/FrickHazard/typescript-riemann-hypothesis
+
 
 ## C++
 
