@@ -1931,6 +1931,16 @@ Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having addition
 - **Discussion:** https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november
 - **Link:** https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/
 
+**Added 2026-12-19**
+
+### [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- **Source:** modulovalue.com | **Posted:** 2026-12-18 | **By:** modulovalue
+- **Community:** 28 score, 11 comments on Lobsters
+- **Tags:** compilers, programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle
+- **Link:** https://modulovalue.com/blog/bugs-in-a-verified-parser/
+
 
 ## Security
 
