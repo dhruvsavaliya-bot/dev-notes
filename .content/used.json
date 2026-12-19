@@ -2107,6 +2107,7 @@
     "https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
     "https://huggingface.co/drowzeys/keys-DeepSeek-V4.1-Flash-1017-Abliterated",
     "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
+    "https://huggingface.co/fidel1234/Krea2",
     "https://huggingface.co/google/embeddinggemma-2",
     "https://huggingface.co/google/siglip-base-patch16-224",
     "https://huggingface.co/harness-hub/Qwen3.8-27B-opencode-adapted",
@@ -4259,12 +4260,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "C#",
-      "title": "Rust (game) is being rewritten in C#",
-      "url": "https://news.ycombinator.com/item?id=50765213"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Lobsters Picks",
       "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve...",
       "url": "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic"
@@ -4316,6 +4311,12 @@
       "subcat": "Lobsters Picks",
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Models & Datasets",
+      "title": "fidel1234/Krea2",
+      "url": "https://huggingface.co/fidel1234/Krea2"
     }
   ]
 }

@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3027 entries and counting** · Last updated: 2026-12-19
+**3028 entries and counting** · Last updated: 2026-12-19
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 622 |
-| [AI / LLM Notes](ai/notes.md) | 620 |
+| [AI / LLM Notes](ai/notes.md) | 621 |
 | [Reading List](articles/reading-list.md) | 620 |
 | [Coding Tips](coding-tips/tips.md) | 621 |
 | [Language Notes](languages/notes.md) | 544 |
 
 ## Latest additions
 
+- **2026-12-19** · *Models & Datasets* — [fidel1234/Krea2](https://huggingface.co/fidel1234/Krea2)
 - **2026-12-19** · *Lobsters Picks* — [Three bugs in Anthropic's verified Rattle parser](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle)
 - **2026-12-19** · *Swift* — [OpenSSH: "switch default key type generated to ECDSA...](https://news.ycombinator.com/item?id=50772977)
 - **2026-12-19** · *AI & Machine Learning* — [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd)
 - **2026-12-19** · *Models & Datasets* — [nex-agi/Nex-N3-266B-Base-PretrainData](https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData)
-- **2026-12-19** · *Lobsters Picks* — [Haiku Activity & Contract Report, November 2026](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november)
 
 ## How it works
 

@@ -1945,6 +1945,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData
 
+**Added 2026-12-19**
+
+### [fidel1234/Krea2](https://huggingface.co/fidel1234/Krea2)
+- **Stats:** 74 likes | 1,578,128 downloads
+- **Kind:** Hugging Face model | **Task:** n/a | **Created:** 2026-09-21
+- **Tags:** diffusers, lora
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/fidel1234/Krea2
+
 
 ## LLMs
 
