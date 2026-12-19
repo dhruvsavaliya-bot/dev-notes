@@ -814,6 +814,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2611.24984v1
 
+**Added 2026-12-19**
+
+### [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1)
+- **Authors:** Or Tal, Yossi Adi
+- **Published:** 2026-12-16 | **Primary category:** cs.LG
+- **Categories:** cs.SD, cs.LG
+- **Abstract:** In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the tas...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.27220v1
+
 
 ## Models & Datasets
 

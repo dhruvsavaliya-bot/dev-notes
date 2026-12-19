@@ -200,6 +200,7 @@
     "http://arxiv.org/abs/2612.20485v1",
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
+    "http://arxiv.org/abs/2612.27220v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4265,12 +4266,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "AI & Machine Learning",
-      "title": "StartLuxLabs/StartLux-Decision",
-      "url": "https://github.com/StartLuxLabs/StartLux-Decision"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Lobsters Picks",
       "title": "Haiku Activity & Contract Report, November 2026",
       "url": "https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november"
@@ -4322,6 +4317,12 @@
       "subcat": "Lobsters Picks",
       "title": "macOS securityd hands the System keychain master key...",
       "url": "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Research Papers",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond...",
+      "url": "http://arxiv.org/abs/2612.27220v1"
     }
   ]
 }
