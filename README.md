@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3037 entries and counting** · Last updated: 2026-12-19
+**3038 entries and counting** · Last updated: 2026-12-19
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 623 |
 | [Reading List](articles/reading-list.md) | 622 |
 | [Coding Tips](coding-tips/tips.md) | 623 |
-| [Language Notes](languages/notes.md) | 545 |
+| [Language Notes](languages/notes.md) | 546 |
 
 ## Latest additions
 
+- **2026-12-19** · *Rust* — [German restaurant serves up the full grandma experience](https://news.ycombinator.com/item?id=50843600)
 - **2026-12-19** · *AI & Machine Learning* — [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md)
 - **2026-12-19** · *Lobsters Picks* — [I think City Wikis could make the internet kinda fun...](https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet)
 - **2026-12-19** · *Models & Datasets* — [tiagozip/bilibili](https://huggingface.co/datasets/tiagozip/bilibili)
 - **2026-12-19** · *Lobsters Picks* — [I Already Had OpenSSH](https://lobste.rs/s/ag8brs/i_already_had_openssh)
-- **2026-12-19** · *TypeScript* — [Building a theorem prover in pure TypeScript Types...](https://news.ycombinator.com/item?id=50802686)
 
 ## How it works
 

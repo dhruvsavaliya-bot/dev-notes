@@ -454,6 +454,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/Weft-Rust/Weft
 
+**Added 2026-12-19**
+
+### [German restaurant serves up the full grandma experience](https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9)
+- **Source:** apnews.com | **Posted:** 2026-12-10 | **By:** NaOH
+- **Community:** 187 points, 89 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50843600
+- **Link:** https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9
+
 
 ## Go
 

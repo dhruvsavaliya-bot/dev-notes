@@ -275,6 +275,7 @@
     "https://antonz.org/probabilistic-data-structures/",
     "https://anycrap.shop/",
     "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+    "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
     "https://apnews.com/article/h1b-visa-program-vance-microsoft-e7b3a407f822702b269ee277d21343ea",
     "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
     "https://apnews.com/article/oregon-waterfall-for-sale-lawmakers-996de63462d49ec3ad9bee1629fb9488",
@@ -3693,6 +3694,7 @@
     "https://news.ycombinator.com/item?id=50840629",
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
+    "https://news.ycombinator.com/item?id=50843600",
     "https://news.ycombinator.com/item?id=50848651",
     "https://news.ycombinator.com/item?id=50854572",
     "https://news.ycombinator.com/item?id=50854831",
@@ -4274,12 +4276,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Models & Datasets",
-      "title": "fidel1234/Krea2",
-      "url": "https://huggingface.co/fidel1234/Krea2"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Undertone  Offline encrypted messaging using...",
       "url": "https://news.ycombinator.com/item?id=50914988"
@@ -4331,6 +4327,12 @@
       "subcat": "AI & Machine Learning",
       "title": "s1dashu/quiet-md",
       "url": "https://github.com/s1dashu/quiet-md"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Rust",
+      "title": "German restaurant serves up the full grandma experience",
+      "url": "https://news.ycombinator.com/item?id=50843600"
     }
   ]
 }
