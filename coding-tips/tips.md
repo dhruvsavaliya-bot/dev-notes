@@ -522,6 +522,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/rhejhq/8_years_with_gleam
 - **Link:** https://crowdhailer.me/2026-12-17/8-years-with-gleam/
 
+**Added 2026-12-19**
+
+### [I think City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
+- **Source:** weirdgloop.org | **Posted:** 2026-12-18 | **By:** wcedmisten
+- **Community:** 21 score, 9 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet
+- **Link:** https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
+
 
 ## Show & Ask HN
 
