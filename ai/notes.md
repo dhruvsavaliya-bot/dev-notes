@@ -1964,6 +1964,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/fidel1234/Krea2
 
+**Added 2026-12-19**
+
+### [tiagozip/bilibili](https://huggingface.co/datasets/tiagozip/bilibili)
+- **Stats:** 221 likes | 87,041 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-07
+- **Tags:** social-media, bilibili, danmaku, video
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/tiagozip/bilibili
+
 
 ## LLMs
 

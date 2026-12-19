@@ -2093,6 +2093,7 @@
     "https://huggingface.co/datasets/stanford-vision-lab/gpic",
     "https://huggingface.co/datasets/tau/commonsense_qa",
     "https://huggingface.co/datasets/tencent/TailorRig",
+    "https://huggingface.co/datasets/tiagozip/bilibili",
     "https://huggingface.co/datasets/tiiuae/falcon-refinedweb",
     "https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
     "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
@@ -4270,12 +4271,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "AI & Machine Learning",
-      "title": "shepherd-agents/shepherd",
-      "url": "https://github.com/shepherd-agents/shepherd"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Swift",
       "title": "OpenSSH: \"switch default key type generated to ECDSA...",
       "url": "https://news.ycombinator.com/item?id=50772977"
@@ -4327,6 +4322,12 @@
       "subcat": "Lobsters Picks",
       "title": "I Already Had OpenSSH",
       "url": "https://lobste.rs/s/ag8brs/i_already_had_openssh"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Models & Datasets",
+      "title": "tiagozip/bilibili",
+      "url": "https://huggingface.co/datasets/tiagozip/bilibili"
     }
   ]
 }
