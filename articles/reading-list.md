@@ -1921,6 +1921,16 @@ Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having addition
 - **Discussion:** https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic
 - **Link:** https://hexagonmath.org/pdf/2612.02490v1
 
+**Added 2026-12-19**
+
+### [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
+- **Source:** www.haiku-os.org | **Posted:** 2026-12-14 | **By:** FedericoSchonborn
+- **Community:** 54 score, 2 comments on Lobsters
+- **Tags:** osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november
+- **Link:** https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/
+
 
 ## Security
 
