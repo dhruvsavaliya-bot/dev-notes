@@ -1861,6 +1861,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50914988
 - **Link:** https://sparkyniner.github.io/undertone/
 
+**Added 2026-12-20**
+
+### [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+- **Source:** simedw.com | **Posted:** 2026-12-10 | **By:** simedw
+- **Community:** 414 points, 114 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50838363
+- **Link:** https://simedw.com/2026/12/10/skiva-retro-console/
+
 
 ## Productivity
 

@@ -3693,6 +3693,7 @@
     "https://news.ycombinator.com/item?id=50820868",
     "https://news.ycombinator.com/item?id=50822944",
     "https://news.ycombinator.com/item?id=50826852",
+    "https://news.ycombinator.com/item?id=50838363",
     "https://news.ycombinator.com/item?id=50840177",
     "https://news.ycombinator.com/item?id=50840629",
     "https://news.ycombinator.com/item?id=50841026",
@@ -3901,6 +3902,7 @@
     "https://signalandsilence.substack.com/p/i-think-someone-hacked-the-commissary",
     "https://signoregalilei.com/2026/07/26/the-most-official-water-costs-120000-a-gallon/",
     "https://signoregalilei.com/2026/09/13/the-mystery-animal-on-an-ancient-gods-head/",
+    "https://simedw.com/2026/12/10/skiva-retro-console/",
     "https://simonkoeck.com/writeups/google-devsite-flask-session-pickle-rce",
     "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
     "https://simonwillison.net/2026/Nov/21/muru/",
@@ -4279,12 +4281,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Research Papers",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond...",
-      "url": "http://arxiv.org/abs/2612.27220v1"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "TypeScript",
       "title": "Building a theorem prover in pure TypeScript Types...",
       "url": "https://news.ycombinator.com/item?id=50802686"
@@ -4336,6 +4332,12 @@
       "subcat": "AI & Machine Learning",
       "title": "alexknowshtml/api2cli",
       "url": "https://github.com/alexknowshtml/api2cli"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://news.ycombinator.com/item?id=50838363"
     }
   ]
 }
