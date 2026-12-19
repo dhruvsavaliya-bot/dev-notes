@@ -1961,6 +1961,18 @@ Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having addition
 - **Discussion:** https://lobste.rs/s/ag8brs/i_already_had_openssh
 - **Link:** https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/
 
+**Added 2026-12-19**
+
+### [What are you doing this weekend?](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend)
+- **Source:** lobste.rs | **Posted:** 2026-12-18 | **By:** caius
+- **Community:** 20 score, 32 comments on Lobsters
+- **Tags:** ask, programming
+- **Summary:** Feel free to tell what you plan on doing this weekend and even ask for help or feedback.
+
+Please keep in mind it’s more than OK to do nothing at all too!
+- **Discussion:** https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend
+- **Link:** https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend
+
 
 ## Security
 

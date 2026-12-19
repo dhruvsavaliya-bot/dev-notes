@@ -2620,6 +2620,7 @@
     "https://lobste.rs/s/qzfohf/how_run_city_builder_on_16_mhz",
     "https://lobste.rs/s/r8xecf/roku_launches_open_source_roku_lt_os_for",
     "https://lobste.rs/s/rb2ulg/oh_apparently_it_s_not_possible_portably",
+    "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
     "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
     "https://lobste.rs/s/rfcgkx/security_incident_on_hex_pm",
     "https://lobste.rs/s/rhejhq/8_years_with_gleam",
@@ -4276,12 +4277,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Undertone  Offline encrypted messaging using...",
-      "url": "https://news.ycombinator.com/item?id=50914988"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "AI & Machine Learning",
       "title": "antonbabenko/terraform-skill",
       "url": "https://github.com/antonbabenko/terraform-skill"
@@ -4333,6 +4328,12 @@
       "subcat": "Rust",
       "title": "German restaurant serves up the full grandma experience",
       "url": "https://news.ycombinator.com/item?id=50843600"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Lobsters Picks",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend"
     }
   ]
 }
