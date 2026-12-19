@@ -1298,6 +1298,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~12 stars/day since launch.
 - **Link:** https://github.com/missuo/kumone
 
+**Added 2026-12-19**
+
+### [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+- **Source:** github.com | **Posted:** 2026-12-05 | **By:** throw0101d
+- **Community:** 636 points, 345 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50772977
+- **Link:** https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
+
 
 ## Python
 

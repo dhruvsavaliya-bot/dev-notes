@@ -1562,6 +1562,7 @@
     "https://github.com/openfilm/openfilm",
     "https://github.com/opengeos/RustGIS",
     "https://github.com/openobserve/openobserve",
+    "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
     "https://github.com/os6/nospeaker",
     "https://github.com/oso95/scroll-world",
     "https://github.com/outsourc-e/hermes-workspace",
@@ -3651,6 +3652,7 @@
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
     "https://news.ycombinator.com/item?id=50765213",
+    "https://news.ycombinator.com/item?id=50772977",
     "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50774390",
     "https://news.ycombinator.com/item?id=50776982",
@@ -4255,12 +4257,6 @@
   "recent": [
     {
       "date": "2026-12-18",
-      "subcat": "Hacker News Picks",
-      "title": "Farewell",
-      "url": "https://news.ycombinator.com/item?id=50676672"
-    },
-    {
-      "date": "2026-12-18",
       "subcat": "AI & Machine Learning",
       "title": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore"
@@ -4312,6 +4308,12 @@
       "subcat": "AI & Machine Learning",
       "title": "shepherd-agents/shepherd",
       "url": "https://github.com/shepherd-agents/shepherd"
+    },
+    {
+      "date": "2026-12-19",
+      "subcat": "Swift",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA...",
+      "url": "https://news.ycombinator.com/item?id=50772977"
     }
   ]
 }
