@@ -1973,6 +1973,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/tiagozip/bilibili
 
+**Added 2026-12-20**
+
+### [Vinyeh/AutoOntologyBench](https://huggingface.co/datasets/Vinyeh/AutoOntologyBench)
+- **Stats:** 309 likes | 2,771 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-08
+- **Tags:** none listed
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Vinyeh/AutoOntologyBench
+
 
 ## LLMs
 

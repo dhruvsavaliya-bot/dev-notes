@@ -1997,6 +1997,7 @@
     "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
     "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
     "https://huggingface.co/datasets/TuringEnterprises/Open-MM-RL",
+    "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench",
     "https://huggingface.co/datasets/Writer/IntentBench",
     "https://huggingface.co/datasets/XDOF/ABC-130k",
     "https://huggingface.co/datasets/XUXU666/MechAtlas",
@@ -4293,12 +4294,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "Lobsters Picks",
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "AI Engineering",
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"
@@ -4350,6 +4345,12 @@
       "subcat": "Hacker News Picks",
       "title": "Is your son an open source AI hacker?",
       "url": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Models & Datasets",
+      "title": "Vinyeh/AutoOntologyBench",
+      "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench"
     }
   ]
 }
