@@ -1952,6 +1952,7 @@
     "https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m",
     "https://huggingface.co/datasets/ACERobotics/ACE-Data-0",
     "https://huggingface.co/datasets/AgentCyberRange/WebExploitBench-v1.2",
+    "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
     "https://huggingface.co/datasets/AnewLabs/AnewDesignBench",
     "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
     "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
@@ -4307,12 +4308,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Other Cool Projects",
-      "title": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Lobsters Picks",
       "title": "Are we over Electron yet?",
       "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet"
@@ -4364,6 +4359,12 @@
       "subcat": "Lobsters Picks",
       "title": "The irony behind Anna's Archive shutdown",
       "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Models & Datasets",
+      "title": "AmphionLive/EmiliaDuplex",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex"
     }
   ]
 }

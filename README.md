@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3059 entries and counting** · Last updated: 2026-12-20
+**3060 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 628 |
-| [AI / LLM Notes](ai/notes.md) | 627 |
+| [AI / LLM Notes](ai/notes.md) | 628 |
 | [Reading List](articles/reading-list.md) | 628 |
 | [Coding Tips](coding-tips/tips.md) | 626 |
 | [Language Notes](languages/notes.md) | 550 |
 
 ## Latest additions
 
+- **2026-12-20** · *Models & Datasets* — [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex)
 - **2026-12-20** · *Lobsters Picks* — [The irony behind Anna's Archive shutdown](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown)
 - **2026-12-20** · *Web & Frontend* — [coi/coi](https://github.com/coi/coi)
 - **2026-12-20** · *Models & Datasets* — [bosonai/Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval)
 - **2026-12-20** · *Lobsters Picks* — [The ADHD simulator](https://lobste.rs/s/2epvs0/adhd_simulator)
-- **2026-12-20** · *Java* — [shreyas-bangera/streamtube](https://github.com/shreyas-bangera/streamtube)
 
 ## How it works
 

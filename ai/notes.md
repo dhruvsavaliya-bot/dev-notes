@@ -2001,6 +2001,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval
 
+**Added 2026-12-20**
+
+### [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex)
+- **Stats:** 413 likes | 133,307 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-07
+- **Tags:** audio, text, timeseries, full-duplex, speech-to-speech, turn-taking
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/AmphionLive/EmiliaDuplex
+
 
 ## LLMs
 
