@@ -1044,6 +1044,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~816 stars/day since launch.
 - **Link:** https://github.com/51bodila/all-uncensored-ai
 
+**Added 2026-12-20**
+
+### [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp)
+- **Stats:** 2,177 stars | 475 forks | 139 open issues
+- **Language:** TypeScript | **Created:** 2026-02-21 | **License:** AGPL-3.0
+- **Topics:** ai-agents, anti-detection, browser-automation, chrome-devtools-protocol, debugging, deobfuscation
+- **What it is:** A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/vmoranv/jshookmcp
+
 
 ## Other Cool Projects
 

@@ -1745,6 +1745,7 @@
     "https://github.com/vinvcn/mattpocock-skills-zh-CN",
     "https://github.com/vinzdg/codenotch",
     "https://github.com/vladocar/Sumi.css",
+    "https://github.com/vmoranv/jshookmcp",
     "https://github.com/vojtaholik/good-css",
     "https://github.com/vorssaint/vorssaint-utils",
     "https://github.com/voxivoid/recipe-lab-sony-pmca",
@@ -4308,12 +4309,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Lobsters Picks",
-      "title": "Are we over Electron yet?",
-      "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Career & Craft",
       "title": "Above the API: What Developers Contribute When AI Can...",
       "url": "https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025"
@@ -4365,6 +4360,12 @@
       "subcat": "Models & Datasets",
       "title": "AmphionLive/EmiliaDuplex",
       "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "AI & Machine Learning",
+      "title": "vmoranv/jshookmcp",
+      "url": "https://github.com/vmoranv/jshookmcp"
     }
   ]
 }
