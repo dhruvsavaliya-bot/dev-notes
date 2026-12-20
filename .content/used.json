@@ -2012,6 +2012,7 @@
     "https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0",
     "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
     "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
+    "https://huggingface.co/datasets/Tulirous/ARC-AGI-3D",
     "https://huggingface.co/datasets/TuringEnterprises/Open-MM-RL",
     "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench",
     "https://huggingface.co/datasets/Writer/IntentBench",
@@ -4326,12 +4327,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Python",
-      "title": "Belluxx/sharp-search",
-      "url": "https://github.com/Belluxx/sharp-search"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Show & Ask HN",
       "title": "Show HN: My DeepSeek Harness Plugins: Kanban...",
       "url": "https://news.ycombinator.com/item?id=50943885"
@@ -4383,6 +4378,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Archive95, an independent archive of the...",
       "url": "https://news.ycombinator.com/item?id=50682132"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Models & Datasets",
+      "title": "Tulirous/ARC-AGI-3D",
+      "url": "https://huggingface.co/datasets/Tulirous/ARC-AGI-3D"
     }
   ]
 }

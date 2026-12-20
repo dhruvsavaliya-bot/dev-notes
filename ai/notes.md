@@ -2029,6 +2029,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/wyzowl/sfx-kit
 
+**Added 2026-12-21**
+
+### [Tulirous/ARC-AGI-3D](https://huggingface.co/datasets/Tulirous/ARC-AGI-3D)
+- **Stats:** 75 likes | 750 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-17
+- **Tags:** robotics, embodied-ai, benchmark, simulation, robot-learning
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Tulirous/ARC-AGI-3D
+
 
 ## LLMs
 
