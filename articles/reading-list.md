@@ -939,6 +939,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50865101
 - **Link:** https://no-slop-ui.dev/
 
+**Added 2026-12-20**
+
+### [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+- **Source:** trustmebrocertificateauthority.com | **Posted:** 2026-12-11 | **By:** lxe
+- **Community:** 1169 points, 203 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50848787
+- **Link:** https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+
 
 ## Lobsters Picks
 

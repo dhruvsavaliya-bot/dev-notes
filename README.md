@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3047 entries and counting** · Last updated: 2026-12-20
+**3048 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 625 |
 | [AI / LLM Notes](ai/notes.md) | 624 |
-| [Reading List](articles/reading-list.md) | 624 |
+| [Reading List](articles/reading-list.md) | 625 |
 | [Coding Tips](coding-tips/tips.md) | 625 |
 | [Language Notes](languages/notes.md) | 549 |
 
 ## Latest additions
 
+- **2026-12-20** · *Hacker News Picks* — [Is your son an open source AI hacker?](https://news.ycombinator.com/item?id=50848787)
 - **2026-12-20** · *PHP* — [Detecting unreported random number generation in...](https://news.ycombinator.com/item?id=50859662)
 - **2026-12-20** · *C++* — [Memory safe C and C++, checked at compile time](https://news.ycombinator.com/item?id=50873078)
 - **2026-12-20** · *Lobsters Picks* — [byhand.website](https://lobste.rs/s/vm4z4s/byhand_website)
 - **2026-12-20** · *Hacker News Picks* — [Show HN: No Slop UI](https://news.ycombinator.com/item?id=50865101)
-- **2026-12-20** · *Go* — [Go, 256-bit ECC, and Post-Quantum Cryptography](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography)
 
 ## How it works
 
