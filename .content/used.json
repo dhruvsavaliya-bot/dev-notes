@@ -2291,6 +2291,7 @@
     "https://lemire.me/blog/2026/10/26/billion-query-per-second-lookup-tables-in-c/",
     "https://lemire.me/blog/2026/10/31/beating-the-compiler-at-signed-32-bit-division/",
     "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
+    "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "https://letoverlambda.com/",
     "https://lexontech.org/fifteen-years-later-the-apple-cards-origin-story",
     "https://liao.gg/blog/agents-dont-need-memory",
@@ -3763,6 +3764,7 @@
     "https://news.ycombinator.com/item?id=50933620",
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
+    "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4316,12 +4318,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Models & Datasets",
-      "title": "bosonai/Higgs-Multilingual-Eval",
-      "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Web & Frontend",
       "title": "coi/coi",
       "url": "https://github.com/coi/coi"
@@ -4373,6 +4369,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Jaksenc/icon-design",
       "url": "https://github.com/Jaksenc/icon-design"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Hacker News Picks",
+      "title": "Cloudflare blocks users who try to avoid being...",
+      "url": "https://news.ycombinator.com/item?id=50975635"
     }
   ]
 }
