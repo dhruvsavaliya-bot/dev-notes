@@ -1991,6 +1991,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend
 - **Link:** https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend
 
+**Added 2026-12-20**
+
+### [Are we over Electron yet?](https://areweoverelectronyet.com)
+- **Source:** areweoverelectronyet.com | **Posted:** 2026-12-19 | **By:** lr0
+- **Community:** 28 score, 23 comments on Lobsters
+- **Tags:** javascript, web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pxroda/are_we_over_electron_yet
+- **Link:** https://areweoverelectronyet.com
+
 
 ## Security
 

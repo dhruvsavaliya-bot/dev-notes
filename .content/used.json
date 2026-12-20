@@ -289,6 +289,7 @@
     "https://arcprize.org/leaderboard",
     "https://arcprize.org/results/deepseek-v4-flash-0731",
     "https://aresluna.org/the-hardest-working-font-in-manhattan/",
+    "https://areweoverelectronyet.com",
     "https://arkeonews.net/4400-year-old-tomb-of-an-egyptian-judge-found-at-saqqara-with-colors-still-on-the-walls/",
     "https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8",
     "https://arstechnica.com/science/2026/10/meet-the-2026-winner-of-nikons-small-world-photomicrography-contest/",
@@ -2612,6 +2613,7 @@
     "https://lobste.rs/s/pqyuhk/postgresql_19_released",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
     "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary",
+    "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
     "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
     "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
@@ -4294,12 +4296,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-19",
-      "subcat": "AI & Machine Learning",
-      "title": "alexknowshtml/api2cli",
-      "url": "https://github.com/alexknowshtml/api2cli"
-    },
-    {
       "date": "2026-12-20",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I built a retro game console for my kids",
@@ -4352,6 +4348,12 @@
       "subcat": "Other Cool Projects",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Lobsters Picks",
+      "title": "Are we over Electron yet?",
+      "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet"
     }
   ]
 }
