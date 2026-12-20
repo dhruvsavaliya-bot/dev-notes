@@ -2119,6 +2119,7 @@
     "https://huggingface.co/datasets/tiiuae/falcon-refinedweb",
     "https://huggingface.co/datasets/venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
     "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
+    "https://huggingface.co/datasets/wyzowl/sfx-kit",
     "https://huggingface.co/datasets/xlangai/osworld_v2_tasks",
     "https://huggingface.co/datasets/ystemsrx/Erotic_Literature_Collection",
     "https://huggingface.co/datasets/zgcagi/ZGCM-1-Data",
@@ -4320,12 +4321,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Lobsters Picks",
-      "title": "The irony behind Anna's Archive shutdown",
-      "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Models & Datasets",
       "title": "AmphionLive/EmiliaDuplex",
       "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex"
@@ -4377,6 +4372,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Open list of 51 direct cancellation links...",
       "url": "https://news.ycombinator.com/item?id=50977377"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Models & Datasets",
+      "title": "wyzowl/sfx-kit",
+      "url": "https://huggingface.co/datasets/wyzowl/sfx-kit"
     }
   ]
 }

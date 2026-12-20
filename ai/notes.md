@@ -2020,6 +2020,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/AmphionLive/EmiliaDuplex
 
+**Added 2026-12-21**
+
+### [wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit)
+- **Stats:** 62 likes | 21,336 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-20
+- **Tags:** sound-effects, sfx, audio, video-editing, motion-graphics, ai-agents
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/wyzowl/sfx-kit
+
 
 ## LLMs
 
