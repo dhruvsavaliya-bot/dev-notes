@@ -1268,6 +1268,7 @@
     "https://github.com/cloudflare/security-audit-skill",
     "https://github.com/cocojojo5213/Dev-Janitor",
     "https://github.com/coder/boo",
+    "https://github.com/coi/coi",
     "https://github.com/collabs-inc/collab-public",
     "https://github.com/columnar-tech/databow",
     "https://github.com/comet-ml/opik-openclaw",
@@ -4304,12 +4305,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Hacker News Picks",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://news.ycombinator.com/item?id=50848787"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Models & Datasets",
       "title": "Vinyeh/AutoOntologyBench",
       "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench"
@@ -4361,6 +4356,12 @@
       "subcat": "Models & Datasets",
       "title": "bosonai/Higgs-Multilingual-Eval",
       "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Web & Frontend",
+      "title": "coi/coi",
+      "url": "https://github.com/coi/coi"
     }
   ]
 }

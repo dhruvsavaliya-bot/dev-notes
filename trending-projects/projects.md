@@ -2020,6 +2020,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~35 stars/day since launch.
 - **Link:** https://github.com/ELY-Open-Source/ElyOffice
 
+**Added 2026-12-20**
+
+### [coi/coi](https://github.com/coi/coi)
+- **Stats:** 570 stars | 12 forks | 1 open issues
+- **Language:** C++ | **Created:** 2026-01-03 | **License:** MIT
+- **Topics:** coi, coi-lang, compiler, deterministic-performance, fine-grained-reactivity, frontend
+- **What it is:** A type-safe, component-based language for building reactive WASM web apps.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/coi/coi
+
 
 ## Developer Tools
 
