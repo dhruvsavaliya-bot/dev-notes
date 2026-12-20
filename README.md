@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3064 entries and counting** · Last updated: 2026-12-20
+**3065 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 629 |
-| [AI / LLM Notes](ai/notes.md) | 628 |
+| [AI / LLM Notes](ai/notes.md) | 629 |
 | [Reading List](articles/reading-list.md) | 629 |
 | [Coding Tips](coding-tips/tips.md) | 627 |
 | [Language Notes](languages/notes.md) | 551 |
 
 ## Latest additions
 
+- **2026-12-20** · *Research Papers* — [BraidKV: Bandwidth-Demand-Aware KV Cache Placement...](http://arxiv.org/abs/2612.16196v1)
 - **2026-12-20** · *Show & Ask HN* — [Show HN: My DeepSeek Harness Plugins: Kanban...](https://news.ycombinator.com/item?id=50943885)
 - **2026-12-20** · *Python* — [Belluxx/sharp-search](https://github.com/Belluxx/sharp-search)
 - **2026-12-20** · *Lobsters Picks* — [Adobe Must Die](https://lobste.rs/s/r0swnt/adobe_must_die)
 - **2026-12-20** · *AI & Machine Learning* — [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp)
-- **2026-12-20** · *Models & Datasets* — [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex)
 
 ## How it works
 

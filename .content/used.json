@@ -197,6 +197,7 @@
     "http://arxiv.org/abs/2612.08284v1",
     "http://arxiv.org/abs/2612.14013v1",
     "http://arxiv.org/abs/2612.14015v1",
+    "http://arxiv.org/abs/2612.16196v1",
     "http://arxiv.org/abs/2612.17936v1",
     "http://arxiv.org/abs/2612.20485v1",
     "http://arxiv.org/abs/2612.24446v1",
@@ -4314,12 +4315,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Java",
-      "title": "shreyas-bangera/streamtube",
-      "url": "https://github.com/shreyas-bangera/streamtube"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Lobsters Picks",
       "title": "The ADHD simulator",
       "url": "https://lobste.rs/s/2epvs0/adhd_simulator"
@@ -4371,6 +4366,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: My DeepSeek Harness Plugins: Kanban...",
       "url": "https://news.ycombinator.com/item?id=50943885"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Research Papers",
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement...",
+      "url": "http://arxiv.org/abs/2612.16196v1"
     }
   ]
 }

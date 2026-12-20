@@ -834,6 +834,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.17936v1
 
+**Added 2026-12-20**
+
+### [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](http://arxiv.org/abs/2612.16196v1)
+- **Authors:** Qijing Li, Chiheng Lou, Wencong Lin, Hao Wang et al.
+- **Published:** 2026-12-10 | **Primary category:** cs.DC
+- **Categories:** cs.DC, cs.LG
+- **Abstract:** Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy of HBM, DRAM, and SSD, and overlap KV loading with prefill computation layer by layer. To decide which tier holds each KV, existing systems rely on reuse probability, keeping the KV most likely to be reused in the fastest tiers. We observe that under layerwise overlap, this criterion misses what causes GPU stalls: a lower-tier hit stalls the GPU only when loadin...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.16196v1
+
 
 ## Models & Datasets
 
