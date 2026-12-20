@@ -2786,6 +2786,7 @@
     "https://lovro-bikic.github.io/software-line-specialist/",
     "https://lr0.org/blog/p/winxp/",
     "https://lucas.dohmen.io/posts/2026/08/09/rails-is-done/",
+    "https://lukstei.com/dsh-plugins/",
     "https://lumi.codeberg.page/blog/software-community.html",
     "https://lvignoli.eu/posts/2026-11-16-typed-indexes-in-zig/",
     "https://lwn.net/Articles/1086041/",
@@ -3759,6 +3760,7 @@
     "https://news.ycombinator.com/item?id=50933107",
     "https://news.ycombinator.com/item?id=50933620",
     "https://news.ycombinator.com/item?id=50938868",
+    "https://news.ycombinator.com/item?id=50943885",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4312,12 +4314,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "AI & Machine Learning",
-      "title": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Java",
       "title": "shreyas-bangera/streamtube",
       "url": "https://github.com/shreyas-bangera/streamtube"
@@ -4369,6 +4365,12 @@
       "subcat": "Python",
       "title": "Belluxx/sharp-search",
       "url": "https://github.com/Belluxx/sharp-search"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban...",
+      "url": "https://news.ycombinator.com/item?id=50943885"
     }
   ]
 }

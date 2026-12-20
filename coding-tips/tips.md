@@ -1880,6 +1880,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50838363
 - **Link:** https://simedw.com/2026/12/10/skiva-retro-console/
 
+**Added 2026-12-20**
+
+### [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
+- **Source:** lukstei.com | **Posted:** 2026-12-17 | **By:** weidlingc
+- **Community:** 84 points, 15 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50943885
+- **Link:** https://lukstei.com/dsh-plugins/
+
 
 ## Productivity
 
