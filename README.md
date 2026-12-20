@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3073 entries and counting** · Last updated: 2026-12-21
+**3074 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 631 |
+| [Trending Projects](trending-projects/projects.md) | 632 |
 | [AI / LLM Notes](ai/notes.md) | 631 |
 | [Reading List](articles/reading-list.md) | 631 |
 | [Coding Tips](coding-tips/tips.md) | 629 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-21** · *AI & Machine Learning* — [raiyanyahya/how-to-train-your-gpt](https://github.com/raiyanyahya/how-to-train-your-gpt)
 - **2026-12-21** · *Models & Datasets* — [Tulirous/ARC-AGI-3D](https://huggingface.co/datasets/Tulirous/ARC-AGI-3D)
 - **2026-12-21** · *Show & Ask HN* — [Show HN: Archive95, an independent archive of the...](https://news.ycombinator.com/item?id=50682132)
 - **2026-12-21** · *Hacker News Picks* — [Mistral 5 Architecture Notes](https://news.ycombinator.com/item?id=50952276)
 - **2026-12-21** · *AI & Machine Learning* — [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents)
-- **2026-12-21** · *Models & Datasets* — [wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit)
 
 ## How it works
 

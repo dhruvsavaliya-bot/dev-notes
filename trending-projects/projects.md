@@ -1074,6 +1074,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~12 stars/day since launch.
 - **Link:** https://github.com/mergisi/awesome-openclaw-agents
 
+**Added 2026-12-21**
+
+### [raiyanyahya/how-to-train-your-gpt](https://github.com/raiyanyahya/how-to-train-your-gpt)
+- **Stats:** 4,320 stars | 521 forks | 6 open issues
+- **Language:** Jupyter Notebook | **Created:** 2026-05-03 | **License:** MIT
+- **Topics:** attention-mechanism, deep-learning, educational, from-scratch, gpt, language-model
+- **What it is:** Build a modern LLM from scratch. Every line commented. Explained like we are five.
+- **Growth:** averaging ~18 stars/day since launch.
+- **Link:** https://github.com/raiyanyahya/how-to-train-your-gpt
+
 
 ## Other Cool Projects
 
