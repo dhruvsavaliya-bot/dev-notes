@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3069 entries and counting** · Last updated: 2026-12-21
+**3070 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 630 |
+| [Trending Projects](trending-projects/projects.md) | 631 |
 | [AI / LLM Notes](ai/notes.md) | 630 |
 | [Reading List](articles/reading-list.md) | 630 |
 | [Coding Tips](coding-tips/tips.md) | 628 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-21** · *AI & Machine Learning* — [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents)
 - **2026-12-21** · *Models & Datasets* — [wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit)
 - **2026-12-21** · *Show & Ask HN* — [Show HN: Open list of 51 direct cancellation links...](https://news.ycombinator.com/item?id=50977377)
 - **2026-12-20** · *Hacker News Picks* — [Cloudflare blocks users who try to avoid being...](https://news.ycombinator.com/item?id=50975635)
 - **2026-12-20** · *AI & Machine Learning* — [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
-- **2026-12-20** · *Research Papers* — [BraidKV: Bandwidth-Demand-Aware KV Cache Placement...](http://arxiv.org/abs/2612.16196v1)
 
 ## How it works
 

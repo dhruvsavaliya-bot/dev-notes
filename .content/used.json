@@ -1503,6 +1503,7 @@
     "https://github.com/mchughalex/skate3recomp",
     "https://github.com/mcncarl/jianying-headless",
     "https://github.com/mekos2772/ios-location-spoofer",
+    "https://github.com/mergisi/awesome-openclaw-agents",
     "https://github.com/mesamirh/MovieBox-Tui",
     "https://github.com/meshy-dev/ThreeRT",
     "https://github.com/microsoft/FreeHand",
@@ -4321,12 +4322,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Models & Datasets",
-      "title": "AmphionLive/EmiliaDuplex",
-      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "AI & Machine Learning",
       "title": "vmoranv/jshookmcp",
       "url": "https://github.com/vmoranv/jshookmcp"
@@ -4378,6 +4373,12 @@
       "subcat": "Models & Datasets",
       "title": "wyzowl/sfx-kit",
       "url": "https://huggingface.co/datasets/wyzowl/sfx-kit"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "AI & Machine Learning",
+      "title": "mergisi/awesome-openclaw-agents",
+      "url": "https://github.com/mergisi/awesome-openclaw-agents"
     }
   ]
 }

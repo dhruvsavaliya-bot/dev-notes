@@ -1064,6 +1064,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~95 stars/day since launch.
 - **Link:** https://github.com/Jaksenc/icon-design
 
+**Added 2026-12-21**
+
+### [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents)
+- **Stats:** 4,114 stars | 664 forks | 62 open issues
+- **Language:** HTML | **Created:** 2026-02-05 | **License:** MIT
+- **Topics:** ai-agent-templates, ai-agents, ai-automation, anthropic, automation, awesome
+- **What it is:** 197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!
+- **Growth:** averaging ~12 stars/day since launch.
+- **Link:** https://github.com/mergisi/awesome-openclaw-agents
+
 
 ## Other Cool Projects
 
