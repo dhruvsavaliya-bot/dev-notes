@@ -2001,6 +2001,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/pxroda/are_we_over_electron_yet
 - **Link:** https://areweoverelectronyet.com
 
+**Added 2026-12-20**
+
+### [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
+- **Source:** www.straitstimes.com | **Posted:** 2026-12-18 | **By:** rw-rw-rw-
+- **Community:** 80 score, 29 comments on Lobsters
+- **Tags:** cogsci
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/2epvs0/adhd_simulator
+- **Link:** https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
+
 
 ## Security
 
