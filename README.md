@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3061 entries and counting** · Last updated: 2026-12-20
+**3062 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 629 |
 | [AI / LLM Notes](ai/notes.md) | 628 |
-| [Reading List](articles/reading-list.md) | 628 |
+| [Reading List](articles/reading-list.md) | 629 |
 | [Coding Tips](coding-tips/tips.md) | 626 |
 | [Language Notes](languages/notes.md) | 550 |
 
 ## Latest additions
 
+- **2026-12-20** · *Lobsters Picks* — [Adobe Must Die](https://lobste.rs/s/r0swnt/adobe_must_die)
 - **2026-12-20** · *AI & Machine Learning* — [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp)
 - **2026-12-20** · *Models & Datasets* — [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex)
 - **2026-12-20** · *Lobsters Picks* — [The irony behind Anna's Archive shutdown](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown)
 - **2026-12-20** · *Web & Frontend* — [coi/coi](https://github.com/coi/coi)
-- **2026-12-20** · *Models & Datasets* — [bosonai/Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval)
 
 ## How it works
 

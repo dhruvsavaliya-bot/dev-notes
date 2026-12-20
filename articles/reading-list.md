@@ -2021,6 +2021,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown
 - **Link:** https://carette.xyz/posts/money_vs_justice/
 
+**Added 2026-12-20**
+
+### [Adobe Must Die](https://www.youtube.com/watch?v=5Xhs11FMI0w)
+- **Source:** www.youtube.com | **Posted:** 2026-12-19 | **By:** FedericoSchonborn
+- **Community:** 42 score, 8 comments on Lobsters
+- **Tags:** finance, law, video
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/r0swnt/adobe_must_die
+- **Link:** https://www.youtube.com/watch?v=5Xhs11FMI0w
+
 
 ## Security
 
