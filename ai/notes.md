@@ -1992,6 +1992,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Vinyeh/AutoOntologyBench
 
+**Added 2026-12-20**
+
+### [bosonai/Higgs-Multilingual-Eval](https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval)
+- **Stats:** 363 likes | 3,168 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-08-14
+- **Tags:** tts, voice-cloning, benchmark, speech
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval
+
 
 ## LLMs
 

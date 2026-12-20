@@ -2022,6 +2022,7 @@
     "https://huggingface.co/datasets/bakrianoo/jabarti-llm-dataset",
     "https://huggingface.co/datasets/basis-ai/basis-conversations-1500",
     "https://huggingface.co/datasets/bigcode/the-stack-v2",
+    "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
     "https://huggingface.co/datasets/ccore/CCORE-Web-Designs",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
@@ -4303,12 +4304,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "PHP",
-      "title": "Detecting unreported random number generation in...",
-      "url": "https://news.ycombinator.com/item?id=50859662"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Hacker News Picks",
       "title": "Is your son an open source AI hacker?",
       "url": "https://news.ycombinator.com/item?id=50848787"
@@ -4360,6 +4355,12 @@
       "subcat": "Lobsters Picks",
       "title": "The ADHD simulator",
       "url": "https://lobste.rs/s/2epvs0/adhd_simulator"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Models & Datasets",
+      "title": "bosonai/Higgs-Multilingual-Eval",
+      "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval"
     }
   ]
 }
