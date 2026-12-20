@@ -824,6 +824,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.27220v1
 
+**Added 2026-12-20**
+
+### [Rethinking Secure Patient Discovery: Matching Federation with Fine-Grained Consent](http://arxiv.org/abs/2612.17936v1)
+- **Authors:** Johannes Lohmöller, Klaus Wehrle, Jan Pennekamp
+- **Published:** 2026-12-11 | **Primary category:** cs.CR
+- **Categories:** cs.CR
+- **Abstract:** Electronic Health Records (EHRs) drive clinical care and medical research, yet hospitals, clinics, and research institutions routinely pool their records into central registries operated by a single party. Such centralization enlarges the attack surface, concentrates trust in the operator, and offers limited protection against misbehavior. Decentralized alternatives mitigate these risks but lack dynamic, fine-grained consent, and their multi-party protocols resist adaptation to this need. We pre...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.17936v1
+
 
 ## Models & Datasets
 

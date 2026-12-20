@@ -197,6 +197,7 @@
     "http://arxiv.org/abs/2612.08284v1",
     "http://arxiv.org/abs/2612.14013v1",
     "http://arxiv.org/abs/2612.14015v1",
+    "http://arxiv.org/abs/2612.17936v1",
     "http://arxiv.org/abs/2612.20485v1",
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
@@ -4298,12 +4299,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Go",
-      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
-      "url": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Hacker News Picks",
       "title": "Show HN: No Slop UI",
       "url": "https://news.ycombinator.com/item?id=50865101"
@@ -4355,6 +4350,12 @@
       "subcat": "Career & Craft",
       "title": "Above the API: What Developers Contribute When AI Can...",
       "url": "https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Research Papers",
+      "title": "Rethinking Secure Patient Discovery: Matching...",
+      "url": "http://arxiv.org/abs/2612.17936v1"
     }
   ]
 }
