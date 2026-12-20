@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3054 entries and counting** · Last updated: 2026-12-20
+**3055 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 626 |
 | [Reading List](articles/reading-list.md) | 626 |
 | [Coding Tips](coding-tips/tips.md) | 626 |
-| [Language Notes](languages/notes.md) | 549 |
+| [Language Notes](languages/notes.md) | 550 |
 
 ## Latest additions
 
+- **2026-12-20** · *Java* — [shreyas-bangera/streamtube](https://github.com/shreyas-bangera/streamtube)
 - **2026-12-20** · *AI & Machine Learning* — [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
 - **2026-12-20** · *Research Papers* — [Rethinking Secure Patient Discovery: Matching...](http://arxiv.org/abs/2612.17936v1)
 - **2026-12-20** · *Career & Craft* — [Above the API: What Developers Contribute When AI Can...](https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025)
 - **2026-12-20** · *Lobsters Picks* — [Are we over Electron yet?](https://lobste.rs/s/pxroda/are_we_over_electron_yet)
-- **2026-12-20** · *Other Cool Projects* — [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ## How it works
 

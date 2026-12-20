@@ -1662,6 +1662,7 @@
     "https://github.com/shihabal3amri/DiPlay",
     "https://github.com/shilapi/xcertplay",
     "https://github.com/shirudo-dev/shirudo",
+    "https://github.com/shreyas-bangera/streamtube",
     "https://github.com/shuo4476-ship-it/muse-active-learning",
     "https://github.com/shy3130/tick-stock-panel",
     "https://github.com/siglake/siglake",
@@ -4300,12 +4301,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Lobsters Picks",
-      "title": "byhand.website",
-      "url": "https://lobste.rs/s/vm4z4s/byhand_website"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "C++",
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://news.ycombinator.com/item?id=50873078"
@@ -4357,6 +4352,12 @@
       "subcat": "AI & Machine Learning",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Java",
+      "title": "shreyas-bangera/streamtube",
+      "url": "https://github.com/shreyas-bangera/streamtube"
     }
   ]
 }

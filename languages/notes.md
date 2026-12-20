@@ -847,6 +847,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50814250
 - **Link:** https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
 
+**Added 2026-12-20**
+
+### [shreyas-bangera/streamtube](https://github.com/shreyas-bangera/streamtube)
+- **Stats:** 409 stars | 24 forks | 10 open issues
+- **Language:** Java | **Created:** 2026-11-07 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** StreamTube: ad-free YouTube for Android phones. A port of SmartTube with a touch UI, in-app mini player, Shorts, comments and downloads.
+- **Growth:** averaging ~9 stars/day since launch.
+- **Link:** https://github.com/shreyas-bangera/streamtube
+
 
 ## Ruby
 
