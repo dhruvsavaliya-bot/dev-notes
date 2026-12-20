@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3049 entries and counting** · Last updated: 2026-12-20
+**3050 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 625 |
+| [Trending Projects](trending-projects/projects.md) | 626 |
 | [AI / LLM Notes](ai/notes.md) | 625 |
 | [Reading List](articles/reading-list.md) | 625 |
 | [Coding Tips](coding-tips/tips.md) | 625 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-20** · *Other Cool Projects* — [anthropics/rattle](https://github.com/anthropics/rattle)
 - **2026-12-20** · *Models & Datasets* — [Vinyeh/AutoOntologyBench](https://huggingface.co/datasets/Vinyeh/AutoOntologyBench)
 - **2026-12-20** · *Hacker News Picks* — [Is your son an open source AI hacker?](https://news.ycombinator.com/item?id=50848787)
 - **2026-12-20** · *PHP* — [Detecting unreported random number generation in...](https://news.ycombinator.com/item?id=50859662)
 - **2026-12-20** · *C++* — [Memory safe C and C++, checked at compile time](https://news.ycombinator.com/item?id=50873078)
-- **2026-12-20** · *Lobsters Picks* — [byhand.website](https://lobste.rs/s/vm4z4s/byhand_website)
 
 ## How it works
 

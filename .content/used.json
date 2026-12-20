@@ -1200,6 +1200,7 @@
     "https://github.com/anteloc/ldraw-nova",
     "https://github.com/anthropics/commerce-agents",
     "https://github.com/anthropics/jacobian-lens",
+    "https://github.com/anthropics/rattle",
     "https://github.com/antirez/h3.c",
     "https://github.com/antonbabenko/terraform-skill",
     "https://github.com/anubhavmalhotra/r2d2-tv",
@@ -4294,12 +4295,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "AI Engineering",
-      "title": "The Keynote Had Me at Hello",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "AI & Machine Learning",
       "title": "alexknowshtml/api2cli",
       "url": "https://github.com/alexknowshtml/api2cli"
@@ -4351,6 +4346,12 @@
       "subcat": "Models & Datasets",
       "title": "Vinyeh/AutoOntologyBench",
       "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Other Cool Projects",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle"
     }
   ]
 }

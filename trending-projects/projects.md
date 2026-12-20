@@ -1707,6 +1707,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~38 stars/day since launch.
 - **Link:** https://github.com/Cyletix/CyIME
 
+**Added 2026-12-20**
+
+### [anthropics/rattle](https://github.com/anthropics/rattle)
+- **Stats:** 22,005 stars | 1,578 forks | 299 open issues
+- **Language:** Rust | **Created:** 2026-12-17 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~7,335 stars/day since launch.
+- **Link:** https://github.com/anthropics/rattle
+
 
 ## Web & Frontend
 
