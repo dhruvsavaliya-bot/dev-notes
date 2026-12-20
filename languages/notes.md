@@ -1480,6 +1480,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~28 stars/day since launch.
 - **Link:** https://github.com/alexgaoth/awesome-reverse-engineered
 
+**Added 2026-12-20**
+
+### [Belluxx/sharp-search](https://github.com/Belluxx/sharp-search)
+- **Stats:** 1,118 stars | 90 forks | 3 open issues
+- **Language:** Python | **Created:** 2026-11-25 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Search MCP that passes bot checks. No browser, no API keys.
+- **Growth:** averaging ~44 stars/day since launch.
+- **Link:** https://github.com/Belluxx/sharp-search
+
 
 ## SQL & Databases
 

@@ -892,6 +892,7 @@
     "https://github.com/BaaRai/ARTEX",
     "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
     "https://github.com/Belluxx/Aleph",
+    "https://github.com/Belluxx/sharp-search",
     "https://github.com/BenMakesEverything/Pocket-Lab-Power-Supply",
     "https://github.com/BlackLabelHQ/SymphonyRecomp",
     "https://github.com/Blimp-Labs/claude-usage-bar",
@@ -4311,12 +4312,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Research Papers",
-      "title": "Rethinking Secure Patient Discovery: Matching...",
-      "url": "http://arxiv.org/abs/2612.17936v1"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "AI & Machine Learning",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai"
@@ -4368,6 +4363,12 @@
       "subcat": "Lobsters Picks",
       "title": "Adobe Must Die",
       "url": "https://lobste.rs/s/r0swnt/adobe_must_die"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Python",
+      "title": "Belluxx/sharp-search",
+      "url": "https://github.com/Belluxx/sharp-search"
     }
   ]
 }
