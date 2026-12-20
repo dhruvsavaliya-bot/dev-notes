@@ -1034,6 +1034,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/alexknowshtml/api2cli
 
+**Added 2026-12-20**
+
+### [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+- **Stats:** 8,163 stars | 880 forks | 68 open issues
+- **Language:** Python | **Created:** 2026-12-10 | **License:** MIT
+- **Topics:** abliterated, cli, gguf, llm, local-ai, local-llm
+- **What it is:** Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- **Growth:** averaging ~816 stars/day since launch.
+- **Link:** https://github.com/51bodila/all-uncensored-ai
+
 
 ## Other Cool Projects
 

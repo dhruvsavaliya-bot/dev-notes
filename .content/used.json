@@ -863,6 +863,7 @@
     "https://github.com/49-Agents/49-IDE",
     "https://github.com/4lwayz/portwatch-vi",
     "https://github.com/4yk5/Ghostman",
+    "https://github.com/51bodila/all-uncensored-ai",
     "https://github.com/852wa/JIZURA",
     "https://github.com/AARomanov1985/Audio-Cassette-Simulation",
     "https://github.com/AFK-surf/Comma",
@@ -4299,12 +4300,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Hacker News Picks",
-      "title": "Show HN: No Slop UI",
-      "url": "https://news.ycombinator.com/item?id=50865101"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Lobsters Picks",
       "title": "byhand.website",
       "url": "https://lobste.rs/s/vm4z4s/byhand_website"
@@ -4356,6 +4351,12 @@
       "subcat": "Research Papers",
       "title": "Rethinking Secure Patient Discovery: Matching...",
       "url": "http://arxiv.org/abs/2612.17936v1"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "AI & Machine Learning",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
     }
   ]
 }
