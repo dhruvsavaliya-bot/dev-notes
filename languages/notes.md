@@ -720,6 +720,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50535992
 - **Link:** https://phrack.org/issues/73/introduction_md
 
+**Added 2026-12-20**
+
+### [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+- **Source:** moreisdifferent.blog | **Posted:** 2026-12-11 | **By:** RachelF
+- **Community:** 531 points, 172 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50859662
+- **Link:** https://moreisdifferent.blog/p/detecting-random-number-generator
+
 
 ## Java
 

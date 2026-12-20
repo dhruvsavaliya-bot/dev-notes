@@ -2815,6 +2815,7 @@
     "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
     "https://momentic.ai/",
     "https://monkeyisland.pages.dev/",
+    "https://moreisdifferent.blog/p/detecting-random-number-generator",
     "https://movq.de/blog/postings/2026-10-31/0/POSTING-en.html",
     "https://mrdoob.github.io/codevember-2026/01/",
     "https://mtlynch.io/notes/go-must-create-pattern/",
@@ -3710,6 +3711,7 @@
     "https://news.ycombinator.com/item?id=50855370",
     "https://news.ycombinator.com/item?id=50856923",
     "https://news.ycombinator.com/item?id=50857431",
+    "https://news.ycombinator.com/item?id=50859662",
     "https://news.ycombinator.com/item?id=50859956",
     "https://news.ycombinator.com/item?id=50861722",
     "https://news.ycombinator.com/item?id=50865101",
@@ -4289,12 +4291,6 @@
   "recent": [
     {
       "date": "2026-12-19",
-      "subcat": "AI & Machine Learning",
-      "title": "s1dashu/quiet-md",
-      "url": "https://github.com/s1dashu/quiet-md"
-    },
-    {
-      "date": "2026-12-19",
       "subcat": "Rust",
       "title": "German restaurant serves up the full grandma experience",
       "url": "https://news.ycombinator.com/item?id=50843600"
@@ -4346,6 +4342,12 @@
       "subcat": "C++",
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://news.ycombinator.com/item?id=50873078"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "PHP",
+      "title": "Detecting unreported random number generation in...",
+      "url": "https://news.ycombinator.com/item?id=50859662"
     }
   ]
 }
