@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3065 entries and counting** · Last updated: 2026-12-20
+**3066 entries and counting** · Last updated: 2026-12-20
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 629 |
+| [Trending Projects](trending-projects/projects.md) | 630 |
 | [AI / LLM Notes](ai/notes.md) | 629 |
 | [Reading List](articles/reading-list.md) | 629 |
 | [Coding Tips](coding-tips/tips.md) | 627 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-20** · *AI & Machine Learning* — [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
 - **2026-12-20** · *Research Papers* — [BraidKV: Bandwidth-Demand-Aware KV Cache Placement...](http://arxiv.org/abs/2612.16196v1)
 - **2026-12-20** · *Show & Ask HN* — [Show HN: My DeepSeek Harness Plugins: Kanban...](https://news.ycombinator.com/item?id=50943885)
 - **2026-12-20** · *Python* — [Belluxx/sharp-search](https://github.com/Belluxx/sharp-search)
 - **2026-12-20** · *Lobsters Picks* — [Adobe Must Die](https://lobste.rs/s/r0swnt/adobe_must_die)
-- **2026-12-20** · *AI & Machine Learning* — [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp)
 
 ## How it works
 

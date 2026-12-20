@@ -975,6 +975,7 @@
     "https://github.com/Intrect-io/OpenSwarm",
     "https://github.com/ItsNotRexed/Hookshot",
     "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "https://github.com/Jaksenc/icon-design",
     "https://github.com/Javis603/token-monitor",
     "https://github.com/Jestions-dev/BlueFatFish",
     "https://github.com/JetBrains/kotlin-toolchain",
@@ -4315,12 +4316,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Lobsters Picks",
-      "title": "The ADHD simulator",
-      "url": "https://lobste.rs/s/2epvs0/adhd_simulator"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Models & Datasets",
       "title": "bosonai/Higgs-Multilingual-Eval",
       "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval"
@@ -4372,6 +4367,12 @@
       "subcat": "Research Papers",
       "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement...",
       "url": "http://arxiv.org/abs/2612.16196v1"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "AI & Machine Learning",
+      "title": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design"
     }
   ]
 }

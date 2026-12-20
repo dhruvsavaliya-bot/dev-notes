@@ -1054,6 +1054,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/vmoranv/jshookmcp
 
+**Added 2026-12-20**
+
+### [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
+- **Stats:** 1,045 stars | 56 forks | 2 open issues
+- **Language:** Python | **Created:** 2026-12-09 | **License:** MIT
+- **Topics:** agent-skills, claude-code-plugin, codex-plugin, cursor-plugin, design-systems, icon-design
+- **What it is:** One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
+- **Growth:** averaging ~95 stars/day since launch.
+- **Link:** https://github.com/Jaksenc/icon-design
+
 
 ## Other Cool Projects
 
