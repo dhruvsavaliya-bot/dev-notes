@@ -1907,6 +1907,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50682132
 - **Link:** https://archive95.net/
 
+**Added 2026-12-21**
+
+### [Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them](https://muscle.fyi/)
+- **Source:** muscle.fyi | **Posted:** 2026-12-10 | **By:** kontsedal
+- **Community:** 62 points, 19 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50837739
+- **Link:** https://muscle.fyi/
+
 
 ## Productivity
 
