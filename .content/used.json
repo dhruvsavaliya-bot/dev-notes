@@ -407,6 +407,7 @@
     "https://calpaterson.com/disregard.html",
     "https://canonical.com/blog/zephyr-lts-announcement",
     "https://carette.xyz/posts/minimal_swift_kernel_on_qemu/",
+    "https://carette.xyz/posts/money_vs_justice/",
     "https://carrierexplode.com/",
     "https://cartographers-nk.wonyoung.so/",
     "https://catcopter.com",
@@ -2521,6 +2522,7 @@
     "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set",
     "https://lobste.rs/s/iotaty/state_simd_rust_2026",
     "https://lobste.rs/s/ipplhe/how_are_you_dealing_with_all_negative_side",
+    "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
     "https://lobste.rs/s/iqhxz6/i_was_wrong_about_dark_mode",
     "https://lobste.rs/s/iufma5/parsing_json_at_tens_gigabytes_per_second",
     "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
@@ -4305,12 +4307,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Models & Datasets",
-      "title": "Vinyeh/AutoOntologyBench",
-      "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Other Cool Projects",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle"
@@ -4362,6 +4358,12 @@
       "subcat": "Web & Frontend",
       "title": "coi/coi",
       "url": "https://github.com/coi/coi"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Lobsters Picks",
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"
     }
   ]
 }

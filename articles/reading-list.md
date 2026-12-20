@@ -2011,6 +2011,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/2epvs0/adhd_simulator
 - **Link:** https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
 
+**Added 2026-12-20**
+
+### [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
+- **Source:** carette.xyz | **Posted:** 2026-12-18 | **By:** LucidLynx
+- **Community:** 198 score, 27 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown
+- **Link:** https://carette.xyz/posts/money_vs_justice/
+
 
 ## Security
 
