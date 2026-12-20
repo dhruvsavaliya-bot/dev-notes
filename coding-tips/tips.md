@@ -1898,6 +1898,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50977377
 - **Link:** https://github.com/hitxueliang/cancel-without-pain
 
+**Added 2026-12-21**
+
+### [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
+- **Source:** archive95.net | **Posted:** 2026-11-28 | **By:** WumboSpasm
+- **Community:** 162 points, 25 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50682132
+- **Link:** https://archive95.net/
+
 
 ## Productivity
 

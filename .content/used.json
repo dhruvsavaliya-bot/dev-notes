@@ -288,6 +288,7 @@
     "https://archaeologymag.com/2026/09/gobeklitepe-burials-hundreds-of-scattered-bones/",
     "https://archaeologymag.com/2026/09/iron-age-salt-mining-complex-beneath-hallstatt/",
     "https://archive.org/download/small_web/11787-48384.mp4",
+    "https://archive95.net/",
     "https://arcprize.org/leaderboard",
     "https://arcprize.org/results/deepseek-v4-flash-0731",
     "https://aresluna.org/the-hardest-working-font-in-manhattan/",
@@ -3667,6 +3668,7 @@
     "https://news.ycombinator.com/item?id=50678901",
     "https://news.ycombinator.com/item?id=50678938",
     "https://news.ycombinator.com/item?id=50681616",
+    "https://news.ycombinator.com/item?id=50682132",
     "https://news.ycombinator.com/item?id=50682432",
     "https://news.ycombinator.com/item?id=50682897",
     "https://news.ycombinator.com/item?id=50686688",
@@ -4324,12 +4326,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Lobsters Picks",
-      "title": "Adobe Must Die",
-      "url": "https://lobste.rs/s/r0swnt/adobe_must_die"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Python",
       "title": "Belluxx/sharp-search",
       "url": "https://github.com/Belluxx/sharp-search"
@@ -4381,6 +4377,12 @@
       "subcat": "Hacker News Picks",
       "title": "Mistral 5 Architecture Notes",
       "url": "https://news.ycombinator.com/item?id=50952276"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Archive95, an independent archive of the...",
+      "url": "https://news.ycombinator.com/item?id=50682132"
     }
   ]
 }
