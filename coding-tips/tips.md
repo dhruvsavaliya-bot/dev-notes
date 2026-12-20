@@ -1889,6 +1889,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50943885
 - **Link:** https://lukstei.com/dsh-plugins/
 
+**Added 2026-12-21**
+
+### [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
+- **Source:** github.com | **Posted:** 2026-12-20 | **By:** JiachengMiao25
+- **Community:** 124 points, 12 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50977377
+- **Link:** https://github.com/hitxueliang/cancel-without-pain
+
 
 ## Productivity
 

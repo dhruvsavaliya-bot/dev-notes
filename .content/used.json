@@ -1389,6 +1389,7 @@
     "https://github.com/herdrdev/herdr",
     "https://github.com/heydamir/unslop",
     "https://github.com/himovo/movo",
+    "https://github.com/hitxueliang/cancel-without-pain",
     "https://github.com/hoainho/img2threejs",
     "https://github.com/horizon-rust/horizon",
     "https://github.com/huaotem-bot/gezi-quark-downloader",
@@ -3765,6 +3766,7 @@
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
     "https://news.ycombinator.com/item?id=50975635",
+    "https://news.ycombinator.com/item?id=50977377",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4318,12 +4320,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Web & Frontend",
-      "title": "coi/coi",
-      "url": "https://github.com/coi/coi"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Lobsters Picks",
       "title": "The irony behind Anna's Archive shutdown",
       "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"
@@ -4375,6 +4371,12 @@
       "subcat": "Hacker News Picks",
       "title": "Cloudflare blocks users who try to avoid being...",
       "url": "https://news.ycombinator.com/item?id=50975635"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Open list of 51 direct cancellation links...",
+      "url": "https://news.ycombinator.com/item?id=50977377"
     }
   ]
 }
