@@ -508,6 +508,7 @@
     "https://dev.to/cristea_theodora/the-developers-safety-net-introduction-to-typescript-2jof",
     "https://dev.to/cyclopt_dimitrisk/your-secrets-dont-need-a-git-commit-to-leak-into-an-ai-tool-be2",
     "https://dev.to/danielhe4rt/youre-not-an-impostor-you-just-started-from-a-different-line-2lph",
+    "https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025",
     "https://dev.to/dannwaneri/someone-else-pays-for-your-ai-access-5149",
     "https://dev.to/dannwaneri/super-intelligent-yes-men-are-we-training-ai-to-ignore-the-truth-epp",
     "https://dev.to/dannwaneri/the-gatekeeping-panic-what-ai-actually-threatens-in-software-development-5b9l",
@@ -4297,12 +4298,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://news.ycombinator.com/item?id=50838363"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Go",
       "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
       "url": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
@@ -4354,6 +4349,12 @@
       "subcat": "Lobsters Picks",
       "title": "Are we over Electron yet?",
       "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet"
+    },
+    {
+      "date": "2026-12-20",
+      "subcat": "Career & Craft",
+      "title": "Above the API: What Developers Contribute When AI Can...",
+      "url": "https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025"
     }
   ]
 }

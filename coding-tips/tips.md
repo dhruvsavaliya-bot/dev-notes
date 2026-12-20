@@ -2039,6 +2039,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Summary:** Quick game. Open the launch post for any AI coding tool and count the verbs.  Generates. Refactors....
 - **Link:** https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o
 
+**Added 2026-12-20**
+
+### [Above the API: What Developers Contribute When AI Can Code](https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025)
+- **Author:** Daniel Nwaneri | **Published:** Feb 3 | **Read time:** 13 min
+- **Community:** 78 reactions, 34 comments -- a top post in #career
+- **Tags:** ai, webdev, career, discuss
+- **Summary:** An AI researcher told me something that won't leave my head:   "If a human cannot outperform or...
+- **Link:** https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025
+
 
 ## Testing
 
