@@ -957,6 +957,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50975635
 - **Link:** https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
 
+**Added 2026-12-21**
+
+### [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- **Source:** sebastianraschka.com | **Posted:** 2026-12-18 | **By:** ModelForge
+- **Community:** 244 points, 28 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50952276
+- **Link:** https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+
 
 ## Lobsters Picks
 

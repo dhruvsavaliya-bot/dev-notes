@@ -3767,6 +3767,7 @@
     "https://news.ycombinator.com/item?id=50933620",
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
+    "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=50977377",
     "https://news.ycombinator.com/item?id=5673032",
@@ -3922,6 +3923,7 @@
     "https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/",
     "https://scriptor-pro.github.io/luciole-mono/",
     "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
+    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
     "https://sebsite.pw/w/20260728-cow.html",
     "https://sebsite.pw/w/20260925-errno.html",
     "https://sebsite.pw/w/20261009-strtod.html",
@@ -4322,12 +4324,6 @@
   "recent": [
     {
       "date": "2026-12-20",
-      "subcat": "AI & Machine Learning",
-      "title": "vmoranv/jshookmcp",
-      "url": "https://github.com/vmoranv/jshookmcp"
-    },
-    {
-      "date": "2026-12-20",
       "subcat": "Lobsters Picks",
       "title": "Adobe Must Die",
       "url": "https://lobste.rs/s/r0swnt/adobe_must_die"
@@ -4379,6 +4375,12 @@
       "subcat": "AI & Machine Learning",
       "title": "mergisi/awesome-openclaw-agents",
       "url": "https://github.com/mergisi/awesome-openclaw-agents"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Hacker News Picks",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://news.ycombinator.com/item?id=50952276"
     }
   ]
 }
