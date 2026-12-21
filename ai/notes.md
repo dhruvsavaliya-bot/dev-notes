@@ -854,6 +854,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.28652v1
 
+**Added 2026-12-21**
+
+### [A Compiler for Position-independent KV Cache Reuse](http://arxiv.org/abs/2612.28635v1)
+- **Authors:** Leonardo Hernandez Cano, Jacob LoRocco, Hendrik Strobelt, Armando Solar-Lezama et al.
+- **Published:** 2026-12-17 | **Primary category:** cs.PL
+- **Categories:** cs.PL
+- **Abstract:** We provide a programming languages foundation for writing and mechanically optimizing programs that call Language Models (LMs) capable of position-independent caching. The conventional mechanism to improve efficiency in programs that call LMs is the prefix KV cache. This was particularly effective and easy to exploit in early programs that use LMs, because they often followed the 'chatbot' pattern, where a user and a LM take turns extending a growing prefix. However, prefix KV caching is fundame...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.28635v1
+
 
 ## Models & Datasets
 

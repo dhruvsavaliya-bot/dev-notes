@@ -203,6 +203,7 @@
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
     "http://arxiv.org/abs/2612.27220v1",
+    "http://arxiv.org/abs/2612.28635v1",
     "http://arxiv.org/abs/2612.28652v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4345,12 +4346,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Lobsters Picks",
-      "title": "Is this a pigeon? (300)",
-      "url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "AI & Machine Learning",
       "title": "AMAP-ML/SkillClaw",
       "url": "https://github.com/AMAP-ML/SkillClaw"
@@ -4402,6 +4397,12 @@
       "subcat": "Hacker News Picks",
       "title": "40C3  Schedule Calendar",
       "url": "https://news.ycombinator.com/item?id=50975293"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Research Papers",
+      "title": "A Compiler for Position-independent KV Cache Reuse",
+      "url": "http://arxiv.org/abs/2612.28635v1"
     }
   ]
 }
