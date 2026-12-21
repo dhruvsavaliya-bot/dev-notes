@@ -2180,6 +2180,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest...
 - **Link:** https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk
 
+**Added 2026-12-21**
+
+### [Vibe-coding in Google AI Studio: my tips to prompt better and create amazing apps](https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp)
+- **Author:** Guillaume Vernade | **Published:** Mar 19 | **Read time:** 12 min
+- **Community:** 90 reactions, 16 comments -- a top post in #ai
+- **Tags:** ai, vibecoding, gemini, promptengineering
+- **Summary:** You might already know Google AI Studio as a sandbox to play with the Deepmind models and tinker with...
+- **Link:** https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp
+
 
 ## Machine Learning
 
