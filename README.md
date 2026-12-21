@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3077 entries and counting** · Last updated: 2026-12-21
+**3078 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 632 |
 | [AI / LLM Notes](ai/notes.md) | 631 |
-| [Reading List](articles/reading-list.md) | 631 |
+| [Reading List](articles/reading-list.md) | 632 |
 | [Coding Tips](coding-tips/tips.md) | 631 |
 | [Language Notes](languages/notes.md) | 552 |
 
 ## Latest additions
 
+- **2026-12-21** · *Lobsters Picks* — [Is this a pigeon? (300)](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300)
 - **2026-12-21** · *Show & Ask HN* — [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
 - **2026-12-21** · *TypeScript* — [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
 - **2026-12-21** · *Show & Ask HN* — [Show HN: Muscle.fyi  a 3D atlas of muscles and the...](https://news.ycombinator.com/item?id=50837739)
 - **2026-12-21** · *AI & Machine Learning* — [raiyanyahya/how-to-train-your-gpt](https://github.com/raiyanyahya/how-to-train-your-gpt)
-- **2026-12-21** · *Models & Datasets* — [Tulirous/ARC-AGI-3D](https://huggingface.co/datasets/Tulirous/ARC-AGI-3D)
 
 ## How it works
 

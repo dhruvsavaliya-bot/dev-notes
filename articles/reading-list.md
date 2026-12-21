@@ -2049,6 +2049,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/r0swnt/adobe_must_die
 - **Link:** https://www.youtube.com/watch?v=5Xhs11FMI0w
 
+**Added 2026-12-21**
+
+### [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)
+- **Source:** johnlian.net | **Posted:** 2026-12-19 | **By:** w0nder1ng
+- **Community:** 23 score, 1 comments on Lobsters
+- **Tags:** ai, mobile
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/4ipnyn/is_this_pigeon_x300
+- **Link:** https://johnlian.net/posts/wingdex/
+
 
 ## Security
 
