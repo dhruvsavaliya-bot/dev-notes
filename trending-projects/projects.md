@@ -1084,6 +1084,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~18 stars/day since launch.
 - **Link:** https://github.com/raiyanyahya/how-to-train-your-gpt
 
+**Added 2026-12-21**
+
+### [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw)
+- **Stats:** 2,838 stars | 293 forks | 37 open issues
+- **Language:** Python | **Created:** 2026-04-10 | **License:** MIT
+- **Topics:** agent, agentic-ai, ai-agent, collective-intelligence, continual-learning, hermes
+- **What it is:** Let Skills Evolve Collectively with Agentic Evolver
+- **Growth:** averaging ~11 stars/day since launch.
+- **Link:** https://github.com/AMAP-ML/SkillClaw
+
 
 ## Other Cool Projects
 
