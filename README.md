@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3081 entries and counting** · Last updated: 2026-12-21
+**3082 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 633 |
-| [AI / LLM Notes](ai/notes.md) | 631 |
+| [AI / LLM Notes](ai/notes.md) | 632 |
 | [Reading List](articles/reading-list.md) | 632 |
 | [Coding Tips](coding-tips/tips.md) | 632 |
 | [Language Notes](languages/notes.md) | 553 |
 
 ## Latest additions
 
+- **2026-12-21** · *Models & Datasets* — [speridlabs/idol](https://huggingface.co/speridlabs/idol)
 - **2026-12-21** · *Show & Ask HN* — [Ask HN: Google disabled my company's billing mail out...](https://news.ycombinator.com/item?id=50936177)
 - **2026-12-21** · *TypeScript* — [doop-design/doop](https://github.com/doop-design/doop)
 - **2026-12-21** · *AI & Machine Learning* — [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw)
 - **2026-12-21** · *Lobsters Picks* — [Is this a pigeon? (300)](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300)
-- **2026-12-21** · *Show & Ask HN* — [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
 
 ## How it works
 
