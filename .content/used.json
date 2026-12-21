@@ -3775,6 +3775,7 @@
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
     "https://news.ycombinator.com/item?id=50952276",
+    "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=50977377",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4330,12 +4331,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-20",
-      "subcat": "Hacker News Picks",
-      "title": "Cloudflare blocks users who try to avoid being...",
-      "url": "https://news.ycombinator.com/item?id=50975635"
-    },
-    {
       "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Open list of 51 direct cancellation links...",
@@ -4388,6 +4383,12 @@
       "subcat": "TypeScript",
       "title": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "url": "https://news.ycombinator.com/item?id=50953555"
     }
   ]
 }

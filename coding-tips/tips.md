@@ -1916,6 +1916,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50837739
 - **Link:** https://muscle.fyi/
 
+**Added 2026-12-21**
+
+### [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-18 | **By:** dw1014
+- **Community:** 100 points, 182 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50953555
+- **Link:** https://news.ycombinator.com/item?id=50953555
+
 
 ## Productivity
 
