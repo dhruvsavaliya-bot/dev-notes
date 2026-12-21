@@ -2346,6 +2346,7 @@
     "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
     "https://lobste.rs/s/3gikyb/bevy_0_20",
     "https://lobste.rs/s/3gw2f4/hello_baochip",
+    "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
     "https://lobste.rs/s/3pawso/common_lisp_data_structures",
     "https://lobste.rs/s/3vfu09/missing_piece_rust_error_handling",
     "https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job",
@@ -4193,6 +4194,7 @@
     "https://www.newyorker.com/culture/the-weekend-essay/dustin-hoffman-on-surviving-the-graduate",
     "https://www.newyorker.com/magazine/2026/09/21/the-american-religion-of-self-storage-facilities",
     "https://www.niklasroy.com/carton-clock/",
+    "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
     "https://www.nobelprize.org/prizes/peace/2026/press-release/",
     "https://www.not-ship.com/how-amazon-pushes-up-prices-all-across-the-internet/",
     "https://www.notion.com/blog/how-notion-handles-concurrent-editing-with-crdts",
@@ -4340,12 +4342,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Muscle.fyi  a 3D atlas of muscles and the...",
-      "url": "https://news.ycombinator.com/item?id=50837739"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "TypeScript",
       "title": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot"
@@ -4397,6 +4393,12 @@
       "subcat": "Research Papers",
       "title": "Proof-producing Derivation of a Modern Regular...",
       "url": "http://arxiv.org/abs/2612.28652v1"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Lobsters Picks",
+      "title": "Nitrokey is now  FIDO Level 2 certified",
+      "url": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified"
     }
   ]
 }

@@ -542,6 +542,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/vm4z4s/byhand_website
 - **Link:** https://byhand.website/
 
+**Added 2026-12-21**
+
+### [Nitrokey is now  FIDO Level 2 certified](https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20)
+- **Source:** www.nitrokey.com | **Posted:** 2026-12-19 | **By:** taal
+- **Community:** 29 score, 4 comments on Lobsters
+- **Tags:** cryptography, hardware, security
+- **Summary:** Very nice to have this in open hardware. That means you can really build and inspect this from scratch.
+- **Discussion:** https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified
+- **Link:** https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20
+
 
 ## Show & Ask HN
 
