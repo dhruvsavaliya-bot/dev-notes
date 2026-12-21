@@ -1071,6 +1071,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~249 stars/day since launch.
 - **Link:** https://github.com/milind-soni/OpenMausBot
 
+**Added 2026-12-21**
+
+### [doop-design/doop](https://github.com/doop-design/doop)
+- **Stats:** 2,866 stars | 372 forks | 172 open issues
+- **Language:** TypeScript | **Created:** 2026-08-22 | **License:** AGPL-3.0
+- **Topics:** ai-agents, canvas, claude, claude-code, claude-design, codex
+- **What it is:** The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.
+- **Growth:** averaging ~23 stars/day since launch.
+- **Link:** https://github.com/doop-design/doop
+
 
 ## C++
 

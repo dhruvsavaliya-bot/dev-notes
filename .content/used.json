@@ -1319,6 +1319,7 @@
     "https://github.com/dmmulroy/anti-slop",
     "https://github.com/dofastted/vm2api",
     "https://github.com/dominikmartn/harp",
+    "https://github.com/doop-design/doop",
     "https://github.com/dqev/reicon",
     "https://github.com/driceroland/Search",
     "https://github.com/drumih/turbo-fieldfare",
@@ -4335,12 +4336,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "AI & Machine Learning",
-      "title": "mergisi/awesome-openclaw-agents",
-      "url": "https://github.com/mergisi/awesome-openclaw-agents"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Hacker News Picks",
       "title": "Mistral 5 Architecture Notes",
       "url": "https://news.ycombinator.com/item?id=50952276"
@@ -4392,6 +4387,12 @@
       "subcat": "AI & Machine Learning",
       "title": "AMAP-ML/SkillClaw",
       "url": "https://github.com/AMAP-ML/SkillClaw"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "TypeScript",
+      "title": "doop-design/doop",
+      "url": "https://github.com/doop-design/doop"
     }
   ]
 }
