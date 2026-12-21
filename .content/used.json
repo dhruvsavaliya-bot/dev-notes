@@ -2326,6 +2326,7 @@
     "https://lobste.rs/s/0ltzfu/capitulation_address_realise_software",
     "https://lobste.rs/s/0ouxwf/libghostty_1_0",
     "https://lobste.rs/s/0rmq2f/link_previews_you",
+    "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific",
     "https://lobste.rs/s/0yxkvs/postgres_19_is_late_it_s_ai_s_fault",
     "https://lobste.rs/s/1dj9w1/actual_curl_rewrites_rust",
     "https://lobste.rs/s/1djqez/freebsd_15_2",
@@ -3808,6 +3809,7 @@
     "https://nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html",
     "https://nicholascharriere.com/blog/being-ambitious-and-being-a-dad/",
     "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
+    "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
     "https://niklasroy.com/gtc/",
     "https://nikolays.github.io/PGSimCity/",
     "https://nitter.click/AikidoSecurity/status/2113759110625906950?__galadriel=lPmlGl9id4oAd5UeBwMhlYKArHyr6lR2IDGujPwB5HV2kQ1aLoPWFd5A9sGuzNcmrp8fUso8qygmHcKTDZ8MNHWqQ3bDJcycV87xp_0VypzQLYj6O_RRHlZuQqj33oASGY2YLSoAiMjeOZN40h7Stf8AG7DPrGZbAPVKUXy36HoMudRbvwF3_r2uYNmfJMhpKzywQDM6Ab8",
@@ -4349,12 +4351,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Google disabled my company's billing mail out...",
-      "url": "https://news.ycombinator.com/item?id=50936177"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Models & Datasets",
       "title": "speridlabs/idol",
       "url": "https://huggingface.co/speridlabs/idol"
@@ -4406,6 +4402,12 @@
       "subcat": "Other Cool Projects",
       "title": "datawhalechina/how-agentic",
       "url": "https://github.com/datawhalechina/how-agentic"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Lobsters Picks",
+      "title": "Deploying a payphone on a tiny Pacific Island for fun...",
+      "url": "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific"
     }
   ]
 }

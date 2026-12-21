@@ -562,6 +562,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving
 - **Link:** http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
 
+**Added 2026-12-21**
+
+### [Deploying a payphone on a tiny Pacific Island for fun and zero profit](https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/)
+- **Source:** nickvsnetworking.com | **Posted:** 2026-12-19 | **By:** jummo
+- **Community:** 27 score, 0 comments on Lobsters
+- **Tags:** networking
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific
+- **Link:** https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/
+
 
 ## Show & Ask HN
 
