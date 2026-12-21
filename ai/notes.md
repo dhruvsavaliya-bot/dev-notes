@@ -844,6 +844,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.16196v1
 
+**Added 2026-12-21**
+
+### [Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq](http://arxiv.org/abs/2612.28652v1)
+- **Authors:** Kacper F. Korban, Aurèle Barrière, Clément Pit-Claudel
+- **Published:** 2026-12-17 | **Primary category:** cs.PL
+- **Categories:** cs.PL
+- **Abstract:** We present a formally verified, low-level regular expression matcher implementing the linear PikeVM algorithm. Instead of writing and verifying the low-level implementation directly, we present a methodology to derive C code from a preexisting formally verified high-level model of the algorithm, using a mix of relational compilation and traditional verified compilation. Combining our compilation correctness proofs with the high-level model proof, we obtain the first specification-to-specificatio...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.28652v1
+
 
 ## Models & Datasets
 

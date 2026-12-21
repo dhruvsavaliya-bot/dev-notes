@@ -203,6 +203,7 @@
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
     "http://arxiv.org/abs/2612.27220v1",
+    "http://arxiv.org/abs/2612.28652v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4339,12 +4340,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "AI & Machine Learning",
-      "title": "raiyanyahya/how-to-train-your-gpt",
-      "url": "https://github.com/raiyanyahya/how-to-train-your-gpt"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Muscle.fyi  a 3D atlas of muscles and the...",
       "url": "https://news.ycombinator.com/item?id=50837739"
@@ -4396,6 +4391,12 @@
       "subcat": "Hacker News Picks",
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Research Papers",
+      "title": "Proof-producing Derivation of a Modern Regular...",
+      "url": "http://arxiv.org/abs/2612.28652v1"
     }
   ]
 }

@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3083 entries and counting** · Last updated: 2026-12-21
+**3084 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 633 |
-| [AI / LLM Notes](ai/notes.md) | 632 |
+| [AI / LLM Notes](ai/notes.md) | 633 |
 | [Reading List](articles/reading-list.md) | 633 |
 | [Coding Tips](coding-tips/tips.md) | 632 |
 | [Language Notes](languages/notes.md) | 553 |
 
 ## Latest additions
 
+- **2026-12-21** · *Research Papers* — [Proof-producing Derivation of a Modern Regular...](http://arxiv.org/abs/2612.28652v1)
 - **2026-12-21** · *Hacker News Picks* — [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
 - **2026-12-21** · *Models & Datasets* — [speridlabs/idol](https://huggingface.co/speridlabs/idol)
 - **2026-12-21** · *Show & Ask HN* — [Ask HN: Google disabled my company's billing mail out...](https://news.ycombinator.com/item?id=50936177)
 - **2026-12-21** · *TypeScript* — [doop-design/doop](https://github.com/doop-design/doop)
-- **2026-12-21** · *AI & Machine Learning* — [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw)
 
 ## How it works
 
