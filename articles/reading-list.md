@@ -2087,6 +2087,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0
 - **Link:** https://discourse.nixos.org/t/colmena-0-6-0-released/81681
 
+**Added 2026-12-21**
+
+### [How a false smoke alarm almost drowned Jane Street's only NYC datacenter](https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/)
+- **Source:** michael.bacarella.com | **Posted:** 2026-11-11 | **By:** scanner_brightly
+- **Community:** 88 score, 18 comments on Lobsters
+- **Tags:** devops, ml
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane
+- **Link:** https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/
+
 
 ## Security
 

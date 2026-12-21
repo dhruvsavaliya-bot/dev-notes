@@ -2547,6 +2547,7 @@
     "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
     "https://lobste.rs/s/iczq80/minisign_2_is_here",
     "https://lobste.rs/s/idktfu/go_turns_17",
+    "https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane",
     "https://lobste.rs/s/iii8sl/micro_language_implementation_calcium",
     "https://lobste.rs/s/ikt7eo/demise_deno",
     "https://lobste.rs/s/ilslmt/hare_0_26_3_released",
@@ -2853,6 +2854,7 @@
     "https://media.ccc.de/v/matrix-conference-2026-99070-a-vision-for-a-next-generation-timeline",
     "https://memories.gallery/",
     "https://meowdisplay.app/",
+    "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
     "https://michael.bacarella.com/2026/11/16/janet-reno-vs-my-friend-coolio/",
     "https://michael.stapelberg.ch/posts/2026-09-06-dcs-fast-turbopfor-go-simd/",
     "https://michidk.github.io/sidebyside/",
@@ -4361,12 +4363,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Lobsters Picks",
-      "title": "Brilliant Computer Chip Din Weaving",
-      "url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Other Cool Projects",
       "title": "datawhalechina/how-agentic",
       "url": "https://github.com/datawhalechina/how-agentic"
@@ -4418,6 +4414,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Manavarya09/design-extract",
       "url": "https://github.com/Manavarya09/design-extract"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Lobsters Picks",
+      "title": "How a false smoke alarm almost drowned Jane Street's...",
+      "url": "https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane"
     }
   ]
 }
