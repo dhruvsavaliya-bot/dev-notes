@@ -3712,6 +3712,7 @@
     "https://news.ycombinator.com/item?id=50716606",
     "https://news.ycombinator.com/item?id=50718594",
     "https://news.ycombinator.com/item?id=50728302",
+    "https://news.ycombinator.com/item?id=50730306",
     "https://news.ycombinator.com/item?id=50730725",
     "https://news.ycombinator.com/item?id=50732593",
     "https://news.ycombinator.com/item?id=50733552",
@@ -3905,6 +3906,7 @@
     "https://progrium.xyz/articles/2026/single-binary-postgres",
     "https://projectzero.google/2026/10/fuzzing-v-AI.html",
     "https://proofcraft.systems/news-2026/#2026-08-21",
+    "https://pryzmera.com/",
     "https://pudding.cool/2026/07/essential-words/",
     "https://purplesyringa.moe/blog/superoptimizing-an-fpu-emulator/",
     "https://purplesyringa.moe/blog/who-is-vfmaddrnd231pd/",
@@ -4358,12 +4360,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Hacker News Picks",
-      "title": "40C3  Schedule Calendar",
-      "url": "https://news.ycombinator.com/item?id=50975293"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Research Papers",
       "title": "A Compiler for Position-independent KV Cache Reuse",
       "url": "http://arxiv.org/abs/2612.28635v1"
@@ -4415,6 +4411,12 @@
       "subcat": "Lobsters Picks",
       "title": "NixOS deployment tool Colmena 0.6.0 released",
       "url": "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Pryzmera  Fast PDF viewer fully rendering on...",
+      "url": "https://news.ycombinator.com/item?id=50730306"
     }
   ]
 }

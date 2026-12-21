@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3096 entries and counting** · Last updated: 2026-12-21
+**3097 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 636 |
 | [AI / LLM Notes](ai/notes.md) | 636 |
 | [Reading List](articles/reading-list.md) | 635 |
-| [Coding Tips](coding-tips/tips.md) | 636 |
+| [Coding Tips](coding-tips/tips.md) | 637 |
 | [Language Notes](languages/notes.md) | 553 |
 
 ## Latest additions
 
+- **2026-12-21** · *Show & Ask HN* — [Show HN: Pryzmera  Fast PDF viewer fully rendering on...](https://news.ycombinator.com/item?id=50730306)
 - **2026-12-21** · *Lobsters Picks* — [NixOS deployment tool Colmena 0.6.0 released](https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0)
 - **2026-12-21** · *AI Engineering* — [Defluffer - reduce token usage  by 45% using this one...](https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj)
 - **2026-12-21** · *Lobsters Picks* — [We have protobuf at home](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home)
 - **2026-12-21** · *Other Cool Projects* — [graemeg/blaise](https://github.com/graemeg/blaise)
-- **2026-12-21** · *AI Engineering* — [Vibe-coding in Google AI Studio: my tips to prompt...](https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp)
 
 ## How it works
 

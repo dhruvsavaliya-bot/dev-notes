@@ -1974,6 +1974,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50936177
 - **Link:** https://news.ycombinator.com/item?id=50936177
 
+**Added 2026-12-21**
+
+### [Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU](https://pryzmera.com/)
+- **Source:** pryzmera.com | **Posted:** 2026-12-02 | **By:** RedMindZ
+- **Community:** 179 points, 76 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50730306
+- **Link:** https://pryzmera.com/
+
 
 ## Productivity
 
