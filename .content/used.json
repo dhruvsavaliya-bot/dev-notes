@@ -229,6 +229,7 @@
     "http://themouseless.dev/vim/",
     "http://www.ianlandsman.com/2012/02/22/laravel",
     "http://www.p01.org/T%2B973/",
+    "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
     "http://www.youtube.com/playlist?list=PLAkHRk3lgU_Q",
     "http://yummymelon.com/devnull/malleable-computing-emacs-and-you.html",
     "https://00f.net/2026/10/06/zeroization-1/",
@@ -2333,6 +2334,7 @@
     "https://lobste.rs/s/1skdhv/pick_os_is_living_fossil_computer_history",
     "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
     "https://lobste.rs/s/1zpy4w/sqlite_db_simple_process_reliable_fast",
+    "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
     "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
     "https://lobste.rs/s/253two/residential_proxies_detected_on_white",
     "https://lobste.rs/s/27dxjg/petty_reason_we_didn_t_end_up_using_jj",
@@ -4346,12 +4348,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "AI & Machine Learning",
-      "title": "AMAP-ML/SkillClaw",
-      "url": "https://github.com/AMAP-ML/SkillClaw"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "TypeScript",
       "title": "doop-design/doop",
       "url": "https://github.com/doop-design/doop"
@@ -4403,6 +4399,12 @@
       "subcat": "Research Papers",
       "title": "A Compiler for Position-independent KV Cache Reuse",
       "url": "http://arxiv.org/abs/2612.28635v1"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Lobsters Picks",
+      "title": "Brilliant Computer Chip Din Weaving",
+      "url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving"
     }
   ]
 }

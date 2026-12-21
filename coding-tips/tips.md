@@ -552,6 +552,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified
 - **Link:** https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20
 
+**Added 2026-12-21**
+
+### [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+- **Source:** www.righto.com | **Posted:** 2026-12-19 | **By:** calvin
+- **Community:** 36 score, 1 comments on Lobsters
+- **Tags:** art, hardware, historical
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving
+- **Link:** http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
+
 
 ## Show & Ask HN
 
