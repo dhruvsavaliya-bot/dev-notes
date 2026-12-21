@@ -966,6 +966,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50952276
 - **Link:** https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
 
+**Added 2026-12-21**
+
+### [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-20 | **By:** csomar
+- **Community:** 518 points, 1101 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50977627
+- **Link:** https://news.ycombinator.com/item?id=50977627
+
 
 ## Lobsters Picks
 

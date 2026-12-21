@@ -3784,6 +3784,7 @@
     "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=50977377",
+    "https://news.ycombinator.com/item?id=50977627",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4338,12 +4339,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Models & Datasets",
-      "title": "Tulirous/ARC-AGI-3D",
-      "url": "https://huggingface.co/datasets/Tulirous/ARC-AGI-3D"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "AI & Machine Learning",
       "title": "raiyanyahya/how-to-train-your-gpt",
       "url": "https://github.com/raiyanyahya/how-to-train-your-gpt"
@@ -4395,6 +4390,12 @@
       "subcat": "Models & Datasets",
       "title": "speridlabs/idol",
       "url": "https://huggingface.co/speridlabs/idol"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Hacker News Picks",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627"
     }
   ]
 }
