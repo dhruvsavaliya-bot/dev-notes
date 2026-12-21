@@ -1300,6 +1300,7 @@
     "https://github.com/dashdogy/MFG-Unlocker",
     "https://github.com/databufflabs/databuff",
     "https://github.com/dataelement/dsh-desktop",
+    "https://github.com/datawhalechina/how-agentic",
     "https://github.com/davidondrej/skills",
     "https://github.com/dbreunig/nesformer",
     "https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course",
@@ -4348,12 +4349,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "TypeScript",
-      "title": "doop-design/doop",
-      "url": "https://github.com/doop-design/doop"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Google disabled my company's billing mail out...",
       "url": "https://news.ycombinator.com/item?id=50936177"
@@ -4405,6 +4400,12 @@
       "subcat": "Lobsters Picks",
       "title": "Brilliant Computer Chip Din Weaving",
       "url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Other Cool Projects",
+      "title": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic"
     }
   ]
 }

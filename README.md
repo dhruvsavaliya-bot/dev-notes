@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3089 entries and counting** · Last updated: 2026-12-21
+**3090 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 634 |
+| [Trending Projects](trending-projects/projects.md) | 635 |
 | [AI / LLM Notes](ai/notes.md) | 634 |
 | [Reading List](articles/reading-list.md) | 634 |
 | [Coding Tips](coding-tips/tips.md) | 634 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-21** · *Other Cool Projects* — [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic)
 - **2026-12-21** · *Lobsters Picks* — [Brilliant Computer Chip Din Weaving](https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving)
 - **2026-12-21** · *Research Papers* — [A Compiler for Position-independent KV Cache Reuse](http://arxiv.org/abs/2612.28635v1)
 - **2026-12-21** · *Hacker News Picks* — [40C3  Schedule Calendar](https://news.ycombinator.com/item?id=50975293)
 - **2026-12-21** · *Web & Frontend* — [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
-- **2026-12-21** · *Lobsters Picks* — [Nitrokey is now  FIDO Level 2 certified](https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified)
 
 ## How it works
 

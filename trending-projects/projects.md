@@ -1777,6 +1777,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~7,335 stars/day since launch.
 - **Link:** https://github.com/anthropics/rattle
 
+**Added 2026-12-21**
+
+### [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic)
+- **Stats:** 2,140 stars | 227 forks | 11 open issues
+- **Language:** Python | **Created:** 2026-12-04 | **License:** NOASSERTION
+- **Topics:** none listed
+- **What it is:** 📚 《从零开始设计智能体》
+- **Growth:** averaging ~125 stars/day since launch.
+- **Link:** https://github.com/datawhalechina/how-agentic
+
 
 ## Web & Frontend
 
