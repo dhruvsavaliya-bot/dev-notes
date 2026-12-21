@@ -2691,6 +2691,7 @@
     "https://lobste.rs/s/rwdufq/anti_patterns_software_blogging",
     "https://lobste.rs/s/rwubks/oldest_gui_application_still_runs_on",
     "https://lobste.rs/s/s7mejx/how_rust_changed_me_as_developer",
+    "https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever",
     "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl",
     "https://lobste.rs/s/se6wbx/how_fast_is_python_3_15",
     "https://lobste.rs/s/sfdf3h/platform_independent_simd_go",
@@ -4089,6 +4090,7 @@
     "https://unsung.aresluna.org/before-pixels-modular-industrial-dashboards/",
     "https://ut2004.dev/",
     "https://utcc.utoronto.ca/~cks/space/blog/linux/Ubuntu2604RustSudoNotCompatible",
+    "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex",
     "https://uvbirds.com/",
     "https://v-os.dev/",
     "https://varun.ca/gully-cricket/",
@@ -4366,12 +4368,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "AI Engineering",
-      "title": "Vibe-coding in Google AI Studio: my tips to prompt...",
-      "url": "https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Other Cool Projects",
       "title": "graemeg/blaise",
       "url": "https://github.com/graemeg/blaise"
@@ -4423,6 +4419,12 @@
       "subcat": "Developer Tools",
       "title": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Lobsters Picks",
+      "title": "My reflex of assuming our servers need ever-growing...",
+      "url": "https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever"
     }
   ]
 }

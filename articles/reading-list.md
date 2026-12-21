@@ -2097,6 +2097,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane
 - **Link:** https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/
 
+**Added 2026-12-21**
+
+### [My reflex of assuming our servers need ever-growing amounts of RAM](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex)
+- **Source:** utcc.utoronto.ca | **Posted:** 2026-11-02 | **By:** davidklassen
+- **Community:** 24 score, 10 comments on Lobsters
+- **Tags:** devops, hardware
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever
+- **Link:** https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex
+
 
 ## Security
 
