@@ -2077,6 +2077,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/4ipnyn/is_this_pigeon_x300
 - **Link:** https://johnlian.net/posts/wingdex/
 
+**Added 2026-12-21**
+
+### [NixOS deployment tool Colmena 0.6.0 released](https://discourse.nixos.org/t/colmena-0-6-0-released/81681)
+- **Source:** discourse.nixos.org | **Posted:** 2026-12-05 | **By:** ysun
+- **Community:** 22 score, 12 comments on Lobsters
+- **Tags:** devops, nix, release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0
+- **Link:** https://discourse.nixos.org/t/colmena-0-6-0-released/81681
+
 
 ## Security
 

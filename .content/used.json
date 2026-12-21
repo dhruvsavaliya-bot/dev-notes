@@ -777,6 +777,7 @@
     "https://devlog.creusot.rs/v0-14-0/",
     "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
     "https://discourse.imfreedom.org/t/pidgin-3-0-alpha-4-2-98-0-has-been-released/445",
+    "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
     "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
     "https://divagr.com/blog/qwenputer",
     "https://docs.fly.io/sprites/sprites-2/overview",
@@ -2798,6 +2799,7 @@
     "https://lobste.rs/s/yxuvie/alpinebsd",
     "https://lobste.rs/s/yxvn7j/fixing_webkit_bug_see_if_promises_are_made",
     "https://lobste.rs/s/z4rhlt/redict_is_deprecated",
+    "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0",
     "https://lobste.rs/s/z8f3vz/type_inference_narrowing_with_reverse",
     "https://lobste.rs/s/zftely/qwenputer_fully_functioning",
     "https://lobste.rs/s/zingk1/announcing_net_11",
@@ -4356,12 +4358,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Web & Frontend",
-      "title": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Hacker News Picks",
       "title": "40C3  Schedule Calendar",
       "url": "https://news.ycombinator.com/item?id=50975293"
@@ -4413,6 +4409,12 @@
       "subcat": "AI Engineering",
       "title": "Defluffer - reduce token usage  by 45% using this one...",
       "url": "https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Lobsters Picks",
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0"
     }
   ]
 }
