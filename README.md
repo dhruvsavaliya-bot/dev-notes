@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3080 entries and counting** · Last updated: 2026-12-21
+**3081 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 633 |
 | [AI / LLM Notes](ai/notes.md) | 631 |
 | [Reading List](articles/reading-list.md) | 632 |
-| [Coding Tips](coding-tips/tips.md) | 631 |
+| [Coding Tips](coding-tips/tips.md) | 632 |
 | [Language Notes](languages/notes.md) | 553 |
 
 ## Latest additions
 
+- **2026-12-21** · *Show & Ask HN* — [Ask HN: Google disabled my company's billing mail out...](https://news.ycombinator.com/item?id=50936177)
 - **2026-12-21** · *TypeScript* — [doop-design/doop](https://github.com/doop-design/doop)
 - **2026-12-21** · *AI & Machine Learning* — [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw)
 - **2026-12-21** · *Lobsters Picks* — [Is this a pigeon? (300)](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300)
 - **2026-12-21** · *Show & Ask HN* — [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
-- **2026-12-21** · *TypeScript* — [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
 
 ## How it works
 

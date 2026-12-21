@@ -3776,6 +3776,7 @@
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=50933107",
     "https://news.ycombinator.com/item?id=50933620",
+    "https://news.ycombinator.com/item?id=50936177",
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
     "https://news.ycombinator.com/item?id=50952276",
@@ -4336,12 +4337,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Hacker News Picks",
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://news.ycombinator.com/item?id=50952276"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Archive95, an independent archive of the...",
       "url": "https://news.ycombinator.com/item?id=50682132"
@@ -4393,6 +4388,12 @@
       "subcat": "TypeScript",
       "title": "doop-design/doop",
       "url": "https://github.com/doop-design/doop"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Google disabled my company's billing mail out...",
+      "url": "https://news.ycombinator.com/item?id=50936177"
     }
   ]
 }
