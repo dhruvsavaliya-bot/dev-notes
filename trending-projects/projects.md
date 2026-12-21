@@ -2080,6 +2080,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/coi/coi
 
+**Added 2026-12-21**
+
+### [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
+- **Stats:** 17,134 stars | 1,011 forks | 1,109 open issues
+- **Language:** Rust | **Created:** 2026-11-07 | **License:** MIT
+- **Topics:** archive-manager, desktop-app, dual-pane, explorer-alternative, file-browser, file-explorer
+- **What it is:** A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
+- **Growth:** averaging ~389 stars/day since launch.
+- **Link:** https://github.com/gelenmedya/rustyfiles
+
 
 ## Developer Tools
 
