@@ -2263,6 +2263,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~15 stars/day since launch.
 - **Link:** https://github.com/jasonc00person/fewchat
 
+**Added 2026-12-21**
+
+### [anomalyco/blood](https://github.com/anomalyco/blood)
+- **Stats:** 2,778 stars | 35 forks | 14 open issues
+- **Language:** N/A | **Created:** 2026-12-12 | **License:** MIT
+- **Topics:** algebraic-effects, blood, cli, compiler, programming-language, refinement-types
+- **What it is:** A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
+- **Growth:** averaging ~308 stars/day since launch.
+- **Link:** https://github.com/anomalyco/blood
+
 
 ## Backend & Infrastructure
 

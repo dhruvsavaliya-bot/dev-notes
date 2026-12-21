@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3100 entries and counting** · Last updated: 2026-12-21
+**3101 entries and counting** · Last updated: 2026-12-21
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 637 |
+| [Trending Projects](trending-projects/projects.md) | 638 |
 | [AI / LLM Notes](ai/notes.md) | 636 |
 | [Reading List](articles/reading-list.md) | 636 |
 | [Coding Tips](coding-tips/tips.md) | 638 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-21** · *Developer Tools* — [anomalyco/blood](https://github.com/anomalyco/blood)
 - **2026-12-21** · *Show & Ask HN* — [Show HN: ESP-DECT, a DECT base station on a $5...](https://news.ycombinator.com/item?id=50972864)
 - **2026-12-21** · *Lobsters Picks* — [How a false smoke alarm almost drowned Jane Street's...](https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane)
 - **2026-12-21** · *AI & Machine Learning* — [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract)
 - **2026-12-21** · *Show & Ask HN* — [Show HN: Pryzmera  Fast PDF viewer fully rendering on...](https://news.ycombinator.com/item?id=50730306)
-- **2026-12-21** · *Lobsters Picks* — [NixOS deployment tool Colmena 0.6.0 released](https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0)
 
 ## How it works
 
