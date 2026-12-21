@@ -1787,6 +1787,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~125 stars/day since launch.
 - **Link:** https://github.com/datawhalechina/how-agentic
 
+**Added 2026-12-21**
+
+### [graemeg/blaise](https://github.com/graemeg/blaise)
+- **Stats:** 340 stars | 17 forks | 7 open issues
+- **Language:** Pascal | **Created:** 2026-04-29 | **License:** Apache-2.0
+- **Topics:** compiler, pascal, pascal-compiler, pascal-language, pascal-programming
+- **What it is:** A modern, self-hosting Object Pascal compiler built for 2026 onwards. Zero legacy, full ARC, and unified UTF-8.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/graemeg/blaise
+
 
 ## Web & Frontend
 
