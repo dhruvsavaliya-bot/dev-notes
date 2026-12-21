@@ -1094,6 +1094,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~11 stars/day since launch.
 - **Link:** https://github.com/AMAP-ML/SkillClaw
 
+**Added 2026-12-21**
+
+### [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract)
+- **Stats:** 5,377 stars | 440 forks | 21 open issues
+- **Language:** JavaScript | **Created:** 2026-04-15 | **License:** MIT
+- **Topics:** accessibility, agent-skill, ai, chrome-extension, claude-code-plugin, cli
+- **What it is:** Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
+- **Growth:** averaging ~21 stars/day since launch.
+- **Link:** https://github.com/Manavarya09/design-extract
+
 
 ## Other Cool Projects
 

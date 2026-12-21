@@ -1029,6 +1029,7 @@
     "https://github.com/MIgHTy-alIeN/ai-trader-bot",
     "https://github.com/Mak5er/AirCard",
     "https://github.com/Mak5er/AirCard-iOS",
+    "https://github.com/Manavarya09/design-extract",
     "https://github.com/Mantitup-Org/vista",
     "https://github.com/Marvisak/VIctory",
     "https://github.com/MaximeRivest/riddle",
@@ -4360,12 +4361,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Research Papers",
-      "title": "A Compiler for Position-independent KV Cache Reuse",
-      "url": "http://arxiv.org/abs/2612.28635v1"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Lobsters Picks",
       "title": "Brilliant Computer Chip Din Weaving",
       "url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving"
@@ -4417,6 +4412,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Pryzmera  Fast PDF viewer fully rendering on...",
       "url": "https://news.ycombinator.com/item?id=50730306"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "AI & Machine Learning",
+      "title": "Manavarya09/design-extract",
+      "url": "https://github.com/Manavarya09/design-extract"
     }
   ]
 }
