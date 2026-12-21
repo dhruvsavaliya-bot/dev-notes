@@ -2067,6 +2067,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/speridlabs/idol
 
+**Added 2026-12-22**
+
+### [Dyfcalid/CAS-600K](https://huggingface.co/datasets/Dyfcalid/CAS-600K)
+- **Stats:** 231 likes | 2,754 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-07
+- **Tags:** 3d, image, text, cad, code, code-generation
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Dyfcalid/CAS-600K
+
 
 ## LLMs
 
