@@ -975,6 +975,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50977627
 - **Link:** https://news.ycombinator.com/item?id=50977627
 
+**Added 2026-12-21**
+
+### [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
+- **Source:** fahrplan.events.ccc.de | **Posted:** 2026-12-20 | **By:** qwertox
+- **Community:** 246 points, 44 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50975293
+- **Link:** https://fahrplan.events.ccc.de/congress/2026/fahrplan/
+
 
 ## Lobsters Picks
 
