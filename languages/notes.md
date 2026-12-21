@@ -1061,6 +1061,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50802686
 - **Link:** https://github.com/FrickHazard/typescript-riemann-hypothesis
 
+**Added 2026-12-21**
+
+### [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+- **Stats:** 32,968 stars | 4,781 forks | 1,651 open issues
+- **Language:** TypeScript | **Created:** 2026-08-11 | **License:** Apache-2.0
+- **Topics:** ai-agents, claude-code, codex, computer-use, docker, electron
+- **What it is:** Open-source Grok Bot alternative with a virtual machine that bots can use
+- **Growth:** averaging ~249 stars/day since launch.
+- **Link:** https://github.com/milind-soni/OpenMausBot
+
 
 ## C++
 
