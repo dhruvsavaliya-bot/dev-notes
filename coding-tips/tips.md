@@ -1983,6 +1983,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50730306
 - **Link:** https://pryzmera.com/
 
+**Added 2026-12-21**
+
+### [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
+- **Source:** github.com | **Posted:** 2026-12-20 | **By:** coderion
+- **Community:** 156 points, 52 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50972864
+- **Link:** https://github.com/gianklug/esp-dect
+
 
 ## Productivity
 

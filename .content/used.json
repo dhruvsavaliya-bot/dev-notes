@@ -1379,6 +1379,7 @@
     "https://github.com/genspark-ai/genoffice",
     "https://github.com/getmydia/mydia",
     "https://github.com/gfire-sigs/gvx",
+    "https://github.com/gianklug/esp-dect",
     "https://github.com/gitroomhq/postiz-agent",
     "https://github.com/glanderness/BeefTV",
     "https://github.com/gmkurtzer/ginux",
@@ -3802,6 +3803,7 @@
     "https://news.ycombinator.com/item?id=50943885",
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
+    "https://news.ycombinator.com/item?id=50972864",
     "https://news.ycombinator.com/item?id=50975293",
     "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=50977377",
@@ -4363,12 +4365,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Other Cool Projects",
-      "title": "datawhalechina/how-agentic",
-      "url": "https://github.com/datawhalechina/how-agentic"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Lobsters Picks",
       "title": "Deploying a payphone on a tiny Pacific Island for fun...",
       "url": "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific"
@@ -4420,6 +4416,12 @@
       "subcat": "Lobsters Picks",
       "title": "How a false smoke alarm almost drowned Jane Street's...",
       "url": "https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5...",
+      "url": "https://news.ycombinator.com/item?id=50972864"
     }
   ]
 }
