@@ -1992,6 +1992,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50972864
 - **Link:** https://github.com/gianklug/esp-dect
 
+**Added 2026-12-21**
+
+### [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
+- **Source:** github.com | **Posted:** 2026-12-17 | **By:** FedNazar
+- **Community:** 82 points, 32 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50944081
+- **Link:** https://github.com/FedNazar/KittenRed
+
 
 ## Productivity
 

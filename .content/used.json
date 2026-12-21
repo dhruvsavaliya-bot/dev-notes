@@ -946,6 +946,7 @@
     "https://github.com/Faizpi/bank-sampah",
     "https://github.com/FalkorDB/FalkorDB",
     "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+    "https://github.com/FedNazar/KittenRed",
     "https://github.com/Fei-Away/Codex-Dream-Skin",
     "https://github.com/Fei-Craft/DS-Bot",
     "https://github.com/Fei2411/DS-Bot",
@@ -3803,6 +3804,7 @@
     "https://news.ycombinator.com/item?id=50936177",
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
+    "https://news.ycombinator.com/item?id=50944081",
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50972864",
@@ -4368,12 +4370,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Other Cool Projects",
-      "title": "graemeg/blaise",
-      "url": "https://github.com/graemeg/blaise"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Lobsters Picks",
       "title": "We have protobuf at home",
       "url": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home"
@@ -4425,6 +4421,12 @@
       "subcat": "Lobsters Picks",
       "title": "My reflex of assuming our servers need ever-growing...",
       "url": "https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever"
+    },
+    {
+      "date": "2026-12-21",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Kitten Red  compression ratios close to zlib...",
+      "url": "https://news.ycombinator.com/item?id=50944081"
     }
   ]
 }
