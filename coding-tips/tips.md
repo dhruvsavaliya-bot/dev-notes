@@ -572,6 +572,16 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific
 - **Link:** https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/
 
+**Added 2026-12-21**
+
+### [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
+- **Source:** linkdd.github.io | **Posted:** 2026-12-20 | **By:** linkdd
+- **Community:** 29 score, 4 comments on Lobsters
+- **Tags:** c, programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home
+- **Link:** https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/
+
 
 ## Show & Ask HN
 
