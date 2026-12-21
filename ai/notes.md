@@ -2189,6 +2189,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** You might already know Google AI Studio as a sandbox to play with the Deepmind models and tinker with...
 - **Link:** https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp
 
+**Added 2026-12-21**
+
+### [Defluffer - reduce token usage 📉 by 45% using this one simple trick! [Earthday challenge]](https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj)
+- **Author:** GrahamTheDev | **Published:** Apr 18 | **Read time:** 5 min
+- **Community:** 102 reactions, 45 comments -- a top post in #ai
+- **Tags:** devchallenge, weekendchallenge, javascript, ai
+- **Summary:** This is a submission for Weekend Challenge: Earth Day Edition  Fluffer: someone who helps people "get...
+- **Link:** https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj
+
 
 ## Machine Learning
 
