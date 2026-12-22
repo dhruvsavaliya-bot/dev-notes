@@ -3828,6 +3828,7 @@
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=50933107",
     "https://news.ycombinator.com/item?id=50933620",
+    "https://news.ycombinator.com/item?id=50935372",
     "https://news.ycombinator.com/item?id=50936068",
     "https://news.ycombinator.com/item?id=50936177",
     "https://news.ycombinator.com/item?id=50938868",
@@ -4122,6 +4123,7 @@
     "https://unlisted.careers/ghost-jobs/report/2026-09",
     "https://unric.org/en/unep-emissions-gap-report-2026-1-5-degree-overshoot/",
     "https://unsung.aresluna.org/before-pixels-modular-industrial-dashboards/",
+    "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
     "https://ut2004.dev/",
     "https://utcc.utoronto.ca/~cks/space/blog/linux/Ubuntu2604RustSudoNotCompatible",
     "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex",
@@ -4404,12 +4406,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "AI & Machine Learning",
-      "title": "KhairallahA/awesome-free-ai",
-      "url": "https://github.com/KhairallahA/awesome-free-ai"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Research Papers",
       "title": "Universal Brain Model: scaling a single architecture...",
       "url": "http://arxiv.org/abs/2612.34411v1"
@@ -4461,6 +4457,12 @@
       "subcat": "Beginner",
       "title": "Why does AI lie? Hallucinations explained simply",
       "url": "https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Rust",
+      "title": "The idea was so cool I just had to try it",
+      "url": "https://news.ycombinator.com/item?id=50935372"
     }
   ]
 }

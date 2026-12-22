@@ -472,6 +472,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50975131
 - **Link:** https://news.ycombinator.com/item?id=50975131
 
+**Added 2026-12-22**
+
+### [The idea was so cool I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
+- **Source:** unsung.aresluna.org | **Posted:** 2026-12-17 | **By:** surprisetalk
+- **Community:** 138 points, 31 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50935372
+- **Link:** https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/
+
 
 ## Go
 

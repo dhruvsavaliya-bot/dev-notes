@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3131 entries and counting** · Last updated: 2026-12-22
+**3132 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 642 |
 | [Reading List](articles/reading-list.md) | 644 |
 | [Coding Tips](coding-tips/tips.md) | 645 |
-| [Language Notes](languages/notes.md) | 555 |
+| [Language Notes](languages/notes.md) | 556 |
 
 ## Latest additions
 
+- **2026-12-22** · *Rust* — [The idea was so cool I just had to try it](https://news.ycombinator.com/item?id=50935372)
 - **2026-12-22** · *Beginner* — [Why does AI lie? Hallucinations explained simply](https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g)
 - **2026-12-22** · *Web & Frontend* — [overflowy/make-look-scanned](https://github.com/overflowy/make-look-scanned)
 - **2026-12-22** · *Lobsters Picks* — [More Permissive Assignment Expression Grammar](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression)
 - **2026-12-22** · *Research Papers* — [The Deepfake Hydra: An empirical audit of...](http://arxiv.org/abs/2612.23104v1)
-- **2026-12-22** · *Rust* — [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 
 ## How it works
 
