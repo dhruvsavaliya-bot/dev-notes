@@ -2028,6 +2028,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50977135
 - **Link:** https://news.ycombinator.com/item?id=50977135
 
+**Added 2026-12-22**
+
+### [PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)](https://news.ycombinator.com/item?id=50936068)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-17 | **By:** petecooper
+- **Community:** 126 points, 40 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50936068
+- **Link:** https://news.ycombinator.com/item?id=50936068
+
 
 ## Productivity
 
