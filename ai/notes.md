@@ -894,6 +894,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.23195v1
 
+**Added 2026-12-23**
+
+### [CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models](http://arxiv.org/abs/2612.33835v1)
+- **Authors:** Kai-Lin Yang, Kumail Alhamoud, Angela Li, Yung-Hui Li et al.
+- **Published:** 2026-12-21 | **Primary category:** cs.CL
+- **Categories:** cs.CL
+- **Abstract:** Large language models (LLMs) trained on web-scale data inevitably retain outdated, private, or undesired knowledge, raising concerns for privacy, safety, and reliability. Existing unlearning methods rely on retraining or finetuning, which is costly and risks catastrophic forgetting. We propose Contrastive Residual Embedding Decoding (CRED), an inference-time framework for API-level suppression of restricted knowledge that requires no modification to the target LLM's parameters. Given a query, CR...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.33835v1
+
 
 ## Models & Datasets
 
