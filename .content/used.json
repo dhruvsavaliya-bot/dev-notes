@@ -1736,6 +1736,7 @@
     "https://github.com/tamnd/riemann-handbook",
     "https://github.com/tangency-labs/solidcraft",
     "https://github.com/tarpetos/mimvox",
+    "https://github.com/teee000/Roll-JEPA",
     "https://github.com/tester-army/e2e",
     "https://github.com/tfrce/thedaywefightback.js",
     "https://github.com/tgeorgiadis/quiver-launcher",
@@ -4388,12 +4389,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Hacker News Picks",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://news.ycombinator.com/item?id=50635246"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "AI & Machine Learning",
       "title": "HelixDB/helix-foundry",
       "url": "https://github.com/HelixDB/helix-foundry"
@@ -4445,6 +4440,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Future of AI?",
       "url": "https://news.ycombinator.com/item?id=50977135"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Other Cool Projects",
+      "title": "teee000/Roll-JEPA",
+      "url": "https://github.com/teee000/Roll-JEPA"
     }
   ]
 }

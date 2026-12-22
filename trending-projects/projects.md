@@ -1837,6 +1837,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~47 stars/day since launch.
 - **Link:** https://github.com/Arjun-Ingole/hop
 
+**Added 2026-12-22**
+
+### [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)
+- **Stats:** 573 stars | 101 forks | 7 open issues
+- **Language:** Python | **Created:** 2026-12-15 | **License:** None
+- **Topics:** none listed
+- **What it is:** Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.
+- **Growth:** averaging ~81 stars/day since launch.
+- **Link:** https://github.com/teee000/Roll-JEPA
+
 
 ## Web & Frontend
 
