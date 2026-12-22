@@ -2207,6 +2207,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** This is a submission for Weekend Challenge: Earth Day Edition  Fluffer: someone who helps people "get...
 - **Link:** https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj
 
+**Added 2026-12-22**
+
+### [AI Code Review in the Terminal 🧑‍💻](https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm)
+- **Author:** Kiran Naragund | **Published:** Dec 18 | **Read time:** 12 min
+- **Community:** 72 reactions, 5 comments -- a top post in #ai
+- **Tags:** ai, coding, productivity, programming
+- **Summary:** Hello Devs 👋  I've been noticing a change in how developers use AI coding tools. Many of us are no...
+- **Link:** https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm
+
 
 ## Machine Learning
 

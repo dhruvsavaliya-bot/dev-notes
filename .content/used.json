@@ -523,6 +523,7 @@
     "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
     "https://dev.to/dannwaneri/you-stopped-reading-the-docs-now-you-dont-understand-the-systems-go1",
     "https://dev.to/debashish_ghosal/i-stopped-trusting-ai-agents-with-tools-so-i-built-a-gatekeeper-26fb",
+    "https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm",
     "https://dev.to/dev_kiran/local-ai-code-review-before-a-pr-tools-that-catch-bugs-before-you-push-b8e",
     "https://dev.to/dev_kiran/shift-left-code-review-how-qodo-turns-your-coding-agent-into-its-own-first-reviewer-58fc",
     "https://dev.to/devstackcommunity/best-ai-web-scraper-tools-in-2026-i-tested-7-these-are-worth-it-n2e",
@@ -4383,12 +4384,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Models & Datasets",
-      "title": "Dyfcalid/CAS-600K",
-      "url": "https://huggingface.co/datasets/Dyfcalid/CAS-600K"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Hacker News Picks",
       "title": "Per Arm's request, this site will be discontinued on...",
       "url": "https://news.ycombinator.com/item?id=50617499"
@@ -4440,6 +4435,12 @@
       "subcat": "Ruby",
       "title": "makevoid/claude-make-an-anime",
       "url": "https://github.com/makevoid/claude-make-an-anime"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "AI Engineering",
+      "title": "AI Code Review in the Terminal",
+      "url": "https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm"
     }
   ]
 }
