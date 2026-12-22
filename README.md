@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3142 entries and counting** · Last updated: 2026-12-23
+**3143 entries and counting** · Last updated: 2026-12-23
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 647 |
+| [Trending Projects](trending-projects/projects.md) | 648 |
 | [AI / LLM Notes](ai/notes.md) | 644 |
 | [Reading List](articles/reading-list.md) | 646 |
 | [Coding Tips](coding-tips/tips.md) | 647 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-23** · *AI & Machine Learning* — [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)
 - **2026-12-23** · *Lobsters Picks* — [The Small Website Discoverability Crisis](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis)
 - **2026-12-23** · *Machine Learning* — [Fine-Tuning Gemma 4 with Cloud Run Jobs: Serverless...](https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib)
 - **2026-12-22** · *Other Cool Projects* — [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory)
 - **2026-12-22** · *C++* — [Ghael-V/Lemon-Project](https://github.com/Ghael-V/Lemon-Project)
-- **2026-12-22** · *Show & Ask HN* — [Wix refunded my com domain transfer, locked my...](https://news.ycombinator.com/item?id=50962809)
 
 ## How it works
 

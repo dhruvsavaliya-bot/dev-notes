@@ -1105,6 +1105,7 @@
     "https://github.com/ResistanceTo/MiniWatts",
     "https://github.com/RevylAI/greenlight",
     "https://github.com/Rion-Wu-tech/wechat-intelligence-hub",
+    "https://github.com/RitOnchain/awesome-free-ai-apis",
     "https://github.com/Rizzo-AI-Academy/rizzo-flow",
     "https://github.com/Rizzo-AI-Academy/rizzo-pii",
     "https://github.com/RoutineMiku/apkstart",
@@ -4419,12 +4420,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Research Papers",
-      "title": "Evidence-Bound Is Not Evidence-Sufficient...",
-      "url": "http://arxiv.org/abs/2612.23195v1"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Lobsters Picks",
       "title": "Temporal v1.0: temporal_rs is now temporal",
       "url": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal"
@@ -4476,6 +4471,12 @@
       "subcat": "Lobsters Picks",
       "title": "The Small Website Discoverability Crisis",
       "url": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "AI & Machine Learning",
+      "title": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
     }
   ]
 }

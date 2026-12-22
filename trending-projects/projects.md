@@ -1134,6 +1134,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~76 stars/day since launch.
 - **Link:** https://github.com/KhairallahA/awesome-free-ai
 
+**Added 2026-12-23**
+
+### [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)
+- **Stats:** 3,351 stars | 402 forks | 17 open issues
+- **Language:** Python | **Created:** 2026-12-10 | **License:** NOASSERTION
+- **Topics:** awesome-list, free-llm-api
+- **What it is:** Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- **Growth:** averaging ~257 stars/day since launch.
+- **Link:** https://github.com/RitOnchain/awesome-free-ai-apis
+
 
 ## Other Cool Projects
 
