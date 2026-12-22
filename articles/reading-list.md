@@ -2176,6 +2176,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression
 - **Link:** https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21
 
+**Added 2026-12-22**
+
+### [Temporal v1.0: temporal_rs is now temporal](https://boajs.dev/blog/2026/12/21/temporal-release-1-0)
+- **Source:** boajs.dev | **Posted:** 2026-12-21 | **By:** JaseW
+- **Community:** 18 score, 4 comments on Lobsters
+- **Tags:** compilers, javascript
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal
+- **Link:** https://boajs.dev/blog/2026/12/21/temporal-release-1-0
+
 
 ## Security
 

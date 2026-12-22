@@ -388,6 +388,7 @@
     "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/",
     "https://blue-continuum.com/verne-paris",
     "https://blueberrywren.dev/blog/primes/",
+    "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
     "https://borischerny.com/management,/product/2026/09/19/I-am-often-wrong.html",
     "https://borretti.me/article/no-man-is-an-island",
     "https://borretti.me/article/we-wont-just-hang-out",
@@ -2477,6 +2478,7 @@
     "https://lobste.rs/s/cf8mdy/openldk_bringing_java_world_into_common",
     "https://lobste.rs/s/chypzr/death_comes_for_xslt",
     "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
+    "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal",
     "https://lobste.rs/s/ckfcg1/advent_code_2026",
     "https://lobste.rs/s/cljmxt/last_human_release_sqlite",
     "https://lobste.rs/s/cpf8w6/rust_for_cpython_python_language_summit",
@@ -4408,12 +4410,6 @@
     {
       "date": "2026-12-22",
       "subcat": "Lobsters Picks",
-      "title": "A Language For Nobody",
-      "url": "https://lobste.rs/s/byrvks/language_for_nobody"
-    },
-    {
-      "date": "2026-12-22",
-      "subcat": "Lobsters Picks",
       "title": "I want to write good documentation, how do I become a...",
       "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
     },
@@ -4464,6 +4460,12 @@
       "subcat": "Research Papers",
       "title": "Evidence-Bound Is Not Evidence-Sufficient...",
       "url": "http://arxiv.org/abs/2612.23195v1"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Lobsters Picks",
+      "title": "Temporal v1.0: temporal_rs is now temporal",
+      "url": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal"
     }
   ]
 }

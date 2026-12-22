@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3133 entries and counting** · Last updated: 2026-12-22
+**3134 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 645 |
 | [AI / LLM Notes](ai/notes.md) | 643 |
-| [Reading List](articles/reading-list.md) | 644 |
+| [Reading List](articles/reading-list.md) | 645 |
 | [Coding Tips](coding-tips/tips.md) | 645 |
 | [Language Notes](languages/notes.md) | 556 |
 
 ## Latest additions
 
+- **2026-12-22** · *Lobsters Picks* — [Temporal v1.0: temporal_rs is now temporal](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal)
 - **2026-12-22** · *Research Papers* — [Evidence-Bound Is Not Evidence-Sufficient...](http://arxiv.org/abs/2612.23195v1)
 - **2026-12-22** · *Rust* — [The idea was so cool I just had to try it](https://news.ycombinator.com/item?id=50935372)
 - **2026-12-22** · *Beginner* — [Why does AI lie? Hallucinations explained simply](https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g)
 - **2026-12-22** · *Web & Frontend* — [overflowy/make-look-scanned](https://github.com/overflowy/make-look-scanned)
-- **2026-12-22** · *Lobsters Picks* — [More Permissive Assignment Expression Grammar](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression)
 
 ## How it works
 
