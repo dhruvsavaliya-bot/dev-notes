@@ -1104,6 +1104,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~21 stars/day since launch.
 - **Link:** https://github.com/Manavarya09/design-extract
 
+**Added 2026-12-22**
+
+### [Bndrwe/bob](https://github.com/Bndrwe/bob)
+- **Stats:** 2,818 stars | 243 forks | 58 open issues
+- **Language:** Python | **Created:** 2026-12-18 | **License:** MIT
+- **Topics:** 3d, agents, ai-agents, cad, llm-tools, mcp
+- **What it is:** 3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
+- **Growth:** averaging ~704 stars/day since launch.
+- **Link:** https://github.com/Bndrwe/bob
+
 
 ## Other Cool Projects
 

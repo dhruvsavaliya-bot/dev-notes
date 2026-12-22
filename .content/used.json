@@ -908,6 +908,7 @@
     "https://github.com/BlackLabelHQ/SymphonyRecomp",
     "https://github.com/Blimp-Labs/claude-usage-bar",
     "https://github.com/BlueHeisenberg/SCSKiller",
+    "https://github.com/Bndrwe/bob",
     "https://github.com/BryceYuuu/RUN",
     "https://github.com/BuSung-dev/Root-My-Galaxy",
     "https://github.com/BuilderIO/skills",
@@ -4373,12 +4374,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Lobsters Picks",
-      "title": "NixOS deployment tool Colmena 0.6.0 released",
-      "url": "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Pryzmera  Fast PDF viewer fully rendering on...",
       "url": "https://news.ycombinator.com/item?id=50730306"
@@ -4430,6 +4425,12 @@
       "subcat": "Hacker News Picks",
       "title": "Per Arm's request, this site will be discontinued on...",
       "url": "https://news.ycombinator.com/item?id=50617499"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "AI & Machine Learning",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob"
     }
   ]
 }
