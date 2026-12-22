@@ -1226,6 +1226,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~253 stars/day since launch.
 - **Link:** https://github.com/petergpt/cpp-3d-styles
 
+**Added 2026-12-22**
+
+### [Ghael-V/Lemon-Project](https://github.com/Ghael-V/Lemon-Project)
+- **Stats:** 419 stars | 28 forks | 12 open issues
+- **Language:** C++ | **Created:** 2026-09-15 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** Android-only Nintendo Switch emulator for Adreno GPUs: new interface, Lemon Cheater memory editor, savestates and NSZ/XCZ support. Mirror of git.lemon-emu.org/lemon/Lemon-Project
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/Ghael-V/Lemon-Project
+
 
 ## Elixir
 
