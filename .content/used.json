@@ -201,6 +201,7 @@
     "http://arxiv.org/abs/2612.17936v1",
     "http://arxiv.org/abs/2612.20485v1",
     "http://arxiv.org/abs/2612.23104v1",
+    "http://arxiv.org/abs/2612.23195v1",
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
     "http://arxiv.org/abs/2612.27220v1",
@@ -4406,12 +4407,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Research Papers",
-      "title": "Universal Brain Model: scaling a single architecture...",
-      "url": "http://arxiv.org/abs/2612.34411v1"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Lobsters Picks",
       "title": "A Language For Nobody",
       "url": "https://lobste.rs/s/byrvks/language_for_nobody"
@@ -4463,6 +4458,12 @@
       "subcat": "Rust",
       "title": "The idea was so cool I just had to try it",
       "url": "https://news.ycombinator.com/item?id=50935372"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Research Papers",
+      "title": "Evidence-Bound Is Not Evidence-Sufficient...",
+      "url": "http://arxiv.org/abs/2612.23195v1"
     }
   ]
 }
