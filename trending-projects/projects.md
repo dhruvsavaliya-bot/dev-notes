@@ -1124,6 +1124,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~36 stars/day since launch.
 - **Link:** https://github.com/HelixDB/helix-foundry
 
+**Added 2026-12-22**
+
+### [KhairallahA/awesome-free-ai](https://github.com/KhairallahA/awesome-free-ai)
+- **Stats:** 535 stars | 60 forks | 4 open issues
+- **Language:** Python | **Created:** 2026-12-15 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0
+- **Growth:** averaging ~76 stars/day since launch.
+- **Link:** https://github.com/KhairallahA/awesome-free-ai
+
 
 ## Other Cool Projects
 

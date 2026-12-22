@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3121 entries and counting** · Last updated: 2026-12-22
+**3122 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 642 |
+| [Trending Projects](trending-projects/projects.md) | 643 |
 | [AI / LLM Notes](ai/notes.md) | 640 |
 | [Reading List](articles/reading-list.md) | 642 |
 | [Coding Tips](coding-tips/tips.md) | 643 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-22** · *AI & Machine Learning* — [KhairallahA/awesome-free-ai](https://github.com/KhairallahA/awesome-free-ai)
 - **2026-12-22** · *Show & Ask HN* — [PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release...](https://news.ycombinator.com/item?id=50936068)
 - **2026-12-22** · *Lobsters Picks* — [What are you doing this week?](https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week)
 - **2026-12-22** · *Models & Datasets* — [austin-starks/nexustrade-aurora-executor-v1](https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1)
 - **2026-12-22** · *Other Cool Projects* — [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)
-- **2026-12-22** · *Show & Ask HN* — [Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)
 
 ## How it works
 

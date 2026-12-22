@@ -1002,6 +1002,7 @@
     "https://github.com/KKKKhazix/AIHOT",
     "https://github.com/KKKKhazix/human-writing",
     "https://github.com/KatrielMoses/voidaccess",
+    "https://github.com/KhairallahA/awesome-free-ai",
     "https://github.com/KittenML/KittenTTS",
     "https://github.com/KnifeLemon/Filee",
     "https://github.com/Koimsurai/Arke",
@@ -4392,12 +4393,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Other Cool Projects",
-      "title": "Arjun-Ingole/hop",
-      "url": "https://github.com/Arjun-Ingole/hop"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Ruby",
       "title": "makevoid/claude-make-an-anime",
       "url": "https://github.com/makevoid/claude-make-an-anime"
@@ -4449,6 +4444,12 @@
       "subcat": "Show & Ask HN",
       "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release...",
       "url": "https://news.ycombinator.com/item?id=50936068"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "AI & Machine Learning",
+      "title": "KhairallahA/awesome-free-ai",
+      "url": "https://github.com/KhairallahA/awesome-free-ai"
     }
   ]
 }
