@@ -1216,6 +1216,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50873078
 - **Link:** https://safe-c-project.github.io/
 
+**Added 2026-12-22**
+
+### [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)
+- **Stats:** 2,784 stars | 373 forks | 4 open issues
+- **Language:** C++ | **Created:** 2026-12-11 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
+- **Growth:** averaging ~253 stars/day since launch.
+- **Link:** https://github.com/petergpt/cpp-3d-styles
+
 
 ## Elixir
 

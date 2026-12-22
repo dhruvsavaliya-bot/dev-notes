@@ -1633,6 +1633,7 @@
     "https://github.com/peach-mitao/peach",
     "https://github.com/penecho/penecho",
     "https://github.com/pengchujin/aerial-tv",
+    "https://github.com/petergpt/cpp-3d-styles",
     "https://github.com/petergyang/no-ai-slop",
     "https://github.com/phase-rs/phase",
     "https://github.com/php/php-src/releases/tag/php-8.2.35",
@@ -4409,12 +4410,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Lobsters Picks",
-      "title": "I want to write good documentation, how do I become a...",
-      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Other Cool Projects",
       "title": "fundotinc/joyride",
       "url": "https://github.com/fundotinc/joyride"
@@ -4466,6 +4461,12 @@
       "subcat": "Lobsters Picks",
       "title": "Temporal v1.0: temporal_rs is now temporal",
       "url": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "C++",
+      "title": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
     }
   ]
 }
