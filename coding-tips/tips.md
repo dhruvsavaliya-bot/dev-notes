@@ -2258,6 +2258,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Summary:** ⚡ In a hurry? Skip straight to the rules ⚡           Don't Make the Same Mistake I Did   I have...
 - **Link:** https://dev.to/georgekobaidze/scared-to-publish-your-first-technical-article-dont-be-ill-be-there-to-read-it-1gg2
 
+**Added 2026-12-22**
+
+### [Why does AI lie? Hallucinations explained simply](https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g)
+- **Author:** Rohini Gaonkar | **Published:** May 8 | **Read time:** 7 min
+- **Community:** 67 reactions, 35 comments -- a top post in #beginners
+- **Tags:** ai, beginners, aws, tutorial
+- **Summary:** In the previous post, I showed you an AI doing something genuinely useful, helping me adapt a recipe...
+- **Link:** https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g
+
+
 ## Clean Code & Best Practices
 
 **Added 2026-11-19**

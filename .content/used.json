@@ -503,6 +503,7 @@
     "https://dev.to/aws-builders/from-fresher-to-cloud-architect-how-to-start-your-aws-cloud-journey-1l3i",
     "https://dev.to/aws-builders/per-agent-cost-tracking-for-multi-agent-ai-on-aws-10eg",
     "https://dev.to/aws/lost-in-the-ai-hype-i-started-small-2a72",
+    "https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g",
     "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd",
     "https://dev.to/ayush_singh321/i-made-my-rag-safer-it-got-worse-under-load-3olm",
     "https://dev.to/ayush_singh_9b0d83152be5b/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd",
@@ -4403,12 +4404,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Show & Ask HN",
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release...",
-      "url": "https://news.ycombinator.com/item?id=50936068"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "AI & Machine Learning",
       "title": "KhairallahA/awesome-free-ai",
       "url": "https://github.com/KhairallahA/awesome-free-ai"
@@ -4460,6 +4455,12 @@
       "subcat": "Web & Frontend",
       "title": "overflowy/make-look-scanned",
       "url": "https://github.com/overflowy/make-look-scanned"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Beginner",
+      "title": "Why does AI lie? Hallucinations explained simply",
+      "url": "https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g"
     }
   ]
 }
