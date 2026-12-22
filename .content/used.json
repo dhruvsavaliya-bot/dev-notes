@@ -2067,6 +2067,7 @@
     "https://huggingface.co/datasets/codepawl/abo-glb",
     "https://huggingface.co/datasets/codepawl/simready-glb",
     "https://huggingface.co/datasets/collinear-ai/cwe-bench",
+    "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
     "https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity",
     "https://huggingface.co/datasets/datacurve/deep-swe",
     "https://huggingface.co/datasets/datasocial/tiktok-5.6B-videos",
@@ -4384,12 +4385,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Hacker News Picks",
-      "title": "Per Arm's request, this site will be discontinued on...",
-      "url": "https://news.ycombinator.com/item?id=50617499"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "AI & Machine Learning",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob"
@@ -4441,6 +4436,12 @@
       "subcat": "AI Engineering",
       "title": "AI Code Review in the Terminal",
       "url": "https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Models & Datasets",
+      "title": "commoncrawl/atlantic-cc-v1.0",
+      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0"
     }
   ]
 }
