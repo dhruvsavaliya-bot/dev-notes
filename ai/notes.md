@@ -2284,3 +2284,12 @@ The best recent AI engineering content, organized by area.
 - **Tags:** ai, agents, airesearch, machinelearning
 - **Summary:** A few days back, I took part in the Apart Research sprint where our team worked on the AI collusion...
 - **Link:** https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd
+
+**Added 2026-12-23**
+
+### [Fine-Tuning Gemma 4 with Cloud Run Jobs: Serverless GPUs (NVIDIA RTX 6000 Pro) for pet breed classification 🐈🐕](https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib)
+- **Author:** Shir Meir Lador | **Published:** Apr 28 | **Read time:** 9 min
+- **Community:** 66 reactions, 9 comments -- a top post in #machinelearning
+- **Tags:** gemma, machinelearning, googlecloud, cloudrun
+- **Summary:** Google has just announced the release of Gemma 4! This new generation of open models brings...
+- **Link:** https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib

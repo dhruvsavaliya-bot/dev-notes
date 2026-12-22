@@ -563,6 +563,7 @@
     "https://dev.to/georgekobaidze/scared-to-publish-your-first-technical-article-dont-be-ill-be-there-to-read-it-1gg2",
     "https://dev.to/georgekobaidze/vibe-coding-isnt-the-problem-calling-it-engineering-is-lm1",
     "https://dev.to/googleai/demystifying-ai-agents-with-turtle-gemma-4ajj",
+    "https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib",
     "https://dev.to/googleai/vibe-coding-in-google-ai-studio-my-tips-to-prompt-better-and-create-amazing-apps-3kcp",
     "https://dev.to/googleai/where-were-going-we-dont-need-chatbots-introducing-the-antigravity-ide-2c3k",
     "https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj",
@@ -4416,12 +4417,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Beginner",
-      "title": "Why does AI lie? Hallucinations explained simply",
-      "url": "https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Rust",
       "title": "The idea was so cool I just had to try it",
       "url": "https://news.ycombinator.com/item?id=50935372"
@@ -4473,6 +4468,12 @@
       "subcat": "Other Cool Projects",
       "title": "WoYun520/gif-factory",
       "url": "https://github.com/WoYun520/gif-factory"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Machine Learning",
+      "title": "Fine-Tuning Gemma 4 with Cloud Run Jobs: Serverless...",
+      "url": "https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib"
     }
   ]
 }
