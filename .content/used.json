@@ -3833,6 +3833,7 @@
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50972864",
+    "https://news.ycombinator.com/item?id=50975131",
     "https://news.ycombinator.com/item?id=50975293",
     "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=50977135",
@@ -4398,12 +4399,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Other Cool Projects",
       "title": "teee000/Roll-JEPA",
       "url": "https://github.com/teee000/Roll-JEPA"
@@ -4455,6 +4450,12 @@
       "subcat": "Other Cool Projects",
       "title": "fundotinc/joyride",
       "url": "https://github.com/fundotinc/joyride"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Rust",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131"
     }
   ]
 }

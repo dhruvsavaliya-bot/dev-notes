@@ -463,6 +463,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50843600
 - **Link:** https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9
 
+**Added 2026-12-22**
+
+### [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-20 | **By:** johndamaia
+- **Community:** 482 points, 212 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50975131
+- **Link:** https://news.ycombinator.com/item?id=50975131
+
 
 ## Go
 
