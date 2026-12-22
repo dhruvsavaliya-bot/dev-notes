@@ -2048,6 +2048,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50936068
 - **Link:** https://news.ycombinator.com/item?id=50936068
 
+**Added 2026-12-22**
+
+### [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-19 | **By:** 0-day
+- **Community:** 1190 points, 401 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50962809
+- **Link:** https://news.ycombinator.com/item?id=50962809
+
 
 ## Productivity
 

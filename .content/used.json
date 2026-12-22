@@ -3842,6 +3842,7 @@
     "https://news.ycombinator.com/item?id=50950472",
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
+    "https://news.ycombinator.com/item?id=50962809",
     "https://news.ycombinator.com/item?id=50972864",
     "https://news.ycombinator.com/item?id=50975131",
     "https://news.ycombinator.com/item?id=50975293",
@@ -4413,12 +4414,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Research Papers",
-      "title": "The Deepfake Hydra: An empirical audit of...",
-      "url": "http://arxiv.org/abs/2612.23104v1"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Lobsters Picks",
       "title": "More Permissive Assignment Expression Grammar",
       "url": "https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression"
@@ -4470,6 +4465,12 @@
       "subcat": "Hacker News Picks",
       "title": "Simulated Violin",
       "url": "https://news.ycombinator.com/item?id=50988579"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Show & Ask HN",
+      "title": "Wix refunded my com domain transfer, locked my...",
+      "url": "https://news.ycombinator.com/item?id=50962809"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3137 entries and counting** · Last updated: 2026-12-22
+**3138 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 646 |
 | [AI / LLM Notes](ai/notes.md) | 643 |
 | [Reading List](articles/reading-list.md) | 646 |
-| [Coding Tips](coding-tips/tips.md) | 645 |
+| [Coding Tips](coding-tips/tips.md) | 646 |
 | [Language Notes](languages/notes.md) | 557 |
 
 ## Latest additions
 
+- **2026-12-22** · *Show & Ask HN* — [Wix refunded my com domain transfer, locked my...](https://news.ycombinator.com/item?id=50962809)
 - **2026-12-22** · *Hacker News Picks* — [Simulated Violin](https://news.ycombinator.com/item?id=50988579)
 - **2026-12-22** · *Other Cool Projects* — [MaryCache/imozuru](https://github.com/MaryCache/imozuru)
 - **2026-12-22** · *C++* — [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)
 - **2026-12-22** · *Lobsters Picks* — [Temporal v1.0: temporal_rs is now temporal](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal)
-- **2026-12-22** · *Research Papers* — [Evidence-Bound Is Not Evidence-Sufficient...](http://arxiv.org/abs/2612.23195v1)
 
 ## How it works
 
