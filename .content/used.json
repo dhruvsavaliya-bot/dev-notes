@@ -3811,6 +3811,7 @@
     "https://news.ycombinator.com/item?id=50938868",
     "https://news.ycombinator.com/item?id=50943885",
     "https://news.ycombinator.com/item?id=50944081",
+    "https://news.ycombinator.com/item?id=50950472",
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50972864",
@@ -4378,12 +4379,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5...",
-      "url": "https://news.ycombinator.com/item?id=50972864"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Developer Tools",
       "title": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood"
@@ -4435,6 +4430,12 @@
       "subcat": "AI & Machine Learning",
       "title": "HelixDB/helix-foundry",
       "url": "https://github.com/HelixDB/helix-foundry"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472"
     }
   ]
 }

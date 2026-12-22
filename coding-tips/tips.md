@@ -2010,6 +2010,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50983558
 - **Link:** https://news.ycombinator.com/item?id=50983558
 
+**Added 2026-12-22**
+
+### [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-18 | **By:** sirobg
+- **Community:** 386 points, 175 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50950472
+- **Link:** https://news.ycombinator.com/item?id=50950472
+
 
 ## Productivity
 
