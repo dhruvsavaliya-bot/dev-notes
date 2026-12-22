@@ -2293,3 +2293,12 @@ The best recent AI engineering content, organized by area.
 - **Tags:** gemma, machinelearning, googlecloud, cloudrun
 - **Summary:** Google has just announced the release of Gemma 4! This new generation of open models brings...
 - **Link:** https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib
+
+**Added 2026-12-23**
+
+### [How SynthID hides a watermark in AI text (and why it skips code)](https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d)
+- **Author:** Tilde A. Thurium | **Published:** Dec 17 | **Read time:** 7 min
+- **Community:** 52 reactions, 23 comments -- a top post in #machinelearning
+- **Tags:** ai, gemini, machinelearning, python
+- **Summary:** A couple of years ago you could catch AI images by counting fingers. Models got better, and people...
+- **Link:** https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d
