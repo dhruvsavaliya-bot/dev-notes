@@ -898,6 +898,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50601280
 - **Link:** https://bjin.github.io/go-codegolf-benchmark/#leaderboard
 
+**Added 2026-12-22**
+
+### [makevoid/claude-make-an-anime](https://github.com/makevoid/claude-make-an-anime)
+- **Stats:** 403 stars | 85 forks | 1 open issues
+- **Language:** Ruby | **Created:** 2026-11-04 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** A Claude Code plugin that turns a story into a finished anime
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/makevoid/claude-make-an-anime
+
 
 ## Kotlin
 
