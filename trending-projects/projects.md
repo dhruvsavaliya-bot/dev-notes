@@ -1114,6 +1114,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~704 stars/day since launch.
 - **Link:** https://github.com/Bndrwe/bob
 
+**Added 2026-12-22**
+
+### [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry)
+- **Stats:** 2,775 stars | 376 forks | 56 open issues
+- **Language:** Go | **Created:** 2026-10-07 | **License:** Apache-2.0
+- **Topics:** ai-agents, data-integration, golang, graph-database, helixdb, knowledge-graph
+- **What it is:** Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+- **Growth:** averaging ~36 stars/day since launch.
+- **Link:** https://github.com/HelixDB/helix-foundry
+
 
 ## Other Cool Projects
 

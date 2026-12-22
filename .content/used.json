@@ -976,6 +976,7 @@
     "https://github.com/HarnessRouter/harnessrouter",
     "https://github.com/HazAT/ultimate",
     "https://github.com/HazyResearch/ncm",
+    "https://github.com/HelixDB/helix-foundry",
     "https://github.com/Hisn00w/ASu-skills",
     "https://github.com/HolyArrs/HolyArrs",
     "https://github.com/Human-Agent-Society/reef",
@@ -4377,12 +4378,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Lobsters Picks",
-      "title": "How a false smoke alarm almost drowned Jane Street's...",
-      "url": "https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Show HN: ESP-DECT, a DECT base station on a $5...",
       "url": "https://news.ycombinator.com/item?id=50972864"
@@ -4434,6 +4429,12 @@
       "subcat": "Hacker News Picks",
       "title": "New York Ban AI Chatbot Toys for 5 Years",
       "url": "https://news.ycombinator.com/item?id=50635246"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "AI & Machine Learning",
+      "title": "HelixDB/helix-foundry",
+      "url": "https://github.com/HelixDB/helix-foundry"
     }
   ]
 }
