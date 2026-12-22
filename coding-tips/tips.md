@@ -582,6 +582,17 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home
 - **Link:** https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/
 
+**Added 2026-12-22**
+
+### [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
+- **Source:** lobste.rs | **Posted:** 2026-12-21 | **By:** JulianSildenLanglo
+- **Community:** 83 score, 41 comments on Lobsters
+- **Tags:** ask, practices
+- **Summary:** As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.
+I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?
+- **Discussion:** https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
+- **Link:** https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
+
 
 ## Show & Ask HN
 

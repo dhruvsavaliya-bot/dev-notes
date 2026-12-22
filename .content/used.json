@@ -2674,6 +2674,7 @@
     "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
     "https://lobste.rs/s/ppfyza/how_notion_handles_concurrent_editing",
     "https://lobste.rs/s/pqyuhk/postgresql_19_released",
+    "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
     "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary",
     "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
@@ -4396,12 +4397,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Models & Datasets",
-      "title": "commoncrawl/atlantic-cc-v1.0",
-      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Lobsters Picks",
       "title": "Guix deployed on Top-500 supercomputer Adastra",
       "url": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"
@@ -4453,6 +4448,12 @@
       "subcat": "Lobsters Picks",
       "title": "A Language For Nobody",
       "url": "https://lobste.rs/s/byrvks/language_for_nobody"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Lobsters Picks",
+      "title": "I want to write good documentation, how do I become a...",
+      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
     }
   ]
 }
