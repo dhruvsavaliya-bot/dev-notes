@@ -3825,6 +3825,7 @@
     "https://news.ycombinator.com/item?id=50972864",
     "https://news.ycombinator.com/item?id=50975293",
     "https://news.ycombinator.com/item?id=50975635",
+    "https://news.ycombinator.com/item?id=50977135",
     "https://news.ycombinator.com/item?id=50977377",
     "https://news.ycombinator.com/item?id=50977627",
     "https://news.ycombinator.com/item?id=50983558",
@@ -4387,12 +4388,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Show & Ask HN",
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's...",
-      "url": "https://news.ycombinator.com/item?id=50983558"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Hacker News Picks",
       "title": "New York Ban AI Chatbot Toys for 5 Years",
       "url": "https://news.ycombinator.com/item?id=50635246"
@@ -4444,6 +4439,12 @@
       "subcat": "Lobsters Picks",
       "title": "Guix deployed on Top-500 supercomputer Adastra",
       "url": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135"
     }
   ]
 }

@@ -2019,6 +2019,15 @@ I'm not a physicist; my background is software engineering, but I've been workin
 - **Discussion:** https://news.ycombinator.com/item?id=50950472
 - **Link:** https://news.ycombinator.com/item?id=50950472
 
+**Added 2026-12-22**
+
+### [Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-20 | **By:** Mahdiii
+- **Community:** 182 points, 421 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50977135
+- **Link:** https://news.ycombinator.com/item?id=50977135
+
 
 ## Productivity
 
