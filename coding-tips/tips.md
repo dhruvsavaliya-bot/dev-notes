@@ -593,6 +593,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 - **Link:** https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i
 
+**Added 2026-12-23**
+
+### [The Small Website Discoverability Crisis](https://www.marginalia.nu/log/19-website-discoverability-crisis)
+- **Source:** www.marginalia.nu | **Posted:** 2026-12-22 | **By:** joshleeb
+- **Community:** 35 score, 9 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis
+- **Link:** https://www.marginalia.nu/log/19-website-discoverability-crisis
+
 
 ## Show & Ask HN
 

@@ -2689,6 +2689,7 @@
     "https://lobste.rs/s/pqyuhk/postgresql_19_released",
     "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
+    "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
     "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary",
     "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
     "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
@@ -4252,6 +4253,7 @@
     "https://www.library.hbs.edu/working-knowledge/how-credit-card-rewards-became-multibillion-dollar-wealth-transfer",
     "https://www.linkedin.com/posts/robertseacord_balloting-has-completed-for-c26-unfortunately-activity-7519795140887035918-5PWL",
     "https://www.linum.ai/field-notes/pjit-21k",
+    "https://www.marginalia.nu/log/19-website-discoverability-crisis",
     "https://www.marginalia.nu/log/a_141_marginalia_update/",
     "https://www.meta.com/vr-glasses/",
     "https://www.minimax.io/blog/minimax-m31f",
@@ -4417,12 +4419,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Rust",
-      "title": "The idea was so cool I just had to try it",
-      "url": "https://news.ycombinator.com/item?id=50935372"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Research Papers",
       "title": "Evidence-Bound Is Not Evidence-Sufficient...",
       "url": "http://arxiv.org/abs/2612.23195v1"
@@ -4474,6 +4470,12 @@
       "subcat": "Machine Learning",
       "title": "Fine-Tuning Gemma 4 with Cloud Run Jobs: Serverless...",
       "url": "https://dev.to/googleai/fine-tuning-gemma-4-with-cloud-run-jobs-serverless-gpus-nvidia-rtx-6000-pro-for-pet-breed-45ib"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Lobsters Picks",
+      "title": "The Small Website Discoverability Crisis",
+      "url": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis"
     }
   ]
 }
