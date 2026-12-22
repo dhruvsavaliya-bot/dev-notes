@@ -603,6 +603,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis
 - **Link:** https://www.marginalia.nu/log/19-website-discoverability-crisis
 
+**Added 2026-12-23**
+
+### [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
+- **Source:** seanmonstar.com | **Posted:** 2026-12-22 | **By:** dureuill
+- **Community:** 33 score, 9 comments on Lobsters
+- **Tags:** rust, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pejtxv/rising_cost_securing_hyper
+- **Link:** https://seanmonstar.com/blog/rising-cost-of-hyper-security/
+
 
 ## Show & Ask HN
 

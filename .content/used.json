@@ -2682,6 +2682,7 @@
     "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
     "https://lobste.rs/s/paryb7/rails_is_done",
     "https://lobste.rs/s/pdecff/sneakernet",
+    "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
     "https://lobste.rs/s/pioj21/performance_cost_rwlock_our_read_heavy",
     "https://lobste.rs/s/plbei0/openfatigue_open_is_new_closed",
     "https://lobste.rs/s/plreds/memory_safety_bugs_rust_standard_library",
@@ -4012,6 +4013,7 @@
     "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
     "https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/",
     "https://scriptor-pro.github.io/luciole-mono/",
+    "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
     "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
     "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
     "https://sebsite.pw/w/20260728-cow.html",
@@ -4421,12 +4423,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "C++",
-      "title": "petergpt/cpp-3d-styles",
-      "url": "https://github.com/petergpt/cpp-3d-styles"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Other Cool Projects",
       "title": "MaryCache/imozuru",
       "url": "https://github.com/MaryCache/imozuru"
@@ -4478,6 +4474,12 @@
       "subcat": "Machine Learning",
       "title": "How SynthID hides a watermark in AI text (and why it...",
       "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Lobsters Picks",
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"
     }
   ]
 }
