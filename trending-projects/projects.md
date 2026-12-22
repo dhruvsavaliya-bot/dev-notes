@@ -1867,6 +1867,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~135 stars/day since launch.
 - **Link:** https://github.com/fundotinc/joyride
 
+**Added 2026-12-22**
+
+### [MaryCache/imozuru](https://github.com/MaryCache/imozuru)
+- **Stats:** 2,098 stars | 106 forks | 5 open issues
+- **Language:** Python | **Created:** 2026-10-13 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** 知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル
+- **Growth:** averaging ~29 stars/day since launch.
+- **Link:** https://github.com/MaryCache/imozuru
+
 
 ## Web & Frontend
 
