@@ -2166,6 +2166,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/byrvks/language_for_nobody
 - **Link:** https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
 
+**Added 2026-12-22**
+
+### [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21)
+- **Source:** ziglang.org | **Posted:** 2026-12-21 | **By:** FedericoSchonborn
+- **Community:** 16 score, 0 comments on Lobsters
+- **Tags:** zig
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression
+- **Link:** https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21
+
 
 ## Security
 
