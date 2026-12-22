@@ -864,6 +864,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.28635v1
 
+**Added 2026-12-22**
+
+### [Universal Brain Model: scaling a single architecture across recording devices](http://arxiv.org/abs/2612.34411v1)
+- **Authors:** Hubert Banville, Stéphane d'Ascoli, Simon Dahan, Julien Gadonneix et al.
+- **Published:** 2026-12-21 | **Primary category:** cs.LG
+- **Categories:** cs.LG, q-bio.NC
+- **Abstract:** Human brain activity can be recorded with a variety of devices to resolve, down to the millisecond and the sub-millimeter scales, the unfolding of neural processes. This technical diversity has led clinical and cognitive neuroscience to a scattered set of practices, datasets and models. Here, we introduce Universal Brain Model, the first foundation model to unify five major modalities of human brain recording: electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), f...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.34411v1
+
 
 ## Models & Datasets
 

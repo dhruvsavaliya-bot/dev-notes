@@ -205,6 +205,7 @@
     "http://arxiv.org/abs/2612.27220v1",
     "http://arxiv.org/abs/2612.28635v1",
     "http://arxiv.org/abs/2612.28652v1",
+    "http://arxiv.org/abs/2612.34411v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4393,12 +4394,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Ruby",
-      "title": "makevoid/claude-make-an-anime",
-      "url": "https://github.com/makevoid/claude-make-an-anime"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "AI Engineering",
       "title": "AI Code Review in the Terminal",
       "url": "https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm"
@@ -4450,6 +4445,12 @@
       "subcat": "AI & Machine Learning",
       "title": "KhairallahA/awesome-free-ai",
       "url": "https://github.com/KhairallahA/awesome-free-ai"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Research Papers",
+      "title": "Universal Brain Model: scaling a single architecture...",
+      "url": "http://arxiv.org/abs/2612.34411v1"
     }
   ]
 }
