@@ -2085,6 +2085,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
 
+**Added 2026-12-22**
+
+### [austin-starks/nexustrade-aurora-executor-v1](https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1)
+- **Stats:** 222 likes | 3,552 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-02
+- **Tags:** halo-competition, white-circle-halo, ft-inkling, agent, tool-use, grpo
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1
+
 
 ## LLMs
 
