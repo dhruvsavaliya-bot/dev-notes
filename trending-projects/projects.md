@@ -1877,6 +1877,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~29 stars/day since launch.
 - **Link:** https://github.com/MaryCache/imozuru
 
+**Added 2026-12-22**
+
+### [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory)
+- **Stats:** 2,251 stars | 251 forks | 2 open issues
+- **Language:** Python | **Created:** 2026-11-05 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。
+- **Growth:** averaging ~47 stars/day since launch.
+- **Link:** https://github.com/WoYun520/gif-factory
+
 
 ## Web & Frontend
 

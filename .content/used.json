@@ -1167,6 +1167,7 @@
     "https://github.com/WhiteBr1ck/agy-powertools",
     "https://github.com/WhiteDNS/WhiteVPN-Desktop",
     "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+    "https://github.com/WoYun520/gif-factory",
     "https://github.com/XiaoDuoYa/codex-with-chatgpt",
     "https://github.com/XxxXTeam/business2api",
     "https://github.com/YanamiNeko/NekoSportsWorldTool",
@@ -4415,12 +4416,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Web & Frontend",
-      "title": "overflowy/make-look-scanned",
-      "url": "https://github.com/overflowy/make-look-scanned"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Beginner",
       "title": "Why does AI lie? Hallucinations explained simply",
       "url": "https://dev.to/aws/why-does-ai-lie-hallucinations-explained-simply-1c7g"
@@ -4472,6 +4467,12 @@
       "subcat": "C++",
       "title": "Ghael-V/Lemon-Project",
       "url": "https://github.com/Ghael-V/Lemon-Project"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Other Cool Projects",
+      "title": "WoYun520/gif-factory",
+      "url": "https://github.com/WoYun520/gif-factory"
     }
   ]
 }

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3139 entries and counting** · Last updated: 2026-12-22
+**3140 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 646 |
+| [Trending Projects](trending-projects/projects.md) | 647 |
 | [AI / LLM Notes](ai/notes.md) | 643 |
 | [Reading List](articles/reading-list.md) | 646 |
 | [Coding Tips](coding-tips/tips.md) | 646 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-22** · *Other Cool Projects* — [WoYun520/gif-factory](https://github.com/WoYun520/gif-factory)
 - **2026-12-22** · *C++* — [Ghael-V/Lemon-Project](https://github.com/Ghael-V/Lemon-Project)
 - **2026-12-22** · *Show & Ask HN* — [Wix refunded my com domain transfer, locked my...](https://news.ycombinator.com/item?id=50962809)
 - **2026-12-22** · *Hacker News Picks* — [Simulated Violin](https://news.ycombinator.com/item?id=50988579)
 - **2026-12-22** · *Other Cool Projects* — [MaryCache/imozuru](https://github.com/MaryCache/imozuru)
-- **2026-12-22** · *C++* — [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)
 
 ## How it works
 
