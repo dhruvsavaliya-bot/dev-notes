@@ -1011,6 +1011,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50662933
 - **Link:** https://herecomesthemoon.net/2026/11/whats-claudes-fursona/
 
+**Added 2026-12-22**
+
+### [Simulated Violin](https://www.virtu.is/p/simulated-violin)
+- **Source:** www.virtu.is | **Posted:** 2026-12-21 | **By:** chaosprint
+- **Community:** 148 points, 34 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50988579
+- **Link:** https://www.virtu.is/p/simulated-violin
+
 
 ## Lobsters Picks
 

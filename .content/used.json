@@ -3850,6 +3850,7 @@
     "https://news.ycombinator.com/item?id=50977377",
     "https://news.ycombinator.com/item?id=50977627",
     "https://news.ycombinator.com/item?id=50983558",
+    "https://news.ycombinator.com/item?id=50988579",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4356,6 +4357,7 @@
     "https://www.unitree.com/As2-W/",
     "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
     "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+    "https://www.virtu.is/p/simulated-violin",
     "https://www.vlt.io/blog/competition-keeps-javascript-moving",
     "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
     "https://www.washingtonpost.com/climate-environment/2026/10/27/i-saw-future-driving-mexico-its-off-limits-americans/",
@@ -4411,12 +4413,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Rust",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Research Papers",
       "title": "The Deepfake Hydra: An empirical audit of...",
       "url": "http://arxiv.org/abs/2612.23104v1"
@@ -4468,6 +4464,12 @@
       "subcat": "Other Cool Projects",
       "title": "MaryCache/imozuru",
       "url": "https://github.com/MaryCache/imozuru"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Hacker News Picks",
+      "title": "Simulated Violin",
+      "url": "https://news.ycombinator.com/item?id=50988579"
     }
   ]
 }
