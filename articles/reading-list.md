@@ -2156,6 +2156,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week
 - **Link:** https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week
 
+**Added 2026-12-22**
+
+### [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
+- **Source:** lucumr.pocoo.org | **Posted:** 2026-12-14 | **By:** arcatan
+- **Community:** 77 score, 19 comments on Lobsters
+- **Tags:** ai
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/byrvks/language_for_nobody
+- **Link:** https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
+
 
 ## Security
 
