@@ -298,6 +298,7 @@
     "https://areweoverelectronyet.com",
     "https://arkeonews.net/4400-year-old-tomb-of-an-egyptian-judge-found-at-saqqara-with-colors-still-on-the-walls/",
     "https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8",
+    "https://arm.jonpalmisc.com/",
     "https://arstechnica.com/science/2026/10/meet-the-2026-winner-of-nikons-small-world-photomicrography-contest/",
     "https://arstechnica.com/science/2026/11/uranium-cubes-reveal-why-the-german-nuclear-project-failed/",
     "https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/",
@@ -3662,6 +3663,7 @@
     "https://news.ycombinator.com/item?id=50601280",
     "https://news.ycombinator.com/item?id=50604355",
     "https://news.ycombinator.com/item?id=50611593",
+    "https://news.ycombinator.com/item?id=50617499",
     "https://news.ycombinator.com/item?id=50623232",
     "https://news.ycombinator.com/item?id=50626413",
     "https://news.ycombinator.com/item?id=50627726",
@@ -4371,12 +4373,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "AI Engineering",
-      "title": "Defluffer - reduce token usage  by 45% using this one...",
-      "url": "https://dev.to/grahamthedev/defluffer-reduce-token-usage-by-45-26jj"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Lobsters Picks",
       "title": "NixOS deployment tool Colmena 0.6.0 released",
       "url": "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0"
@@ -4428,6 +4424,12 @@
       "subcat": "Models & Datasets",
       "title": "Dyfcalid/CAS-600K",
       "url": "https://huggingface.co/datasets/Dyfcalid/CAS-600K"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Hacker News Picks",
+      "title": "Per Arm's request, this site will be discontinued on...",
+      "url": "https://news.ycombinator.com/item?id=50617499"
     }
   ]
 }

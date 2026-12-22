@@ -984,6 +984,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50975293
 - **Link:** https://fahrplan.events.ccc.de/congress/2026/fahrplan/
 
+**Added 2026-12-22**
+
+### [Per Arm's request, this site will be discontinued on 4 December 2026 :(](https://arm.jonpalmisc.com/)
+- **Source:** arm.jonpalmisc.com | **Posted:** 2026-11-23 | **By:** tech234a
+- **Community:** 1191 points, 296 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50617499
+- **Link:** https://arm.jonpalmisc.com/
+
 
 ## Lobsters Picks
 
