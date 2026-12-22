@@ -1002,6 +1002,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50635246
 - **Link:** https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot
 
+**Added 2026-12-22**
+
+### ["What's Claude's fursona?" and other questions](https://herecomesthemoon.net/2026/11/whats-claudes-fursona/)
+- **Source:** herecomesthemoon.net | **Posted:** 2026-11-27 | **By:** Mond_
+- **Community:** 217 points, 227 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50662933
+- **Link:** https://herecomesthemoon.net/2026/11/whats-claudes-fursona/
+
 
 ## Lobsters Picks
 
