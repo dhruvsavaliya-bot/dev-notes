@@ -895,6 +895,7 @@
     "https://github.com/Apakottur/unref",
     "https://github.com/ApodexAI/FrontierAgent",
     "https://github.com/AprilNEA/OpenLogi",
+    "https://github.com/Arjun-Ingole/hop",
     "https://github.com/AstrBotDevs/AstrBot-desktop",
     "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
     "https://github.com/Axolotl-Launcher/Axolotl",
@@ -4381,12 +4382,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "Lobsters Picks",
-      "title": "My reflex of assuming our servers need ever-growing...",
-      "url": "https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Kitten Red  compression ratios close to zlib...",
       "url": "https://news.ycombinator.com/item?id=50944081"
@@ -4438,6 +4433,12 @@
       "subcat": "Hacker News Picks",
       "title": "\"What's Claude's fursona?\" and other questions",
       "url": "https://news.ycombinator.com/item?id=50662933"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Other Cool Projects",
+      "title": "Arjun-Ingole/hop",
+      "url": "https://github.com/Arjun-Ingole/hop"
     }
   ]
 }

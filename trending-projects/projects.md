@@ -1827,6 +1827,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/graemeg/blaise
 
+**Added 2026-12-22**
+
+### [Arjun-Ingole/hop](https://github.com/Arjun-Ingole/hop)
+- **Stats:** 2,542 stars | 96 forks | 14 open issues
+- **Language:** PowerShell | **Created:** 2026-10-30 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Install Linux next to Windows without a USB stick
+- **Growth:** averaging ~47 stars/day since launch.
+- **Link:** https://github.com/Arjun-Ingole/hop
+
 
 ## Web & Frontend
 
