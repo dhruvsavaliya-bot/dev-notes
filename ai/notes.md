@@ -874,6 +874,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.34411v1
 
+**Added 2026-12-22**
+
+### [The Deepfake Hydra: An empirical audit of open-weights deepfake models post-takedown](http://arxiv.org/abs/2612.23104v1)
+- **Authors:** Will Hawkins, Chris Russell, Brent Mittelstadt
+- **Published:** 2026-12-14 | **Primary category:** cs.CR
+- **Categories:** cs.CR, cs.AI
+- **Abstract:** In May 2025 tens of thousands of downloadable model weights designed to generate images of specific identifiable people, mostly women, were removed by the Civitai platform. Over a year later we audit the impact of this takedown. We follow 34,439 deepfake models previously hosted on the site, finding that 99.3% were removed by Civitai. Using CivArchive, an index that tracks model files via SHA-256 hashes, we determine whether models continue to persist on other platforms. We show that 98.9% of de...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.23104v1
+
 
 ## Models & Datasets
 

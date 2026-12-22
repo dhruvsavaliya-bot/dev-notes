@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3127 entries and counting** · Last updated: 2026-12-22
+**3128 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 644 |
-| [AI / LLM Notes](ai/notes.md) | 641 |
+| [AI / LLM Notes](ai/notes.md) | 642 |
 | [Reading List](articles/reading-list.md) | 643 |
 | [Coding Tips](coding-tips/tips.md) | 644 |
 | [Language Notes](languages/notes.md) | 555 |
 
 ## Latest additions
 
+- **2026-12-22** · *Research Papers* — [The Deepfake Hydra: An empirical audit of...](http://arxiv.org/abs/2612.23104v1)
 - **2026-12-22** · *Rust* — [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 - **2026-12-22** · *Other Cool Projects* — [fundotinc/joyride](https://github.com/fundotinc/joyride)
 - **2026-12-22** · *Lobsters Picks* — [I want to write good documentation, how do I become a...](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
 - **2026-12-22** · *Lobsters Picks* — [A Language For Nobody](https://lobste.rs/s/byrvks/language_for_nobody)
-- **2026-12-22** · *Research Papers* — [Universal Brain Model: scaling a single architecture...](http://arxiv.org/abs/2612.34411v1)
 
 ## How it works
 

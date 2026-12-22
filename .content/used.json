@@ -200,6 +200,7 @@
     "http://arxiv.org/abs/2612.16196v1",
     "http://arxiv.org/abs/2612.17936v1",
     "http://arxiv.org/abs/2612.20485v1",
+    "http://arxiv.org/abs/2612.23104v1",
     "http://arxiv.org/abs/2612.24446v1",
     "http://arxiv.org/abs/2612.24740v1",
     "http://arxiv.org/abs/2612.27220v1",
@@ -4399,12 +4400,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Other Cool Projects",
-      "title": "teee000/Roll-JEPA",
-      "url": "https://github.com/teee000/Roll-JEPA"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Models & Datasets",
       "title": "austin-starks/nexustrade-aurora-executor-v1",
       "url": "https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1"
@@ -4456,6 +4451,12 @@
       "subcat": "Rust",
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Research Papers",
+      "title": "The Deepfake Hydra: An empirical audit of...",
+      "url": "http://arxiv.org/abs/2612.23104v1"
     }
   ]
 }
