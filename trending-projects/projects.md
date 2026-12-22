@@ -2180,6 +2180,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~389 stars/day since launch.
 - **Link:** https://github.com/gelenmedya/rustyfiles
 
+**Added 2026-12-22**
+
+### [overflowy/make-look-scanned](https://github.com/overflowy/make-look-scanned)
+- **Stats:** 1,038 stars | 51 forks | 1 open issues
+- **Language:** Go | **Created:** 2026-06-20 | **License:** AGPL-3.0
+- **Topics:** go, pdf, scan, wasm
+- **What it is:** Makes PDFs look scanned (CLI or in the browser via WASM)
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/overflowy/make-look-scanned
+
 
 ## Developer Tools
 

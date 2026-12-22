@@ -1613,6 +1613,7 @@
     "https://github.com/os6/nospeaker",
     "https://github.com/oso95/scroll-world",
     "https://github.com/outsourc-e/hermes-workspace",
+    "https://github.com/overflowy/make-look-scanned",
     "https://github.com/oxydizer/rediwm",
     "https://github.com/p-e-w/heretic/issues/601",
     "https://github.com/p1neappleXpress/OpenFlux",
@@ -4402,12 +4403,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Lobsters Picks",
-      "title": "What are you doing this week?",
-      "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Show & Ask HN",
       "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release...",
       "url": "https://news.ycombinator.com/item?id=50936068"
@@ -4459,6 +4454,12 @@
       "subcat": "Lobsters Picks",
       "title": "More Permissive Assignment Expression Grammar",
       "url": "https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Web & Frontend",
+      "title": "overflowy/make-look-scanned",
+      "url": "https://github.com/overflowy/make-look-scanned"
     }
   ]
 }
