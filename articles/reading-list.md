@@ -2144,6 +2144,18 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer
 - **Link:** https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/
 
+**Added 2026-12-22**
+
+### [What are you doing this week?](https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week)
+- **Source:** lobste.rs | **Posted:** 2026-12-21 | **By:** caius
+- **Community:** 15 score, 27 comments on Lobsters
+- **Tags:** ask, programming
+- **Summary:** What are you doing this week? Feel free to share!
+
+Keep in mind it’s OK to do nothing at all, too.
+- **Discussion:** https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week
+- **Link:** https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week
+
 
 ## Security
 

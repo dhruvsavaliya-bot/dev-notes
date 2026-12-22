@@ -2668,6 +2668,7 @@
     "https://lobste.rs/s/plbei0/openfatigue_open_is_new_closed",
     "https://lobste.rs/s/plreds/memory_safety_bugs_rust_standard_library",
     "https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another",
+    "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
     "https://lobste.rs/s/ppfyza/how_notion_handles_concurrent_editing",
     "https://lobste.rs/s/pqyuhk/postgresql_19_released",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
@@ -4390,12 +4391,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "url": "https://news.ycombinator.com/item?id=50950472"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Hacker News Picks",
       "title": "\"What's Claude's fursona?\" and other questions",
       "url": "https://news.ycombinator.com/item?id=50662933"
@@ -4447,6 +4442,12 @@
       "subcat": "Models & Datasets",
       "title": "austin-starks/nexustrade-aurora-executor-v1",
       "url": "https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Lobsters Picks",
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3119 entries and counting** · Last updated: 2026-12-22
+**3120 entries and counting** · Last updated: 2026-12-22
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 642 |
 | [AI / LLM Notes](ai/notes.md) | 640 |
-| [Reading List](articles/reading-list.md) | 641 |
+| [Reading List](articles/reading-list.md) | 642 |
 | [Coding Tips](coding-tips/tips.md) | 642 |
 | [Language Notes](languages/notes.md) | 554 |
 
 ## Latest additions
 
+- **2026-12-22** · *Lobsters Picks* — [What are you doing this week?](https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week)
 - **2026-12-22** · *Models & Datasets* — [austin-starks/nexustrade-aurora-executor-v1](https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1)
 - **2026-12-22** · *Other Cool Projects* — [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA)
 - **2026-12-22** · *Show & Ask HN* — [Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)
 - **2026-12-22** · *Lobsters Picks* — [Guix deployed on Top-500 supercomputer Adastra](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer)
-- **2026-12-22** · *Models & Datasets* — [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0)
 
 ## How it works
 
