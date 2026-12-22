@@ -1857,6 +1857,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~81 stars/day since launch.
 - **Link:** https://github.com/teee000/Roll-JEPA
 
+**Added 2026-12-22**
+
+### [fundotinc/joyride](https://github.com/fundotinc/joyride)
+- **Stats:** 814 stars | 185 forks | 16 open issues
+- **Language:** Kotlin | **Created:** 2026-12-16 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Skydive foreground prototype for stock Android
+- **Growth:** averaging ~135 stars/day since launch.
+- **Link:** https://github.com/fundotinc/joyride
+
 
 ## Web & Frontend
 

@@ -1378,6 +1378,7 @@
     "https://github.com/foxhui/WebAI2API",
     "https://github.com/free-dam-man/agent-deploy-memory-muse",
     "https://github.com/freedns-my/freedns",
+    "https://github.com/fundotinc/joyride",
     "https://github.com/furkankly/zoetrope",
     "https://github.com/fuxicodex/Fuxi",
     "https://github.com/fyzugx/DEsk",
@@ -4397,12 +4398,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "Lobsters Picks",
-      "title": "Guix deployed on Top-500 supercomputer Adastra",
-      "url": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Future of AI?",
       "url": "https://news.ycombinator.com/item?id=50977135"
@@ -4454,6 +4449,12 @@
       "subcat": "Lobsters Picks",
       "title": "I want to write good documentation, how do I become a...",
       "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Other Cool Projects",
+      "title": "fundotinc/joyride",
+      "url": "https://github.com/fundotinc/joyride"
     }
   ]
 }
