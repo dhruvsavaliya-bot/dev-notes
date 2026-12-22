@@ -2134,6 +2134,16 @@ Please keep in mind it’s more than OK to do nothing at all too!
 - **Discussion:** https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever
 - **Link:** https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex
 
+**Added 2026-12-22**
+
+### [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
+- **Source:** hpc.guix.info | **Posted:** 2026-12-21 | **By:** FedericoSchonborn
+- **Community:** 49 score, 6 comments on Lobsters
+- **Tags:** nix
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer
+- **Link:** https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/
+
 
 ## Security
 

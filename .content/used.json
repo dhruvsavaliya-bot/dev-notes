@@ -1893,6 +1893,7 @@
     "https://hjkl.duy.run",
     "https://hn.watch/",
     "https://honk.foo/porffor-alpha/",
+    "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
     "https://htmx.org/essays/yes-and/",
     "https://hue.tools",
     "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -2758,6 +2759,7 @@
     "https://lobste.rs/s/vwgrix/new_way_think_about_borrow_checking",
     "https://lobste.rs/s/vxkb8z/gefs_file_shredder_future",
     "https://lobste.rs/s/vyfegx/what_are_you_doing_this_week",
+    "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer",
     "https://lobste.rs/s/w0qpxu/real_time_garbage_collector",
     "https://lobste.rs/s/w1va9j/it_doesn_t_matter_whether_matz_is_nice",
     "https://lobste.rs/s/w4kxiz/how_winhelp_files_work",
@@ -4385,12 +4387,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "AI & Machine Learning",
-      "title": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Show & Ask HN",
       "title": "Undocumented credits Easter egg in Windows NT 4.0's...",
       "url": "https://news.ycombinator.com/item?id=50983558"
@@ -4442,6 +4438,12 @@
       "subcat": "Models & Datasets",
       "title": "commoncrawl/atlantic-cc-v1.0",
       "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Lobsters Picks",
+      "title": "Guix deployed on Top-500 supercomputer Adastra",
+      "url": "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"
     }
   ]
 }
