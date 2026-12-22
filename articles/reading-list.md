@@ -993,6 +993,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50617499
 - **Link:** https://arm.jonpalmisc.com/
 
+**Added 2026-12-22**
+
+### [New York Ban AI Chatbot Toys for 5 Years](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot)
+- **Source:** www.governor.ny.gov | **Posted:** 2026-11-24 | **By:** DeepLogin
+- **Community:** 213 points, 182 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50635246
+- **Link:** https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot
+
 
 ## Lobsters Picks
 

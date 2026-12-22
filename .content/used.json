@@ -3672,6 +3672,7 @@
     "https://news.ycombinator.com/item?id=50630809",
     "https://news.ycombinator.com/item?id=50633159",
     "https://news.ycombinator.com/item?id=50634658",
+    "https://news.ycombinator.com/item?id=50635246",
     "https://news.ycombinator.com/item?id=50638503",
     "https://news.ycombinator.com/item?id=50642086",
     "https://news.ycombinator.com/item?id=50643129",
@@ -4191,6 +4192,7 @@
     "https://www.githubstatus.com/incidents/8tzbpcnl75jp",
     "https://www.githubstatus.com/incidents/pwxsjgnvrk6b",
     "https://www.gnu.org/philosophy/whats-wrong-with-github.html",
+    "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
     "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
     "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
     "https://www.igalia.com/2026/08/19/Linux-72-Released.html",
@@ -4375,12 +4377,6 @@
   "recent": [
     {
       "date": "2026-12-21",
-      "subcat": "AI & Machine Learning",
-      "title": "Manavarya09/design-extract",
-      "url": "https://github.com/Manavarya09/design-extract"
-    },
-    {
-      "date": "2026-12-21",
       "subcat": "Lobsters Picks",
       "title": "How a false smoke alarm almost drowned Jane Street's...",
       "url": "https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane"
@@ -4432,6 +4428,12 @@
       "subcat": "Show & Ask HN",
       "title": "Undocumented credits Easter egg in Windows NT 4.0's...",
       "url": "https://news.ycombinator.com/item?id=50983558"
+    },
+    {
+      "date": "2026-12-22",
+      "subcat": "Hacker News Picks",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://news.ycombinator.com/item?id=50635246"
     }
   ]
 }
