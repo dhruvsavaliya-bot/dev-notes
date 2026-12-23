@@ -2195,6 +2195,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal
 - **Link:** https://boajs.dev/blog/2026/12/21/temporal-release-1-0
 
+**Added 2026-12-23**
+
+### [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
+- **Source:** www.xda-developers.com | **Posted:** 2026-12-22 | **By:** pl
+- **Community:** 34 score, 8 comments on Lobsters
+- **Tags:** ai
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives
+- **Link:** https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/
+
 
 ## Security
 

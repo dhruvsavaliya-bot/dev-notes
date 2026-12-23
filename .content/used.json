@@ -2527,6 +2527,7 @@
     "https://lobste.rs/s/ecxril/lineageos_24_0_released",
     "https://lobste.rs/s/eeclwg/sure_mate_buy_me_bloody_coffee",
     "https://lobste.rs/s/eesu8d/bun_1_4",
+    "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
     "https://lobste.rs/s/ekwolo/building_java_me_apps_with_modern_tooling",
     "https://lobste.rs/s/elmy67/15_million_web_servers_on_one_vm_smoltcp",
     "https://lobste.rs/s/eoibah/iroh_global_content_discovery",
@@ -4387,6 +4388,7 @@
     "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
     "https://www.wsj.com/tech/meta-ordered-to-pay-942-million-to-address-harm-to-kids-from-social-media-8ba5aab7",
     "https://www.wsj.com/tech/steve-jobs-apple-next-cia-161b65f9?st=NWWds1&reflink=desktopwebshare_permalink",
+    "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
     "https://www.youtube.com/watch?v=25x0UuSCKuU",
     "https://www.youtube.com/watch?v=5D7QPOIZ7gY",
     "https://www.youtube.com/watch?v=5Xhs11FMI0w",
@@ -4424,12 +4426,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-22",
-      "subcat": "Show & Ask HN",
-      "title": "Wix refunded my com domain transfer, locked my...",
-      "url": "https://news.ycombinator.com/item?id=50962809"
-    },
     {
       "date": "2026-12-22",
       "subcat": "C++",
@@ -4483,6 +4479,12 @@
       "subcat": "PHP",
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy...",
       "url": "https://news.ycombinator.com/item?id=50936130"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Lobsters Picks",
+      "title": "Investigating Pangram's false positives and building...",
+      "url": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"
     }
   ]
 }
