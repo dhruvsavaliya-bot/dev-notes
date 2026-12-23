@@ -824,6 +824,7 @@
     "https://emudhra.we-have-a-problem.com/apple.html",
     "https://english.nv.ua/nation/thirteen-day-drone-blitz-paralyzes-36-of-moscow-s-oil-50658616.html",
     "https://entropicthoughts.com/what-the-fox-say",
+    "https://erdos.dev/polyhedra/#cuboctahedron",
     "https://erlef.org/blog/security/atom-exhaustion",
     "https://essenceia.github.io/projects/expresso/",
     "https://etodd.io/2026/03/22/magic-link-pitfalls/",
@@ -3841,6 +3842,7 @@
     "https://news.ycombinator.com/item?id=50876124",
     "https://news.ycombinator.com/item?id=50880426",
     "https://news.ycombinator.com/item?id=50883318",
+    "https://news.ycombinator.com/item?id=50888309",
     "https://news.ycombinator.com/item?id=50890747",
     "https://news.ycombinator.com/item?id=50905886",
     "https://news.ycombinator.com/item?id=50906074",
@@ -4450,12 +4452,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Hacker News Picks",
-      "title": "Congress Could Put Encrypted Messaging at Risk in...",
-      "url": "https://news.ycombinator.com/item?id=50775540"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Models & Datasets",
       "title": "florian862-art/Qwen4-35B-A3B-STQ-Basalt",
       "url": "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt"
@@ -4507,6 +4503,12 @@
       "subcat": "Research Papers",
       "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable...",
       "url": "http://arxiv.org/abs/2612.36543v1"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "url": "https://news.ycombinator.com/item?id=50888309"
     }
   ]
 }

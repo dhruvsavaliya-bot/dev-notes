@@ -2105,6 +2105,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50924255
 - **Link:** https://tactile.earth/cloudburst/
 
+**Added 2026-12-23**
+
+### [Show HN: Polyhedron nets, rearrange and fold in SVG+JS](https://erdos.dev/polyhedra/#cuboctahedron)
+- **Source:** erdos.dev | **Posted:** 2026-12-14 | **By:** erdosjr
+- **Community:** 65 points, 9 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50888309
+- **Link:** https://erdos.dev/polyhedra/#cuboctahedron
+
 
 ## Productivity
 
