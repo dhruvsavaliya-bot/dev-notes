@@ -2676,6 +2676,7 @@
     "https://lobste.rs/s/nbjo0i/creepy_crawlies",
     "https://lobste.rs/s/nbxnh7/inside_intel_8087_chip_floating_point",
     "https://lobste.rs/s/ncclwy/switch_lowering_gcc",
+    "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
     "https://lobste.rs/s/nfy9ny/l4_small_pieces",
     "https://lobste.rs/s/nne5uh/netherlands_is_building_its_own_linux_os",
     "https://lobste.rs/s/nuepys/what_requirements_don_t_you_have",
@@ -4197,6 +4198,7 @@
     "https://www.afp.com/en/french-supermarket-chains-say-cyberattack-forced-refrigerator-shutdown",
     "https://www.aikido.dev/blog/java-17-rce-vulnerability-cve-2026-114938",
     "https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497",
+    "https://www.alexvear.com/blog/dirigo/",
     "https://www.aljazeera.com/economy/2026/9/25/japan-moves-to-tighten-rules-for-foreigners-throwing-futures-into-doubt",
     "https://www.anthropic.com/claude-fable-and-mythos-5-1",
     "https://www.anthropic.com/conjectures",
@@ -4452,12 +4454,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Models & Datasets",
-      "title": "florian862-art/Qwen4-35B-A3B-STQ-Basalt",
-      "url": "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Show & Ask HN",
       "title": "Show HN: A relief map you can pour water on",
       "url": "https://news.ycombinator.com/item?id=50924255"
@@ -4509,6 +4505,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
       "url": "https://news.ycombinator.com/item?id=50888309"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Lobsters Picks",
+      "title": "Dirigo: A fast and small Clojure HTTP request router...",
+      "url": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request"
     }
   ]
 }

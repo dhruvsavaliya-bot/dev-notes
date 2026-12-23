@@ -2233,6 +2233,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem
 - **Link:** https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/
 
+**Added 2026-12-23**
+
+### [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
+- **Source:** www.alexvear.com | **Posted:** 2026-12-22 | **By:** eaj
+- **Community:** 17 score, 6 comments on Lobsters
+- **Tags:** clojure
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request
+- **Link:** https://www.alexvear.com/blog/dirigo/
+
 
 ## Security
 
