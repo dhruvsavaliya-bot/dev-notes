@@ -317,6 +317,7 @@
     "https://astral.sh/blog/ty-1.0",
     "https://astral.sh/blog/uv-ty-integration",
     "https://atgreen.github.io/repl-yell/posts/openldk-java-in-common-lisp/",
+    "https://aurorasilicon.org/",
     "https://backstage.polyend.com/t/tracker-the-biggest-update-yet/25120",
     "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
     "https://baldino.dev/blog/there-are-only-twelve-4x4-sudokus/",
@@ -3866,6 +3867,7 @@
     "https://news.ycombinator.com/item?id=50977627",
     "https://news.ycombinator.com/item?id=50983558",
     "https://news.ycombinator.com/item?id=50988579",
+    "https://news.ycombinator.com/item?id=51006486",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4432,12 +4434,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "The Small Website Discoverability Crisis",
-      "url": "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "AI & Machine Learning",
       "title": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
@@ -4489,6 +4485,12 @@
       "subcat": "PHP",
       "title": "Relic-Y2K is a new model trained with a knowledge...",
       "url": "https://news.ycombinator.com/item?id=50946994"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Hacker News Picks",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://news.ycombinator.com/item?id=51006486"
     }
   ]
 }

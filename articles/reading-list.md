@@ -1020,6 +1020,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50988579
 - **Link:** https://www.virtu.is/p/simulated-violin
 
+**Added 2026-12-23**
+
+### [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
+- **Source:** aurorasilicon.org | **Posted:** 2026-12-22 | **By:** jgoyvaerts
+- **Community:** 765 points, 637 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51006486
+- **Link:** https://aurorasilicon.org/
+
 
 ## Lobsters Picks
 
