@@ -2152,6 +2152,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
 
+**Added 2026-12-23**
+
+### [florian862-art/Qwen4-35B-A3B-STQ-Basalt](https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt)
+- **Stats:** 73 likes | 851,656 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-08
+- **Tags:** basalt, qwen4, qwen4exp, stq, trellis, pair1
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt
+
 
 ## LLMs
 

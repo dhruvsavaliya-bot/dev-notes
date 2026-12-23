@@ -2188,6 +2188,7 @@
     "https://huggingface.co/drowzeys/keys-DeepSeek-V4.1-Flash-1017-Abliterated",
     "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
     "https://huggingface.co/fidel1234/Krea2",
+    "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt",
     "https://huggingface.co/google/embeddinggemma-2",
     "https://huggingface.co/google/siglip-base-patch16-224",
     "https://huggingface.co/harness-hub/Qwen3.8-27B-opencode-adapted",
@@ -4438,12 +4439,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Research Papers",
-      "title": "CRED: Contrastive Residual Embedding Decoding for...",
-      "url": "http://arxiv.org/abs/2612.33835v1"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "PHP",
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy...",
       "url": "https://news.ycombinator.com/item?id=50936130"
@@ -4495,6 +4490,12 @@
       "subcat": "Hacker News Picks",
       "title": "Congress Could Put Encrypted Messaging at Risk in...",
       "url": "https://news.ycombinator.com/item?id=50775540"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Models & Datasets",
+      "title": "florian862-art/Qwen4-35B-A3B-STQ-Basalt",
+      "url": "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt"
     }
   ]
 }
