@@ -2123,6 +2123,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51000903
 - **Link:** https://news.ycombinator.com/item?id=51000903
 
+**Added 2026-12-23**
+
+### [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-23 | **By:** brushfoot
+- **Community:** 706 points, 85 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51016411
+- **Link:** https://news.ycombinator.com/item?id=51016411
+
 
 ## Productivity
 

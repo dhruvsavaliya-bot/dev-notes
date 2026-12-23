@@ -3891,6 +3891,7 @@
     "https://news.ycombinator.com/item?id=50988579",
     "https://news.ycombinator.com/item?id=51000903",
     "https://news.ycombinator.com/item?id=51006486",
+    "https://news.ycombinator.com/item?id=51016411",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4461,12 +4462,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "AI & Machine Learning",
-      "title": "Noniv/abyssal-garden",
-      "url": "https://github.com/Noniv/abyssal-garden"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Research Papers",
       "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable...",
       "url": "http://arxiv.org/abs/2612.36543v1"
@@ -4518,6 +4513,12 @@
       "subcat": "Models & Datasets",
       "title": "ernie-research/Unlimited-SVG-Bench",
       "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Show & Ask HN",
+      "title": "Cloudflare's Responsible AI page stops saying they...",
+      "url": "https://news.ycombinator.com/item?id=51016411"
     }
   ]
 }
