@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3167 entries and counting** · Last updated: 2026-12-23
+**3168 entries and counting** · Last updated: 2026-12-23
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 652 |
-| [AI / LLM Notes](ai/notes.md) | 651 |
+| [AI / LLM Notes](ai/notes.md) | 652 |
 | [Reading List](articles/reading-list.md) | 652 |
 | [Coding Tips](coding-tips/tips.md) | 652 |
 | [Language Notes](languages/notes.md) | 560 |
 
 ## Latest additions
 
+- **2026-12-23** · *Models & Datasets* — [Jannchie/bilibili-creator-stats](https://huggingface.co/datasets/Jannchie/bilibili-creator-stats)
 - **2026-12-23** · *Other Cool Projects* — [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
 - **2026-12-23** · *Lobsters Picks* — [Dirigo: A fast and small Clojure HTTP request router...](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request)
 - **2026-12-23** · *Show & Ask HN* — [Show HN: Polyhedron nets, rearrange and fold in SVG+JS](https://news.ycombinator.com/item?id=50888309)
 - **2026-12-23** · *Research Papers* — [Overview of the FinReason Cup 2026 Task 1: Verifiable...](http://arxiv.org/abs/2612.36543v1)
-- **2026-12-23** · *AI & Machine Learning* — [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden)
 
 ## How it works
 

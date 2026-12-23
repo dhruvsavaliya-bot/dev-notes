@@ -2039,6 +2039,7 @@
     "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill",
     "https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data",
     "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1",
+    "https://huggingface.co/datasets/Jannchie/bilibili-creator-stats",
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
     "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
@@ -4455,12 +4456,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Open Source",
-      "title": "OSS Potluck Party Winner Is...",
-      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "AI Engineering",
       "title": "Your agent's tool registry is an API. Stop reviewing...",
       "url": "https://dev.to/cyclopt_dimitrisk/your-agents-tool-registry-is-an-api-stop-reviewing-it-like-config-40op"
@@ -4512,6 +4507,12 @@
       "subcat": "Other Cool Projects",
       "title": "T-Auto/dsh-ops",
       "url": "https://github.com/T-Auto/dsh-ops"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Models & Datasets",
+      "title": "Jannchie/bilibili-creator-stats",
+      "url": "https://huggingface.co/datasets/Jannchie/bilibili-creator-stats"
     }
   ]
 }

@@ -2171,6 +2171,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt
 
+**Added 2026-12-23**
+
+### [Jannchie/bilibili-creator-stats](https://huggingface.co/datasets/Jannchie/bilibili-creator-stats)
+- **Stats:** 229 likes | 2,509 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-09-29
+- **Tags:** bilibili, time-series, social-media, creator-economy
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/Jannchie/bilibili-creator-stats
+
 
 ## LLMs
 
