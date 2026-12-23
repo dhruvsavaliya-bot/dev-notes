@@ -1047,6 +1047,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51025885
 - **Link:** https://eieio.games/shellvetica/
 
+**Added 2026-12-24**
+
+### [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
+- **Source:** spectrum.ieee.org | **Posted:** 2026-12-23 | **By:** sohkamyung
+- **Community:** 105 points, 67 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51022222
+- **Link:** https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
+
 
 ## Lobsters Picks
 

@@ -3901,6 +3901,7 @@
     "https://news.ycombinator.com/item?id=51000903",
     "https://news.ycombinator.com/item?id=51006486",
     "https://news.ycombinator.com/item?id=51016411",
+    "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025885",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
@@ -4096,6 +4097,7 @@
     "https://spacedaily.com/sd-v-astronauts-returning-from-six-month-missions-describe-a-persistent-observer-sensation-the-feeling-of-watching-their-own-lives-from-a-half-step-outside-the-frame-weeks-after-theyr/",
     "https://sparkyniner.github.io/undertone/",
     "https://spectrum.ieee.org/are-self-driving-cars-safe",
+    "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
     "https://spirali.github.io/blog/apfmt/",
     "https://spritely.institute/news/end-to-end-encrypted-relays-for-ocapn.html",
     "https://sprocketfox.io/xssfox/2026/07/01/cricut-unlock/",
@@ -4475,12 +4477,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Models & Datasets",
-      "title": "ernie-research/Unlimited-SVG-Bench",
-      "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Show & Ask HN",
       "title": "Cloudflare's Responsible AI page stops saying they...",
       "url": "https://news.ycombinator.com/item?id=51016411"
@@ -4532,6 +4528,12 @@
       "subcat": "Lobsters Picks",
       "title": "Fast ISO Week Date Algorithms",
       "url": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Hacker News Picks",
+      "title": "Companies Race to Make Their Cochlear Implants...",
+      "url": "https://news.ycombinator.com/item?id=51022222"
     }
   ]
 }
