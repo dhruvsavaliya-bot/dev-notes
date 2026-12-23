@@ -3846,6 +3846,7 @@
     "https://news.ycombinator.com/item?id=50914832",
     "https://news.ycombinator.com/item?id=50914988",
     "https://news.ycombinator.com/item?id=50922488",
+    "https://news.ycombinator.com/item?id=50924255",
     "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=50933107",
@@ -4096,6 +4097,7 @@
     "https://swarkentin.github.io/synth-patch-hero/",
     "https://syscall.sh/",
     "https://t3x.org/files/floodfill.pdf",
+    "https://tactile.earth/cloudburst/",
     "https://tailscale.com/ssh-investigation-update",
     "https://tailwindcss.com/blog/tailwind-is-joining-shopify",
     "https://talkweb.eu/openweb/4558/",
@@ -4439,12 +4441,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "PHP",
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy...",
-      "url": "https://news.ycombinator.com/item?id=50936130"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Lobsters Picks",
       "title": "Investigating Pangram's false positives and building...",
       "url": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"
@@ -4496,6 +4492,12 @@
       "subcat": "Models & Datasets",
       "title": "florian862-art/Qwen4-35B-A3B-STQ-Basalt",
       "url": "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: A relief map you can pour water on",
+      "url": "https://news.ycombinator.com/item?id=50924255"
     }
   ]
 }

@@ -2086,6 +2086,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50840628
 - **Link:** https://news.ycombinator.com/item?id=50840628
 
+**Added 2026-12-23**
+
+### [Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)
+- **Source:** tactile.earth | **Posted:** 2026-12-16 | **By:** andyszy
+- **Community:** 102 points, 20 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50924255
+- **Link:** https://tactile.earth/cloudburst/
+
 
 ## Productivity
 
