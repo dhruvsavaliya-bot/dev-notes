@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3152 entries and counting** · Last updated: 2026-12-23
+**3153 entries and counting** · Last updated: 2026-12-23
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 649 |
-| [AI / LLM Notes](ai/notes.md) | 647 |
+| [AI / LLM Notes](ai/notes.md) | 648 |
 | [Reading List](articles/reading-list.md) | 648 |
 | [Coding Tips](coding-tips/tips.md) | 648 |
 | [Language Notes](languages/notes.md) | 560 |
 
 ## Latest additions
 
+- **2026-12-23** · *Models & Datasets* — [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
 - **2026-12-23** · *Hacker News Picks* — [Linux on Apple Silicon M1-M6](https://news.ycombinator.com/item?id=51006486)
 - **2026-12-23** · *PHP* — [Relic-Y2K is a new model trained with a knowledge...](https://news.ycombinator.com/item?id=50946994)
 - **2026-12-23** · *Other Cool Projects* — [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink)
 - **2026-12-23** · *Models & Datasets* — [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
-- **2026-12-23** · *Lobsters Picks* — [Investigating Pangram's false positives and building...](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives)
 
 ## How it works
 

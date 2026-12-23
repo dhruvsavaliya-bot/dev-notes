@@ -2143,6 +2143,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Qwen/Qwen3.8-27B
 
+**Added 2026-12-23**
+
+### [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
+- **Stats:** 1,744 likes | 2,025,794 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-11-24
+- **Tags:** llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+
 
 ## LLMs
 
