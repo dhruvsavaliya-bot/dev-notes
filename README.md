@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3175 entries and counting** · Last updated: 2026-12-23
+**3176 entries and counting** · Last updated: 2026-12-23
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 653 |
+| [Trending Projects](trending-projects/projects.md) | 654 |
 | [AI / LLM Notes](ai/notes.md) | 653 |
 | [Reading List](articles/reading-list.md) | 654 |
 | [Coding Tips](coding-tips/tips.md) | 654 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-23** · *Security* — [open-web-security/open-suite](https://github.com/open-web-security/open-suite)
 - **2026-12-23** · *Rust* — [We can do better than realloc](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc)
 - **2026-12-23** · *Lobsters Picks* — [Farewell ETAOIN SHRDLU  The last day of hot metal...](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal)
 - **2026-12-23** · *Show & Ask HN* — [Cloudflare's Responsible AI page stops saying they...](https://news.ycombinator.com/item?id=51016411)
 - **2026-12-23** · *Models & Datasets* — [ernie-research/Unlimited-SVG-Bench](https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench)
-- **2026-12-23** · *Other Cool Projects* — [storytold/craft-launcher](https://github.com/storytold/craft-launcher)
 
 ## How it works
 

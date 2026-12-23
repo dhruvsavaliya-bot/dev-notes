@@ -1619,6 +1619,7 @@
     "https://github.com/onehumanbeing/esp32-iphone-agent",
     "https://github.com/onyx-dot-app/onyx",
     "https://github.com/oomol-lab/open-connector",
+    "https://github.com/open-web-security/open-suite",
     "https://github.com/openTrinity/mycontext",
     "https://github.com/openai/codex-security",
     "https://github.com/openai/codex/issues/37674",
@@ -4466,12 +4467,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "Dirigo: A fast and small Clojure HTTP request router...",
-      "url": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Other Cool Projects",
       "title": "T-Auto/dsh-ops",
       "url": "https://github.com/T-Auto/dsh-ops"
@@ -4523,6 +4518,12 @@
       "subcat": "Rust",
       "title": "We can do better than realloc",
       "url": "https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Security",
+      "title": "open-web-security/open-suite",
+      "url": "https://github.com/open-web-security/open-suite"
     }
   ]
 }

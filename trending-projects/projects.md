@@ -2548,3 +2548,13 @@ Fast-growing open-source repos, organized by domain.
 - **What it is:** eBPF-based security platform
 - **Growth:** averaging ~51 stars/day since launch.
 - **Link:** https://github.com/shirudo-dev/shirudo
+
+**Added 2026-12-23**
+
+### [open-web-security/open-suite](https://github.com/open-web-security/open-suite)
+- **Stats:** 3,314 stars | 374 forks | 1 open issues
+- **Language:** Java | **Created:** 2026-10-19 | **License:** AGPL-3.0
+- **Topics:** application-security, appsec, bug-bounty, burp-alternative, dast, http-proxy
+- **What it is:** Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.
+- **Growth:** averaging ~50 stars/day since launch.
+- **Link:** https://github.com/open-web-security/open-suite
