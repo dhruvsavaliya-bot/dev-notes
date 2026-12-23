@@ -2382,6 +2382,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** Hello Devs 👋  Here's a situation many developers will recognize.  You've finished implementing a...
 - **Link:** https://dev.to/dev_kiran/local-ai-code-review-before-a-pr-tools-that-catch-bugs-before-you-push-b8e
 
+**Added 2026-12-23**
+
+### [OSS Potluck Party Winner Is... 🏆🐈](https://dev.to/necoz/oss-potluck-party-winner-is-2i91)
+- **Author:** nyaomaru | **Published:** Dec 13 | **Read time:** 3 min
+- **Community:** 105 reactions, 36 comments -- a top post in #opensource
+- **Tags:** necoz, opensource, community, webdev
+- **Summary:** Hoi hoi! 😸  Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉         🍲 Welcome to the OSS...
+- **Link:** https://dev.to/necoz/oss-potluck-party-winner-is-2i91
+
+
 ## Performance
 
 **Added 2026-12-04**

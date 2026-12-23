@@ -671,6 +671,7 @@
     "https://dev.to/nazar-boyko/typescript-7-went-native-what-actually-changes-and-what-doesnt-6b3",
     "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
     "https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l",
+    "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
     "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
     "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
     "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0",
@@ -4441,12 +4442,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "Investigating Pangram's false positives and building...",
-      "url": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Models & Datasets",
       "title": "Qwen/Qwen3.8-27B",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
@@ -4498,6 +4493,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: A relief map you can pour water on",
       "url": "https://news.ycombinator.com/item?id=50924255"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Open Source",
+      "title": "OSS Potluck Party Winner Is...",
+      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91"
     }
   ]
 }
