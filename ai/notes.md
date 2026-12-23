@@ -2301,6 +2301,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** Hello Devs 👋  I've been noticing a change in how developers use AI coding tools. Many of us are no...
 - **Link:** https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm
 
+**Added 2026-12-23**
+
+### [Your agent's tool registry is an API. Stop reviewing it like config.](https://dev.to/cyclopt_dimitrisk/your-agents-tool-registry-is-an-api-stop-reviewing-it-like-config-40op)
+- **Author:** Dimitris Kyrkos  | **Published:** Nov 23 | **Read time:** 3 min
+- **Community:** 59 reactions, 110 comments -- a top post in #ai
+- **Tags:** ai, security, programming, discuss
+- **Summary:** Most agent security conversations start with the model. Can it be jailbroken? Will it follow an...
+- **Link:** https://dev.to/cyclopt_dimitrisk/your-agents-tool-registry-is-an-api-stop-reviewing-it-like-config-40op
+
 
 ## Machine Learning
 
