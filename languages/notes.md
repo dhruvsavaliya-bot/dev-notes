@@ -756,6 +756,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50936130
 - **Link:** https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
 
+**Added 2026-12-23**
+
+### [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+- **Source:** www.gr.inc | **Posted:** 2026-12-18 | **By:** Philpax
+- **Community:** 150 points, 64 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50946994
+- **Link:** https://www.gr.inc/releases/relic
+
 
 ## Java
 
