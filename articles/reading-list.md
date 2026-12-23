@@ -2253,6 +2253,20 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs
 - **Link:** https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/
 
+**Added 2026-12-23**
+
+### [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
+- **Source:** vimeo.com | **Posted:** 2026-12-22 | **By:** tiago
+- **Community:** 24 score, 2 comments on Lobsters
+- **Tags:** historical
+- **Summary:** This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become.
+
+> The end of an era.  
+> It was good while it lasted.  
+> Crying won’t help.
+- **Discussion:** https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal
+- **Link:** https://vimeo.com/127605643
+
 
 ## Security
 

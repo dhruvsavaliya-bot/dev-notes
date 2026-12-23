@@ -2495,6 +2495,7 @@
     "https://lobste.rs/s/c0xw18/atomvm_2025_year_review",
     "https://lobste.rs/s/c0yniy/stalwart_v1_0_fastest_mail_server_on",
     "https://lobste.rs/s/c2ouz0/2026_is_exciting_year_for_rust_compiler_me",
+    "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
     "https://lobste.rs/s/cajuq6/python_s_experimental_jit_be_removed",
     "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
     "https://lobste.rs/s/ccnirb/there_are_only_twelve_4x4_sudokus_cool",
@@ -4183,6 +4184,7 @@
     "https://verdagon.dev/blog/valen-group-borrowing",
     "https://verialabs.com/ruby2shell/",
     "https://vester.si/bodily-oddities/",
+    "https://vimeo.com/127605643",
     "https://vincent.bernat.ch/en/blog/2026-go-netip-addrto6",
     "https://virtuallyfun.com/2026/10/29/my-favourite-powermac-is-a-nintendo-wii/",
     "https://voxelmanip.se/2026/10/24/building-java-me-apps-with-modern-tooling/",
@@ -4462,12 +4464,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Research Papers",
-      "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable...",
-      "url": "http://arxiv.org/abs/2612.36543v1"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
       "url": "https://news.ycombinator.com/item?id=50888309"
@@ -4519,6 +4515,12 @@
       "subcat": "Show & Ask HN",
       "title": "Cloudflare's Responsible AI page stops saying they...",
       "url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Lobsters Picks",
+      "title": "Farewell ETAOIN SHRDLU  The last day of hot metal...",
+      "url": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal"
     }
   ]
 }
