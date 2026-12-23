@@ -2114,6 +2114,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50888309
 - **Link:** https://erdos.dev/polyhedra/#cuboctahedron
 
+**Added 2026-12-23**
+
+### [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-22 | **By:** epsteingpt
+- **Community:** 847 points, 136 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51000903
+- **Link:** https://news.ycombinator.com/item?id=51000903
+
 
 ## Productivity
 
