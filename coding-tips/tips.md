@@ -633,6 +633,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves
 - **Link:** https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
 
+**Added 2026-12-24**
+
+### [Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)
+- **Source:** www.benjoffe.com | **Posted:** 2026-12-22 | **By:** fanf
+- **Community:** 18 score, 0 comments on Lobsters
+- **Tags:** math, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms
+- **Link:** https://www.benjoffe.com/fast-iso-week-date
+
 
 ## Show & Ask HN
 
