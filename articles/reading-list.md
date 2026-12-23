@@ -2243,6 +2243,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request
 - **Link:** https://www.alexvear.com/blog/dirigo/
 
+**Added 2026-12-23**
+
+### [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
+- **Source:** daniel.haxx.se | **Posted:** 2026-12-21 | **By:** dhruvp
+- **Community:** 41 score, 3 comments on Lobsters
+- **Tags:** programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs
+- **Link:** https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/
+
 
 ## Security
 
