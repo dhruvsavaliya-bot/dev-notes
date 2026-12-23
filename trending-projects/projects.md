@@ -1907,6 +1907,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/F-e-n-y-x/CarLink
 
+**Added 2026-12-23**
+
+### [tenderlove/zruby](https://github.com/tenderlove/zruby)
+- **Stats:** 403 stars | 18 forks | 62 open issues
+- **Language:** Zig | **Created:** 2026-10-07 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** A Ruby implementation in Zig
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/tenderlove/zruby
+
 
 ## Web & Frontend
 
