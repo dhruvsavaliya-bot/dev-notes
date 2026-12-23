@@ -1038,6 +1038,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50775540
 - **Link:** https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
 
+**Added 2026-12-24**
+
+### [Shellvetica](https://eieio.games/shellvetica/)
+- **Source:** eieio.games | **Posted:** 2026-12-23 | **By:** samwho
+- **Community:** 681 points, 108 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51025885
+- **Link:** https://eieio.games/shellvetica/
+
 
 ## Lobsters Picks
 

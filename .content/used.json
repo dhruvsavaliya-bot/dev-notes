@@ -816,6 +816,7 @@
     "https://eclipsefan.org/?v=2&t=max&layers=eclipse%2Cbesselian%2Cumbra-live%2Cshadow-3d%2Ccloud-projection%2Cosm&lat=43.4623&lon=-3.8099&opacity=besselian%3A0.2%2Cumbra-live%3A0.2&zoom=6&palier=minute",
     "https://eddie.codes/posts/pandas-should-go-extinct/",
     "https://edvong.com/stop-generic-type-explosion/",
+    "https://eieio.games/shellvetica/",
     "https://eiln.github.io/posts/ane.html",
     "https://elementary.codes",
     "https://eliasebner.com/blog/guides/arena-allocators-in-c/",
@@ -3898,6 +3899,7 @@
     "https://news.ycombinator.com/item?id=51000903",
     "https://news.ycombinator.com/item?id=51006486",
     "https://news.ycombinator.com/item?id=51016411",
+    "https://news.ycombinator.com/item?id=51025885",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4470,12 +4472,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Show & Ask HN",
-      "title": "Anthropic and Opus 5.6 safeguards block researching...",
-      "url": "https://news.ycombinator.com/item?id=51000903"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Lobsters Picks",
       "title": "Curl 2026 unwrapped with graphs",
       "url": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs"
@@ -4527,6 +4523,12 @@
       "subcat": "Lobsters Picks",
       "title": "Disproof of a Flagship Hypothesis Leaves Computer...",
       "url": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Hacker News Picks",
+      "title": "Shellvetica",
+      "url": "https://news.ycombinator.com/item?id=51025885"
     }
   ]
 }
