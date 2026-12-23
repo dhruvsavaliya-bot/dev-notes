@@ -1937,6 +1937,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~86 stars/day since launch.
 - **Link:** https://github.com/T-Auto/dsh-ops
 
+**Added 2026-12-23**
+
+### [storytold/craft-launcher](https://github.com/storytold/craft-launcher)
+- **Stats:** 6,237 stars | 1,683 forks | 1,075 open issues
+- **Language:** Rust | **Created:** 2026-10-09 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** The Craft App Launcher
+- **Growth:** averaging ~83 stars/day since launch.
+- **Link:** https://github.com/storytold/craft-launcher
+
 
 ## Web & Frontend
 
