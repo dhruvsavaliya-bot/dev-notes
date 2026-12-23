@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3162 entries and counting** · Last updated: 2026-12-23
+**3163 entries and counting** · Last updated: 2026-12-23
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 650 |
+| [Trending Projects](trending-projects/projects.md) | 651 |
 | [AI / LLM Notes](ai/notes.md) | 650 |
 | [Reading List](articles/reading-list.md) | 651 |
 | [Coding Tips](coding-tips/tips.md) | 651 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-23** · *AI & Machine Learning* — [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden)
 - **2026-12-23** · *Lobsters Picks* — [Solving the k8s-1m Problem](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem)
 - **2026-12-23** · *Lobsters Picks* — [AI in programming languages theory: a position paper](https://lobste.rs/s/azcrgi/ai_programming_languages_theory)
 - **2026-12-23** · *Other Cool Projects* — [tenderlove/zruby](https://github.com/tenderlove/zruby)
 - **2026-12-23** · *AI Engineering* — [Your agent's tool registry is an API. Stop reviewing...](https://dev.to/cyclopt_dimitrisk/your-agents-tool-registry-is-an-api-stop-reviewing-it-like-config-40op)
-- **2026-12-23** · *Open Source* — [OSS Potluck Party Winner Is...](https://dev.to/necoz/oss-potluck-party-winner-is-2i91)
 
 ## How it works
 
