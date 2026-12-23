@@ -1927,6 +1927,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/tenderlove/zruby
 
+**Added 2026-12-23**
+
+### [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
+- **Stats:** 6,536 stars | 261 forks | 131 open issues
+- **Language:** JavaScript | **Created:** 2026-10-08 | **License:** MIT
+- **Topics:** dsh, dsh-plugin, dsh-plugins
+- **What it is:** A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
+- **Growth:** averaging ~86 stars/day since launch.
+- **Link:** https://github.com/T-Auto/dsh-ops
+
 
 ## Web & Frontend
 
