@@ -3781,6 +3781,7 @@
     "https://news.ycombinator.com/item?id=50772977",
     "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50774390",
+    "https://news.ycombinator.com/item?id=50775540",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
     "https://news.ycombinator.com/item?id=50780292",
@@ -4230,6 +4231,7 @@
     "https://www.docker.com/products/docker-sandboxes/",
     "https://www.dwarmstrong.org/netbsd-upgrade/",
     "https://www.economist.com/the-economist-explains/2022/02/25/why-the-west-is-reluctant-to-deny-russian-banks-access-to-swift",
+    "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
     "https://www.enlightenment.org/news/2026-10-31-enlightenment-0.28.0",
     "https://www.eveonline.com/news/view/the-move-to-python-3-begins",
     "https://www.fastmail.com/blog/fastmail-offers-eu-data-region/",
@@ -4436,12 +4438,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "The Rising Cost of Securing hyper",
-      "url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Research Papers",
       "title": "CRED: Contrastive Residual Embedding Decoding for...",
       "url": "http://arxiv.org/abs/2612.33835v1"
@@ -4493,6 +4489,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Cekura  Benchmarking emotional intelligence...",
       "url": "https://news.ycombinator.com/item?id=50840628"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Hacker News Picks",
+      "title": "Congress Could Put Encrypted Messaging at Risk in...",
+      "url": "https://news.ycombinator.com/item?id=50775540"
     }
   ]
 }

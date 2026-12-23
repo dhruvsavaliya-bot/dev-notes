@@ -1029,6 +1029,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51006486
 - **Link:** https://aurorasilicon.org/
 
+**Added 2026-12-23**
+
+### [Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote](https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote)
+- **Source:** www.eff.org | **Posted:** 2026-12-05 | **By:** nickslaughter02
+- **Community:** 223 points, 56 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50775540
+- **Link:** https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
+
 
 ## Lobsters Picks
 

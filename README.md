@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3154 entries and counting** · Last updated: 2026-12-23
+**3155 entries and counting** · Last updated: 2026-12-23
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 649 |
 | [AI / LLM Notes](ai/notes.md) | 648 |
-| [Reading List](articles/reading-list.md) | 648 |
+| [Reading List](articles/reading-list.md) | 649 |
 | [Coding Tips](coding-tips/tips.md) | 649 |
 | [Language Notes](languages/notes.md) | 560 |
 
 ## Latest additions
 
+- **2026-12-23** · *Hacker News Picks* — [Congress Could Put Encrypted Messaging at Risk in...](https://news.ycombinator.com/item?id=50775540)
 - **2026-12-23** · *Show & Ask HN* — [Show HN: Cekura  Benchmarking emotional intelligence...](https://news.ycombinator.com/item?id=50840628)
 - **2026-12-23** · *Models & Datasets* — [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
 - **2026-12-23** · *Hacker News Picks* — [Linux on Apple Silicon M1-M6](https://news.ycombinator.com/item?id=51006486)
 - **2026-12-23** · *PHP* — [Relic-Y2K is a new model trained with a knowledge...](https://news.ycombinator.com/item?id=50946994)
-- **2026-12-23** · *Other Cool Projects* — [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink)
 
 ## How it works
 
