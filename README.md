@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3179 entries and counting** · Last updated: 2026-12-24
+**3180 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 655 |
+| [Trending Projects](trending-projects/projects.md) | 656 |
 | [AI / LLM Notes](ai/notes.md) | 653 |
 | [Reading List](articles/reading-list.md) | 655 |
 | [Coding Tips](coding-tips/tips.md) | 655 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-24** · *AI & Machine Learning* — [different-ai/openwork](https://github.com/different-ai/openwork)
 - **2026-12-24** · *Hacker News Picks* — [Shellvetica](https://news.ycombinator.com/item?id=51025885)
 - **2026-12-24** · *Lobsters Picks* — [Disproof of a Flagship Hypothesis Leaves Computer...](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves)
 - **2026-12-24** · *Developer Tools* — [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community)
 - **2026-12-23** · *Security* — [open-web-security/open-suite](https://github.com/open-web-security/open-suite)
-- **2026-12-23** · *Rust* — [We can do better than realloc](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc)
 
 ## How it works
 

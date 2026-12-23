@@ -1353,6 +1353,7 @@
     "https://github.com/devdotfast/whiteboard",
     "https://github.com/devmikets/hyperliquid-sdk",
     "https://github.com/didriksg/Crisp",
+    "https://github.com/different-ai/openwork",
     "https://github.com/diffusionstudio/editor",
     "https://github.com/diggerhq/opencomputer",
     "https://github.com/digimata/quill",
@@ -4472,12 +4473,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "Curl 2026 unwrapped with graphs",
-      "url": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Other Cool Projects",
       "title": "storytold/craft-launcher",
       "url": "https://github.com/storytold/craft-launcher"
@@ -4529,6 +4524,12 @@
       "subcat": "Hacker News Picks",
       "title": "Shellvetica",
       "url": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "AI & Machine Learning",
+      "title": "different-ai/openwork",
+      "url": "https://github.com/different-ai/openwork"
     }
   ]
 }

@@ -1154,6 +1154,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~83 stars/day since launch.
 - **Link:** https://github.com/Noniv/abyssal-garden
 
+**Added 2026-12-24**
+
+### [different-ai/openwork](https://github.com/different-ai/openwork)
+- **Stats:** 24,864 stars | 2,555 forks | 464 open issues
+- **Language:** TypeScript | **Created:** 2026-01-14 | **License:** NOASSERTION
+- **Topics:** ai-agent, ai-agents, claude-cowork, claude-cowork-alternative, claude-desktop, desktop-app
+- **What it is:** The open-source alternative to Claude Cowork (powered by opencode)
+- **Growth:** averaging ~72 stars/day since launch.
+- **Link:** https://github.com/different-ai/openwork
+
 
 ## Other Cool Projects
 
