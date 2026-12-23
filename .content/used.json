@@ -982,6 +982,7 @@
     "https://github.com/Gambekears/tableauERP",
     "https://github.com/Gathin23/cleanyourtv",
     "https://github.com/Ghael-V/Lemon-Project",
+    "https://github.com/Gimanh/taskview-community",
     "https://github.com/Goblinmine/homelab-diagram",
     "https://github.com/GoogleChrome/modern-web-guidance",
     "https://github.com/GordenSun/GordenPPTSkill",
@@ -4467,12 +4468,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Other Cool Projects",
-      "title": "T-Auto/dsh-ops",
-      "url": "https://github.com/T-Auto/dsh-ops"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Models & Datasets",
       "title": "Jannchie/bilibili-creator-stats",
       "url": "https://huggingface.co/datasets/Jannchie/bilibili-creator-stats"
@@ -4524,6 +4519,12 @@
       "subcat": "Security",
       "title": "open-web-security/open-suite",
       "url": "https://github.com/open-web-security/open-suite"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Developer Tools",
+      "title": "Gimanh/taskview-community",
+      "url": "https://github.com/Gimanh/taskview-community"
     }
   ]
 }

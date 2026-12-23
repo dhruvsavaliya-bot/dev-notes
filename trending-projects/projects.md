@@ -2423,6 +2423,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~308 stars/day since launch.
 - **Link:** https://github.com/anomalyco/blood
 
+**Added 2026-12-24**
+
+### [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community)
+- **Stats:** 1,865 stars | 184 forks | 6 open issues
+- **Language:** TypeScript | **Created:** 2025-12-29 | **License:** NOASSERTION
+- **Topics:** graphview, kanban-board, nodejs, productivity, project-management, self-hosted
+- **What it is:** TaskView is a self-hosted project and task management platform focused on clarity, ownership, and control. TaskView is built for teams that want a transparent, self-hosted alternative to SaaS task managers.
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/Gimanh/taskview-community
+
 
 ## Backend & Infrastructure
 
