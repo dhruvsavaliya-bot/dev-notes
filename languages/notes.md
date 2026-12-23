@@ -481,6 +481,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50935372
 - **Link:** https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/
 
+**Added 2026-12-23**
+
+### [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)
+- **Source:** belkadan.com | **Posted:** 2026-12-12 | **By:** carlana
+- **Community:** 45 score, 12 comments on Lobsters
+- **Tags:** rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc
+- **Link:** https://belkadan.com/blog/2026/12/realloc/
+
 
 ## Go
 
