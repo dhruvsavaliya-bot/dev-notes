@@ -2105,6 +2105,7 @@
     "https://huggingface.co/datasets/datacurve/deep-swe",
     "https://huggingface.co/datasets/datasocial/tiktok-5.6B-videos",
     "https://huggingface.co/datasets/eidon-ai/tracker-pov",
+    "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench",
     "https://huggingface.co/datasets/espnet/yodas",
     "https://huggingface.co/datasets/espnet/yodas2",
     "https://huggingface.co/datasets/espnet/yodas3",
@@ -4460,12 +4461,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "Solving the k8s-1m Problem",
-      "url": "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "AI & Machine Learning",
       "title": "Noniv/abyssal-garden",
       "url": "https://github.com/Noniv/abyssal-garden"
@@ -4517,6 +4512,12 @@
       "subcat": "Other Cool Projects",
       "title": "storytold/craft-launcher",
       "url": "https://github.com/storytold/craft-launcher"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Models & Datasets",
+      "title": "ernie-research/Unlimited-SVG-Bench",
+      "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench"
     }
   ]
 }

@@ -2180,6 +2180,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Jannchie/bilibili-creator-stats
 
+**Added 2026-12-23**
+
+### [ernie-research/Unlimited-SVG-Bench](https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench)
+- **Stats:** 233 likes | 9,707 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-13
+- **Tags:** benchmark, image-to-svg, svg, vector-graphics, multimodal-evaluation
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench
+
 
 ## LLMs
 
