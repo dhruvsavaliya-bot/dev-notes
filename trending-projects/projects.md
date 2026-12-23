@@ -1897,6 +1897,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~47 stars/day since launch.
 - **Link:** https://github.com/WoYun520/gif-factory
 
+**Added 2026-12-23**
+
+### [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink)
+- **Stats:** 390 stars | 62 forks | 43 open issues
+- **Language:** Kotlin | **Created:** 2026-10-08 | **License:** AGPL-3.0
+- **Topics:** none listed
+- **What it is:** CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/F-e-n-y-x/CarLink
+
 
 ## Web & Frontend
 

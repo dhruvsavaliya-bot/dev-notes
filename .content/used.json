@@ -954,6 +954,7 @@
     "https://github.com/EverMind-AI/Raven",
     "https://github.com/EvoMap/AutoResearch",
     "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+    "https://github.com/F-e-n-y-x/CarLink",
     "https://github.com/FURSOY/fursoy-cpu",
     "https://github.com/Faizpi/bank-sampah",
     "https://github.com/FalkorDB/FalkorDB",
@@ -4428,12 +4429,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-22",
-      "subcat": "Other Cool Projects",
-      "title": "WoYun520/gif-factory",
-      "url": "https://github.com/WoYun520/gif-factory"
-    },
-    {
       "date": "2026-12-23",
       "subcat": "Machine Learning",
       "title": "Fine-Tuning Gemma 4 with Cloud Run Jobs: Serverless...",
@@ -4486,6 +4481,12 @@
       "subcat": "Models & Datasets",
       "title": "Qwen/Qwen3.8-27B",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Other Cool Projects",
+      "title": "F-e-n-y-x/CarLink",
+      "url": "https://github.com/F-e-n-y-x/CarLink"
     }
   ]
 }
