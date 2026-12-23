@@ -2077,6 +2077,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50962809
 - **Link:** https://news.ycombinator.com/item?id=50962809
 
+**Added 2026-12-23**
+
+### [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-10 | **By:** atarus
+- **Community:** 82 points, 51 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50840628
+- **Link:** https://news.ycombinator.com/item?id=50840628
+
 
 ## Productivity
 

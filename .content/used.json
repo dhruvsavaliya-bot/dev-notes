@@ -3806,6 +3806,7 @@
     "https://news.ycombinator.com/item?id=50837739",
     "https://news.ycombinator.com/item?id=50838363",
     "https://news.ycombinator.com/item?id=50840177",
+    "https://news.ycombinator.com/item?id=50840628",
     "https://news.ycombinator.com/item?id=50840629",
     "https://news.ycombinator.com/item?id=50841026",
     "https://news.ycombinator.com/item?id=50842022",
@@ -4435,12 +4436,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Machine Learning",
-      "title": "How SynthID hides a watermark in AI text (and why it...",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Lobsters Picks",
       "title": "The Rising Cost of Securing hyper",
       "url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper"
@@ -4492,6 +4487,12 @@
       "subcat": "Models & Datasets",
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Cekura  Benchmarking emotional intelligence...",
+      "url": "https://news.ycombinator.com/item?id=50840628"
     }
   ]
 }
