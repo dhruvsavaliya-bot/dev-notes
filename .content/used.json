@@ -2868,6 +2868,7 @@
     "https://lobste.rs/s/yxnovw/end_end_encrypted_relays_for_ocapn",
     "https://lobste.rs/s/yxuvie/alpinebsd",
     "https://lobste.rs/s/yxvn7j/fixing_webkit_bug_see_if_promises_are_made",
+    "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves",
     "https://lobste.rs/s/z4rhlt/redict_is_deprecated",
     "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0",
     "https://lobste.rs/s/z8f3vz/type_inference_narrowing_with_reverse",
@@ -4348,6 +4349,7 @@
     "https://www.prux.org/posts/goodbye-swift-hello-rust/",
     "https://www.python.org/downloads/release/python-3150/",
     "https://www.qualcomm.com/news/onq/2026/09/snapdragon-summit-agentic-ai-pcs-linux",
+    "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
     "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
     "https://www.raphaelbauer.com:443/posts/postgresql-everything/",
     "https://www.raptitude.com/2026/07/how-to-exist/",
@@ -4468,12 +4470,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Models & Datasets",
-      "title": "Jannchie/bilibili-creator-stats",
-      "url": "https://huggingface.co/datasets/Jannchie/bilibili-creator-stats"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Show & Ask HN",
       "title": "Anthropic and Opus 5.6 safeguards block researching...",
       "url": "https://news.ycombinator.com/item?id=51000903"
@@ -4525,6 +4521,12 @@
       "subcat": "Developer Tools",
       "title": "Gimanh/taskview-community",
       "url": "https://github.com/Gimanh/taskview-community"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer...",
+      "url": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves"
     }
   ]
 }

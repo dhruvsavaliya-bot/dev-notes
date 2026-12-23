@@ -623,6 +623,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/azcrgi/ai_programming_languages_theory
 - **Link:** https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf
 
+**Added 2026-12-24**
+
+### [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
+- **Source:** www.quantamagazine.org | **Posted:** 2026-12-22 | **By:** reverendpaco
+- **Community:** 24 score, 14 comments on Lobsters
+- **Tags:** compsci
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves
+- **Link:** https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
+
 
 ## Show & Ask HN
 
