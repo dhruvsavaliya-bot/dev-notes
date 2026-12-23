@@ -904,6 +904,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.33835v1
 
+**Added 2026-12-23**
+
+### [Overview of the FinReason Cup 2026 Task 1: Verifiable Financial Chain Reasoning](http://arxiv.org/abs/2612.36543v1)
+- **Authors:** Zhuohan Xie, Yan Wang, Yuechen Jiang, Xueqing Peng et al.
+- **Published:** 2026-12-22 | **Primary category:** cs.CL
+- **Categories:** cs.CL, cs.AI
+- **Abstract:** FinReason Cup 2026 Task 1 evaluates whether systems can answer financial questions and compute the intermediate quantities needed for their answers. Each question supplies the financial facts and specifies the results to submit. We use FinChain problems covering 58 topics in 12 domains and compute the expected results with their template programs. We release 2,900 training questions and 290 development questions with answers and use another 580 for the development leaderboard. Of the 928 test qu...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.36543v1
+
 
 ## Models & Datasets
 

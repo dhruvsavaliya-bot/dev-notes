@@ -209,6 +209,7 @@
     "http://arxiv.org/abs/2612.28652v1",
     "http://arxiv.org/abs/2612.33835v1",
     "http://arxiv.org/abs/2612.34411v1",
+    "http://arxiv.org/abs/2612.36543v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4449,12 +4450,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Cekura  Benchmarking emotional intelligence...",
-      "url": "https://news.ycombinator.com/item?id=50840628"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Hacker News Picks",
       "title": "Congress Could Put Encrypted Messaging at Risk in...",
       "url": "https://news.ycombinator.com/item?id=50775540"
@@ -4506,6 +4501,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Noniv/abyssal-garden",
       "url": "https://github.com/Noniv/abyssal-garden"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Research Papers",
+      "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable...",
+      "url": "http://arxiv.org/abs/2612.36543v1"
     }
   ]
 }
