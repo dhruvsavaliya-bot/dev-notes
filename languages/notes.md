@@ -1264,6 +1264,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/Ghael-V/Lemon-Project
 
+**Added 2026-12-24**
+
+### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+- **Stats:** 8,350 stars | 534 forks | 106 open issues
+- **Language:** C++ | **Created:** 2026-12-02 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases
+- **Growth:** averaging ~379 stars/day since launch.
+- **Link:** https://github.com/mxhm11cr/WSM
+
 
 ## Elixir
 
