@@ -2134,6 +2134,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1
 
+**Added 2026-12-23**
+
+### [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- **Stats:** 21,626 likes | 3,292,008 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-08-05
+- **Tags:** transformers, safetensors, qwen3_5, image-text-to-text, conversational, eval-results
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Qwen/Qwen3.8-27B
+
 
 ## LLMs
 

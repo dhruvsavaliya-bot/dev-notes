@@ -1966,6 +1966,7 @@
     "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
     "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
     "https://huggingface.co/Qwen/Qwen3.6-27B",
+    "https://huggingface.co/Qwen/Qwen3.8-27B",
     "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
     "https://huggingface.co/Reson8/Rumble-2-Flash",
     "https://huggingface.co/RikiyaT/Qwen3.5-0.8B-weight-space-programming",
@@ -4428,12 +4429,6 @@
   "recent": [
     {
       "date": "2026-12-22",
-      "subcat": "C++",
-      "title": "Ghael-V/Lemon-Project",
-      "url": "https://github.com/Ghael-V/Lemon-Project"
-    },
-    {
-      "date": "2026-12-22",
       "subcat": "Other Cool Projects",
       "title": "WoYun520/gif-factory",
       "url": "https://github.com/WoYun520/gif-factory"
@@ -4485,6 +4480,12 @@
       "subcat": "Lobsters Picks",
       "title": "Investigating Pangram's false positives and building...",
       "url": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Models & Datasets",
+      "title": "Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
     }
   ]
 }
