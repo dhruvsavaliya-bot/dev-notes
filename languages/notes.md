@@ -747,6 +747,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50859662
 - **Link:** https://moreisdifferent.blog/p/detecting-random-number-generator
 
+**Added 2026-12-23**
+
+### [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+- **Source:** github.com | **Posted:** 2026-12-17 | **By:** petecooper
+- **Community:** 259 points, 116 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50936130
+- **Link:** https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
+
 
 ## Java
 
