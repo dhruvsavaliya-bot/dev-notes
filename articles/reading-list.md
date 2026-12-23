@@ -2223,6 +2223,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives
 - **Link:** https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/
 
+**Added 2026-12-23**
+
+### [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
+- **Source:** kyle.cascade.family | **Posted:** 2026-12-09 | **By:** doublej472
+- **Community:** 15 score, 12 comments on Lobsters
+- **Tags:** performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem
+- **Link:** https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/
+
 
 ## Security
 

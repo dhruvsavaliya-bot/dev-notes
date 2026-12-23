@@ -2334,6 +2334,7 @@
     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "https://krthr.co/paper-folds-and-whats-new-in-fanzines-app/",
     "https://kuber.studio/blog/Reflections/Humanising-LLM-Outputs-is-Actually-Dumb",
+    "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
     "https://labs.ycombinator.com/projects/games/index.html",
     "https://ladybird.org/posts/alpha/",
     "https://lambdacreate.com/posts/held-together-by-spare-time",
@@ -2718,6 +2719,7 @@
     "https://lobste.rs/s/qn61ip/open_source_clean_room_reimplementation",
     "https://lobste.rs/s/qsvspv/pidgin_3_0_alpha_4_2_98_0_has_been_released",
     "https://lobste.rs/s/qvbkpa/ruby_central_s_destructive_legacy",
+    "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem",
     "https://lobste.rs/s/qzfohf/how_run_city_builder_on_16_mhz",
     "https://lobste.rs/s/r0swnt/adobe_must_die",
     "https://lobste.rs/s/r8xecf/roku_launches_open_source_roku_lt_os_for",
@@ -4446,12 +4448,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Hacker News Picks",
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://news.ycombinator.com/item?id=51006486"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Models & Datasets",
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
@@ -4503,6 +4499,12 @@
       "subcat": "Lobsters Picks",
       "title": "AI in programming languages theory: a position paper",
       "url": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory"
+    },
+    {
+      "date": "2026-12-23",
+      "subcat": "Lobsters Picks",
+      "title": "Solving the k8s-1m Problem",
+      "url": "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem"
     }
   ]
 }
