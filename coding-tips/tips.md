@@ -613,6 +613,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/pejtxv/rising_cost_securing_hyper
 - **Link:** https://seanmonstar.com/blog/rising-cost-of-hyper-security/
 
+**Added 2026-12-23**
+
+### [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
+- **Source:** www.irif.fr | **Posted:** 2026-12-22 | **By:** gasche
+- **Community:** 45 score, 24 comments on Lobsters
+- **Tags:** ai, pdf, plt
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/azcrgi/ai_programming_languages_theory
+- **Link:** https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf
+
 
 ## Show & Ask HN
 
