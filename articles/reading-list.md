@@ -2323,6 +2323,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0
 - **Link:** https://linebender.org/blog/progress-since-fearless-simd-1-0/
 
+**Added 2026-12-24**
+
+### [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
+- **Source:** hexrat.cc | **Posted:** 2026-12-23 | **By:** hexrat
+- **Community:** 22 score, 2 comments on Lobsters
+- **Tags:** compilers, hardware
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3
+- **Link:** https://hexrat.cc/pages/blog/2026_12_23
+
 
 ## Security
 

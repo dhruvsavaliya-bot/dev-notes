@@ -1932,6 +1932,7 @@
     "https://hex.pm/blog/security-incident-follow-up",
     "https://hex.pm/blog/security-incident-on-hexpm",
     "https://hexagonmath.org/pdf/2612.02490v1",
+    "https://hexrat.cc/pages/blog/2026_12_23",
     "https://heyjonny.dev/posts/rss-to-eink-newspaper/",
     "https://heynote.com/",
     "https://heyopenspot.com/",
@@ -2848,6 +2849,7 @@
     "https://lobste.rs/s/wn293o/interactive_refactoring_gopls",
     "https://lobste.rs/s/wno4h3/understanding_nix_flakes",
     "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025",
+    "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
     "https://lobste.rs/s/wq1csk/elixir_v1_20_released_now_gradually_typed",
     "https://lobste.rs/s/wqml56/someone_s_impersonating_this_blog",
     "https://lobste.rs/s/wrt9wm/solaris_turnstiles",
@@ -4509,12 +4511,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Rust",
-      "title": "strands-agents/box",
-      "url": "https://github.com/strands-agents/box"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Opus 5.5 refuses to work on any...",
       "url": "https://news.ycombinator.com/item?id=50968353"
@@ -4566,6 +4562,12 @@
       "subcat": "Web & Frontend",
       "title": "D3voz/openjutsu",
       "url": "https://github.com/D3voz/openjutsu"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3"
     }
   ]
 }
