@@ -1056,6 +1056,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51022222
 - **Link:** https://spectrum.ieee.org/fully-implantable-cochlear-implant-device
 
+**Added 2026-12-24**
+
+### [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
+- **Source:** e2b.dev | **Posted:** 2026-12-23 | **By:** rtam07
+- **Community:** 169 points, 78 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51028083
+- **Link:** https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+
 
 ## Lobsters Picks
 

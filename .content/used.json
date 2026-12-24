@@ -811,6 +811,7 @@
     "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/",
     "https://dvratil.cz/2026/11/hijacking-samsung-tv-smart-hub-ads/",
     "https://dylancastillo.co/posts/pelicanmaxxing.html",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
     "https://e360.yale.edu/digest/japan-depopulation-biodiversity",
     "https://eaj.no/posts/open-graph-images-with-typst/",
     "https://eaton-works.com/2026/07/27/my-eicher-hack/",
@@ -3915,6 +3916,7 @@
     "https://news.ycombinator.com/item?id=51019938",
     "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025885",
+    "https://news.ycombinator.com/item?id=51028083",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4490,12 +4492,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Research Papers",
-      "title": "Paradigm Bias in Code Generation: Diagnosing and...",
-      "url": "http://arxiv.org/abs/2612.34275v1"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Lockfree Programming: A Mental Model (2023)",
       "url": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023"
@@ -4547,6 +4543,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Claude is stopping my everything",
       "url": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Hacker News Picks",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://news.ycombinator.com/item?id=51028083"
     }
   ]
 }
