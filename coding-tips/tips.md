@@ -2208,6 +2208,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50633531
 - **Link:** https://hnpredictions.com/
 
+**Added 2026-12-24**
+
+### [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
+- **Source:** mackgrenfell.com | **Posted:** 2026-12-24 | **By:** mektrik
+- **Community:** 119 points, 61 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51035998
+- **Link:** https://mackgrenfell.com/berlin-wall
+
 
 ## Productivity
 

@@ -2928,6 +2928,7 @@
     "https://lwn.net/Articles/1101143/",
     "https://lwn.net/SubscriberLink/1094226/7bb13383b169d475/",
     "https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c/",
+    "https://mackgrenfell.com/berlin-wall",
     "https://maevyn.codes/decoherence",
     "https://malisper.me/how-we-made-postgres-hundreds-of-times-faster-the-query-engine/",
     "https://manuel.darcemont.fr/posts/the-last-time-my-family-was-replaced-by-technology/",
@@ -3940,6 +3941,7 @@
     "https://news.ycombinator.com/item?id=51025885",
     "https://news.ycombinator.com/item?id=51028083",
     "https://news.ycombinator.com/item?id=51029028",
+    "https://news.ycombinator.com/item?id=51035998",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4517,12 +4519,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Migrating off Gmail in 14 easy steps",
-      "url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Ruby",
       "title": "Ruby 4.1 is the most memory efficient version of Ruby",
       "url": "https://news.ycombinator.com/item?id=50975459"
@@ -4574,6 +4570,12 @@
       "subcat": "Lobsters Picks",
       "title": "Futhark 1.0 released",
       "url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...",
+      "url": "https://news.ycombinator.com/item?id=51035998"
     }
   ]
 }
