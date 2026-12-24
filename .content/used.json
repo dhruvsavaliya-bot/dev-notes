@@ -948,6 +948,7 @@
     "https://github.com/Covex-Code/covex-neuron",
     "https://github.com/CryptDB/cryptdb",
     "https://github.com/Cyletix/CyIME",
+    "https://github.com/D3voz/openjutsu",
     "https://github.com/DataDog/pup",
     "https://github.com/Dataherald/dataherald",
     "https://github.com/DavidHDev/canvas-ui",
@@ -4508,12 +4509,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Hacker News Picks",
-      "title": "DEA Rule Permanently Allows Controlled Substance...",
-      "url": "https://news.ycombinator.com/item?id=51029028"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Rust",
       "title": "strands-agents/box",
       "url": "https://github.com/strands-agents/box"
@@ -4565,6 +4560,12 @@
       "subcat": "Research Papers",
       "title": "Defeating the Backdoor-Defense Playbook: Can an LLM...",
       "url": "http://arxiv.org/abs/2612.37432v1"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Web & Frontend",
+      "title": "D3voz/openjutsu",
+      "url": "https://github.com/D3voz/openjutsu"
     }
   ]
 }

@@ -2310,6 +2310,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/overflowy/make-look-scanned
 
+**Added 2026-12-24**
+
+### [D3voz/openjutsu](https://github.com/D3voz/openjutsu)
+- **Stats:** 2,964 stars | 506 forks | 55 open issues
+- **Language:** TypeScript | **Created:** 2026-10-26 | **License:** MIT
+- **Topics:** character-swap, comfyui, minimax-h3, nextjs, open-weights, opensourcehiggsfield
+- **What it is:** One-click character swap for videos: an open-source, local Higgsfield Genjutsu alternative built on ComfyUI and MiniMax H3, with FLUX.3 Klein relighting.
+- **Growth:** averaging ~50 stars/day since launch.
+- **Link:** https://github.com/D3voz/openjutsu
+
 
 ## Developer Tools
 
