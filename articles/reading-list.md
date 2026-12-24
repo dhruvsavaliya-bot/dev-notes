@@ -2361,6 +2361,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/s0q0jc/futhark_1_0_released
 - **Link:** https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html
 
+**Added 2026-12-25**
+
+### [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
+- **Source:** arstechnica.com | **Posted:** 2026-12-23 | **By:** drmorr
+- **Community:** 35 score, 4 comments on Lobsters
+- **Tags:** science
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly
+- **Link:** https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/
+
 
 ## Security
 

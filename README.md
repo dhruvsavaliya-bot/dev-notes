@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3222 entries and counting** · Last updated: 2026-12-25
+**3223 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 665 |
 | [AI / LLM Notes](ai/notes.md) | 659 |
-| [Reading List](articles/reading-list.md) | 664 |
+| [Reading List](articles/reading-list.md) | 665 |
 | [Coding Tips](coding-tips/tips.md) | 665 |
 | [Language Notes](languages/notes.md) | 569 |
 
 ## Latest additions
 
+- **2026-12-25** · *Lobsters Picks* — [Hundreds of papers include randomly generated data...](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly)
 - **2026-12-25** · *Other Cool Projects* — [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
 - **2026-12-25** · *Research Papers* — [Stage-Wise Deterministic Inference for...](http://arxiv.org/abs/2612.20552v1)
 - **2026-12-25** · *Python* — [I Built a 60fps Three.js & Canvas Studio for 14...](https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49)
 - **2026-12-24** · *Lobsters Picks* — [Radicle 1.11.0](https://lobste.rs/s/q0miir/radicle_1_11_0)
-- **2026-12-24** · *Hacker News Picks* — [Jensen Huang says Nvidia will now be a frontier AI...](https://news.ycombinator.com/item?id=51036170)
 
 ## How it works
 

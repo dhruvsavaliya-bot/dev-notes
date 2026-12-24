@@ -311,6 +311,7 @@
     "https://arm.jonpalmisc.com/",
     "https://arstechnica.com/science/2026/10/meet-the-2026-winner-of-nikons-small-world-photomicrography-contest/",
     "https://arstechnica.com/science/2026/11/uranium-cubes-reveal-why-the-german-nuclear-project-failed/",
+    "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
     "https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/",
     "https://arstechnica.com/tech-policy/2026/09/immigration-advocate-sues-border-agents-for-demanding-his-cell-phone/",
     "https://arxiv.org/abs/2608.00146",
@@ -2853,6 +2854,7 @@
     "https://lobste.rs/s/w0qpxu/real_time_garbage_collector",
     "https://lobste.rs/s/w1va9j/it_doesn_t_matter_whether_matz_is_nice",
     "https://lobste.rs/s/w4kxiz/how_winhelp_files_work",
+    "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly",
     "https://lobste.rs/s/wajtsa/openai_agents_carried_out_undisclosed",
     "https://lobste.rs/s/wc8fla/gliver_completes_guix_desktop",
     "https://lobste.rs/s/wd4ye5/clojure_conj_2026",
@@ -4532,12 +4534,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...",
-      "url": "https://news.ycombinator.com/item?id=51035998"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "AI & Machine Learning",
       "title": "future-agi/omega",
       "url": "https://github.com/future-agi/omega"
@@ -4589,6 +4585,12 @@
       "subcat": "Other Cool Projects",
       "title": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Lobsters Picks",
+      "title": "Hundreds of papers include randomly generated data...",
+      "url": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly"
     }
   ]
 }
