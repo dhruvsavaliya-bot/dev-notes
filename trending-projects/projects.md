@@ -1987,6 +1987,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~691 stars/day since launch.
 - **Link:** https://github.com/LewisOrton/tailremote
 
+**Added 2026-12-24**
+
+### [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
+- **Stats:** 2,754 stars | 315 forks | 29 open issues
+- **Language:** JavaScript | **Created:** 2026-12-16 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+- **Growth:** averaging ~344 stars/day since launch.
+- **Link:** https://github.com/SirilLM/siri-llm
+
 
 ## Web & Frontend
 

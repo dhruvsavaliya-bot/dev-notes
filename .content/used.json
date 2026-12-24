@@ -1146,6 +1146,7 @@
     "https://github.com/Shpigford/knockoff",
     "https://github.com/SimoHypers/limusic",
     "https://github.com/SimonSchubert/omalauncher",
+    "https://github.com/SirilLM/siri-llm",
     "https://github.com/Smart-Paocai/VioletToolBox",
     "https://github.com/Socialpranker/deepdive",
     "https://github.com/SonicloudTech/sonicloud_opensdk",
@@ -4514,12 +4515,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Models & Datasets",
-      "title": "groundedsi/RoboCap-10k",
-      "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Backend & Infrastructure",
       "title": "moabukar/miniblue",
       "url": "https://github.com/moabukar/miniblue"
@@ -4571,6 +4566,12 @@
       "subcat": "Research Papers",
       "title": "Shamir's Secret Sharing Is Locally Leakage Resilient...",
       "url": "http://arxiv.org/abs/2612.37095v1"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Other Cool Projects",
+      "title": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm"
     }
   ]
 }
