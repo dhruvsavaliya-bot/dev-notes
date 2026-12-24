@@ -964,6 +964,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.20552v1
 
+**Added 2026-12-25**
+
+### [Slurmtainer: Safer Agentic Supercomputer Use in Userland](http://arxiv.org/abs/2612.21776v1)
+- **Authors:** Jeffrey Kelling, René Widera, Julian Lenz, Nikhil Rao et al.
+- **Published:** 2026-12-14 | **Primary category:** cs.DC
+- **Categories:** cs.DC, cs.AI, cs.MA, physics.comp-ph
+- **Abstract:** Autonomous agents driven by large language models increasingly do research-adjacent tasks, and work best where a machine can check their work. Supercomputing is the next frontier: setting up a software stack, tuning a simulation or applying a published method are tasks that researchers defer because they cost time, not because they are hard. Letting an agent do them, however, means handing it an account on a shared machine. Today's harnesses run arbitrary code and cannot prevent damage or exfilt...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.21776v1
+
 
 ## Models & Datasets
 

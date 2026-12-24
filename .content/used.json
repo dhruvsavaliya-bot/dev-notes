@@ -201,6 +201,7 @@
     "http://arxiv.org/abs/2612.17936v1",
     "http://arxiv.org/abs/2612.20485v1",
     "http://arxiv.org/abs/2612.20552v1",
+    "http://arxiv.org/abs/2612.21776v1",
     "http://arxiv.org/abs/2612.23104v1",
     "http://arxiv.org/abs/2612.23195v1",
     "http://arxiv.org/abs/2612.24446v1",
@@ -4535,12 +4536,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Hacker News Picks",
-      "title": "The Hackintosh Is Back",
-      "url": "https://news.ycombinator.com/item?id=51039008"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Gram 3.8.0 released",
       "url": "https://lobste.rs/s/pct003/gram_3_8_0_released"
@@ -4592,6 +4587,12 @@
       "subcat": "Python",
       "title": "I Built An Immutable Hashmap That Outperforms Python...",
       "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Research Papers",
+      "title": "Slurmtainer: Safer Agentic Supercomputer Use in...",
+      "url": "http://arxiv.org/abs/2612.21776v1"
     }
   ]
 }
