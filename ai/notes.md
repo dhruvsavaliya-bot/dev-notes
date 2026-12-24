@@ -914,6 +914,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.36543v1
 
+**Added 2026-12-24**
+
+### [Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench](http://arxiv.org/abs/2612.34275v1)
+- **Authors:** Ishaan Bansal, Atharv Gupta, Pratham Singla, Shivank Garg et al.
+- **Published:** 2026-12-21 | **Primary category:** cs.SE
+- **Categories:** cs.AI, cs.LG, cs.SE
+- **Abstract:** Most non-trivial programming tasks admit multiple solution paradigms, such as recursion and iteration, yet whether LLMs command them equally is largely uncharacterized; we study iteration versus recursion, where the CS education literature establishes recursion as the harder paradigm for humans. A model that silently favors one paradigm ignores refactoring requests and violates codebase conventions. Existing benchmarks score pass@k without constraining the generated paradigm, leaving any asymmet...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.34275v1
+
 
 ## Models & Datasets
 

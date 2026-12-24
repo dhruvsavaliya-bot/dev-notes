@@ -208,6 +208,7 @@
     "http://arxiv.org/abs/2612.28635v1",
     "http://arxiv.org/abs/2612.28652v1",
     "http://arxiv.org/abs/2612.33835v1",
+    "http://arxiv.org/abs/2612.34275v1",
     "http://arxiv.org/abs/2612.34411v1",
     "http://arxiv.org/abs/2612.36543v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
@@ -4478,12 +4479,6 @@
   "recent": [
     {
       "date": "2026-12-23",
-      "subcat": "Lobsters Picks",
-      "title": "Farewell ETAOIN SHRDLU  The last day of hot metal...",
-      "url": "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal"
-    },
-    {
-      "date": "2026-12-23",
       "subcat": "Rust",
       "title": "We can do better than realloc",
       "url": "https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc"
@@ -4535,6 +4530,12 @@
       "subcat": "C++",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Research Papers",
+      "title": "Paradigm Bias in Code Generation: Diagnosing and...",
+      "url": "http://arxiv.org/abs/2612.34275v1"
     }
   ]
 }
