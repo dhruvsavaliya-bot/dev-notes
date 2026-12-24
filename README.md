@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3202 entries and counting** · Last updated: 2026-12-24
+**3203 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 659 |
 | [AI / LLM Notes](ai/notes.md) | 656 |
 | [Reading List](articles/reading-list.md) | 660 |
-| [Coding Tips](coding-tips/tips.md) | 660 |
+| [Coding Tips](coding-tips/tips.md) | 661 |
 | [Language Notes](languages/notes.md) | 567 |
 
 ## Latest additions
 
+- **2026-12-24** · *Lobsters Picks* — [Migrating off Gmail in 14 easy steps](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps)
 - **2026-12-24** · *Backend & Infrastructure* — [moabukar/miniblue](https://github.com/moabukar/miniblue)
 - **2026-12-24** · *Models & Datasets* — [groundedsi/RoboCap-10k](https://huggingface.co/datasets/groundedsi/RoboCap-10k)
 - **2026-12-24** · *Ruby* — [The Flattening of Culture Enters the A.I. Era](https://news.ycombinator.com/item?id=50795092)
 - **2026-12-24** · *Show & Ask HN* — [Tell HN: Opus 5.5 refuses to work on any...](https://news.ycombinator.com/item?id=50968353)
-- **2026-12-24** · *Rust* — [strands-agents/box](https://github.com/strands-agents/box)
 
 ## How it works
 

@@ -2369,6 +2369,7 @@
     "https://lasergrid.app/?from=rd-hn2",
     "https://lastcomplication.com/",
     "https://layer3intel.com/blog/residential-proxies-white-house-network",
+    "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
     "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
     "https://leanpub.com/quantum-computing-for-software-engineers",
     "https://leanrada.com/notes/inline-rendering-currentscript/",
@@ -2856,6 +2857,7 @@
     "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing",
     "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir",
     "https://lobste.rs/s/xiq59t/linus_torvalds_on_ai_assisted_kernel",
+    "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
     "https://lobste.rs/s/xmtjzq/pointer_provenance_rust_vs_c",
     "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
     "https://lobste.rs/s/xpyahx/grubby_static_site_generator_for_git",
@@ -4502,12 +4504,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Hacker News Picks",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://news.ycombinator.com/item?id=51028083"
@@ -4559,6 +4555,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "moabukar/miniblue",
       "url": "https://github.com/moabukar/miniblue"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Migrating off Gmail in 14 easy steps",
+      "url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps"
     }
   ]
 }

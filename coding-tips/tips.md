@@ -653,6 +653,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports
 - **Link:** https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports
 
+**Added 2026-12-24**
+
+### [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
+- **Source:** leahneukirchen.org | **Posted:** 2026-12-23 | **By:** fanf
+- **Community:** 33 score, 3 comments on Lobsters
+- **Tags:** email
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps
+- **Link:** https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html
+
 
 ## Show & Ask HN
 
