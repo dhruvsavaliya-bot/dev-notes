@@ -1417,6 +1417,7 @@
     "https://github.com/freedns-my/freedns",
     "https://github.com/fundotinc/joyride",
     "https://github.com/furkankly/zoetrope",
+    "https://github.com/future-agi/omega",
     "https://github.com/fuxicodex/Fuxi",
     "https://github.com/fyzugx/DEsk",
     "https://github.com/garnix-io/garnix-ci",
@@ -4519,12 +4520,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Ruby",
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-      "url": "https://news.ycombinator.com/item?id=50975459"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "AI & Machine Learning",
       "title": "callstack/agent-device",
       "url": "https://github.com/callstack/agent-device"
@@ -4576,6 +4571,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...",
       "url": "https://news.ycombinator.com/item?id=51035998"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "AI & Machine Learning",
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega"
     }
   ]
 }

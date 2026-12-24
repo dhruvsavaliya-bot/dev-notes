@@ -1184,6 +1184,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~17 stars/day since launch.
 - **Link:** https://github.com/callstack/agent-device
 
+**Added 2026-12-24**
+
+### [future-agi/omega](https://github.com/future-agi/omega)
+- **Stats:** 4,380 stars | 113 forks | 73 open issues
+- **Language:** TypeScript | **Created:** 2026-12-10 | **License:** Apache-2.0
+- **Topics:** agent-framework, ai-agents, autonomous-agents, mcp, multi-agent, open-source
+- **What it is:** Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
+- **Growth:** averaging ~312 stars/day since launch.
+- **Link:** https://github.com/future-agi/omega
+
 
 ## Other Cool Projects
 

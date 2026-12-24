@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3213 entries and counting** · Last updated: 2026-12-24
+**3214 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 662 |
+| [Trending Projects](trending-projects/projects.md) | 663 |
 | [AI / LLM Notes](ai/notes.md) | 658 |
 | [Reading List](articles/reading-list.md) | 662 |
 | [Coding Tips](coding-tips/tips.md) | 663 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-24** · *AI & Machine Learning* — [future-agi/omega](https://github.com/future-agi/omega)
 - **2026-12-24** · *Show & Ask HN* — [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...](https://news.ycombinator.com/item?id=51035998)
 - **2026-12-24** · *Lobsters Picks* — [Futhark 1.0 released](https://lobste.rs/s/s0q0jc/futhark_1_0_released)
 - **2026-12-24** · *Other Cool Projects* — [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
 - **2026-12-24** · *Research Papers* — [Shamir's Secret Sharing Is Locally Leakage Resilient...](http://arxiv.org/abs/2612.37095v1)
-- **2026-12-24** · *Show & Ask HN* — [Show HN: Analysis of Hacker News predictions since 2008](https://news.ycombinator.com/item?id=50633531)
 
 ## How it works
 
