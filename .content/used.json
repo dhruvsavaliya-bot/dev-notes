@@ -1763,6 +1763,7 @@
     "https://github.com/storytold/photocraft",
     "https://github.com/storytold/vectorcraft",
     "https://github.com/storytold/wordcraft",
+    "https://github.com/strands-agents/box",
     "https://github.com/strelov1/freehire",
     "https://github.com/sunny-glow/Auto-BenchMax",
     "https://github.com/superultrainc/pods",
@@ -4496,12 +4497,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Research Papers",
-      "title": "BalPRM: Balanced Multi-Domain Adaptation of Process...",
-      "url": "http://arxiv.org/abs/2612.34913v1"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Progress on Fearless SIMD since v1.0",
       "url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0"
@@ -4553,6 +4548,12 @@
       "subcat": "Hacker News Picks",
       "title": "DEA Rule Permanently Allows Controlled Substance...",
       "url": "https://news.ycombinator.com/item?id=51029028"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Rust",
+      "title": "strands-agents/box",
+      "url": "https://github.com/strands-agents/box"
     }
   ]
 }

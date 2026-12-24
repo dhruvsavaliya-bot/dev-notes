@@ -511,6 +511,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/ByteAsk/cli
 
+**Added 2026-12-24**
+
+### [strands-agents/box](https://github.com/strands-agents/box)
+- **Stats:** 880 stars | 100 forks | 304 open issues
+- **Language:** Rust | **Created:** 2026-10-02 | **License:** Apache-2.0
+- **Topics:** agentic-ai, agents, ai, ai-agents, ai-safety, containment
+- **What it is:** Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux.
+- **Growth:** averaging ~10 stars/day since launch.
+- **Link:** https://github.com/strands-agents/box
+
 
 ## Go
 
