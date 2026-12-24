@@ -663,6 +663,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps
 - **Link:** https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html
 
+**Added 2026-12-24**
+
+### [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
+- **Source:** gram-editor.com | **Posted:** 2026-12-24 | **By:** FedericoSchonborn
+- **Community:** 30 score, 0 comments on Lobsters
+- **Tags:** editors
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/pct003/gram_3_8_0_released
+- **Link:** https://gram-editor.com/posts/release-3.8.0/
+
 
 ## Show & Ask HN
 

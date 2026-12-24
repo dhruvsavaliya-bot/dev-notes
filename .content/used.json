@@ -1914,6 +1914,7 @@
     "https://gracefulliberty.com/articles/document-everything/",
     "https://grafana.com/grafana/download",
     "https://gram-editor.com/posts/release-3.6.1/",
+    "https://gram-editor.com/posts/release-3.8.0/",
     "https://gregoire.dev/writing/gus/",
     "https://grounds.top/",
     "https://groups.google.com/g/golang-announce/c/PCoQcdxoScw",
@@ -2736,6 +2737,7 @@
     "https://lobste.rs/s/owsnms/sshole_when_are_we_finally_going_get_rid_c",
     "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
     "https://lobste.rs/s/paryb7/rails_is_done",
+    "https://lobste.rs/s/pct003/gram_3_8_0_released",
     "https://lobste.rs/s/pdecff/sneakernet",
     "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
     "https://lobste.rs/s/pioj21/performance_cost_rwlock_our_read_heavy",
@@ -4522,12 +4524,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Research Papers",
-      "title": "Defeating the Backdoor-Defense Playbook: Can an LLM...",
-      "url": "http://arxiv.org/abs/2612.37432v1"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Web & Frontend",
       "title": "D3voz/openjutsu",
       "url": "https://github.com/D3voz/openjutsu"
@@ -4579,6 +4575,12 @@
       "subcat": "Hacker News Picks",
       "title": "The Hackintosh Is Back",
       "url": "https://news.ycombinator.com/item?id=51039008"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Gram 3.8.0 released",
+      "url": "https://lobste.rs/s/pct003/gram_3_8_0_released"
     }
   ]
 }
