@@ -3904,6 +3904,7 @@
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50962809",
+    "https://news.ycombinator.com/item?id=50968353",
     "https://news.ycombinator.com/item?id=50972864",
     "https://news.ycombinator.com/item?id=50975131",
     "https://news.ycombinator.com/item?id=50975293",
@@ -4497,12 +4498,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Progress on Fearless SIMD since v1.0",
-      "url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Other Cool Projects",
       "title": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote"
@@ -4554,6 +4549,12 @@
       "subcat": "Rust",
       "title": "strands-agents/box",
       "url": "https://github.com/strands-agents/box"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Opus 5.5 refuses to work on any...",
+      "url": "https://news.ycombinator.com/item?id=50968353"
     }
   ]
 }

@@ -2180,6 +2180,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51004044
 - **Link:** https://news.ycombinator.com/item?id=51004044
 
+**Added 2026-12-24**
+
+### [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-19 | **By:** f6v
+- **Community:** 1891 points, 564 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50968353
+- **Link:** https://news.ycombinator.com/item?id=50968353
+
 
 ## Productivity
 
