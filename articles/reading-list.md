@@ -2285,6 +2285,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal
 - **Link:** https://vimeo.com/127605643
 
+**Added 2026-12-24**
+
+### [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
+- **Source:** xorvoid.com | **Posted:** 2026-12-21 | **By:** raumzeitkeks
+- **Community:** 44 score, 9 comments on Lobsters
+- **Tags:** compsci, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023
+- **Link:** https://xorvoid.com/lockfree_programming_a_mental_model.html
+
 
 ## Security
 

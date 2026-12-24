@@ -2742,6 +2742,7 @@
     "https://lobste.rs/s/qzfohf/how_run_city_builder_on_16_mhz",
     "https://lobste.rs/s/r0swnt/adobe_must_die",
     "https://lobste.rs/s/r8xecf/roku_launches_open_source_roku_lt_os_for",
+    "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023",
     "https://lobste.rs/s/rb2ulg/oh_apparently_it_s_not_possible_portably",
     "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
     "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
@@ -4453,6 +4454,7 @@
     "https://xenodium.com/my-emacs-31-contributions",
     "https://xkcd.com/3338/",
     "https://xoranth.net/gcc-switch/",
+    "https://xorvoid.com/lockfree_programming_a_mental_model.html",
     "https://xpipe.io/blog/java-aot-cache",
     "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
     "https://yappologistic.github.io/CUI/",
@@ -4477,12 +4479,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-23",
-      "subcat": "Rust",
-      "title": "We can do better than realloc",
-      "url": "https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc"
-    },
     {
       "date": "2026-12-23",
       "subcat": "Security",
@@ -4536,6 +4532,12 @@
       "subcat": "Research Papers",
       "title": "Paradigm Bias in Code Generation: Diagnosing and...",
       "url": "http://arxiv.org/abs/2612.34275v1"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Lockfree Programming: A Mental Model (2023)",
+      "url": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023"
     }
   ]
 }
