@@ -1083,6 +1083,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51039008
 - **Link:** https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
 
+**Added 2026-12-24**
+
+### [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- **Source:** vectorwire.ai | **Posted:** 2026-12-24 | **By:** theanonymousone
+- **Community:** 775 points, 471 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51036170
+- **Link:** https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+
 
 ## Lobsters Picks
 
