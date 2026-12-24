@@ -2162,6 +2162,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51016411
 - **Link:** https://news.ycombinator.com/item?id=51016411
 
+**Added 2026-12-24**
+
+### [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-23 | **By:** cik
+- **Community:** 1603 points, 724 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51019938
+- **Link:** https://news.ycombinator.com/item?id=51019938
+
 
 ## Productivity
 

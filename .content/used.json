@@ -3912,6 +3912,7 @@
     "https://news.ycombinator.com/item?id=51000903",
     "https://news.ycombinator.com/item?id=51006486",
     "https://news.ycombinator.com/item?id=51016411",
+    "https://news.ycombinator.com/item?id=51019938",
     "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025885",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4489,12 +4490,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "C++",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Research Papers",
       "title": "Paradigm Bias in Code Generation: Diagnosing and...",
       "url": "http://arxiv.org/abs/2612.34275v1"
@@ -4546,6 +4541,12 @@
       "subcat": "Rust",
       "title": "GuqierMcl/MailX",
       "url": "https://github.com/GuqierMcl/MailX"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938"
     }
   ]
 }
