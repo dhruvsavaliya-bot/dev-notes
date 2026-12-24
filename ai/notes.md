@@ -934,6 +934,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.34913v1
 
+**Added 2026-12-24**
+
+### [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](http://arxiv.org/abs/2612.37432v1)
+- **Authors:** Mohaiminul Al Nahian, Adnan Siraj Rakin
+- **Published:** 2026-12-22 | **Primary category:** cs.CR
+- **Categories:** cs.CR
+- **Abstract:** Weight-space programming (WSP), in which an LLM reads and rewrites another network's parameters directly with no gradients or training data, is a powerful and rapidly growing capability. It is also inherently dual-use: the same reasoning capability that enables model repair and improvement can also be exploited by adversaries. Previous work shows that large frontier LLMs can implant backdoors, but they typically do not account for post-hoc defenses those backdoored models may encounter (a defens...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.37432v1
+
 
 ## Models & Datasets
 

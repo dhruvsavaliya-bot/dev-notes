@@ -212,6 +212,7 @@
     "http://arxiv.org/abs/2612.34411v1",
     "http://arxiv.org/abs/2612.34913v1",
     "http://arxiv.org/abs/2612.36543v1",
+    "http://arxiv.org/abs/2612.37432v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4507,12 +4508,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Any way we could have an additional, non-AI...",
-      "url": "https://news.ycombinator.com/item?id=51004044"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Hacker News Picks",
       "title": "DEA Rule Permanently Allows Controlled Substance...",
       "url": "https://news.ycombinator.com/item?id=51029028"
@@ -4564,6 +4559,12 @@
       "subcat": "AI & Machine Learning",
       "title": "callstack/agent-device",
       "url": "https://github.com/callstack/agent-device"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Research Papers",
+      "title": "Defeating the Backdoor-Defense Playbook: Can an LLM...",
+      "url": "http://arxiv.org/abs/2612.37432v1"
     }
   ]
 }
