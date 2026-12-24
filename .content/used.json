@@ -210,6 +210,7 @@
     "http://arxiv.org/abs/2612.33835v1",
     "http://arxiv.org/abs/2612.34275v1",
     "http://arxiv.org/abs/2612.34411v1",
+    "http://arxiv.org/abs/2612.34913v1",
     "http://arxiv.org/abs/2612.36543v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4483,12 +4484,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer...",
-      "url": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Hacker News Picks",
       "title": "Shellvetica",
       "url": "https://news.ycombinator.com/item?id=51025885"
@@ -4540,6 +4535,12 @@
       "subcat": "Lobsters Picks",
       "title": "Please just email me security reports",
       "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Research Papers",
+      "title": "BalPRM: Balanced Multi-Domain Adaptation of Process...",
+      "url": "http://arxiv.org/abs/2612.34913v1"
     }
   ]
 }

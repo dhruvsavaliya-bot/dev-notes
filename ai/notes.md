@@ -924,6 +924,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.34275v1
 
+**Added 2026-12-24**
+
+### [BalPRM: Balanced Multi-Domain Adaptation of Process Reward Models](http://arxiv.org/abs/2612.34913v1)
+- **Authors:** Eunkyeong Lee, Mihyeon Kim, Ji-Eun Han, Minho Lee
+- **Published:** 2026-12-21 | **Primary category:** cs.SE
+- **Categories:** cs.CL, cs.AI, cs.LG, cs.SE
+- **Abstract:** A mathematical process reward model (PRM) can rank a correct line of code above a faulty alternative yet struggle to locate the first error in a program. How does adaptation change these abilities when mathematical supervision far outweighs data from new domains? We study tool-assisted scientific reasoning and line-level code verification. On Llama, full fine-tuning with a new classifier improves science verification but weakens mathematical step discrimination and code ranking. BalPRM retains t...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.34913v1
+
 
 ## Models & Datasets
 
