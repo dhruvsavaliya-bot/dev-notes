@@ -2315,6 +2315,7 @@
     "https://jacobin.com/2026/10/books-publishing-reading-mass-market-paperback",
     "https://jakearchibald.com/2026/jpeg-xl-vs-avif/",
     "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
     "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855858",
     "https://jank-lang.org/",
     "https://janlukas.blog/posts/ai-self-hosting",
@@ -3919,6 +3920,7 @@
     "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025885",
     "https://news.ycombinator.com/item?id=51028083",
+    "https://news.ycombinator.com/item?id=51029028",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4494,12 +4496,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Please just email me security reports",
-      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Research Papers",
       "title": "BalPRM: Balanced Multi-Domain Adaptation of Process...",
       "url": "http://arxiv.org/abs/2612.34913v1"
@@ -4551,6 +4547,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Any way we could have an additional, non-AI...",
       "url": "https://news.ycombinator.com/item?id=51004044"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Hacker News Picks",
+      "title": "DEA Rule Permanently Allows Controlled Substance...",
+      "url": "https://news.ycombinator.com/item?id=51029028"
     }
   ]
 }

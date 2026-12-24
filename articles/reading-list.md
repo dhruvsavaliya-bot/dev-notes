@@ -1065,6 +1065,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51028083
 - **Link:** https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
 
+**Added 2026-12-24**
+
+### [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
+- **Source:** jamanetwork.com | **Posted:** 2026-12-23 | **By:** pavel_lishin
+- **Community:** 207 points, 114 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51029028
+- **Link:** https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e
+
 
 ## Lobsters Picks
 
