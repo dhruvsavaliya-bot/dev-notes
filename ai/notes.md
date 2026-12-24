@@ -944,6 +944,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.37432v1
 
+**Added 2026-12-24**
+
+### [Shamir's Secret Sharing Is Locally Leakage Resilient at Any Positive Reconstruction Rate](http://arxiv.org/abs/2612.37095v1)
+- **Authors:** Cheng Zhang, Xin Wang, Xiangliang Kong
+- **Published:** 2026-12-22 | **Primary category:** cs.CR
+- **Categories:** cs.CR, cs.IT
+- **Abstract:** In Shamir's $(n,t)$-secret sharing scheme, any~$t$ shares can reconstruct the secret, while any fewer than~$t$ shares reveal no information about it. However, this security guarantee does not account for an adversary who obtains partial information from every share. Benhamouda et al.\ (CRYPTO 2018) conjectured that Shamir's scheme over prime fields is resilient to arbitrary 1-bit local leakage at any positive constant reconstruction rate. In this paper, we prove this conjecture. For every fixed~...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.37095v1
+
 
 ## Models & Datasets
 

@@ -212,6 +212,7 @@
     "http://arxiv.org/abs/2612.34411v1",
     "http://arxiv.org/abs/2612.34913v1",
     "http://arxiv.org/abs/2612.36543v1",
+    "http://arxiv.org/abs/2612.37095v1",
     "http://arxiv.org/abs/2612.37432v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4513,12 +4514,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Ruby",
-      "title": "The Flattening of Culture Enters the A.I. Era",
-      "url": "https://news.ycombinator.com/item?id=50795092"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Models & Datasets",
       "title": "groundedsi/RoboCap-10k",
       "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
@@ -4570,6 +4565,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Analysis of Hacker News predictions since 2008",
       "url": "https://news.ycombinator.com/item?id=50633531"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Research Papers",
+      "title": "Shamir's Secret Sharing Is Locally Leakage Resilient...",
+      "url": "http://arxiv.org/abs/2612.37095v1"
     }
   ]
 }
