@@ -673,6 +673,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/pct003/gram_3_8_0_released
 - **Link:** https://gram-editor.com/posts/release-3.8.0/
 
+**Added 2026-12-24**
+
+### [Radicle 1.11.0](https://radicle.dev/2026/12/23/radicle-1.11.0.html)
+- **Source:** radicle.dev | **Posted:** 2026-12-23 | **By:** winter
+- **Community:** 46 score, 5 comments on Lobsters
+- **Tags:** release, vcs
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/q0miir/radicle_1_11_0
+- **Link:** https://radicle.dev/2026/12/23/radicle-1.11.0.html
+
 
 ## Show & Ask HN
 

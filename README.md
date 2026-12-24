@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3218 entries and counting** · Last updated: 2026-12-24
+**3219 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 664 |
 | [AI / LLM Notes](ai/notes.md) | 658 |
 | [Reading List](articles/reading-list.md) | 664 |
-| [Coding Tips](coding-tips/tips.md) | 664 |
+| [Coding Tips](coding-tips/tips.md) | 665 |
 | [Language Notes](languages/notes.md) | 568 |
 
 ## Latest additions
 
+- **2026-12-24** · *Lobsters Picks* — [Radicle 1.11.0](https://lobste.rs/s/q0miir/radicle_1_11_0)
 - **2026-12-24** · *Hacker News Picks* — [Jensen Huang says Nvidia will now be a frontier AI...](https://news.ycombinator.com/item?id=51036170)
 - **2026-12-24** · *Backend & Infrastructure* — [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV)
 - **2026-12-24** · *Lobsters Picks* — [Gram 3.8.0 released](https://lobste.rs/s/pct003/gram_3_8_0_released)
 - **2026-12-24** · *Hacker News Picks* — [The Hackintosh Is Back](https://news.ycombinator.com/item?id=51039008)
-- **2026-12-24** · *AI & Machine Learning* — [future-agi/omega](https://github.com/future-agi/omega)
 
 ## How it works
 

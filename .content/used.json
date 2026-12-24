@@ -2754,6 +2754,7 @@
     "https://lobste.rs/s/pvylnk/how_i_got_postgres_into_single_binary",
     "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
     "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
+    "https://lobste.rs/s/q0miir/radicle_1_11_0",
     "https://lobste.rs/s/q7arzy/fast_secure_tar_parser_for_rust_ecosystem",
     "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
     "https://lobste.rs/s/qcgjpu/kolibri_sovereign_open_weight_model",
@@ -4064,6 +4065,7 @@
     "https://quin.fyi/posts/how-winhelp-files-work.html",
     "https://quin.fyi/posts/paperback-rust.html",
     "https://radicle.dev/2026/09/23/disclosure-of-vulnerability-in-network-protocol.html",
+    "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
     "https://raemond.com/enigma/",
     "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
     "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
@@ -4527,12 +4529,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Analysis of Hacker News predictions since 2008",
-      "url": "https://news.ycombinator.com/item?id=50633531"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Research Papers",
       "title": "Shamir's Secret Sharing Is Locally Leakage Resilient...",
       "url": "http://arxiv.org/abs/2612.37095v1"
@@ -4584,6 +4580,12 @@
       "subcat": "Hacker News Picks",
       "title": "Jensen Huang says Nvidia will now be a frontier AI...",
       "url": "https://news.ycombinator.com/item?id=51036170"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Radicle 1.11.0",
+      "url": "https://lobste.rs/s/q0miir/radicle_1_11_0"
     }
   ]
 }
