@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3201 entries and counting** · Last updated: 2026-12-24
+**3202 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 658 |
+| [Trending Projects](trending-projects/projects.md) | 659 |
 | [AI / LLM Notes](ai/notes.md) | 656 |
 | [Reading List](articles/reading-list.md) | 660 |
 | [Coding Tips](coding-tips/tips.md) | 660 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-24** · *Backend & Infrastructure* — [moabukar/miniblue](https://github.com/moabukar/miniblue)
 - **2026-12-24** · *Models & Datasets* — [groundedsi/RoboCap-10k](https://huggingface.co/datasets/groundedsi/RoboCap-10k)
 - **2026-12-24** · *Ruby* — [The Flattening of Culture Enters the A.I. Era](https://news.ycombinator.com/item?id=50795092)
 - **2026-12-24** · *Show & Ask HN* — [Tell HN: Opus 5.5 refuses to work on any...](https://news.ycombinator.com/item?id=50968353)
 - **2026-12-24** · *Rust* — [strands-agents/box](https://github.com/strands-agents/box)
-- **2026-12-24** · *Hacker News Picks* — [DEA Rule Permanently Allows Controlled Substance...](https://news.ycombinator.com/item?id=51029028)
 
 ## How it works
 

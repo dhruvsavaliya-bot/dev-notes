@@ -2576,6 +2576,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~120 stars/day since launch.
 - **Link:** https://github.com/marselnenaj/tachyon
 
+**Added 2026-12-24**
+
+### [moabukar/miniblue](https://github.com/moabukar/miniblue)
+- **Stats:** 452 stars | 59 forks | 52 open issues
+- **Language:** Go | **Created:** 2026-04-03 | **License:** MIT
+- **Topics:** azure, azure-emulator, ci-cd, cloud, developer-tools, devops
+- **What it is:** Local Azure development. One binary. No account needed. 25+ emulated services for testing, CI and local dev.
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/moabukar/miniblue
+
 
 ## Security
 

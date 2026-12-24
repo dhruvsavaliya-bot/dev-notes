@@ -1582,6 +1582,7 @@
     "https://github.com/mlc-ai/web-llm",
     "https://github.com/mmparko/dsh-purge",
     "https://github.com/mnfst/awesome-free-llm-apis",
+    "https://github.com/moabukar/miniblue",
     "https://github.com/modelflare-ai/AnyModelBot",
     "https://github.com/modem-dev/hunk",
     "https://github.com/mofan6/Moect",
@@ -4501,12 +4502,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Rust",
-      "title": "GuqierMcl/MailX",
-      "url": "https://github.com/GuqierMcl/MailX"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Claude is stopping my everything",
       "url": "https://news.ycombinator.com/item?id=51019938"
@@ -4558,6 +4553,12 @@
       "subcat": "Models & Datasets",
       "title": "groundedsi/RoboCap-10k",
       "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Backend & Infrastructure",
+      "title": "moabukar/miniblue",
+      "url": "https://github.com/moabukar/miniblue"
     }
   ]
 }
