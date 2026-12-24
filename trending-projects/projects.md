@@ -1174,6 +1174,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~310 stars/day since launch.
 - **Link:** https://github.com/kingcharleslzy-ai/dsh-purge
 
+**Added 2026-12-24**
+
+### [callstack/agent-device](https://github.com/callstack/agent-device)
+- **Stats:** 5,878 stars | 485 forks | 177 open issues
+- **Language:** TypeScript | **Created:** 2026-01-30 | **License:** MIT
+- **Topics:** adb, agentic-ai, agents, ai-agents, android-emulator, automation
+- **What it is:** Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.
+- **Growth:** averaging ~17 stars/day since launch.
+- **Link:** https://github.com/callstack/agent-device
+
 
 ## Other Cool Projects
 

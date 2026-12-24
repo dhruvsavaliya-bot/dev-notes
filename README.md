@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3204 entries and counting** · Last updated: 2026-12-24
+**3205 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 659 |
+| [Trending Projects](trending-projects/projects.md) | 660 |
 | [AI / LLM Notes](ai/notes.md) | 656 |
 | [Reading List](articles/reading-list.md) | 660 |
 | [Coding Tips](coding-tips/tips.md) | 661 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-24** · *AI & Machine Learning* — [callstack/agent-device](https://github.com/callstack/agent-device)
 - **2026-12-24** · *Ruby* — [Ruby 4.1 is the most memory efficient version of Ruby](https://news.ycombinator.com/item?id=50975459)
 - **2026-12-24** · *Lobsters Picks* — [Migrating off Gmail in 14 easy steps](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps)
 - **2026-12-24** · *Backend & Infrastructure* — [moabukar/miniblue](https://github.com/moabukar/miniblue)
 - **2026-12-24** · *Models & Datasets* — [groundedsi/RoboCap-10k](https://huggingface.co/datasets/groundedsi/RoboCap-10k)
-- **2026-12-24** · *Ruby* — [The Flattening of Culture Enters the A.I. Era](https://news.ycombinator.com/item?id=50795092)
 
 ## How it works
 

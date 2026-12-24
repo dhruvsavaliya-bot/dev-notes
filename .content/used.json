@@ -1304,6 +1304,7 @@
     "https://github.com/bryanthaboi/gen1recomp",
     "https://github.com/builtbybel/FluentTweaker",
     "https://github.com/caezium/burrow",
+    "https://github.com/callstack/agent-device",
     "https://github.com/carloslfu/slotstream",
     "https://github.com/carnot-tech/jinba-consulting-pptx-skill",
     "https://github.com/caru-ini/stack-diagram",
@@ -4506,12 +4507,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Rust",
-      "title": "ByteAsk/cli",
-      "url": "https://github.com/ByteAsk/cli"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Any way we could have an additional, non-AI...",
       "url": "https://news.ycombinator.com/item?id=51004044"
@@ -4563,6 +4558,12 @@
       "subcat": "Ruby",
       "title": "Ruby 4.1 is the most memory efficient version of Ruby",
       "url": "https://news.ycombinator.com/item?id=50975459"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "AI & Machine Learning",
+      "title": "callstack/agent-device",
+      "url": "https://github.com/callstack/agent-device"
     }
   ]
 }
