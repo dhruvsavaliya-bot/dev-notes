@@ -200,6 +200,7 @@
     "http://arxiv.org/abs/2612.16196v1",
     "http://arxiv.org/abs/2612.17936v1",
     "http://arxiv.org/abs/2612.20485v1",
+    "http://arxiv.org/abs/2612.20552v1",
     "http://arxiv.org/abs/2612.23104v1",
     "http://arxiv.org/abs/2612.23195v1",
     "http://arxiv.org/abs/2612.24446v1",
@@ -4530,12 +4531,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Other Cool Projects",
-      "title": "SirilLM/siri-llm",
-      "url": "https://github.com/SirilLM/siri-llm"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Futhark 1.0 released",
       "url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
@@ -4587,6 +4582,12 @@
       "subcat": "Python",
       "title": "I Built a 60fps Three.js & Canvas Studio for 14...",
       "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Research Papers",
+      "title": "Stage-Wise Deterministic Inference for...",
+      "url": "http://arxiv.org/abs/2612.20552v1"
     }
   ]
 }

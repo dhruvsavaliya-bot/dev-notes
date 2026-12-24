@@ -954,6 +954,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.37095v1
 
+**Added 2026-12-25**
+
+### [Stage-Wise Deterministic Inference for Vision-Language-Action Models](http://arxiv.org/abs/2612.20552v1)
+- **Authors:** Zhenyuan Zhou, Ao Zhou, Shiju Zhao, Yihan Xiao et al.
+- **Published:** 2026-12-13 | **Primary category:** cs.DC
+- **Categories:** cs.RO, cs.DC, cs.LG
+- **Abstract:** Batched inference improves the efficiency of vision-language-action (VLA) models in shared serving, parallel evaluation, and policy-learning rollouts. However, changes in batch context can affect tensor shapes and kernel selection, altering the order of floating-point accumulation. Action outputs can therefore differ even when request inputs and sampling noise remain fixed, leading to divergent robot trajectories and changes in task outcomes. To address this reproducibility issue, we propose sta...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.20552v1
+
 
 ## Models & Datasets
 
