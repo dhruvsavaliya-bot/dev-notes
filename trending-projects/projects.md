@@ -1967,6 +1967,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~83 stars/day since launch.
 - **Link:** https://github.com/storytold/craft-launcher
 
+**Added 2026-12-24**
+
+### [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+- **Stats:** 15,214 stars | 1,280 forks | 67 open issues
+- **Language:** C | **Created:** 2026-12-02 | **License:** AGPL-3.0
+- **Topics:** hevc, hyprland, linux, low-latency, macos, omarchy
+- **What it is:** The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
+- **Growth:** averaging ~691 stars/day since launch.
+- **Link:** https://github.com/LewisOrton/tailremote
+
 
 ## Web & Frontend
 

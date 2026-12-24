@@ -1042,6 +1042,7 @@
     "https://github.com/Lertaro/Lertaro",
     "https://github.com/Leviidev/Henge",
     "https://github.com/Leviidev/Husk",
+    "https://github.com/LewisOrton/tailremote",
     "https://github.com/LiamGvchi/gc-minimal-zine-poster",
     "https://github.com/LightningRAG/LightningRAG",
     "https://github.com/Lilpez/LPZ-Framegen",
@@ -4486,12 +4487,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "AI & Machine Learning",
-      "title": "different-ai/openwork",
-      "url": "https://github.com/different-ai/openwork"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Fast ISO Week Date Algorithms",
       "url": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms"
@@ -4543,6 +4538,12 @@
       "subcat": "Lobsters Picks",
       "title": "Progress on Fearless SIMD since v1.0",
       "url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Other Cool Projects",
+      "title": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote"
     }
   ]
 }
