@@ -1261,6 +1261,7 @@
     "https://github.com/anywhere-labs/dsh-desktop",
     "https://github.com/aoci-spec/aoci-code",
     "https://github.com/apache/ossie",
+    "https://github.com/apex-compute/ANR",
     "https://github.com/ardatan/graphql-tools",
     "https://github.com/arjunskumar/Robotics_CPP_Notes",
     "https://github.com/armanlife/arman-vpn-client",
@@ -4487,12 +4488,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Fast ISO Week Date Algorithms",
-      "url": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Hacker News Picks",
       "title": "Companies Race to Make Their Cochlear Implants...",
       "url": "https://news.ycombinator.com/item?id=51022222"
@@ -4544,6 +4539,12 @@
       "subcat": "Other Cool Projects",
       "title": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "C++",
+      "title": "apex-compute/ANR",
+      "url": "https://github.com/apex-compute/ANR"
     }
   ]
 }

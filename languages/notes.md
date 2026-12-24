@@ -1274,6 +1274,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~379 stars/day since launch.
 - **Link:** https://github.com/mxhm11cr/WSM
 
+**Added 2026-12-24**
+
+### [apex-compute/ANR](https://github.com/apex-compute/ANR)
+- **Stats:** 3,458 stars | 83 forks | 55 open issues
+- **Language:** C++ | **Created:** 2026-11-11 | **License:** None
+- **Topics:** none listed
+- **What it is:** Apex Neural Rendering (ANR) by Apex Compute
+- **Growth:** averaging ~80 stars/day since launch.
+- **Link:** https://github.com/apex-compute/ANR
+
 
 ## Elixir
 
