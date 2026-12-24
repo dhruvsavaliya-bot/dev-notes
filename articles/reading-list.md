@@ -2333,6 +2333,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3
 - **Link:** https://hexrat.cc/pages/blog/2026_12_23
 
+**Added 2026-12-24**
+
+### [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
+- **Source:** futhark-lang.org | **Posted:** 2026-12-24 | **By:** athas
+- **Community:** 40 score, 7 comments on Lobsters
+- **Tags:** programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/s0q0jc/futhark_1_0_released
+- **Link:** https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html
+
 
 ## Security
 

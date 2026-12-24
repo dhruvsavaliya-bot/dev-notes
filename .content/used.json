@@ -863,6 +863,7 @@
     "https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432",
     "https://furifont.antfu.me/",
     "https://futhark-lang.org/blog/2026-10-14-defining-division.html",
+    "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
     "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
     "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
     "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
@@ -2780,6 +2781,7 @@
     "https://lobste.rs/s/rucvky/go_concurrency_distilled",
     "https://lobste.rs/s/rwdufq/anti_patterns_software_blogging",
     "https://lobste.rs/s/rwubks/oldest_gui_application_still_runs_on",
+    "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
     "https://lobste.rs/s/s7mejx/how_rust_changed_me_as_developer",
     "https://lobste.rs/s/saskzi/my_reflex_assuming_our_servers_need_ever",
     "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl",
@@ -4515,12 +4517,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Backend & Infrastructure",
-      "title": "moabukar/miniblue",
-      "url": "https://github.com/moabukar/miniblue"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Migrating off Gmail in 14 easy steps",
       "url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps"
@@ -4572,6 +4568,12 @@
       "subcat": "Other Cool Projects",
       "title": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Futhark 1.0 released",
+      "url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
     }
   ]
 }
