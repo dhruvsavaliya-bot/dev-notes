@@ -2783,6 +2783,7 @@
     "https://lobste.rs/s/txkq8s/horrible_public_key_tricks",
     "https://lobste.rs/s/u26wki/september_servo_progress_rounded",
     "https://lobste.rs/s/u4vlin/french_supermarket_chains_say",
+    "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
     "https://lobste.rs/s/u746hs/state_allocators_2026_finally",
     "https://lobste.rs/s/u7dr96/soft_deprecating_re_match",
     "https://lobste.rs/s/u9ue6c/what_s_wrong_with_github",
@@ -4482,12 +4483,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Developer Tools",
-      "title": "Gimanh/taskview-community",
-      "url": "https://github.com/Gimanh/taskview-community"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Disproof of a Flagship Hypothesis Leaves Computer...",
       "url": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves"
@@ -4539,6 +4534,12 @@
       "subcat": "AI & Machine Learning",
       "title": "kingcharleslzy-ai/dsh-purge",
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
     }
   ]
 }

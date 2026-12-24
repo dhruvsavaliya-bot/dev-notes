@@ -643,6 +643,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms
 - **Link:** https://www.benjoffe.com/fast-iso-week-date
 
+**Added 2026-12-24**
+
+### [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)
+- **Source:** lobste.rs | **Posted:** 2026-12-23 | **By:** pushcx
+- **Community:** 131 score, 25 comments on Lobsters
+- **Tags:** meta, security
+- **Summary:** Quick reminder. [My profile](https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security) and our repo's [SECURITY.txt](https://github.com/lobsters/lobsters/blob/main/SECURITY.md) have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a [sharp increase in reports](https://lobste.rs/c/c2z24c) th...
+- **Discussion:** https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports
+- **Link:** https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports
+
 
 ## Show & Ask HN
 
