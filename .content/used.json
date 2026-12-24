@@ -768,6 +768,7 @@
     "https://dev.to/webdeveloperhyper/cool-effects-tts-and-fun-animations-ai-avatar-v15-vs-code-and-chrome-extension-3oec",
     "https://dev.to/webdeveloperhyper/let-superheroes-cheer-you-up-ai-avatar-v6-chrome-extension-vs-code-extension-2ak7",
     "https://dev.to/wiseai/i-built-a-version-bump-tool-in-rust-that-is-10000x-faster-than-its-python-counterparts-i6b",
+    "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
     "https://dev.to/xulingfeng/18-stories-6-characters-18-to-go-a-half-time-check-in-on-the-36-stratagems-ih0",
     "https://dev.to/xulingfeng/24-cups-36-seats-the-bartenders-ledger-40aj",
     "https://dev.to/xulingfeng/amazon-ai-blocked-my-kindle-book-i-asked-what-went-wrong-then-they-approved-it-48hi",
@@ -4534,12 +4535,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "AI & Machine Learning",
-      "title": "future-agi/omega",
-      "url": "https://github.com/future-agi/omega"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Hacker News Picks",
       "title": "The Hackintosh Is Back",
       "url": "https://news.ycombinator.com/item?id=51039008"
@@ -4591,6 +4586,12 @@
       "subcat": "Lobsters Picks",
       "title": "Hundreds of papers include randomly generated data...",
       "url": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Python",
+      "title": "I Built An Immutable Hashmap That Outperforms Python...",
+      "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m"
     }
   ]
 }

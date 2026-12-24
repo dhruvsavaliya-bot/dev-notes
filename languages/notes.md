@@ -1663,6 +1663,15 @@ Top community posts, organized by programming language.
 - **Summary:** First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...
 - **Link:** https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49
 
+**Added 2026-12-25**
+
+### [I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict](https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m)
+- **Author:** Mahmoud 🦀 | **Published:** Dec 19 | **Read time:** 6 min
+- **Community:** 55 reactions, 46 comments -- a top post in #python
+- **Tags:** python, javascript, rust, tutorial
+- **Summary:** Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...
+- **Link:** https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m
+
 
 ## SQL & Databases
 
