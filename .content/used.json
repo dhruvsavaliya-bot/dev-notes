@@ -2380,6 +2380,7 @@
     "https://lineageos.org/Changelog-32/",
     "https://linebender.org/blog/jit-bitmap-text/",
     "https://linebender.org/blog/next-100-guis/",
+    "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
     "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
     "https://linus.dev/posts/kiesel-devlog-15/",
     "https://llama.app",
@@ -2633,6 +2634,7 @@
     "https://lobste.rs/s/jdczl6/vision_for_next_generation_timeline",
     "https://lobste.rs/s/jgull9/hacky_fucked_up_way_portably_access_errno",
     "https://lobste.rs/s/jlja1a/jdk_27_has_been_released",
+    "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
     "https://lobste.rs/s/jmbjlu/future_trait_has_missing_state",
     "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
     "https://lobste.rs/s/ju4q1u/i_built_garbage_collector_for_rust_2023",
@@ -4484,12 +4486,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Hacker News Picks",
-      "title": "Shellvetica",
-      "url": "https://news.ycombinator.com/item?id=51025885"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "AI & Machine Learning",
       "title": "different-ai/openwork",
       "url": "https://github.com/different-ai/openwork"
@@ -4541,6 +4537,12 @@
       "subcat": "Research Papers",
       "title": "BalPRM: Balanced Multi-Domain Adaptation of Process...",
       "url": "http://arxiv.org/abs/2612.34913v1"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Lobsters Picks",
+      "title": "Progress on Fearless SIMD since v1.0",
+      "url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0"
     }
   ]
 }

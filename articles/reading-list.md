@@ -2295,6 +2295,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023
 - **Link:** https://xorvoid.com/lockfree_programming_a_mental_model.html
 
+**Added 2026-12-24**
+
+### [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
+- **Source:** linebender.org | **Posted:** 2026-12-19 | **By:** itamarst
+- **Community:** 24 score, 1 comments on Lobsters
+- **Tags:** performance, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0
+- **Link:** https://linebender.org/blog/progress-since-fearless-simd-1-0/
+
 
 ## Security
 
