@@ -2209,6 +2209,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench
 
+**Added 2026-12-24**
+
+### [groundedsi/RoboCap-10k](https://huggingface.co/datasets/groundedsi/RoboCap-10k)
+- **Stats:** 50 likes | 303,926 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-07
+- **Tags:** video, egocentric-video, robotics, robotics-data, human-data, hand-pose
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/groundedsi/RoboCap-10k
+
 
 ## LLMs
 

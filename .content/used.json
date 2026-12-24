@@ -2135,6 +2135,7 @@
     "https://huggingface.co/datasets/google/multimodal-knowledge-agent",
     "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
     "https://huggingface.co/datasets/greghavens/kimi-k3-coding-and-debugging-traces",
+    "https://huggingface.co/datasets/groundedsi/RoboCap-10k",
     "https://huggingface.co/datasets/harborframework/terminal-bench-2.0",
     "https://huggingface.co/datasets/harness-hub/UltraCyber",
     "https://huggingface.co/datasets/harness-hub/UltraTerminal",
@@ -4500,12 +4501,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "C++",
-      "title": "apex-compute/ANR",
-      "url": "https://github.com/apex-compute/ANR"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Rust",
       "title": "GuqierMcl/MailX",
       "url": "https://github.com/GuqierMcl/MailX"
@@ -4557,6 +4552,12 @@
       "subcat": "Ruby",
       "title": "The Flattening of Culture Enters the A.I. Era",
       "url": "https://news.ycombinator.com/item?id=50795092"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Models & Datasets",
+      "title": "groundedsi/RoboCap-10k",
+      "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
     }
   ]
 }
