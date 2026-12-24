@@ -933,6 +933,7 @@
     "https://github.com/BryceYuuu/RUN",
     "https://github.com/BuSung-dev/Root-My-Galaxy",
     "https://github.com/BuilderIO/skills",
+    "https://github.com/ByteAsk/cli",
     "https://github.com/BytePioneer-AI/codex-host",
     "https://github.com/CAPCOM-TD-OSS/REDox",
     "https://github.com/Chlience/yt-dlp-tauri",
@@ -4492,12 +4493,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Lockfree Programming: A Mental Model (2023)",
-      "url": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "AI & Machine Learning",
       "title": "kingcharleslzy-ai/dsh-purge",
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
@@ -4549,6 +4544,12 @@
       "subcat": "Hacker News Picks",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://news.ycombinator.com/item?id=51028083"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Rust",
+      "title": "ByteAsk/cli",
+      "url": "https://github.com/ByteAsk/cli"
     }
   ]
 }

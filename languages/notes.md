@@ -501,6 +501,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~11 stars/day since launch.
 - **Link:** https://github.com/GuqierMcl/MailX
 
+**Added 2026-12-24**
+
+### [ByteAsk/cli](https://github.com/ByteAsk/cli)
+- **Stats:** 963 stars | 82 forks | 16 open issues
+- **Language:** Rust | **Created:** 2026-07-06 | **License:** Apache-2.0
+- **Topics:** ai, c, cli, codex, coding-agent, cpp
+- **What it is:** AI coding agent for your terminal, with C/C++ build, debug, sanitizer and profiling tools. A fork of OpenAI Codex CLI.
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/ByteAsk/cli
+
 
 ## Go
 
