@@ -2199,6 +2199,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50968353
 - **Link:** https://news.ycombinator.com/item?id=50968353
 
+**Added 2026-12-24**
+
+### [Show HN: Analysis of Hacker News predictions since 2008](https://hnpredictions.com/)
+- **Source:** hnpredictions.com | **Posted:** 2026-11-24 | **By:** mv4
+- **Community:** 129 points, 110 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50633531
+- **Link:** https://hnpredictions.com/
+
 
 ## Productivity
 
