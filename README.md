@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3219 entries and counting** · Last updated: 2026-12-24
+**3220 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 658 |
 | [Reading List](articles/reading-list.md) | 664 |
 | [Coding Tips](coding-tips/tips.md) | 665 |
-| [Language Notes](languages/notes.md) | 568 |
+| [Language Notes](languages/notes.md) | 569 |
 
 ## Latest additions
 
+- **2026-12-25** · *Python* — [I Built a 60fps Three.js & Canvas Studio for 14...](https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49)
 - **2026-12-24** · *Lobsters Picks* — [Radicle 1.11.0](https://lobste.rs/s/q0miir/radicle_1_11_0)
 - **2026-12-24** · *Hacker News Picks* — [Jensen Huang says Nvidia will now be a frontier AI...](https://news.ycombinator.com/item?id=51036170)
 - **2026-12-24** · *Backend & Infrastructure* — [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV)
 - **2026-12-24** · *Lobsters Picks* — [Gram 3.8.0 released](https://lobste.rs/s/pct003/gram_3_8_0_released)
-- **2026-12-24** · *Hacker News Picks* — [The Hackintosh Is Back](https://news.ycombinator.com/item?id=51039008)
 
 ## How it works
 

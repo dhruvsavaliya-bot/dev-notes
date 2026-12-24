@@ -1654,6 +1654,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~44 stars/day since launch.
 - **Link:** https://github.com/Belluxx/sharp-search
 
+**Added 2026-12-25**
+
+### [I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug](https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49)
+- **Author:** Dhruv Jani | **Published:** Dec 16 | **Read time:** 6 min
+- **Community:** 100 reactions, 51 comments -- a top post in #python
+- **Tags:** webdev, threejs, python, buildinpublic
+- **Summary:** First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...
+- **Link:** https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49
+
 
 ## SQL & Databases
 

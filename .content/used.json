@@ -551,6 +551,7 @@
     "https://dev.to/dj29/ai-didnt-remove-the-engineering-work-it-just-made-it-easier-to-pretend-you-did-42m9",
     "https://dev.to/dj29/chain-of-thought-faithfulness-toggling-reasoning-mode-made-one-model-5x-more-likely-to-follow-39b3",
     "https://dev.to/dj29/hacktoberfest-is-coming-to-nadiad-gujarat-official-mlh-meetup-at-ddu-15-oct-1dc4",
+    "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
     "https://dev.to/dj29/i-built-slothd-a-local-first-offline-capable-ai-daemon-that-patiently-organizes-your-messy-53e7",
     "https://dev.to/dj29/im-not-on-the-dev-team-i-still-debugged-their-missing-badges-from-public-code-and-my-first-test-18oo",
     "https://dev.to/dj29/the-stack-nobody-picks-might-be-the-one-that-picks-you-473c",
@@ -4529,12 +4530,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Research Papers",
-      "title": "Shamir's Secret Sharing Is Locally Leakage Resilient...",
-      "url": "http://arxiv.org/abs/2612.37095v1"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Other Cool Projects",
       "title": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm"
@@ -4586,6 +4581,12 @@
       "subcat": "Lobsters Picks",
       "title": "Radicle 1.11.0",
       "url": "https://lobste.rs/s/q0miir/radicle_1_11_0"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Python",
+      "title": "I Built a 60fps Three.js & Canvas Studio for 14...",
+      "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"
     }
   ]
 }
