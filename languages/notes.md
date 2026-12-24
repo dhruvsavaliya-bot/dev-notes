@@ -491,6 +491,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc
 - **Link:** https://belkadan.com/blog/2026/12/realloc/
 
+**Added 2026-12-24**
+
+### [GuqierMcl/MailX](https://github.com/GuqierMcl/MailX)
+- **Stats:** 826 stars | 73 forks | 43 open issues
+- **Language:** Rust | **Created:** 2026-10-14 | **License:** Apache-2.0
+- **Topics:** ai, cross-platform, desktop-app, email, email-client, imap
+- **What it is:** The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.
+- **Growth:** averaging ~11 stars/day since launch.
+- **Link:** https://github.com/GuqierMcl/MailX
+
 
 ## Go
 

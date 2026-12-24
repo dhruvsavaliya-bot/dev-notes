@@ -991,6 +991,7 @@
     "https://github.com/GordenSun/GordenPPTSkill",
     "https://github.com/Graphicle-AI/graphicle",
     "https://github.com/GrowlyX/tailmux",
+    "https://github.com/GuqierMcl/MailX",
     "https://github.com/HD838A/remote-mic-app",
     "https://github.com/HEJustinSun/my-girlfriend-jingtian-latex",
     "https://github.com/HKUDS/CLI-Anything",
@@ -4488,12 +4489,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Hacker News Picks",
-      "title": "Companies Race to Make Their Cochlear Implants...",
-      "url": "https://news.ycombinator.com/item?id=51022222"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "C++",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM"
@@ -4545,6 +4540,12 @@
       "subcat": "C++",
       "title": "apex-compute/ANR",
       "url": "https://github.com/apex-compute/ANR"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Rust",
+      "title": "GuqierMcl/MailX",
+      "url": "https://github.com/GuqierMcl/MailX"
     }
   ]
 }
