@@ -3913,6 +3913,7 @@
     "https://news.ycombinator.com/item?id=50972864",
     "https://news.ycombinator.com/item?id=50975131",
     "https://news.ycombinator.com/item?id=50975293",
+    "https://news.ycombinator.com/item?id=50975459",
     "https://news.ycombinator.com/item?id=50975635",
     "https://news.ycombinator.com/item?id=50977135",
     "https://news.ycombinator.com/item?id=50977377",
@@ -4045,6 +4046,7 @@
     "https://quin.fyi/posts/paperback-rust.html",
     "https://radicle.dev/2026/09/23/disclosure-of-vulnerability-in-network-protocol.html",
     "https://raemond.com/enigma/",
+    "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
     "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
     "https://raphaelkabo.com/blog/social-network-ideas",
     "https://ratfactor.com/cards/git-commit-size",
@@ -4504,12 +4506,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Hacker News Picks",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://news.ycombinator.com/item?id=51028083"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Rust",
       "title": "ByteAsk/cli",
       "url": "https://github.com/ByteAsk/cli"
@@ -4561,6 +4557,12 @@
       "subcat": "Lobsters Picks",
       "title": "Migrating off Gmail in 14 easy steps",
       "url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Ruby",
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "url": "https://news.ycombinator.com/item?id=50975459"
     }
   ]
 }

@@ -993,6 +993,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50795092
 - **Link:** https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era
 
+**Added 2026-12-24**
+
+### [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
+- **Source:** railsatscale.com | **Posted:** 2026-12-20 | **By:** ksec
+- **Community:** 225 points, 127 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50975459
+- **Link:** https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/
+
 
 ## Kotlin
 
