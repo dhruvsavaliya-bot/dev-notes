@@ -1164,6 +1164,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~72 stars/day since launch.
 - **Link:** https://github.com/different-ai/openwork
 
+**Added 2026-12-24**
+
+### [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
+- **Stats:** 21,424 stars | 6,318 forks | 51 open issues
+- **Language:** JavaScript | **Created:** 2026-10-16 | **License:** MIT
+- **Topics:** agent-tools, backup, deepseek, deepseek-harness, dsh, dsh-plugin
+- **What it is:** dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+- **Growth:** averaging ~310 stars/day since launch.
+- **Link:** https://github.com/kingcharleslzy-ai/dsh-purge
+
 
 ## Other Cool Projects
 

@@ -1504,6 +1504,7 @@
     "https://github.com/kborer/cells/",
     "https://github.com/kelos-dev/kelos",
     "https://github.com/kerlenton/bootgpt",
+    "https://github.com/kingcharleslzy-ai/dsh-purge",
     "https://github.com/kirodotdev/KiroCrew",
     "https://github.com/kitsumed/ShizuCallRecorder",
     "https://github.com/kividbio/kividb",
@@ -4480,12 +4481,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-23",
-      "subcat": "Security",
-      "title": "open-web-security/open-suite",
-      "url": "https://github.com/open-web-security/open-suite"
-    },
-    {
       "date": "2026-12-24",
       "subcat": "Developer Tools",
       "title": "Gimanh/taskview-community",
@@ -4538,6 +4533,12 @@
       "subcat": "Lobsters Picks",
       "title": "Lockfree Programming: A Mental Model (2023)",
       "url": "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "AI & Machine Learning",
+      "title": "kingcharleslzy-ai/dsh-purge",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
     }
   ]
 }
