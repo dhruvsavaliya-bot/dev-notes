@@ -521,6 +521,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~10 stars/day since launch.
 - **Link:** https://github.com/strands-agents/box
 
+**Added 2026-12-25**
+
+### [Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀](https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i)
+- **Author:** nyaomaru | **Published:** Dec 9 | **Read time:** 5 min
+- **Community:** 120 reactions, 55 comments -- a top post in #rust
+- **Tags:** rust, learning, beginners, programming
+- **Summary:** Hoi hoi! 😸  Let's learn another tiny bit of Rust! 🍻  Last time, we learned who owns the cat and how...
+- **Link:** https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i
+
 
 ## Go
 

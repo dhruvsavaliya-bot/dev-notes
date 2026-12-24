@@ -681,6 +681,7 @@
     "https://dev.to/nazar-boyko/slopsquatting-the-supply-chain-attack-that-weaponizes-ai-hallucinations-2m2",
     "https://dev.to/nazar-boyko/the-junior-developer-pipeline-is-broken-and-ai-broke-it-1aai",
     "https://dev.to/nazar-boyko/typescript-7-went-native-what-actually-changes-and-what-doesnt-6b3",
+    "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
     "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
     "https://dev.to/necoz/meet-type-tune-give-your-typescript-types-a-better-home-1p6l",
     "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
@@ -4536,12 +4537,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Gram 3.8.0 released",
-      "url": "https://lobste.rs/s/pct003/gram_3_8_0_released"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Backend & Infrastructure",
       "title": "chadyi/StudyOnTV",
       "url": "https://github.com/chadyi/StudyOnTV"
@@ -4593,6 +4588,12 @@
       "subcat": "Research Papers",
       "title": "Slurmtainer: Safer Agentic Supercomputer Use in...",
       "url": "http://arxiv.org/abs/2612.21776v1"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Rust",
+      "title": "Cozy Bytes  | Rust::How Long Can I Borrow Your Cat?",
+      "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i"
     }
   ]
 }
