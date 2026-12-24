@@ -1318,6 +1318,7 @@
     "https://github.com/ccch1mneyyy/dsh-TUI",
     "https://github.com/cdyforever/how-to-live-better",
     "https://github.com/celldock/celldock-for-mac",
+    "https://github.com/chadyi/StudyOnTV",
     "https://github.com/chasmlol/SkyCraft",
     "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
@@ -4524,12 +4525,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Web & Frontend",
-      "title": "D3voz/openjutsu",
-      "url": "https://github.com/D3voz/openjutsu"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Predictive store forwarding on Zen 3",
       "url": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3"
@@ -4581,6 +4576,12 @@
       "subcat": "Lobsters Picks",
       "title": "Gram 3.8.0 released",
       "url": "https://lobste.rs/s/pct003/gram_3_8_0_released"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Backend & Infrastructure",
+      "title": "chadyi/StudyOnTV",
+      "url": "https://github.com/chadyi/StudyOnTV"
     }
   ]
 }

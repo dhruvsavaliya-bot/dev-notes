@@ -2626,6 +2626,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/moabukar/miniblue
 
+**Added 2026-12-24**
+
+### [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV)
+- **Stats:** 2,038 stars | 460 forks | 7 open issues
+- **Language:** Kotlin | **Created:** 2026-11-01 | **License:** NOASSERTION
+- **Topics:** android, android-tv, children, digital-wellbeing, edtech, education
+- **What it is:** StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.
+- **Growth:** averaging ~38 stars/day since launch.
+- **Link:** https://github.com/chadyi/StudyOnTV
+
 
 ## Security
 

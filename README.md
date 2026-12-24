@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3216 entries and counting** · Last updated: 2026-12-24
+**3217 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 663 |
+| [Trending Projects](trending-projects/projects.md) | 664 |
 | [AI / LLM Notes](ai/notes.md) | 658 |
 | [Reading List](articles/reading-list.md) | 663 |
 | [Coding Tips](coding-tips/tips.md) | 664 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-24** · *Backend & Infrastructure* — [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV)
 - **2026-12-24** · *Lobsters Picks* — [Gram 3.8.0 released](https://lobste.rs/s/pct003/gram_3_8_0_released)
 - **2026-12-24** · *Hacker News Picks* — [The Hackintosh Is Back](https://news.ycombinator.com/item?id=51039008)
 - **2026-12-24** · *AI & Machine Learning* — [future-agi/omega](https://github.com/future-agi/omega)
 - **2026-12-24** · *Show & Ask HN* — [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...](https://news.ycombinator.com/item?id=51035998)
-- **2026-12-24** · *Lobsters Picks* — [Futhark 1.0 released](https://lobste.rs/s/s0q0jc/futhark_1_0_released)
 
 ## How it works
 
