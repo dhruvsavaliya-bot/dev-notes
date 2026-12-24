@@ -984,6 +984,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/makevoid/claude-make-an-anime
 
+**Added 2026-12-24**
+
+### [The Flattening of Culture Enters the A.I. Era](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)
+- **Source:** www.newyorker.com | **Posted:** 2026-12-07 | **By:** rubslopes
+- **Community:** 177 points, 152 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50795092
+- **Link:** https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era
+
 
 ## Kotlin
 
