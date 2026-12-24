@@ -2007,6 +2007,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~344 stars/day since launch.
 - **Link:** https://github.com/SirilLM/siri-llm
 
+**Added 2026-12-25**
+
+### [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
+- **Stats:** 2,151 stars | 368 forks | 2 open issues
+- **Language:** Python | **Created:** 2026-12-19 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+- **Growth:** averaging ~358 stars/day since launch.
+- **Link:** https://github.com/khanhduytran0/3uFPSync
+
 
 ## Web & Frontend
 

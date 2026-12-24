@@ -1520,6 +1520,7 @@
     "https://github.com/kborer/cells/",
     "https://github.com/kelos-dev/kelos",
     "https://github.com/kerlenton/bootgpt",
+    "https://github.com/khanhduytran0/3uFPSync",
     "https://github.com/kingcharleslzy-ai/dsh-purge",
     "https://github.com/kirodotdev/KiroCrew",
     "https://github.com/kitsumed/ShizuCallRecorder",
@@ -4531,12 +4532,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Lobsters Picks",
-      "title": "Futhark 1.0 released",
-      "url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...",
       "url": "https://news.ycombinator.com/item?id=51035998"
@@ -4588,6 +4583,12 @@
       "subcat": "Research Papers",
       "title": "Stage-Wise Deterministic Inference for...",
       "url": "http://arxiv.org/abs/2612.20552v1"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Other Cool Projects",
+      "title": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
     }
   ]
 }
