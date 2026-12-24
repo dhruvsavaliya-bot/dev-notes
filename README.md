@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3214 entries and counting** · Last updated: 2026-12-24
+**3215 entries and counting** · Last updated: 2026-12-24
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 663 |
 | [AI / LLM Notes](ai/notes.md) | 658 |
-| [Reading List](articles/reading-list.md) | 662 |
+| [Reading List](articles/reading-list.md) | 663 |
 | [Coding Tips](coding-tips/tips.md) | 663 |
 | [Language Notes](languages/notes.md) | 568 |
 
 ## Latest additions
 
+- **2026-12-24** · *Hacker News Picks* — [The Hackintosh Is Back](https://news.ycombinator.com/item?id=51039008)
 - **2026-12-24** · *AI & Machine Learning* — [future-agi/omega](https://github.com/future-agi/omega)
 - **2026-12-24** · *Show & Ask HN* — [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D...](https://news.ycombinator.com/item?id=51035998)
 - **2026-12-24** · *Lobsters Picks* — [Futhark 1.0 released](https://lobste.rs/s/s0q0jc/futhark_1_0_released)
 - **2026-12-24** · *Other Cool Projects* — [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
-- **2026-12-24** · *Research Papers* — [Shamir's Secret Sharing Is Locally Leakage Resilient...](http://arxiv.org/abs/2612.37095v1)
 
 ## How it works
 

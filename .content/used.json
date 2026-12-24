@@ -3943,6 +3943,7 @@
     "https://news.ycombinator.com/item?id=51028083",
     "https://news.ycombinator.com/item?id=51029028",
     "https://news.ycombinator.com/item?id=51035998",
+    "https://news.ycombinator.com/item?id=51039008",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4342,6 +4343,7 @@
     "https://www.ischool.berkeley.edu/sites/default/files/vinton_report_5.pdf",
     "https://www.iwm.org.uk/history/iwm/cwr/telephone",
     "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
     "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
     "https://www.joshwcomeau.com/css/interop-2027/",
     "https://www.kimi.ai/blog/kimi-k3-1-pro",
@@ -4520,12 +4522,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "AI & Machine Learning",
-      "title": "callstack/agent-device",
-      "url": "https://github.com/callstack/agent-device"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Research Papers",
       "title": "Defeating the Backdoor-Defense Playbook: Can an LLM...",
       "url": "http://arxiv.org/abs/2612.37432v1"
@@ -4577,6 +4573,12 @@
       "subcat": "AI & Machine Learning",
       "title": "future-agi/omega",
       "url": "https://github.com/future-agi/omega"
+    },
+    {
+      "date": "2026-12-24",
+      "subcat": "Hacker News Picks",
+      "title": "The Hackintosh Is Back",
+      "url": "https://news.ycombinator.com/item?id=51039008"
     }
   ]
 }

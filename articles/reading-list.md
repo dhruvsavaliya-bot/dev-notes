@@ -1074,6 +1074,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51029028
 - **Link:** https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e
 
+**Added 2026-12-24**
+
+### [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+- **Source:** www.jeffgeerling.com | **Posted:** 2026-12-24 | **By:** trollied
+- **Community:** 175 points, 75 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51039008
+- **Link:** https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+
 
 ## Lobsters Picks
 
