@@ -2171,6 +2171,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51019938
 - **Link:** https://news.ycombinator.com/item?id=51019938
 
+**Added 2026-12-24**
+
+### [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-22 | **By:** pif
+- **Community:** 1323 points, 581 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51004044
+- **Link:** https://news.ycombinator.com/item?id=51004044
+
 
 ## Productivity
 
