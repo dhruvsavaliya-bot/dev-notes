@@ -2362,6 +2362,7 @@
     "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855858",
     "https://jank-lang.org/",
     "https://janlukas.blog/posts/ai-self-hosting",
+    "https://japan.kfc.co.jp/news_release/8208",
     "https://japannews.yomiuri.co.jp/science-nature/science/20260908-347742/",
     "https://jaredforsyth.com/posts/papers-we-love-lens-on-linearity/",
     "https://jelly-ui.com/",
@@ -3993,6 +3994,7 @@
     "https://news.ycombinator.com/item?id=51036170",
     "https://news.ycombinator.com/item?id=51039008",
     "https://news.ycombinator.com/item?id=51040075",
+    "https://news.ycombinator.com/item?id=51048325",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4576,12 +4578,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Show & Ask HN",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "AI & Machine Learning",
       "title": "cloudspannerecosystem/spannercg",
       "url": "https://github.com/cloudspannerecosystem/spannercg"
@@ -4633,6 +4629,12 @@
       "subcat": "Hacker News Picks",
       "title": "Getting Started with Open Models",
       "url": "https://news.ycombinator.com/item?id=50991550"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Java",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://news.ycombinator.com/item?id=51048325"
     }
   ]
 }

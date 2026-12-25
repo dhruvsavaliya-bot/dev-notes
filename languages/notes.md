@@ -952,6 +952,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~9 stars/day since launch.
 - **Link:** https://github.com/shreyas-bangera/streamtube
 
+**Added 2026-12-26**
+
+### [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208)
+- **Source:** japan.kfc.co.jp | **Posted:** 2026-12-25 | **By:** frostbyte64
+- **Community:** 228 points, 147 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51048325
+- **Link:** https://japan.kfc.co.jp/news_release/8208
+
 
 ## Ruby
 
