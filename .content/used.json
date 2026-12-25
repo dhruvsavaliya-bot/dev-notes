@@ -3957,6 +3957,7 @@
     "https://news.ycombinator.com/item?id=51019938",
     "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025885",
+    "https://news.ycombinator.com/item?id=51027595",
     "https://news.ycombinator.com/item?id=51028083",
     "https://news.ycombinator.com/item?id=51029028",
     "https://news.ycombinator.com/item?id=51035998",
@@ -4449,6 +4450,7 @@
     "https://www.seangoedecke.com/software-is-slow-because-of-bad-design-not-slow-languages/",
     "https://www.seangoedecke.com/what-requirements-dont-you-have/",
     "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+    "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "https://www.slcyber.io/research/nemesiis-writeup",
     "https://www.smithsonianmag.com/science-nature/archaeologists-are-reconstructing-the-invisible-technologies-of-the-stone-age-from-rope-to-thread-and-twine-180989534/",
     "https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/",
@@ -4542,12 +4544,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Python",
-      "title": "I Built a 60fps Three.js & Canvas Studio for 14...",
-      "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Research Papers",
       "title": "Stage-Wise Deterministic Inference for...",
       "url": "http://arxiv.org/abs/2612.20552v1"
@@ -4599,6 +4595,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Paraph  Self-hosted Google Docs-style...",
       "url": "https://news.ycombinator.com/item?id=51010129"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Hacker News Picks",
+      "title": "Open-source AI backers are organizing for a...",
+      "url": "https://news.ycombinator.com/item?id=51027595"
     }
   ]
 }

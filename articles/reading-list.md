@@ -1092,6 +1092,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51036170
 - **Link:** https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
 
+**Added 2026-12-25**
+
+### [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+- **Source:** www.semafor.com | **Posted:** 2026-12-23 | **By:** jorispeeters
+- **Community:** 1087 points, 382 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51027595
+- **Link:** https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+
 
 ## Lobsters Picks
 
