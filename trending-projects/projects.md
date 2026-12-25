@@ -1204,6 +1204,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~298 stars/day since launch.
 - **Link:** https://github.com/rohitg00/ai-engineering-from-scratch
 
+**Added 2026-12-25**
+
+### [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
+- **Stats:** 40,874 stars | 4,397 forks | 34 open issues
+- **Language:** Python | **Created:** 2026-05-01 | **License:** MIT
+- **Topics:** agent-skills, ai-agents, book-to-skill, context-engineering, document-processing, edtech
+- **What it is:** Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
+- **Growth:** averaging ~171 stars/day since launch.
+- **Link:** https://github.com/virgiliojr94/book-to-skill
+
 
 ## Other Cool Projects
 

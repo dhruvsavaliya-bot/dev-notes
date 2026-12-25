@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3238 entries and counting** · Last updated: 2026-12-25
+**3239 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 667 |
+| [Trending Projects](trending-projects/projects.md) | 668 |
 | [AI / LLM Notes](ai/notes.md) | 664 |
 | [Reading List](articles/reading-list.md) | 668 |
 | [Coding Tips](coding-tips/tips.md) | 667 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-25** · *AI & Machine Learning* — [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
 - **2026-12-25** · *Lobsters Picks* — [Lock SSH keys to your laptop by using its Trusted...](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its)
 - **2026-12-25** · *Models & Datasets* — [meta-models/Muse-Glimmer-1.5-30B-NVFP4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4)
 - **2026-12-25** · *Show & Ask HN* — [Show HN: I found a dead Microsoft URL on a $3 shirt...](https://news.ycombinator.com/item?id=50799160)
 - **2026-12-25** · *AI & Machine Learning* — [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
-- **2026-12-25** · *Lobsters Picks* — [mGBA 0.11.0](https://lobste.rs/s/zofm3d/mgba_0_11_0)
 
 ## How it works
 
