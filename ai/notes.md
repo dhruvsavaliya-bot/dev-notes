@@ -2267,6 +2267,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF
 
+**Added 2026-12-25**
+
+### [joshuaswarren/SelfForge-35B](https://huggingface.co/joshuaswarren/SelfForge-35B)
+- **Stats:** 66 likes | 1,804,790 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-14
+- **Tags:** gguf, safetensors, code, coding, cuda, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/joshuaswarren/SelfForge-35B
+
 
 ## LLMs
 

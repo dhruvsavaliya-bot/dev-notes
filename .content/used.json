@@ -2247,6 +2247,7 @@
     "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash",
     "https://huggingface.co/jaredpalmer/kev-4b",
     "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-russian",
+    "https://huggingface.co/joshuaswarren/SelfForge-35B",
     "https://huggingface.co/kopper/RelayVSR",
     "https://huggingface.co/krea/Krea-2-Raw",
     "https://huggingface.co/krea/Krea-2-Turbo",
@@ -4545,12 +4546,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Other Cool Projects",
-      "title": "khanhduytran0/3uFPSync",
-      "url": "https://github.com/khanhduytran0/3uFPSync"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Lobsters Picks",
       "title": "Hundreds of papers include randomly generated data...",
       "url": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly"
@@ -4602,6 +4597,12 @@
       "subcat": "Other Cool Projects",
       "title": "storytold/soundcraft",
       "url": "https://github.com/storytold/soundcraft"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "joshuaswarren/SelfForge-35B",
+      "url": "https://huggingface.co/joshuaswarren/SelfForge-35B"
     }
   ]
 }
