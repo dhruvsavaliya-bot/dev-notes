@@ -2273,6 +2273,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50864434
 - **Link:** https://github.com/plainprince/pwb
 
+**Added 2026-12-25**
+
+### [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-22 | **By:** Can_K
+- **Community:** 1312 points, 361 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51002983
+- **Link:** https://news.ycombinator.com/item?id=51002983
+
 
 ## Productivity
 
