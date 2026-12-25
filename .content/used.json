@@ -750,6 +750,7 @@
     "https://dev.to/thebitforge/the-architecture-nobody-talks-about-how-i-built-systems-that-actually-scale-and-why-most-dont-3fk5",
     "https://dev.to/thebitforge/top-10-productivity-hacks-every-developer-should-know-151h",
     "https://dev.to/therealmrmumba/7-best-ai-project-management-tools-for-software-development-teams-in-2026-fik",
+    "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
     "https://dev.to/thethirdcup/the-best-cafe-in-town-turns-people-away-your-system-should-too-5ehh",
     "https://dev.to/thethirdcup/the-cafe-replaced-its-espresso-machine-then-nobody-could-find-their-coffee-1j9k",
     "https://dev.to/thethirdcup/the-third-cup-after-everything-has-a-name-2b14",
@@ -4558,12 +4559,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Other Cool Projects",
-      "title": "storytold/soundcraft",
-      "url": "https://github.com/storytold/soundcraft"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Models & Datasets",
       "title": "joshuaswarren/SelfForge-35B",
       "url": "https://huggingface.co/joshuaswarren/SelfForge-35B"
@@ -4615,6 +4610,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "url": "https://news.ycombinator.com/item?id=50807506"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "AI Engineering",
+      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+      "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7"
     }
   ]
 }

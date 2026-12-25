@@ -2443,6 +2443,15 @@ The best recent AI engineering content, organized by area.
 - **Summary:** Most agent security conversations start with the model. Can it be jailbroken? Will it follow an...
 - **Link:** https://dev.to/cyclopt_dimitrisk/your-agents-tool-registry-is-an-api-stop-reviewing-it-like-config-40op
 
+**Added 2026-12-25**
+
+### [Why AI Makes Solo Devs Faster but Teams Slower](https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7)
+- **Author:** Emmanuel Mumba | **Published:** Dec 22 | **Read time:** 9 min
+- **Community:** 88 reactions, 55 comments -- a top post in #ai
+- **Tags:** ai, productivity, softwaredevelopment, softwareengineering
+- **Summary:** If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...
+- **Link:** https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7
+
 
 ## Machine Learning
 
