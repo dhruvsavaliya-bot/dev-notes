@@ -1119,6 +1119,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50991550
 - **Link:** https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
 
+**Added 2026-12-26**
+
+### [AI is now smarter than me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
+- **Source:** geohot.github.io | **Posted:** 2026-11-30 | **By:** MaximilianEmel
+- **Community:** 278 points, 294 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50699176
+- **Link:** https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html
+
 
 ## Lobsters Picks
 

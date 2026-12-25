@@ -885,6 +885,7 @@
     "https://gegell.github.io/posts/factorio-rng/",
     "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
     "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+    "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
     "https://george.mand.is/2026/11/lets-meet-in-the-middle/",
     "https://ghostty.org/docs/install/release-notes/1-4-0",
     "https://gist.github.com/FlameyosSnowy/a49a35ba006238be55d8c3e410c31061",
@@ -3855,6 +3856,7 @@
     "https://news.ycombinator.com/item?id=50693207",
     "https://news.ycombinator.com/item?id=50693390",
     "https://news.ycombinator.com/item?id=50697631",
+    "https://news.ycombinator.com/item?id=50699176",
     "https://news.ycombinator.com/item?id=50702171",
     "https://news.ycombinator.com/item?id=50704595",
     "https://news.ycombinator.com/item?id=50712143",
@@ -4579,12 +4581,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "System Design & Architecture",
-      "title": "Building a Production-Grade AI Web App in 2026...",
-      "url": "https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Models & Datasets",
       "title": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
       "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF"
@@ -4636,6 +4632,12 @@
       "subcat": "Models & Datasets",
       "title": "RecursiveSI/flint",
       "url": "https://huggingface.co/RecursiveSI/flint"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Hacker News Picks",
+      "title": "AI is now smarter than me",
+      "url": "https://news.ycombinator.com/item?id=50699176"
     }
   ]
 }
