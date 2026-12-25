@@ -530,6 +530,16 @@ Top community posts, organized by programming language.
 - **Summary:** Hoi hoi! 😸  Let's learn another tiny bit of Rust! 🍻  Last time, we learned who owns the cat and how...
 - **Link:** https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i
 
+**Added 2026-12-25**
+
+### [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
+- **Stats:** 6,917 stars | 376 forks | 71 open issues
+- **Language:** Rust | **Created:** 2026-10-15 | **License:** MIT
+- **Topics:** bittorrent, browser-extension, cross-platform, download-accelerator, download-manager, downloader
+- **What it is:** Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.
+- **Growth:** averaging ~97 stars/day since launch.
+- **Link:** https://github.com/FortoGraphy/prism-download-manager
+
 
 ## Go
 

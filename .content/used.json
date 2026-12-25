@@ -994,6 +994,7 @@
     "https://github.com/Flaminis/Dalaran",
     "https://github.com/FlashML-org/FreeVideo",
     "https://github.com/Flow-Tube/Flow",
+    "https://github.com/FortoGraphy/prism-download-manager",
     "https://github.com/FrickHazard/typescript-riemann-hypothesis",
     "https://github.com/FrigadeHQ/hob",
     "https://github.com/FrigadeHQ/yogurt",
@@ -4572,12 +4573,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Hacker News Picks",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination...",
-      "url": "https://news.ycombinator.com/item?id=51040075"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Web & Frontend",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui"
@@ -4629,6 +4624,12 @@
       "subcat": "Models & Datasets",
       "title": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP...",
       "url": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Rust",
+      "title": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager"
     }
   ]
 }
