@@ -1998,6 +1998,7 @@
     "https://huggingface.co/FermionResearch/Phonon-2",
     "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro",
     "https://huggingface.co/FrancisRing/Prism",
+    "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
     "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
     "https://huggingface.co/IFM/PAN2",
     "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
@@ -4571,12 +4572,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://news.ycombinator.com/item?id=50864434"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Hacker News Picks",
       "title": "The CIA Station in Mexico: The Last JFK Assassination...",
       "url": "https://news.ycombinator.com/item?id=51040075"
@@ -4628,6 +4623,12 @@
       "subcat": "Other Cool Projects",
       "title": "JunhaoChan0803/ExAbs-JEPA",
       "url": "https://github.com/JunhaoChan0803/ExAbs-JEPA"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP...",
+      "url": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
     }
   ]
 }
