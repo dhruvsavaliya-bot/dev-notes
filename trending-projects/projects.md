@@ -2057,6 +2057,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~61 stars/day since launch.
 - **Link:** https://github.com/storytold/soundcraft
 
+**Added 2026-12-25**
+
+### [JunhaoChan0803/ExAbs-JEPA](https://github.com/JunhaoChan0803/ExAbs-JEPA)
+- **Stats:** 593 stars | 9 forks | 0 open issues
+- **Language:** Python | **Created:** 2026-11-26 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~20 stars/day since launch.
+- **Link:** https://github.com/JunhaoChan0803/ExAbs-JEPA
+
 
 ## Web & Frontend
 

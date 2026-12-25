@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3250 entries and counting** · Last updated: 2026-12-25
+**3251 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 670 |
+| [Trending Projects](trending-projects/projects.md) | 671 |
 | [AI / LLM Notes](ai/notes.md) | 667 |
 | [Reading List](articles/reading-list.md) | 670 |
 | [Coding Tips](coding-tips/tips.md) | 671 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-25** · *Other Cool Projects* — [JunhaoChan0803/ExAbs-JEPA](https://github.com/JunhaoChan0803/ExAbs-JEPA)
 - **2026-12-25** · *Show & Ask HN* — [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 - **2026-12-25** · *Models & Datasets* — [ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF](https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF)
 - **2026-12-25** · *System Design & Architecture* — [Building a Production-Grade AI Web App in 2026...](https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg)
 - **2026-12-25** · *AI & Machine Learning* — [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)
-- **2026-12-25** · *Show & Ask HN* — [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
 
 ## How it works
 
