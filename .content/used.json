@@ -495,6 +495,7 @@
     "https://dennisforbes.ca/blog/microblog/2026/10/the_accidental_12000x_sqlite_slowdown/",
     "https://desktopdocs.com/?v=2025",
     "https://dev.java/learn/jvm/tool/garbage-collection/g1gc-overview/",
+    "https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg",
     "https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4",
     "https://dev.to/adamthedeveloper/dont-be-a-proxy-between-me-and-your-ai-mcn",
     "https://dev.to/adamthedeveloper/go-vs-java-the-minimalist-vs-the-enterprise-veteran-1gg3",
@@ -4567,12 +4568,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Lobsters Picks",
-      "title": "Lock SSH keys to your laptop by using its Trusted...",
-      "url": "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "AI & Machine Learning",
       "title": "virgiliojr94/book-to-skill",
       "url": "https://github.com/virgiliojr94/book-to-skill"
@@ -4624,6 +4619,12 @@
       "subcat": "AI & Machine Learning",
       "title": "cloudspannerecosystem/spannercg",
       "url": "https://github.com/cloudspannerecosystem/spannercg"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "System Design & Architecture",
+      "title": "Building a Production-Grade AI Web App in 2026...",
+      "url": "https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg"
     }
   ]
 }

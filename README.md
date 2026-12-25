@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3247 entries and counting** · Last updated: 2026-12-25
+**3248 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 670 |
 | [AI / LLM Notes](ai/notes.md) | 666 |
-| [Reading List](articles/reading-list.md) | 669 |
+| [Reading List](articles/reading-list.md) | 670 |
 | [Coding Tips](coding-tips/tips.md) | 670 |
 | [Language Notes](languages/notes.md) | 572 |
 
 ## Latest additions
 
+- **2026-12-25** · *System Design & Architecture* — [Building a Production-Grade AI Web App in 2026...](https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg)
 - **2026-12-25** · *AI & Machine Learning* — [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)
 - **2026-12-25** · *Show & Ask HN* — [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
 - **2026-12-25** · *Models & Datasets* — [ornith-ai/Ornith-1.5-397B-GGUF](https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF)
 - **2026-12-25** · *Web & Frontend* — [21ar/open-ui](https://github.com/21ar/open-ui)
-- **2026-12-25** · *Hacker News Picks* — [The CIA Station in Mexico: The Last JFK Assassination...](https://news.ycombinator.com/item?id=51040075)
 
 ## How it works
 

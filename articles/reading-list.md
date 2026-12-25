@@ -2588,3 +2588,14 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Tags:** webdev, marketing, designsystem, performance
 - **Summary:** A marketing content system gives your team a reliable way to create, organize, update, and publish...
 - **Link:** https://dev.to/yassersoliman/your-website-has-a-design-system-does-your-marketing-team-have-a-content-system-27d1
+
+## System Design & Architecture
+
+**Added 2026-12-25**
+
+### [Building a Production-Grade AI Web App in 2026: Architecture, Trade-offs, and Hard-Won Lessons](https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg)
+- **Author:** Art light | **Published:** Jan 13 | **Read time:** 3 min
+- **Community:** 77 reactions, 16 comments -- a top post in #architecture
+- **Tags:** discuss, ai, programming, architecture
+- **Summary:** “Anyone can build a demo. Shipping AI to production is a completely different sport.”   AI-powered...
+- **Link:** https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg
