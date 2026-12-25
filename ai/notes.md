@@ -2285,6 +2285,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/TelegramMessenger/TinyASR
 
+**Added 2026-12-25**
+
+### [meta-models/Muse-Glimmer-1.5-30B-NVFP4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4)
+- **Stats:** 389 likes | 26,538 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-10
+- **Tags:** safetensors, muse_glimmer, nvfp4, modelopt, quantization-aware-training, image-text-to-text
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4
+
 
 ## LLMs
 

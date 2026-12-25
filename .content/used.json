@@ -2260,6 +2260,7 @@
     "https://huggingface.co/meituan-longcat/LongCat-2.5",
     "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
     "https://huggingface.co/meta-llama/Llama-3.1-8B",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
     "https://huggingface.co/meta-models/Muse-Glimmer-30B",
     "https://huggingface.co/microsoft/AesCode-8B",
     "https://huggingface.co/microsoft/Florence-2-base",
@@ -4552,12 +4553,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Ruby",
-      "title": "Pencils Down, Eyes Open: A Rails Developer After...",
-      "url": "https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Models & Datasets",
       "title": "peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
       "url": "https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF"
@@ -4609,6 +4604,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt...",
       "url": "https://news.ycombinator.com/item?id=50799160"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
     }
   ]
 }
