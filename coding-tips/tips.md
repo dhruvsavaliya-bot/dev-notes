@@ -2237,6 +2237,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51035998
 - **Link:** https://mackgrenfell.com/berlin-wall
 
+**Added 2026-12-25**
+
+### [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
+- **Source:** github.com | **Posted:** 2026-12-22 | **By:** mr-karan
+- **Community:** 69 points, 13 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51010129
+- **Link:** https://github.com/mr-karan/paraph
+
 
 ## Productivity
 
