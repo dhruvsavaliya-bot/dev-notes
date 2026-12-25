@@ -491,6 +491,7 @@
     "https://deepmind.google/models/gemini/",
     "https://deepmind.google/science/weathernext/",
     "https://deepseek.com/harness/en/",
+    "https://defyallchallenges.com/",
     "https://dennisforbes.ca/blog/microblog/2026/10/the_accidental_12000x_sqlite_slowdown/",
     "https://desktopdocs.com/?v=2025",
     "https://dev.java/learn/jvm/tool/garbage-collection/g1gc-overview/",
@@ -3876,6 +3877,7 @@
     "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=50798828",
     "https://news.ycombinator.com/item?id=50798894",
+    "https://news.ycombinator.com/item?id=50799160",
     "https://news.ycombinator.com/item?id=50802686",
     "https://news.ycombinator.com/item?id=50803342",
     "https://news.ycombinator.com/item?id=50805617",
@@ -4550,12 +4552,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Rust",
-      "title": "Cozy Bytes  | Rust::How Long Can I Borrow Your Cat?",
-      "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Ruby",
       "title": "Pencils Down, Eyes Open: A Rails Developer After...",
       "url": "https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer"
@@ -4607,6 +4603,12 @@
       "subcat": "AI & Machine Learning",
       "title": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt...",
+      "url": "https://news.ycombinator.com/item?id=50799160"
     }
   ]
 }

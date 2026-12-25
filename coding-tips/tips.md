@@ -2246,6 +2246,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51010129
 - **Link:** https://github.com/mr-karan/paraph
 
+**Added 2026-12-25**
+
+### [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
+- **Source:** defyallchallenges.com | **Posted:** 2026-12-07 | **By:** blnkhz
+- **Community:** 555 points, 114 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50799160
+- **Link:** https://defyallchallenges.com/
+
 
 ## Productivity
 
