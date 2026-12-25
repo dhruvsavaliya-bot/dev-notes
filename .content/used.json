@@ -3979,6 +3979,7 @@
     "https://news.ycombinator.com/item?id=51035998",
     "https://news.ycombinator.com/item?id=51036170",
     "https://news.ycombinator.com/item?id=51039008",
+    "https://news.ycombinator.com/item?id=51040075",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4006,6 +4007,7 @@
     "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
     "https://notatallshaw.dev/specifiers/",
     "https://noteflakes.com/articles/2026-11-04-datastar",
+    "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
     "https://nullpt.rs/fingerprinting-bioweapons",
     "https://nullpt.rs/reverse-engineering-adhd-test",
     "https://numpad.io/",
@@ -4561,12 +4563,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "TelegramMessenger/TinyASR",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Lobsters Picks",
       "title": "mGBA 0.11.0",
       "url": "https://lobste.rs/s/zofm3d/mgba_0_11_0"
@@ -4618,6 +4614,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Building a peer to peer \"internet\"",
       "url": "https://news.ycombinator.com/item?id=50864434"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Hacker News Picks",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination...",
+      "url": "https://news.ycombinator.com/item?id=51040075"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3242 entries and counting** · Last updated: 2026-12-25
+**3243 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 668 |
 | [AI / LLM Notes](ai/notes.md) | 665 |
-| [Reading List](articles/reading-list.md) | 668 |
+| [Reading List](articles/reading-list.md) | 669 |
 | [Coding Tips](coding-tips/tips.md) | 669 |
 | [Language Notes](languages/notes.md) | 572 |
 
 ## Latest additions
 
+- **2026-12-25** · *Hacker News Picks* — [The CIA Station in Mexico: The Last JFK Assassination...](https://news.ycombinator.com/item?id=51040075)
 - **2026-12-25** · *Show & Ask HN* — [Show HN: Building a peer to peer "internet"](https://news.ycombinator.com/item?id=50864434)
 - **2026-12-25** · *AI Engineering* — [Why AI Makes Solo Devs Faster but Teams Slower](https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7)
 - **2026-12-25** · *Show & Ask HN* — [Show HN: Gaussian Splat of a Blue Morpho Didius](https://news.ycombinator.com/item?id=50807506)
 - **2026-12-25** · *AI & Machine Learning* — [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
-- **2026-12-25** · *Lobsters Picks* — [Lock SSH keys to your laptop by using its Trusted...](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its)
 
 ## How it works
 
