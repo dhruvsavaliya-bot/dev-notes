@@ -1779,6 +1779,7 @@
     "https://github.com/storytold/lightcraft",
     "https://github.com/storytold/pdfcraft",
     "https://github.com/storytold/photocraft",
+    "https://github.com/storytold/soundcraft",
     "https://github.com/storytold/vectorcraft",
     "https://github.com/storytold/wordcraft",
     "https://github.com/strands-agents/box",
@@ -4544,12 +4545,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Research Papers",
-      "title": "Stage-Wise Deterministic Inference for...",
-      "url": "http://arxiv.org/abs/2612.20552v1"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Other Cool Projects",
       "title": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync"
@@ -4601,6 +4596,12 @@
       "subcat": "Hacker News Picks",
       "title": "Open-source AI backers are organizing for a...",
       "url": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Other Cool Projects",
+      "title": "storytold/soundcraft",
+      "url": "https://github.com/storytold/soundcraft"
     }
   ]
 }

@@ -2017,6 +2017,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~358 stars/day since launch.
 - **Link:** https://github.com/khanhduytran0/3uFPSync
 
+**Added 2026-12-25**
+
+### [storytold/soundcraft](https://github.com/storytold/soundcraft)
+- **Stats:** 4,893 stars | 2,780 forks | 1,408 open issues
+- **Language:** Rust | **Created:** 2026-10-07 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust
+- **Growth:** averaging ~61 stars/day since launch.
+- **Link:** https://github.com/storytold/soundcraft
+
 
 ## Web & Frontend
 
