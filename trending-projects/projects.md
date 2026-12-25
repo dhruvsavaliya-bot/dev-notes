@@ -2380,6 +2380,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~50 stars/day since launch.
 - **Link:** https://github.com/D3voz/openjutsu
 
+**Added 2026-12-25**
+
+### [21ar/open-ui](https://github.com/21ar/open-ui)
+- **Stats:** 4,414 stars | 451 forks | 3 open issues
+- **Language:** Python | **Created:** 2026-12-21 | **License:** None
+- **Topics:** none listed
+- **What it is:** A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+- **Growth:** averaging ~1,103 stars/day since launch.
+- **Link:** https://github.com/21ar/open-ui
+
 
 ## Developer Tools
 

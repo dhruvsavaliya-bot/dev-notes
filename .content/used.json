@@ -900,6 +900,7 @@
     "https://github.com/1337isnot1337/DOPPLERGEIST",
     "https://github.com/1812z/HyperIsland",
     "https://github.com/1lck/Lithe-IDEA",
+    "https://github.com/21ar/open-ui",
     "https://github.com/25Cloud/TuraIDC",
     "https://github.com/3441293738/creatorhub",
     "https://github.com/3641397194-wq/gpt6-Astra",
@@ -4563,12 +4564,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Lobsters Picks",
-      "title": "mGBA 0.11.0",
-      "url": "https://lobste.rs/s/zofm3d/mgba_0_11_0"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "AI & Machine Learning",
       "title": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
@@ -4620,6 +4615,12 @@
       "subcat": "Hacker News Picks",
       "title": "The CIA Station in Mexico: The Last JFK Assassination...",
       "url": "https://news.ycombinator.com/item?id=51040075"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Web & Frontend",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui"
     }
   ]
 }
