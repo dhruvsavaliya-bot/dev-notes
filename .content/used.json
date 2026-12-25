@@ -2294,6 +2294,7 @@
     "https://huggingface.co/ornith-ai/Ornith-1.0-35B",
     "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF",
     "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
+    "https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF",
     "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF",
     "https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
     "https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
@@ -4564,12 +4565,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "AI & Machine Learning",
-      "title": "rohitg00/ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I found a dead Microsoft URL on a $3 shirt...",
       "url": "https://news.ycombinator.com/item?id=50799160"
@@ -4621,6 +4616,12 @@
       "subcat": "Web & Frontend",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "ornith-ai/Ornith-1.5-397B-GGUF",
+      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF"
     }
   ]
 }

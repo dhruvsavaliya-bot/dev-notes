@@ -2294,6 +2294,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4
 
+**Added 2026-12-25**
+
+### [ornith-ai/Ornith-1.5-397B-GGUF](https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF)
+- **Stats:** 250 likes | 1,347,352 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-08-18
+- **Tags:** transformers, gguf, text-generation, endpoints_compatible, imatrix, conversational
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF
+
 
 ## LLMs
 
