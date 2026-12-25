@@ -1011,6 +1011,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50975459
 - **Link:** https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/
 
+**Added 2026-12-25**
+
+### [Pencils Down, Eyes Open: A Rails Developer After Rails World](https://caio.ca/blog/pencils-down-eyes-open-rails-world)
+- **Source:** caio.ca | **Posted:** 2026-09-24 | **By:** Caio
+- **Community:** 65 score, 54 comments on Lobsters
+- **Tags:** ruby, rust, vibecoding
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer
+- **Link:** https://caio.ca/blog/pencils-down-eyes-open-rails-world
+
 
 ## Kotlin
 

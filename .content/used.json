@@ -422,6 +422,7 @@
     "https://cachebag.sh/journal/palindrome/",
     "https://cacm.acm.org/opinion/now-is-the-time-to-give-llms-access-to-the-acm-digital-library/",
     "https://cactuscompute.com/needle",
+    "https://caio.ca/blog/pencils-down-eyes-open-rails-world",
     "https://cakehonolulu.github.io/linux-on-32x/",
     "https://calif.io/java4shell/",
     "https://calnewport.com/its-time-to-investigate-the-ai-labs/",
@@ -2661,6 +2662,7 @@
     "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly",
     "https://lobste.rs/s/jdczl6/vision_for_next_generation_timeline",
     "https://lobste.rs/s/jgull9/hacky_fucked_up_way_portably_access_errno",
+    "https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer",
     "https://lobste.rs/s/jlja1a/jdk_27_has_been_released",
     "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
     "https://lobste.rs/s/jmbjlu/future_trait_has_missing_state",
@@ -4537,12 +4539,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Backend & Infrastructure",
-      "title": "chadyi/StudyOnTV",
-      "url": "https://github.com/chadyi/StudyOnTV"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Hacker News Picks",
       "title": "Jensen Huang says Nvidia will now be a frontier AI...",
       "url": "https://news.ycombinator.com/item?id=51036170"
@@ -4594,6 +4590,12 @@
       "subcat": "Rust",
       "title": "Cozy Bytes  | Rust::How Long Can I Borrow Your Cat?",
       "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Ruby",
+      "title": "Pencils Down, Eyes Open: A Rails Developer After...",
+      "url": "https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer"
     }
   ]
 }
