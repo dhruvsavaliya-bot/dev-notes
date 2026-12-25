@@ -2258,6 +2258,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/groundedsi/RoboCap-10k
 
+**Added 2026-12-25**
+
+### [peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF](https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF)
+- **Stats:** 249 likes | 1,876,151 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-08-14
+- **Tags:** gguf, llama.cpp, qwen3_5, qwen3.8, mtp, speculative-decoding
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF
+
 
 ## LLMs
 

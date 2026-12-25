@@ -2285,6 +2285,7 @@
     "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
     "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF",
     "https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+    "https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
     "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
     "https://huggingface.co/poolside/Laguna-S-2.1",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -4539,12 +4540,6 @@
   "recent": [
     {
       "date": "2026-12-24",
-      "subcat": "Hacker News Picks",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI...",
-      "url": "https://news.ycombinator.com/item?id=51036170"
-    },
-    {
-      "date": "2026-12-24",
       "subcat": "Lobsters Picks",
       "title": "Radicle 1.11.0",
       "url": "https://lobste.rs/s/q0miir/radicle_1_11_0"
@@ -4596,6 +4591,12 @@
       "subcat": "Ruby",
       "title": "Pencils Down, Eyes Open: A Rails Developer After...",
       "url": "https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
+      "url": "https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF"
     }
   ]
 }
