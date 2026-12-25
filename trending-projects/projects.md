@@ -1224,6 +1224,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~146 stars/day since launch.
 - **Link:** https://github.com/cloudspannerecosystem/spannercg
 
+**Added 2026-12-26**
+
+### [firecrawl/cli](https://github.com/firecrawl/cli)
+- **Stats:** 723 stars | 133 forks | 83 open issues
+- **Language:** TypeScript | **Created:** 2026-01-07 | **License:** None
+- **Topics:** agent-skills, cli, firecrawl, mcp, web-scraping, web-search
+- **What it is:** Firecrawl CLI and agent skills: search, scrape, and interact with the web from your terminal or any coding agent, plus parse, crawl, map, Agent and Monitor. Firecrawl is the context API for AI agents.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/firecrawl/cli
+
 
 ## Other Cool Projects
 

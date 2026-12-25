@@ -1427,6 +1427,7 @@
     "https://github.com/finic-ai/kairos",
     "https://github.com/finlater/weread.koplugin",
     "https://github.com/firecrawl/anydoc",
+    "https://github.com/firecrawl/cli",
     "https://github.com/flectar/mail",
     "https://github.com/fossaryhq/catalog",
     "https://github.com/foxhui/WebAI2API",
@@ -4581,12 +4582,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
-      "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896"
@@ -4638,6 +4633,12 @@
       "subcat": "Hacker News Picks",
       "title": "AI is now smarter than me",
       "url": "https://news.ycombinator.com/item?id=50699176"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "AI & Machine Learning",
+      "title": "firecrawl/cli",
+      "url": "https://github.com/firecrawl/cli"
     }
   ]
 }

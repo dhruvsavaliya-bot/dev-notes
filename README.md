@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3258 entries and counting** · Last updated: 2026-12-26
+**3259 entries and counting** · Last updated: 2026-12-26
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 671 |
+| [Trending Projects](trending-projects/projects.md) | 672 |
 | [AI / LLM Notes](ai/notes.md) | 670 |
 | [Reading List](articles/reading-list.md) | 672 |
 | [Coding Tips](coding-tips/tips.md) | 671 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-26** · *AI & Machine Learning* — [firecrawl/cli](https://github.com/firecrawl/cli)
 - **2026-12-26** · *Hacker News Picks* — [AI is now smarter than me](https://news.ycombinator.com/item?id=50699176)
 - **2026-12-26** · *Models & Datasets* — [RecursiveSI/flint](https://huggingface.co/RecursiveSI/flint)
 - **2026-12-26** · *Java* — [KFC Japan breach exposes up to 17.45M app accounts](https://news.ycombinator.com/item?id=51048325)
 - **2026-12-25** · *Hacker News Picks* — [Getting Started with Open Models](https://news.ycombinator.com/item?id=50991550)
-- **2026-12-25** · *Models & Datasets* — [davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF](https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF)
 
 ## How it works
 
