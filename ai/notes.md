@@ -2303,6 +2303,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF
 
+**Added 2026-12-25**
+
+### [ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF](https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF)
+- **Stats:** 227 likes | 1,371,490 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-10-17
+- **Tags:** gguf, qwen3.8, uncensored, mtp, reasoning, roleplay
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF
+
 
 ## LLMs
 

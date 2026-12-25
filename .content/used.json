@@ -2318,6 +2318,7 @@
     "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "https://huggingface.co/thinkingmachines/Inkling-Small",
+    "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
     "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
     "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
     "https://huggingface.co/unsloth/LFM2.5-24B-A2B-GGUF",
@@ -4568,12 +4569,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "AI & Machine Learning",
-      "title": "virgiliojr94/book-to-skill",
-      "url": "https://github.com/virgiliojr94/book-to-skill"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "url": "https://news.ycombinator.com/item?id=50807506"
@@ -4625,6 +4620,12 @@
       "subcat": "System Design & Architecture",
       "title": "Building a Production-Grade AI Web App in 2026...",
       "url": "https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
+      "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF"
     }
   ]
 }
