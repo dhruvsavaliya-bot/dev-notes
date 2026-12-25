@@ -2264,6 +2264,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50807506
 - **Link:** https://superspl.at/scene/5a0f9818
 
+**Added 2026-12-25**
+
+### [Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)
+- **Source:** github.com | **Posted:** 2026-12-12 | **By:** plainprince
+- **Community:** 239 points, 145 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50864434
+- **Link:** https://github.com/plainprince/pwb
+
 
 ## Productivity
 

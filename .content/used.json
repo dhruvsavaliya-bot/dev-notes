@@ -1694,6 +1694,7 @@
     "https://github.com/pingdotgg/t3code",
     "https://github.com/pingdotgg/ts-rust",
     "https://github.com/pipelab-org/pipelock",
+    "https://github.com/plainprince/pwb",
     "https://github.com/playopenz/OpenZ",
     "https://github.com/pollen-robotics/microduck",
     "https://github.com/postmanlabs/postman-app-support/issues/14370",
@@ -3912,6 +3913,7 @@
     "https://news.ycombinator.com/item?id=50859662",
     "https://news.ycombinator.com/item?id=50859956",
     "https://news.ycombinator.com/item?id=50861722",
+    "https://news.ycombinator.com/item?id=50864434",
     "https://news.ycombinator.com/item?id=50865101",
     "https://news.ycombinator.com/item?id=50865651",
     "https://news.ycombinator.com/item?id=50865757",
@@ -4560,12 +4562,6 @@
     {
       "date": "2026-12-25",
       "subcat": "Models & Datasets",
-      "title": "joshuaswarren/SelfForge-35B",
-      "url": "https://huggingface.co/joshuaswarren/SelfForge-35B"
-    },
-    {
-      "date": "2026-12-25",
-      "subcat": "Models & Datasets",
       "title": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
@@ -4616,6 +4612,12 @@
       "subcat": "AI Engineering",
       "title": "Why AI Makes Solo Devs Faster but Teams Slower",
       "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://news.ycombinator.com/item?id=50864434"
     }
   ]
 }
