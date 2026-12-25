@@ -2321,6 +2321,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF
 
+**Added 2026-12-25**
+
+### [davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF](https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF)
+- **Stats:** 69 likes | 87,619 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-21
+- **Tags:** gguf, llama-cpp, deepseek, deepseek-v4.1, deepseek-v4.1-flash-1214, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF
+
 
 ## LLMs
 

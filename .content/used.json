@@ -2239,6 +2239,7 @@
     "https://huggingface.co/datasets/zgcagi/ZGCM-1-Data",
     "https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data",
     "https://huggingface.co/datasets/zouhar/last-translation-benchmark",
+    "https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
     "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
@@ -4573,12 +4574,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Web & Frontend",
-      "title": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Models & Datasets",
       "title": "ornith-ai/Ornith-1.5-397B-GGUF",
       "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF"
@@ -4630,6 +4625,12 @@
       "subcat": "Rust",
       "title": "FortoGraphy/prism-download-manager",
       "url": "https://github.com/FortoGraphy/prism-download-manager"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
+      "url": "https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF"
     }
   ]
 }
