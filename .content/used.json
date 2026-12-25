@@ -2882,6 +2882,7 @@
     "https://lobste.rs/s/wqml56/someone_s_impersonating_this_blog",
     "https://lobste.rs/s/wrt9wm/solaris_turnstiles",
     "https://lobste.rs/s/wtthju/a5_v1_0",
+    "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its",
     "https://lobste.rs/s/wuiaba/deterministic_concurrency",
     "https://lobste.rs/s/wyxufm/wild_west_polyglot_docs_sites",
     "https://lobste.rs/s/wzli60/normalization_inexplicable_failures",
@@ -2990,6 +2991,7 @@
     "https://mistral.ai/news/voxtral-3/",
     "https://mitchellh.com/writing/libghostty-1-0",
     "https://mjtsai.com/blog/2026/10/15/passkeys-attestation-trap/",
+    "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
     "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
@@ -4553,12 +4555,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
-      "url": "https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Paraph  Self-hosted Google Docs-style...",
       "url": "https://news.ycombinator.com/item?id=51010129"
@@ -4610,6 +4606,12 @@
       "subcat": "Models & Datasets",
       "title": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Lobsters Picks",
+      "title": "Lock SSH keys to your laptop by using its Trusted...",
+      "url": "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"
     }
   ]
 }

@@ -2390,6 +2390,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/zofm3d/mgba_0_11_0
 - **Link:** https://mgba.io/2026/12/23/mgba-0.11.0/
 
+**Added 2026-12-25**
+
+### [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
+- **Source:** mkir.ch | **Posted:** 2026-12-24 | **By:** Guinness
+- **Community:** 31 score, 20 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its
+- **Link:** https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html
+
 
 ## Security
 
