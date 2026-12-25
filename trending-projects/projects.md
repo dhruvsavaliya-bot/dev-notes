@@ -1214,6 +1214,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~171 stars/day since launch.
 - **Link:** https://github.com/virgiliojr94/book-to-skill
 
+**Added 2026-12-25**
+
+### [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)
+- **Stats:** 3,666 stars | 193 forks | 61 open issues
+- **Language:** TypeScript | **Created:** 2026-11-30 | **License:** MIT
+- **Topics:** code-graph, code-graphs, spanner-graph
+- **What it is:** Spanner Code Graph empowers coding agents with enterprise codebase context.
+- **Growth:** averaging ~146 stars/day since launch.
+- **Link:** https://github.com/cloudspannerecosystem/spannercg
+
 
 ## Other Cool Projects
 

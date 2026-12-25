@@ -1336,6 +1336,7 @@
     "https://github.com/cloudflare/kitesurf",
     "https://github.com/cloudflare/nimbus",
     "https://github.com/cloudflare/security-audit-skill",
+    "https://github.com/cloudspannerecosystem/spannercg",
     "https://github.com/cocojojo5213/Dev-Janitor",
     "https://github.com/coder/boo",
     "https://github.com/coi/coi",
@@ -4566,12 +4567,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Lobsters Picks",
       "title": "Lock SSH keys to your laptop by using its Trusted...",
       "url": "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"
@@ -4623,6 +4618,12 @@
       "subcat": "Show & Ask HN",
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "AI & Machine Learning",
+      "title": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg"
     }
   ]
 }
