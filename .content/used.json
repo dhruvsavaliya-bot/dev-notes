@@ -2028,6 +2028,7 @@
     "https://huggingface.co/Qwen/Qwen3.6-27B",
     "https://huggingface.co/Qwen/Qwen3.8-27B",
     "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+    "https://huggingface.co/RecursiveSI/flint",
     "https://huggingface.co/Reson8/Rumble-2-Flash",
     "https://huggingface.co/RikiyaT/Qwen3.5-0.8B-weight-space-programming",
     "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
@@ -4578,12 +4579,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "AI & Machine Learning",
-      "title": "cloudspannerecosystem/spannercg",
-      "url": "https://github.com/cloudspannerecosystem/spannercg"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "System Design & Architecture",
       "title": "Building a Production-Grade AI Web App in 2026...",
       "url": "https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg"
@@ -4635,6 +4630,12 @@
       "subcat": "Java",
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "url": "https://news.ycombinator.com/item?id=51048325"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Models & Datasets",
+      "title": "RecursiveSI/flint",
+      "url": "https://huggingface.co/RecursiveSI/flint"
     }
   ]
 }

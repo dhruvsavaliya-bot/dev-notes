@@ -2330,6 +2330,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF
 
+**Added 2026-12-26**
+
+### [RecursiveSI/flint](https://huggingface.co/RecursiveSI/flint)
+- **Stats:** 1,259 likes | 13,223 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-10-21
+- **Tags:** transformers, safetensors, flint, text-generation, conversational, eval-results
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/RecursiveSI/flint
+
 
 ## LLMs
 
