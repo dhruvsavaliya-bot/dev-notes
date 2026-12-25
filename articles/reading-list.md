@@ -1110,6 +1110,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51040075
 - **Link:** https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records
 
+**Added 2026-12-25**
+
+### [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+- **Source:** gist.github.com | **Posted:** 2026-12-21 | **By:** abalashov
+- **Community:** 1352 points, 183 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50991550
+- **Link:** https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0
+
 
 ## Lobsters Picks
 

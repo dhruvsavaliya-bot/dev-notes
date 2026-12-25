@@ -888,6 +888,7 @@
     "https://george.mand.is/2026/11/lets-meet-in-the-middle/",
     "https://ghostty.org/docs/install/release-notes/1-4-0",
     "https://gist.github.com/FlameyosSnowy/a49a35ba006238be55d8c3e410c31061",
+    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "https://gist.github.com/simi/349d881d16d3d86947945615a47c60ca",
     "https://git.btxx.org/grubby",
     "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
@@ -3974,6 +3975,7 @@
     "https://news.ycombinator.com/item?id=50977627",
     "https://news.ycombinator.com/item?id=50983558",
     "https://news.ycombinator.com/item?id=50988579",
+    "https://news.ycombinator.com/item?id=50991550",
     "https://news.ycombinator.com/item?id=51000903",
     "https://news.ycombinator.com/item?id=51002896",
     "https://news.ycombinator.com/item?id=51002983",
@@ -4574,12 +4576,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "ornith-ai/Ornith-1.5-397B-GGUF",
-      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B-GGUF"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Show & Ask HN",
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983"
@@ -4631,6 +4627,12 @@
       "subcat": "Models & Datasets",
       "title": "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
       "url": "https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Hacker News Picks",
+      "title": "Getting Started with Open Models",
+      "url": "https://news.ycombinator.com/item?id=50991550"
     }
   ]
 }

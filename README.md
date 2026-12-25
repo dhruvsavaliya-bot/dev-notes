@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3254 entries and counting** · Last updated: 2026-12-25
+**3255 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 671 |
 | [AI / LLM Notes](ai/notes.md) | 669 |
-| [Reading List](articles/reading-list.md) | 670 |
+| [Reading List](articles/reading-list.md) | 671 |
 | [Coding Tips](coding-tips/tips.md) | 671 |
 | [Language Notes](languages/notes.md) | 573 |
 
 ## Latest additions
 
+- **2026-12-25** · *Hacker News Picks* — [Getting Started with Open Models](https://news.ycombinator.com/item?id=50991550)
 - **2026-12-25** · *Models & Datasets* — [davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF](https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF)
 - **2026-12-25** · *Rust* — [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager)
 - **2026-12-25** · *Models & Datasets* — [HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP...](https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF)
 - **2026-12-25** · *Other Cool Projects* — [JunhaoChan0803/ExAbs-JEPA](https://github.com/JunhaoChan0803/ExAbs-JEPA)
-- **2026-12-25** · *Show & Ask HN* — [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
 
 ## How it works
 
