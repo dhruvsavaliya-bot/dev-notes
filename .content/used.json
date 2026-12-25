@@ -2024,6 +2024,7 @@
     "https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview",
     "https://huggingface.co/SulphurAI/Sulphur-3",
     "https://huggingface.co/TaichuAI/ZDTaichu5.0-9B",
+    "https://huggingface.co/TelegramMessenger/TinyASR",
     "https://huggingface.co/TenStrip/10Eros-Max",
     "https://huggingface.co/XHToken/Spark-X2.6-4B",
     "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
@@ -4546,12 +4547,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Lobsters Picks",
-      "title": "Hundreds of papers include randomly generated data...",
-      "url": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Python",
       "title": "I Built An Immutable Hashmap That Outperforms Python...",
       "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m"
@@ -4603,6 +4598,12 @@
       "subcat": "Models & Datasets",
       "title": "joshuaswarren/SelfForge-35B",
       "url": "https://huggingface.co/joshuaswarren/SelfForge-35B"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Models & Datasets",
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     }
   ]
 }

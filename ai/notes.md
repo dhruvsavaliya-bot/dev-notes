@@ -2276,6 +2276,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/joshuaswarren/SelfForge-35B
 
+**Added 2026-12-25**
+
+### [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)
+- **Stats:** 201 likes | 0 downloads
+- **Kind:** Hugging Face model | **Task:** automatic-speech-recognition | **Created:** 2026-12-17
+- **Tags:** tinyasr, safetensors, asr, automatic-speech-recognition, speech-recognition, multilingual
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/TelegramMessenger/TinyASR
+
 
 ## LLMs
 
