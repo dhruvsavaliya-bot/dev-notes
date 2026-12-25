@@ -3971,6 +3971,7 @@
     "https://news.ycombinator.com/item?id=50983558",
     "https://news.ycombinator.com/item?id=50988579",
     "https://news.ycombinator.com/item?id=51000903",
+    "https://news.ycombinator.com/item?id=51002896",
     "https://news.ycombinator.com/item?id=51002983",
     "https://news.ycombinator.com/item?id=51004044",
     "https://news.ycombinator.com/item?id=51006486",
@@ -4569,12 +4570,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://news.ycombinator.com/item?id=50807506"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "AI Engineering",
       "title": "Why AI Makes Solo Devs Faster but Teams Slower",
       "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7"
@@ -4626,6 +4621,12 @@
       "subcat": "Models & Datasets",
       "title": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
       "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896"
     }
   ]
 }
