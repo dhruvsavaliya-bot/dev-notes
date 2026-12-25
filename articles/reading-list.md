@@ -2380,6 +2380,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly
 - **Link:** https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/
 
+**Added 2026-12-25**
+
+### [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
+- **Source:** mgba.io | **Posted:** 2026-12-24 | **By:** FedericoSchonborn
+- **Community:** 42 score, 0 comments on Lobsters
+- **Tags:** games, release, retrocomputing
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/zofm3d/mgba_0_11_0
+- **Link:** https://mgba.io/2026/12/23/mgba-0.11.0/
+
 
 ## Security
 

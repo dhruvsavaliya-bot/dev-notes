@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3233 entries and counting** · Last updated: 2026-12-25
+**3234 entries and counting** · Last updated: 2026-12-25
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 666 |
 | [AI / LLM Notes](ai/notes.md) | 663 |
-| [Reading List](articles/reading-list.md) | 666 |
+| [Reading List](articles/reading-list.md) | 667 |
 | [Coding Tips](coding-tips/tips.md) | 666 |
 | [Language Notes](languages/notes.md) | 572 |
 
 ## Latest additions
 
+- **2026-12-25** · *Lobsters Picks* — [mGBA 0.11.0](https://lobste.rs/s/zofm3d/mgba_0_11_0)
 - **2026-12-25** · *Models & Datasets* — [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)
 - **2026-12-25** · *Models & Datasets* — [joshuaswarren/SelfForge-35B](https://huggingface.co/joshuaswarren/SelfForge-35B)
 - **2026-12-25** · *Other Cool Projects* — [storytold/soundcraft](https://github.com/storytold/soundcraft)
 - **2026-12-25** · *Hacker News Picks* — [Open-source AI backers are organizing for a...](https://news.ycombinator.com/item?id=51027595)
-- **2026-12-25** · *Show & Ask HN* — [Show HN: Paraph  Self-hosted Google Docs-style...](https://news.ycombinator.com/item?id=51010129)
 
 ## How it works
 

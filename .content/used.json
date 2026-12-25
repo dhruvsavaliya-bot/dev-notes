@@ -2929,6 +2929,7 @@
     "https://lobste.rs/s/zjjvbo/work_on_gefs_good_enough_file_system_for",
     "https://lobste.rs/s/zknqct/two_kinds_sql_query_builders",
     "https://lobste.rs/s/zlhyss/mathocalypse",
+    "https://lobste.rs/s/zofm3d/mgba_0_11_0",
     "https://lobste.rs/s/zozcwa/virtualized_redox_from_virtio_fs_cloud",
     "https://lobste.rs/s/zubabn/unison_cloud_is_now_open_source",
     "https://lobste.rs/s/zxir67/internet_friends",
@@ -2977,6 +2978,7 @@
     "https://media.ccc.de/v/matrix-conference-2026-99070-a-vision-for-a-next-generation-timeline",
     "https://memories.gallery/",
     "https://meowdisplay.app/",
+    "https://mgba.io/2026/12/23/mgba-0.11.0/",
     "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
     "https://michael.bacarella.com/2026/11/16/janet-reno-vs-my-friend-coolio/",
     "https://michael.stapelberg.ch/posts/2026-09-06-dcs-fast-turbopfor-go-simd/",
@@ -4547,12 +4549,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Python",
-      "title": "I Built An Immutable Hashmap That Outperforms Python...",
-      "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Research Papers",
       "title": "Slurmtainer: Safer Agentic Supercomputer Use in...",
       "url": "http://arxiv.org/abs/2612.21776v1"
@@ -4604,6 +4600,12 @@
       "subcat": "Models & Datasets",
       "title": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "Lobsters Picks",
+      "title": "mGBA 0.11.0",
+      "url": "https://lobste.rs/s/zofm3d/mgba_0_11_0"
     }
   ]
 }
