@@ -2255,6 +2255,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50799160
 - **Link:** https://defyallchallenges.com/
 
+**Added 2026-12-25**
+
+### [Show HN: Gaussian Splat of a Blue Morpho Didius](https://superspl.at/scene/5a0f9818)
+- **Source:** superspl.at | **Posted:** 2026-12-08 | **By:** danybittel
+- **Community:** 198 points, 33 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50807506
+- **Link:** https://superspl.at/scene/5a0f9818
+
 
 ## Productivity
 
