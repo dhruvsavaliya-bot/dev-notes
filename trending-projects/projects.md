@@ -1194,6 +1194,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~312 stars/day since launch.
 - **Link:** https://github.com/future-agi/omega
 
+**Added 2026-12-25**
+
+### [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+- **Stats:** 84,098 stars | 15,209 forks | 91 open issues
+- **Language:** Python | **Created:** 2026-03-18 | **License:** MIT
+- **Topics:** agent-swarm, agents, ai, ai-agents, ai-engineering, computer-vision
+- **What it is:** Learn AI Engineering! Learn it. Build it. Ship it for others.
+- **Growth:** averaging ~298 stars/day since launch.
+- **Link:** https://github.com/rohitg00/ai-engineering-from-scratch
+
 
 ## Other Cool Projects
 

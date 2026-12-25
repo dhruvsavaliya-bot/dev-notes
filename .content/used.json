@@ -1717,6 +1717,7 @@
     "https://github.com/rlaope/oh-my-hermes",
     "https://github.com/robbietilton/Compositor",
     "https://github.com/rochus-keller/Micron",
+    "https://github.com/rohitg00/ai-engineering-from-scratch",
     "https://github.com/rorkai/app-store-connect-cli-skills",
     "https://github.com/rorygallagher2024/glasshouse",
     "https://github.com/rossark0/rossark-motion-skill",
@@ -4549,12 +4550,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Research Papers",
-      "title": "Slurmtainer: Safer Agentic Supercomputer Use in...",
-      "url": "http://arxiv.org/abs/2612.21776v1"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Rust",
       "title": "Cozy Bytes  | Rust::How Long Can I Borrow Your Cat?",
       "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i"
@@ -4606,6 +4601,12 @@
       "subcat": "Lobsters Picks",
       "title": "mGBA 0.11.0",
       "url": "https://lobste.rs/s/zofm3d/mgba_0_11_0"
+    },
+    {
+      "date": "2026-12-25",
+      "subcat": "AI & Machine Learning",
+      "title": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
     }
   ]
 }
