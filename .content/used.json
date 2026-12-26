@@ -2281,6 +2281,7 @@
     "https://huggingface.co/microsoft/OmniParser-v2.0",
     "https://huggingface.co/microsoft/TRELLIS-image-large",
     "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/Timestral-209M",
     "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit",
     "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
@@ -4582,12 +4583,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Other Cool Projects",
       "title": "JunhaoChan0803/ExAbs-JEPA",
       "url": "https://github.com/JunhaoChan0803/ExAbs-JEPA"
@@ -4639,6 +4634,12 @@
       "subcat": "AI & Machine Learning",
       "title": "firecrawl/cli",
       "url": "https://github.com/firecrawl/cli"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Models & Datasets",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     }
   ]
 }

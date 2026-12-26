@@ -2339,6 +2339,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/RecursiveSI/flint
 
+**Added 2026-12-26**
+
+### [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
+- **Stats:** 2,781 likes | 47,052 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-16
+- **Tags:** vLLM, conversational, image-text-to-text, en, fr, de
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+
 
 ## LLMs
 
