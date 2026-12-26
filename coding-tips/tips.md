@@ -2468,6 +2468,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Summary:** An AI researcher told me something that won't leave my head:   "If a human cannot outperform or...
 - **Link:** https://dev.to/dannwaneri/above-the-api-what-developers-contribute-when-ai-can-code-5025
 
+**Added 2026-12-26**
+
+### [The 'Prompt' Is Not a Skill — And We Need to Stop Pretending](https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18)
+- **Author:** Harsh  | **Published:** Jun 9 | **Read time:** 6 min
+- **Community:** 77 reactions, 88 comments -- a top post in #career
+- **Tags:** ai, career, programming, discuss
+- **Summary:** Writing a prompt isn't engineering. It's typing.  You type what you want. The AI figures out the rest...
+- **Link:** https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18
+
 
 ## Testing
 
