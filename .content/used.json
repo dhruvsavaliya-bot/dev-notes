@@ -397,6 +397,7 @@
     "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
     "https://blog.webb.page/WM-105",
     "https://blog.yoshuawuyts.com/the-future-trait-has-a-missing-state",
+    "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
     "https://blogs.gentoo.org/mgorny/2026/10/12/a-plea-not-to-use-uv-build/",
     "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/",
     "https://blue-continuum.com/verne-paris",
@@ -2793,6 +2794,7 @@
     "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
     "https://lobste.rs/s/ppfyza/how_notion_handles_concurrent_editing",
     "https://lobste.rs/s/pqyuhk/postgresql_19_released",
+    "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
     "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
     "https://lobste.rs/s/pty8pn/anti_marketing_aspect_gemini_network",
     "https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis",
@@ -4598,12 +4600,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "AI & Machine Learning",
-      "title": "chengyi-ai/native-subtitle-quote-image",
-      "url": "https://github.com/chengyi-ai/native-subtitle-quote-image"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Models & Datasets",
       "title": "jesdga/Qwen4-35B-A3B-Basalt",
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt"
@@ -4655,6 +4651,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Lobsters Picks",
+      "title": "A 17 year old macOS bug",
+      "url": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug"
     }
   ]
 }

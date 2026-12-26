@@ -2446,6 +2446,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet
 - **Link:** https://goliath32.com/blog/piet.html
 
+**Added 2026-12-26**
+
+### [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- **Source:** blog.yossarian.net | **Posted:** 2026-12-20 | **By:** yossarian
+- **Community:** 27 score, 1 comments on Lobsters
+- **Tags:** c, osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/prxzq7/17_year_old_macos_bug
+- **Link:** https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
+
 
 ## Security
 
