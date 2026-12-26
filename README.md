@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3274 entries and counting** · Last updated: 2026-12-26
+**3275 entries and counting** · Last updated: 2026-12-26
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 676 |
 | [AI / LLM Notes](ai/notes.md) | 674 |
 | [Reading List](articles/reading-list.md) | 675 |
-| [Coding Tips](coding-tips/tips.md) | 675 |
+| [Coding Tips](coding-tips/tips.md) | 676 |
 | [Language Notes](languages/notes.md) | 574 |
 
 ## Latest additions
 
+- **2026-12-26** · *Lobsters Picks* — [Microsoft to bring native NVMe driver to Windows 11...](https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver)
 - **2026-12-26** · *Other Cool Projects* — [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
 - **2026-12-26** · *Lobsters Picks* — [Freenet 1.0](https://lobste.rs/s/dxvhd8/freenet_1_0)
 - **2026-12-26** · *Lobsters Picks* — [A 17 year old macOS bug](https://lobste.rs/s/prxzq7/17_year_old_macos_bug)
 - **2026-12-26** · *AI & Machine Learning* — [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
-- **2026-12-26** · *Lobsters Picks* — [Ruby 4.1.0 Released](https://lobste.rs/s/nzyzma/ruby_4_1_0_released)
 
 ## How it works
 

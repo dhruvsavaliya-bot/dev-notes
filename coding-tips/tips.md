@@ -703,6 +703,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/dxvhd8/freenet_1_0
 - **Link:** https://freenet.org/about/news/freenet-1-0/
 
+**Added 2026-12-26**
+
+### [Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
+- **Source:** www.tomshardware.com | **Posted:** 2026-12-25 | **By:** nemoralis
+- **Community:** 21 score, 8 comments on Lobsters
+- **Tags:** hardware, windows
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver
+- **Link:** https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders
+
 
 ## Show & Ask HN
 
