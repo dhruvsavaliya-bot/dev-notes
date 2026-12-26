@@ -994,6 +994,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.33732v2
 
+**Added 2026-12-27**
+
+### [Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design](http://arxiv.org/abs/2612.40340v1)
+- **Authors:** Eleanor Brosius, Leonardo Liparulo, Daniele Gammelli, Marco Pavone
+- **Published:** 2026-12-24 | **Primary category:** cs.AI
+- **Categories:** cs.AI, math.OC
+- **Abstract:** Agentic artificial intelligence (AI) offers a promising pathway to automating complex engineering workflows by translating high-level requirements into executable computational models. Its effectiveness, however, often depends on human-curated workflows and rules that encode substantial domain expertise. This paper casts the automated acquisition of such expertise for spacecraft mission design as recursive self-improvement (RSI) of agentic AI systems. We introduce a framework that converts evalu...
+- **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.40340v1
+
 
 ## Models & Datasets
 

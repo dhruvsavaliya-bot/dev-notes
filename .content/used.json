@@ -218,6 +218,7 @@
     "http://arxiv.org/abs/2612.36543v1",
     "http://arxiv.org/abs/2612.37095v1",
     "http://arxiv.org/abs/2612.37432v1",
+    "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4607,12 +4608,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Other Cool Projects",
-      "title": "BioVista-ai/free-face-recognition",
-      "url": "https://github.com/BioVista-ai/free-face-recognition"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Research Papers",
       "title": "Executed Feedback, Verified Fidelity, and Retained...",
       "url": "http://arxiv.org/abs/2612.33732v2"
@@ -4664,6 +4659,12 @@
       "subcat": "Python",
       "title": "It took me 13 years to build a successor to Excel VBA",
       "url": "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Research Papers",
+      "title": "Recursive Self-Improvement of Agentic Systems for...",
+      "url": "http://arxiv.org/abs/2612.40340v1"
     }
   ]
 }
