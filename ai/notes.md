@@ -984,6 +984,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.35541v1
 
+**Added 2026-12-26**
+
+### [Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate](http://arxiv.org/abs/2612.33732v2)
+- **Authors:** Jordan A. Caraballo-Vega, Mark L. Carroll, Jennifer A. Sleeman, Jenelle Millison et al.
+- **Published:** 2026-12-20 | **Primary category:** cs.SE
+- **Categories:** cs.AI, cs.SE
+- **Abstract:** Modernizing Earth system model software requires numerical verification, measured performance gains, and reusable knowledge. We present the first part of a multi-part study of ATOM-Translate, a framework in NASA's Agentic Translation and Orchestration of Models (ATOM) project. (1) Across 28 trials on five GEOS FV3 dynamical-core tasks, a single agent using numerical repair matched the specialist team's seven-of-seven acceptance with 9 rather than 32 inference calls, motivating task-dependent sel...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.33732v2
+
 
 ## Models & Datasets
 

@@ -209,6 +209,7 @@
     "http://arxiv.org/abs/2612.27220v1",
     "http://arxiv.org/abs/2612.28635v1",
     "http://arxiv.org/abs/2612.28652v1",
+    "http://arxiv.org/abs/2612.33732v2",
     "http://arxiv.org/abs/2612.33835v1",
     "http://arxiv.org/abs/2612.34275v1",
     "http://arxiv.org/abs/2612.34411v1",
@@ -4592,12 +4593,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Hacker News Picks",
-      "title": "AI is now smarter than me",
-      "url": "https://news.ycombinator.com/item?id=50699176"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "AI & Machine Learning",
       "title": "firecrawl/cli",
       "url": "https://github.com/firecrawl/cli"
@@ -4649,6 +4644,12 @@
       "subcat": "Other Cool Projects",
       "title": "BioVista-ai/free-face-recognition",
       "url": "https://github.com/BioVista-ai/free-face-recognition"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Research Papers",
+      "title": "Executed Feedback, Verified Fidelity, and Retained...",
+      "url": "http://arxiv.org/abs/2612.33732v2"
     }
   ]
 }
