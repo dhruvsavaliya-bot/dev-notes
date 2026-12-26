@@ -1335,6 +1335,7 @@
     "https://github.com/celldock/celldock-for-mac",
     "https://github.com/chadyi/StudyOnTV",
     "https://github.com/chasmlol/SkyCraft",
+    "https://github.com/chengyi-ai/native-subtitle-quote-image",
     "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
     "https://github.com/clipy-recorder/clipy",
@@ -4585,12 +4586,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP...",
-      "url": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Rust",
       "title": "FortoGraphy/prism-download-manager",
       "url": "https://github.com/FortoGraphy/prism-download-manager"
@@ -4642,6 +4637,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Rogue  Edit open-weight language models...",
       "url": "https://news.ycombinator.com/item?id=51051890"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "AI & Machine Learning",
+      "title": "chengyi-ai/native-subtitle-quote-image",
+      "url": "https://github.com/chengyi-ai/native-subtitle-quote-image"
     }
   ]
 }

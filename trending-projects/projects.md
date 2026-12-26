@@ -1234,6 +1234,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/firecrawl/cli
 
+**Added 2026-12-26**
+
+### [chengyi-ai/native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image)
+- **Stats:** 3,063 stars | 298 forks | 0 open issues
+- **Language:** Python | **Created:** 2026-08-16 | **License:** MIT
+- **Topics:** agent-skills, codex, social-media, subtitles, video-processing
+- **What it is:** 视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘
+- **Growth:** averaging ~23 stars/day since launch.
+- **Link:** https://github.com/chengyi-ai/native-subtitle-quote-image
+
 
 ## Other Cool Projects
 
