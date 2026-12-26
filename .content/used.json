@@ -213,6 +213,7 @@
     "http://arxiv.org/abs/2612.34275v1",
     "http://arxiv.org/abs/2612.34411v1",
     "http://arxiv.org/abs/2612.34913v1",
+    "http://arxiv.org/abs/2612.35541v1",
     "http://arxiv.org/abs/2612.36543v1",
     "http://arxiv.org/abs/2612.37095v1",
     "http://arxiv.org/abs/2612.37432v1",
@@ -4587,12 +4588,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Models & Datasets",
-      "title": "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
-      "url": "https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Hacker News Picks",
       "title": "Getting Started with Open Models",
       "url": "https://news.ycombinator.com/item?id=50991550"
@@ -4644,6 +4639,12 @@
       "subcat": "Models & Datasets",
       "title": "jesdga/Qwen4-35B-A3B-Basalt",
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Research Papers",
+      "title": "FRESCO: Evaluating Authorization Freshness Across...",
+      "url": "http://arxiv.org/abs/2612.35541v1"
     }
   ]
 }

@@ -974,6 +974,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.21776v1
 
+**Added 2026-12-26**
+
+### [FRESCO: Evaluating Authorization Freshness Across Independently Committing Systems in Banking and Insurance](http://arxiv.org/abs/2612.35541v1)
+- **Authors:** Manjari Mettu, Sathiesh Veera, Joyjit Roy
+- **Published:** 2026-12-21 | **Primary category:** cs.SE
+- **Categories:** cs.SE, cs.AI, cs.CR, cs.DB, cs.DC
+- **Abstract:** Banking and insurance workflows often verify authorization evidence in one system and commit business effects in another. When the two systems commit independently, evidence may change after verification, so stale decisions can still reach the ledger. Withdrawn payment consents, retroactive device-assignment corrections, and late sensor readings each impose different temporal rules. Prior authorization-consistency work does not compare enforcement strategies under these conditions. This paper in...
+- **Why it's here:** fresh off arXiv cs.SE -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.35541v1
+
 
 ## Models & Datasets
 
