@@ -916,6 +916,7 @@
     "https://github.com/51bodila/all-uncensored-ai",
     "https://github.com/852wa/JIZURA",
     "https://github.com/AARomanov1985/Audio-Cassette-Simulation",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "https://github.com/AFK-surf/Comma",
     "https://github.com/AGGIB/Stroq",
     "https://github.com/AMAP-ML/SkillClaw",
@@ -4597,12 +4598,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Rogue  Edit open-weight language models...",
-      "url": "https://news.ycombinator.com/item?id=51051890"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "AI & Machine Learning",
       "title": "chengyi-ai/native-subtitle-quote-image",
       "url": "https://github.com/chengyi-ai/native-subtitle-quote-image"
@@ -4654,6 +4649,12 @@
       "subcat": "Lobsters Picks",
       "title": "Ruby 4.1.0 Released",
       "url": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "AI & Machine Learning",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
     }
   ]
 }

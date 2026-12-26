@@ -1244,6 +1244,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~23 stars/day since launch.
 - **Link:** https://github.com/chengyi-ai/native-subtitle-quote-image
 
+**Added 2026-12-26**
+
+### [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
+- **Stats:** 8,166 stars | 412 forks | 49 open issues
+- **Language:** Python | **Created:** 2026-12-11 | **License:** Apache-2.0
+- **Topics:** llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation
+- **What it is:** ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+- **Growth:** averaging ~544 stars/day since launch.
+- **Link:** https://github.com/ACE-Music/ACE-Music-V1-Flash
+
 
 ## Other Cool Projects
 
