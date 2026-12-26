@@ -1936,6 +1936,7 @@
     "https://go.dev/blog/llm-era",
     "https://go.dev/blog/simd-experiment",
     "https://go.dev/doc/asm",
+    "https://goliath32.com/blog/piet.html",
     "https://goliath32.com/blog/z80.html",
     "https://gomodel.enterpilot.io/",
     "https://google.github.io/styleguide/rustguide.html",
@@ -2958,6 +2959,7 @@
     "https://lobste.rs/s/zjjvbo/work_on_gefs_good_enough_file_system_for",
     "https://lobste.rs/s/zknqct/two_kinds_sql_query_builders",
     "https://lobste.rs/s/zlhyss/mathocalypse",
+    "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet",
     "https://lobste.rs/s/zofm3d/mgba_0_11_0",
     "https://lobste.rs/s/zozcwa/virtualized_redox_from_virtio_fs_cloud",
     "https://lobste.rs/s/zubabn/unison_cloud_is_now_open_source",
@@ -4593,12 +4595,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "AI & Machine Learning",
-      "title": "firecrawl/cli",
-      "url": "https://github.com/firecrawl/cli"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Models & Datasets",
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
@@ -4650,6 +4646,12 @@
       "subcat": "Research Papers",
       "title": "Executed Feedback, Verified Fidelity, and Retained...",
       "url": "http://arxiv.org/abs/2612.33732v2"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Lobsters Picks",
+      "title": "Executable PNGs for bare-metal Piet programs",
+      "url": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet"
     }
   ]
 }

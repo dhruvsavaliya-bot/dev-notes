@@ -2436,6 +2436,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its
 - **Link:** https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html
 
+**Added 2026-12-26**
+
+### [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
+- **Source:** goliath32.com | **Posted:** 2026-12-22 | **By:** goliath
+- **Community:** 16 score, 0 comments on Lobsters
+- **Tags:** art, osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet
+- **Link:** https://goliath32.com/blog/piet.html
+
 
 ## Security
 
