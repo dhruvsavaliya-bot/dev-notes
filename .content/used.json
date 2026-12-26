@@ -3900,6 +3900,7 @@
     "https://news.ycombinator.com/item?id=50795092",
     "https://news.ycombinator.com/item?id=50795410",
     "https://news.ycombinator.com/item?id=50796504",
+    "https://news.ycombinator.com/item?id=50797207",
     "https://news.ycombinator.com/item?id=50797973",
     "https://news.ycombinator.com/item?id=50798828",
     "https://news.ycombinator.com/item?id=50798894",
@@ -4448,6 +4449,7 @@
     "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
     "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
     "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+    "https://www.obdev.at/products/littlesnitch/index.html",
     "https://www.oist.jp/news-center/news/2026/9/18/new-form-plastic-pollution-discovered-shores-vulnerable-coral-reefs",
     "https://www.onirom.fr/wiki/codegolf/x-87/",
     "https://www.openbsd.org/80.html",
@@ -4587,12 +4589,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-25",
-      "subcat": "Hacker News Picks",
-      "title": "Getting Started with Open Models",
-      "url": "https://news.ycombinator.com/item?id=50991550"
-    },
-    {
       "date": "2026-12-26",
       "subcat": "Java",
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
@@ -4645,6 +4641,12 @@
       "subcat": "Research Papers",
       "title": "FRESCO: Evaluating Authorization Freshness Across...",
       "url": "http://arxiv.org/abs/2612.35541v1"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Hacker News Picks",
+      "title": "Little Snitch 7 is available",
+      "url": "https://news.ycombinator.com/item?id=50797207"
     }
   ]
 }

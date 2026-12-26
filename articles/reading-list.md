@@ -1128,6 +1128,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50699176
 - **Link:** https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html
 
+**Added 2026-12-26**
+
+### [Little Snitch 7 is available](https://www.obdev.at/products/littlesnitch/index.html)
+- **Source:** www.obdev.at | **Posted:** 2026-12-07 | **By:** gilmead
+- **Community:** 248 points, 127 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50797207
+- **Link:** https://www.obdev.at/products/littlesnitch/index.html
+
 
 ## Lobsters Picks
 
