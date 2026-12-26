@@ -2765,6 +2765,7 @@
     "https://lobste.rs/s/nuepys/what_requirements_don_t_you_have",
     "https://lobste.rs/s/nuoce5/next_level_benchmarking_overfitting",
     "https://lobste.rs/s/nxspz6/no_man_is_island",
+    "https://lobste.rs/s/nzyzma/ruby_4_1_0_released",
     "https://lobste.rs/s/o0e2wj/quick_guide_go_s_assembler",
     "https://lobste.rs/s/o0ixth/haxy_net_is_live_haxy_git_forge_devlog",
     "https://lobste.rs/s/o5to4p/faster_way_compute_signed_64_bit_floor",
@@ -4490,6 +4491,7 @@
     "https://www.robbielyman.com/blog/extend-lua-with-zig-1/",
     "https://www.rtl-sdr.com/various-projects-independently-find-hidden-sdr-capabilities-in-esp32-microcontrollers/",
     "https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/",
+    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
     "https://www.rubyhack.ai/",
     "https://www.sandordargo.com/blog/2026/09/30/cpp26-debugging",
     "https://www.science.org/content/article/california-aquifer-may-have-crossed-point-no-return",
@@ -4595,12 +4597,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Models & Datasets",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Rogue  Edit open-weight language models...",
       "url": "https://news.ycombinator.com/item?id=51051890"
@@ -4652,6 +4648,12 @@
       "subcat": "Lobsters Picks",
       "title": "Executable PNGs for bare-metal Piet programs",
       "url": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Lobsters Picks",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released"
     }
   ]
 }
