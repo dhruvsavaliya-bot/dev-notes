@@ -2348,6 +2348,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
 
+**Added 2026-12-26**
+
+### [jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt)
+- **Stats:** 1,220 likes | 5,598,944 downloads
+- **Kind:** Hugging Face model | **Task:** n/a | **Created:** 2026-12-04
+- **Tags:** basalt, qwen4, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt
+
 
 ## LLMs
 

@@ -2265,6 +2265,7 @@
     "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
     "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash",
     "https://huggingface.co/jaredpalmer/kev-4b",
+    "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
     "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-russian",
     "https://huggingface.co/joshuaswarren/SelfForge-35B",
     "https://huggingface.co/kopper/RelayVSR",
@@ -4586,12 +4587,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Rust",
-      "title": "FortoGraphy/prism-download-manager",
-      "url": "https://github.com/FortoGraphy/prism-download-manager"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Models & Datasets",
       "title": "davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF",
       "url": "https://huggingface.co/davidondrej/DeepSeek-V4.1-Flash-1214-Cloudroom-GGUF"
@@ -4643,6 +4638,12 @@
       "subcat": "AI & Machine Learning",
       "title": "chengyi-ai/native-subtitle-quote-image",
       "url": "https://github.com/chengyi-ai/native-subtitle-quote-image"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Models & Datasets",
+      "title": "jesdga/Qwen4-35B-A3B-Basalt",
+      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt"
     }
   ]
 }
