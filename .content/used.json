@@ -2612,6 +2612,7 @@
     "https://lobste.rs/s/drwd4j/jepsen_particledb_1_1_4",
     "https://lobste.rs/s/dsbt5a/branches_branch_free_code",
     "https://lobste.rs/s/dsrruj/london_meetup",
+    "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel",
     "https://lobste.rs/s/dxvhd8/freenet_1_0",
     "https://lobste.rs/s/dxxvek/datetime_library_for_rust",
     "https://lobste.rs/s/dzvt0w/type_inference_all_constructs_next_15",
@@ -4565,6 +4566,7 @@
     "https://www.wsj.com/tech/meta-ordered-to-pay-942-million-to-address-harm-to-kids-from-social-media-8ba5aab7",
     "https://www.wsj.com/tech/steve-jobs-apple-next-cia-161b65f9?st=NWWds1&reflink=desktopwebshare_permalink",
     "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
     "https://www.youtube.com/watch?v=25x0UuSCKuU",
     "https://www.youtube.com/watch?v=5D7QPOIZ7gY",
     "https://www.youtube.com/watch?v=5Xhs11FMI0w",
@@ -4603,12 +4605,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-26",
-      "subcat": "Career & Craft",
-      "title": "The 'Prompt' Is Not a Skill  And We Need to Stop...",
-      "url": "https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18"
-    },
     {
       "date": "2026-12-26",
       "subcat": "Other Cool Projects",
@@ -4662,6 +4658,12 @@
       "subcat": "Lobsters Picks",
       "title": "Microsoft to bring native NVMe driver to Windows 11...",
       "url": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Python",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel"
     }
   ]
 }

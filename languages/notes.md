@@ -1710,6 +1710,16 @@ Top community posts, organized by programming language.
 - **Summary:** Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...
 - **Link:** https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m
 
+**Added 2026-12-27**
+
+### [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
+- **Source:** www.xlwings.org | **Posted:** 2026-12-18 | **By:** fzumstein
+- **Community:** 18 score, 1 comments on Lobsters
+- **Tags:** python, wasm
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel
+- **Link:** https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor
+
 
 ## SQL & Databases
 

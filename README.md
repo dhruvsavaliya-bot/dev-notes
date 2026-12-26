@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3275 entries and counting** · Last updated: 2026-12-26
+**3276 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 674 |
 | [Reading List](articles/reading-list.md) | 675 |
 | [Coding Tips](coding-tips/tips.md) | 676 |
-| [Language Notes](languages/notes.md) | 574 |
+| [Language Notes](languages/notes.md) | 575 |
 
 ## Latest additions
 
+- **2026-12-27** · *Python* — [It took me 13 years to build a successor to Excel VBA](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel)
 - **2026-12-26** · *Lobsters Picks* — [Microsoft to bring native NVMe driver to Windows 11...](https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver)
 - **2026-12-26** · *Other Cool Projects* — [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
 - **2026-12-26** · *Lobsters Picks* — [Freenet 1.0](https://lobste.rs/s/dxvhd8/freenet_1_0)
 - **2026-12-26** · *Lobsters Picks* — [A 17 year old macOS bug](https://lobste.rs/s/prxzq7/17_year_old_macos_bug)
-- **2026-12-26** · *AI & Machine Learning* — [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
 
 ## How it works
 
