@@ -1031,6 +1031,7 @@
     "https://github.com/Hisn00w/ASu-skills",
     "https://github.com/HolyArrs/HolyArrs",
     "https://github.com/Human-Agent-Society/reef",
+    "https://github.com/Hut-hzf/ung220z-tool",
     "https://github.com/IBM/mcp-context-forge",
     "https://github.com/INK-Q/agy-fast",
     "https://github.com/IPedrax/BIMCraft",
@@ -4602,12 +4603,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Research Papers",
-      "title": "FRESCO: Evaluating Authorization Freshness Across...",
-      "url": "http://arxiv.org/abs/2612.35541v1"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Hacker News Picks",
       "title": "Little Snitch 7 is available",
       "url": "https://news.ycombinator.com/item?id=50797207"
@@ -4659,6 +4654,12 @@
       "subcat": "Lobsters Picks",
       "title": "Freenet 1.0",
       "url": "https://lobste.rs/s/dxvhd8/freenet_1_0"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Other Cool Projects",
+      "title": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool"
     }
   ]
 }

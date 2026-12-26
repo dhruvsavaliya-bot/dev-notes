@@ -2107,6 +2107,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~26 stars/day since launch.
 - **Link:** https://github.com/BioVista-ai/free-face-recognition
 
+**Added 2026-12-26**
+
+### [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
+- **Stats:** 9,111 stars | 1,894 forks | 77 open issues
+- **Language:** Python | **Created:** 2026-11-15 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
+- **Growth:** averaging ~222 stars/day since launch.
+- **Link:** https://github.com/Hut-hzf/ung220z-tool
+
 
 ## Web & Frontend
 

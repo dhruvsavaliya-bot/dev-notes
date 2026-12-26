@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3273 entries and counting** · Last updated: 2026-12-26
+**3274 entries and counting** · Last updated: 2026-12-26
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 675 |
+| [Trending Projects](trending-projects/projects.md) | 676 |
 | [AI / LLM Notes](ai/notes.md) | 674 |
 | [Reading List](articles/reading-list.md) | 675 |
 | [Coding Tips](coding-tips/tips.md) | 675 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-26** · *Other Cool Projects* — [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
 - **2026-12-26** · *Lobsters Picks* — [Freenet 1.0](https://lobste.rs/s/dxvhd8/freenet_1_0)
 - **2026-12-26** · *Lobsters Picks* — [A 17 year old macOS bug](https://lobste.rs/s/prxzq7/17_year_old_macos_bug)
 - **2026-12-26** · *AI & Machine Learning* — [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
 - **2026-12-26** · *Lobsters Picks* — [Ruby 4.1.0 Released](https://lobste.rs/s/nzyzma/ruby_4_1_0_released)
-- **2026-12-26** · *Lobsters Picks* — [Executable PNGs for bare-metal Piet programs](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet)
 
 ## How it works
 
