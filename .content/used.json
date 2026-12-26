@@ -1495,6 +1495,7 @@
     "https://github.com/internet-court/internet-court-skill",
     "https://github.com/isaac-btw/AmericasLauncher",
     "https://github.com/isjiamu/gzh-design-skill",
+    "https://github.com/italianconcerto/roguelm",
     "https://github.com/ivankovic/omnidiff",
     "https://github.com/ja7ad/hydra",
     "https://github.com/jackwener/DSH-Android",
@@ -4000,6 +4001,7 @@
     "https://news.ycombinator.com/item?id=51039008",
     "https://news.ycombinator.com/item?id=51040075",
     "https://news.ycombinator.com/item?id=51048325",
+    "https://news.ycombinator.com/item?id=51051890",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4583,12 +4585,6 @@
   "recent": [
     {
       "date": "2026-12-25",
-      "subcat": "Other Cool Projects",
-      "title": "JunhaoChan0803/ExAbs-JEPA",
-      "url": "https://github.com/JunhaoChan0803/ExAbs-JEPA"
-    },
-    {
-      "date": "2026-12-25",
       "subcat": "Models & Datasets",
       "title": "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP...",
       "url": "https://huggingface.co/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
@@ -4640,6 +4636,12 @@
       "subcat": "Models & Datasets",
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Rogue  Edit open-weight language models...",
+      "url": "https://news.ycombinator.com/item?id=51051890"
     }
   ]
 }

@@ -2291,6 +2291,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51002896
 - **Link:** https://news.ycombinator.com/item?id=51002896
 
+**Added 2026-12-26**
+
+### [Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)
+- **Source:** github.com | **Posted:** 2026-12-25 | **By:** johnnysilicio
+- **Community:** 69 points, 9 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51051890
+- **Link:** https://github.com/italianconcerto/roguelm
+
 
 ## Productivity
 
