@@ -773,6 +773,7 @@
     "https://dev.to/varshithvhegde/i-built-a-notebook-for-sharing-notes-that-doesnt-ask-you-to-sign-up-first-2ldd",
     "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
     "https://dev.to/varshithvhegde/the-most-embarrassing-private-key-in-web-pki-history-f9b",
+    "https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1",
     "https://dev.to/wasp/after-5-years-wasp-10-is-coming-a-6-month-plan-for-our-full-stack-js-framework-4hlf",
     "https://dev.to/webdeveloperhyper/ai-avatar-v20-cursor-avatar-notification-avatar-voxel-avatar-4dd2",
     "https://dev.to/webdeveloperhyper/ai-avatar-v28-security-support-voxel-avatar-2i5i",
@@ -4608,12 +4609,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Research Papers",
-      "title": "Executed Feedback, Verified Fidelity, and Retained...",
-      "url": "http://arxiv.org/abs/2612.33732v2"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Lobsters Picks",
       "title": "Executable PNGs for bare-metal Piet programs",
       "url": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet"
@@ -4665,6 +4660,12 @@
       "subcat": "Research Papers",
       "title": "Recursive Self-Improvement of Agentic Systems for...",
       "url": "http://arxiv.org/abs/2612.40340v1"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Open Source",
+      "title": "A Maintainer's Advice on Contributing to Open Source...",
+      "url": "https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1"
     }
   ]
 }

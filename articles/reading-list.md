@@ -2624,6 +2624,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** Hoi hoi! 😸  Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉         🍲 Welcome to the OSS...
 - **Link:** https://dev.to/necoz/oss-potluck-party-winner-is-2i91
 
+**Added 2026-12-27**
+
+### [A Maintainer's Advice on Contributing to Open Source in 2026](https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1)
+- **Author:** Martin Šošić | **Published:** Nov 5 | **Read time:** 7 min
+- **Community:** 50 reactions, 14 comments -- a top post in #opensource
+- **Tags:** opensource, ai, github, programming
+- **Summary:** The ideal contributor   As an open-source maintainer, you imagine the ideal contributor as...
+- **Link:** https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1
+
 
 ## Performance
 
