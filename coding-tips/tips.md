@@ -693,6 +693,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/nzyzma/ruby_4_1_0_released
 - **Link:** https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/
 
+**Added 2026-12-26**
+
+### [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
+- **Source:** freenet.org | **Posted:** 2026-12-25 | **By:** justinpombrio
+- **Community:** 25 score, 9 comments on Lobsters
+- **Tags:** web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dxvhd8/freenet_1_0
+- **Link:** https://freenet.org/about/news/freenet-1-0/
+
 
 ## Show & Ask HN
 

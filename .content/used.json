@@ -874,6 +874,7 @@
     "https://frankwiles.com/posts/i-got-targeted/",
     "https://frantic.im/mirage/",
     "https://freedns.afraid.org/",
+    "https://freenet.org/about/news/freenet-1-0/",
     "https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432",
     "https://furifont.antfu.me/",
     "https://futhark-lang.org/blog/2026-10-14-defining-division.html",
@@ -2610,6 +2611,7 @@
     "https://lobste.rs/s/drwd4j/jepsen_particledb_1_1_4",
     "https://lobste.rs/s/dsbt5a/branches_branch_free_code",
     "https://lobste.rs/s/dsrruj/london_meetup",
+    "https://lobste.rs/s/dxvhd8/freenet_1_0",
     "https://lobste.rs/s/dxxvek/datetime_library_for_rust",
     "https://lobste.rs/s/dzvt0w/type_inference_all_constructs_next_15",
     "https://lobste.rs/s/e201eb/ubuntu_26_04_rust_sudo_is_not_compatible",
@@ -4600,12 +4602,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Models & Datasets",
-      "title": "jesdga/Qwen4-35B-A3B-Basalt",
-      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Research Papers",
       "title": "FRESCO: Evaluating Authorization Freshness Across...",
       "url": "http://arxiv.org/abs/2612.35541v1"
@@ -4657,6 +4653,12 @@
       "subcat": "Lobsters Picks",
       "title": "A 17 year old macOS bug",
       "url": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Lobsters Picks",
+      "title": "Freenet 1.0",
+      "url": "https://lobste.rs/s/dxvhd8/freenet_1_0"
     }
   ]
 }
