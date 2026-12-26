@@ -944,6 +944,7 @@
     "https://github.com/Belluxx/Aleph",
     "https://github.com/Belluxx/sharp-search",
     "https://github.com/BenMakesEverything/Pocket-Lab-Power-Supply",
+    "https://github.com/BioVista-ai/free-face-recognition",
     "https://github.com/BlackLabelHQ/SymphonyRecomp",
     "https://github.com/Blimp-Labs/claude-usage-bar",
     "https://github.com/BlueHeisenberg/SCSKiller",
@@ -4591,12 +4592,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Models & Datasets",
-      "title": "RecursiveSI/flint",
-      "url": "https://huggingface.co/RecursiveSI/flint"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Hacker News Picks",
       "title": "AI is now smarter than me",
       "url": "https://news.ycombinator.com/item?id=50699176"
@@ -4648,6 +4643,12 @@
       "subcat": "Career & Craft",
       "title": "The 'Prompt' Is Not a Skill  And We Need to Stop...",
       "url": "https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18"
+    },
+    {
+      "date": "2026-12-26",
+      "subcat": "Other Cool Projects",
+      "title": "BioVista-ai/free-face-recognition",
+      "url": "https://github.com/BioVista-ai/free-face-recognition"
     }
   ]
 }

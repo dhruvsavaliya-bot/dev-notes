@@ -2087,6 +2087,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~20 stars/day since launch.
 - **Link:** https://github.com/JunhaoChan0803/ExAbs-JEPA
 
+**Added 2026-12-26**
+
+### [BioVista-ai/free-face-recognition](https://github.com/BioVista-ai/free-face-recognition)
+- **Stats:** 590 stars | 461 forks | 0 open issues
+- **Language:** Python | **Created:** 2026-12-04 | **License:** None
+- **Topics:** none listed
+- **What it is:** face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition
+- **Growth:** averaging ~26 stars/day since launch.
+- **Link:** https://github.com/BioVista-ai/free-face-recognition
+
 
 ## Web & Frontend
 
