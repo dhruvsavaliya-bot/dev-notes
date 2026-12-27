@@ -824,6 +824,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50946994
 - **Link:** https://www.gr.inc/releases/relic
 
+**Added 2026-12-27**
+
+### [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
+- **Source:** royalsociety.org | **Posted:** 2026-12-05 | **By:** gnabgib
+- **Community:** 86 points, 6 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50778103
+- **Link:** https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/
+
 
 ## Java
 

@@ -3923,6 +3923,7 @@
     "https://news.ycombinator.com/item?id=50775540",
     "https://news.ycombinator.com/item?id=50776982",
     "https://news.ycombinator.com/item?id=50777765",
+    "https://news.ycombinator.com/item?id=50778103",
     "https://news.ycombinator.com/item?id=50780292",
     "https://news.ycombinator.com/item?id=50782864",
     "https://news.ycombinator.com/item?id=50784883",
@@ -4178,6 +4179,7 @@
     "https://robert.ocallahan.org/2026/09/goodbye-google.html",
     "https://romshark.github.io/ux-immediate-intent/",
     "https://root.cern.ch/cling",
+    "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
     "https://rshekhar.com/voyager/",
     "https://rtfeldman.com/fp-vs-c",
     "https://rtfeldman.com/roc-0.1.0",
@@ -4630,12 +4632,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "C++",
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://news.ycombinator.com/item?id=51066178"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Lobsters Picks",
       "title": "Linear scan register allocation in Datalog",
       "url": "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog"
@@ -4687,6 +4683,12 @@
       "subcat": "Hacker News Picks",
       "title": "Frontier AI arrives in laptop-sized open models...",
       "url": "https://news.ycombinator.com/item?id=51062875"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "PHP",
+      "title": "Royal Society Publishing Photography Competition...",
+      "url": "https://news.ycombinator.com/item?id=50778103"
     }
   ]
 }
