@@ -2423,6 +2423,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF
 
+**Added 2026-12-27**
+
+### [OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF)
+- **Stats:** 725 likes | 3,566,497 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-04
+- **Tags:** llama.cpp, gguf, qwen4, moe, heretic, uncensored
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
+
 
 ## LLMs
 

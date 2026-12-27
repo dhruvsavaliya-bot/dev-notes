@@ -2032,6 +2032,7 @@
     "https://huggingface.co/MiniMaxAI/MiniMax-Music3",
     "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated",
     "https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED",
+    "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
     "https://huggingface.co/Octen/Octen-WebGR-4B",
     "https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM",
     "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT",
@@ -4624,12 +4625,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Models & Datasets",
-      "title": "maurienne-ai/annas_archive_index_2026-02-08_parquet",
-      "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Hacker News Picks",
       "title": "Swarmholler: Search Anna's Archive and other book and...",
       "url": "https://news.ycombinator.com/item?id=50954980"
@@ -4681,6 +4676,12 @@
       "subcat": "Lobsters Picks",
       "title": "The CertiRocq Verified Compiler",
       "url": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Models & Datasets",
+      "title": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
     }
   ]
 }
