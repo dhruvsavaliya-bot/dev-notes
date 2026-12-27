@@ -218,6 +218,7 @@
     "http://arxiv.org/abs/2612.36543v1",
     "http://arxiv.org/abs/2612.37095v1",
     "http://arxiv.org/abs/2612.37432v1",
+    "http://arxiv.org/abs/2612.38506v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4627,12 +4628,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Other Cool Projects",
-      "title": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Models & Datasets",
       "title": "ideogram-ai/Ideogram-4.6-dev",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
@@ -4684,6 +4679,12 @@
       "subcat": "Lobsters Picks",
       "title": "Publishing Git repos with a static site generator",
       "url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Research Papers",
+      "title": "How Models Memorize vs. Generalize: Intervening via...",
+      "url": "http://arxiv.org/abs/2612.38506v1"
     }
   ]
 }

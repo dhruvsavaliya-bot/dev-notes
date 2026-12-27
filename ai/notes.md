@@ -1004,6 +1004,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.AI -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.40340v1
 
+**Added 2026-12-27**
+
+### [How Models Memorize vs. Generalize: Intervening via Features and Labels](http://arxiv.org/abs/2612.38506v1)
+- **Authors:** Rishi Singhal, Jung-Eun Kim
+- **Published:** 2026-12-23 | **Primary category:** cs.CL
+- **Categories:** cs.LG, cs.AI, cs.CL
+- **Abstract:** Although deep learning is widely adopted for its capability to fit training data effectively, it often memorizes outliers and/or mislabeled instances, a phenomenon known as label memorization. Despite this, there has been no clear distinction between memorization and generalization at the feature level, and how they interact with label memorization. Hence, in this paper, first, we precisely distinguish feature memorization from feature generalization and define the conditions under which they oc...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.38506v1
+
 
 ## Models & Datasets
 
