@@ -2405,6 +2405,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
 
+**Added 2026-12-27**
+
+### [inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1)
+- **Stats:** 51 likes | 439 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-24
+- **Tags:** transformers, safetensors, qwen3_5, image-text-to-text, merge, model-merging
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1
+
 
 ## LLMs
 

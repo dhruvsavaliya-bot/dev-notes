@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3284 entries and counting** · Last updated: 2026-12-27
+**3285 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 677 |
-| [AI / LLM Notes](ai/notes.md) | 677 |
+| [AI / LLM Notes](ai/notes.md) | 678 |
 | [Reading List](articles/reading-list.md) | 678 |
 | [Coding Tips](coding-tips/tips.md) | 676 |
 | [Language Notes](languages/notes.md) | 576 |
 
 ## Latest additions
 
+- **2026-12-27** · *Models & Datasets* — [inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1)
 - **2026-12-27** · *Lobsters Picks* — [Linear scan register allocation in Datalog](https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog)
 - **2026-12-27** · *C++* — [C/C++: Faster Than Light Compiler](https://news.ycombinator.com/item?id=51066178)
 - **2026-12-27** · *Models & Datasets* — [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)
 - **2026-12-27** · *Other Cool Projects* — [tiann/iDroid](https://github.com/tiann/iDroid)
-- **2026-12-27** · *Hacker News Picks* — [Swarmholler: Search Anna's Archive and other book and...](https://news.ycombinator.com/item?id=50954980)
 
 ## How it works
 

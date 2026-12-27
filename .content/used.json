@@ -2280,6 +2280,7 @@
     "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash",
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
     "https://huggingface.co/jaredpalmer/kev-4b",
     "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
     "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-russian",
@@ -4617,12 +4618,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-26",
-      "subcat": "Lobsters Picks",
-      "title": "Microsoft to bring native NVMe driver to Windows 11...",
-      "url": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver"
-    },
-    {
       "date": "2026-12-27",
       "subcat": "Python",
       "title": "It took me 13 years to build a successor to Excel VBA",
@@ -4675,6 +4670,12 @@
       "subcat": "Lobsters Picks",
       "title": "Linear scan register allocation in Datalog",
       "url": "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Models & Datasets",
+      "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
     }
   ]
 }
