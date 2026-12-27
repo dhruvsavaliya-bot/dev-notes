@@ -1155,6 +1155,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51062875
 - **Link:** https://epoch.ai/data-insights/laptop-open-models-eci-gap
 
+**Added 2026-12-27**
+
+### [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+- **Source:** www.lesswrong.com | **Posted:** 2026-12-26 | **By:** dguard
+- **Community:** 182 points, 42 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51066798
+- **Link:** https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
+
 
 ## Lobsters Picks
 

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3300 entries and counting** · Last updated: 2026-12-27
+**3301 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 678 |
 | [AI / LLM Notes](ai/notes.md) | 683 |
-| [Reading List](articles/reading-list.md) | 682 |
+| [Reading List](articles/reading-list.md) | 683 |
 | [Coding Tips](coding-tips/tips.md) | 678 |
 | [Language Notes](languages/notes.md) | 579 |
 
 ## Latest additions
 
+- **2026-12-27** · *Hacker News Picks* — [Is buffer overflow detection already clean in...](https://news.ycombinator.com/item?id=51066798)
 - **2026-12-27** · *Models & Datasets* — [Doxi-AI/NeoWorld-10K](https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K)
 - **2026-12-27** · *AI & Machine Learning* — [lexmount/moli](https://github.com/lexmount/moli)
 - **2026-12-27** · *Career & Craft* — [The Token Economy](https://dev.to/dannwaneri/the-token-economy-3cd9)
 - **2026-12-27** · *TypeScript* — [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)
-- **2026-12-27** · *Lobsters Picks* — [Asahi Linux Progress Report: Linux 7.4](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4)
 
 ## How it works
 
