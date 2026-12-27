@@ -2349,6 +2349,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51037202
 - **Link:** https://github.com/guilt/buse
 
+**Added 2026-12-28**
+
+### [Show HN: Native macOS Immich App](https://semblense.ricobeck.de)
+- **Source:** semblense.ricobeck.de | **Posted:** 2026-12-22 | **By:** ricobecks
+- **Community:** 94 points, 27 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51008514
+- **Link:** https://semblense.ricobeck.de
+
 
 ## Productivity
 
