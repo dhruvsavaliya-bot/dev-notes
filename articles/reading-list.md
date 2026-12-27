@@ -2504,6 +2504,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/hcx5ym/certirocq_verified_compiler
 - **Link:** https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/
 
+**Added 2026-12-27**
+
+### [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+- **Source:** asahilinux.org | **Posted:** 2026-12-27 | **By:** hugoarnal
+- **Community:** 25 score, 0 comments on Lobsters
+- **Tags:** linux, mac
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4
+- **Link:** https://asahilinux.org/2026/12/progress-report-7-4/
+
 
 ## Security
 

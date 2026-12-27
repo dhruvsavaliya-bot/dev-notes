@@ -326,6 +326,7 @@
     "https://arxiv.org/abs/2608.23691",
     "https://arxiv.org/abs/2609.18842",
     "https://arxiv.org/abs/2612.23814",
+    "https://asahilinux.org/2026/12/progress-report-7-4/",
     "https://asm-editor.specy.app/",
     "https://astral.sh/blog/tar-codec",
     "https://astral.sh/blog/ty-1.0",
@@ -2779,6 +2780,7 @@
     "https://lobste.rs/s/mp8yqt/protecting_against_cve_2026_98432",
     "https://lobste.rs/s/mpr6jg/end_anna_s_archive",
     "https://lobste.rs/s/mpytbn/one_hash_bloom_filters",
+    "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
     "https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling",
     "https://lobste.rs/s/n8reli/building_networking_switch_asic_chip",
     "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer",
@@ -4634,12 +4636,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Lobsters Picks",
-      "title": "jank is being renamed to ClojureNative",
-      "url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Models & Datasets",
       "title": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
       "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
@@ -4691,6 +4687,12 @@
       "subcat": "Research Papers",
       "title": "An EEG foundation model trained on 250,000 hours of...",
       "url": "http://arxiv.org/abs/2612.38557v1"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Lobsters Picks",
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"
     }
   ]
 }
