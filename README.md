@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3296 entries and counting** · Last updated: 2026-12-27
+**3297 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 682 |
 | [Reading List](articles/reading-list.md) | 682 |
 | [Coding Tips](coding-tips/tips.md) | 677 |
-| [Language Notes](languages/notes.md) | 578 |
+| [Language Notes](languages/notes.md) | 579 |
 
 ## Latest additions
 
+- **2026-12-27** · *TypeScript* — [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)
 - **2026-12-27** · *Lobsters Picks* — [Asahi Linux Progress Report: Linux 7.4](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4)
 - **2026-12-27** · *Research Papers* — [An EEG foundation model trained on 250,000 hours of...](http://arxiv.org/abs/2612.38557v1)
 - **2026-12-27** · *TypeScript* — [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 - **2026-12-27** · *PHP* — [Royal Society Publishing Photography Competition...](https://news.ycombinator.com/item?id=50778103)
-- **2026-12-27** · *Hacker News Picks* — [Frontier AI arrives in laptop-sized open models...](https://news.ycombinator.com/item?id=51062875)
 
 ## How it works
 

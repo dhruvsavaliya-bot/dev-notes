@@ -1242,6 +1242,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~331 stars/day since launch.
 - **Link:** https://github.com/twobirdsfly/Hentai-Park
 
+**Added 2026-12-27**
+
+### [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)
+- **Stats:** 5,795 stars | 289 forks | 1 open issues
+- **Language:** TypeScript | **Created:** 2026-08-14 | **License:** Apache-2.0
+- **Topics:** cordis-plugin, deepseek-harness, deepseek-harness-plugin, dsh-external, dsh-plugin, dsh-plugins
+- **What it is:** DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。
+- **Growth:** averaging ~42 stars/day since launch.
+- **Link:** https://github.com/bowenliang123/dsh-context
+
 
 ## C++
 

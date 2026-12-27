@@ -1331,6 +1331,7 @@
     "https://github.com/bjarneo/flux",
     "https://github.com/bjarneo/ku",
     "https://github.com/bojieli/ai-infra-book",
+    "https://github.com/bowenliang123/dsh-context",
     "https://github.com/boykopovar/AnyPS5",
     "https://github.com/bozhouDev/codex-orange-book",
     "https://github.com/brenpoly/CardboardXR",
@@ -4636,12 +4637,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Models & Datasets",
-      "title": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-      "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Lobsters Picks",
       "title": "The CertiRocq Verified Compiler",
       "url": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
@@ -4693,6 +4688,12 @@
       "subcat": "Lobsters Picks",
       "title": "Asahi Linux Progress Report: Linux 7.4",
       "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "TypeScript",
+      "title": "bowenliang123/dsh-context",
+      "url": "https://github.com/bowenliang123/dsh-context"
     }
   ]
 }
