@@ -1424,6 +1424,7 @@
     "https://github.com/elvarofficial/teardown",
     "https://github.com/elyosh/OpenTIE/",
     "https://github.com/elysia395/dsh-wallpaper-engine",
+    "https://github.com/emberian/swarmholler",
     "https://github.com/emmilco/us-tax-model",
     "https://github.com/enesozturk/dimensional-drawing",
     "https://github.com/erkamyaman/rust-anything",
@@ -3991,6 +3992,7 @@
     "https://news.ycombinator.com/item?id=50950472",
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
+    "https://news.ycombinator.com/item?id=50954980",
     "https://news.ycombinator.com/item?id=50962809",
     "https://news.ycombinator.com/item?id=50968353",
     "https://news.ycombinator.com/item?id=50972864",
@@ -4610,12 +4612,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Lobsters Picks",
-      "title": "Ruby 4.1.0 Released",
-      "url": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "AI & Machine Learning",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
@@ -4667,6 +4663,12 @@
       "subcat": "Models & Datasets",
       "title": "maurienne-ai/annas_archive_index_2026-02-08_parquet",
       "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Hacker News Picks",
+      "title": "Swarmholler: Search Anna's Archive and other book and...",
+      "url": "https://news.ycombinator.com/item?id=50954980"
     }
   ]
 }

@@ -1137,6 +1137,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50797207
 - **Link:** https://www.obdev.at/products/littlesnitch/index.html
 
+**Added 2026-12-27**
+
+### [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler)
+- **Source:** github.com | **Posted:** 2026-12-18 | **By:** rendx
+- **Community:** 369 points, 29 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50954980
+- **Link:** https://github.com/emberian/swarmholler
+
 
 ## Lobsters Picks
 
