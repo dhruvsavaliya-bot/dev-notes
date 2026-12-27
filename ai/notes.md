@@ -2387,6 +2387,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt
 
+**Added 2026-12-27**
+
+### [maurienne-ai/annas_archive_index_2026-02-08_parquet](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet)
+- **Stats:** 357 likes | 30,471 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-21
+- **Tags:** bibliography, digital-preservation, metadata, digital-humanities
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet
+
 
 ## LLMs
 

@@ -2202,6 +2202,7 @@
     "https://huggingface.co/datasets/m-a-p/Matrix",
     "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
     "https://huggingface.co/datasets/markov-ai/computer-use-large",
+    "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet",
     "https://huggingface.co/datasets/melissapan/harnesstax",
     "https://huggingface.co/datasets/meta-math/MetaMathQA",
     "https://huggingface.co/datasets/mithulaartigala/reasoning-corpus-4K-5M-v1",
@@ -4610,12 +4611,6 @@
     {
       "date": "2026-12-26",
       "subcat": "Lobsters Picks",
-      "title": "Executable PNGs for bare-metal Piet programs",
-      "url": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet"
-    },
-    {
-      "date": "2026-12-26",
-      "subcat": "Lobsters Picks",
       "title": "Ruby 4.1.0 Released",
       "url": "https://lobste.rs/s/nzyzma/ruby_4_1_0_released"
     },
@@ -4666,6 +4661,12 @@
       "subcat": "Open Source",
       "title": "A Maintainer's Advice on Contributing to Open Source...",
       "url": "https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Models & Datasets",
+      "title": "maurienne-ai/annas_archive_index_2026-02-08_parquet",
+      "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet"
     }
   ]
 }
