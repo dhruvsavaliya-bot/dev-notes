@@ -2681,6 +2681,7 @@
     "https://lobste.rs/s/haq46t/squalk_old_school_forum_engine_built_on",
     "https://lobste.rs/s/hccdqa/shipping_jpeg_xl_chrome",
     "https://lobste.rs/s/hcofqi/probabilistic_data_structures_go_part_2",
+    "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler",
     "https://lobste.rs/s/hd72yt/software_is_slow_because_bad_design_not",
     "https://lobste.rs/s/hge0sd/browser_tabs_as_container_runtime",
     "https://lobste.rs/s/hgicaq/please_implement_quorum_database",
@@ -4615,17 +4616,12 @@
     "https://ziglang.org/devlog/2026/#2026-08-27",
     "https://ziglang.org/devlog/2026/#2026-10-24",
     "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21",
+    "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
     "https://zoey-on-github.github.io/blog/macgcc.html",
     "https://zserge.com/posts/worst-htmx-ever/",
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-27",
-      "subcat": "Open Source",
-      "title": "A Maintainer's Advice on Contributing to Open Source...",
-      "url": "https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1"
-    },
     {
       "date": "2026-12-27",
       "subcat": "Models & Datasets",
@@ -4679,6 +4675,12 @@
       "subcat": "Models & Datasets",
       "title": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
       "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Lobsters Picks",
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
     }
   ]
 }

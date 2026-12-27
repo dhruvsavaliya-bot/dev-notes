@@ -2485,6 +2485,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative
 - **Link:** https://jank-lang.org/blog/2026-12-11-clojurenative/
 
+**Added 2026-12-27**
+
+### [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)
+- **Source:** zoep.github.io | **Posted:** 2026-12-07 | **By:** joomy
+- **Community:** 17 score, 2 comments on Lobsters
+- **Tags:** compilers, formalmethods
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/hcx5ym/certirocq_verified_compiler
+- **Link:** https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/
+
 
 ## Security
 
