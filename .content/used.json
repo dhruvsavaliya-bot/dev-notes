@@ -2385,6 +2385,7 @@
     "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
     "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855858",
     "https://jank-lang.org/",
+    "https://jank-lang.org/blog/2026-12-11-clojurenative/",
     "https://janlukas.blog/posts/ai-self-hosting",
     "https://japan.kfc.co.jp/news_release/8208",
     "https://japannews.yomiuri.co.jp/science-nature/science/20260908-347742/",
@@ -2610,6 +2611,7 @@
     "https://lobste.rs/s/ddtqtn/nist_elliptic_curves_seeds_bounty_has",
     "https://lobste.rs/s/de02yg/sarasa_gothic_mono",
     "https://lobste.rs/s/dfieqa/bringing_uv_ty_together",
+    "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
     "https://lobste.rs/s/dgvb5g/what_is_w2rt6byl5nf1opmc_com",
     "https://lobste.rs/s/dldhpw/rust_s_derive_often_implies_inline",
     "https://lobste.rs/s/dm2el7/t_973_by_p01",
@@ -4619,12 +4621,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Python",
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "url": "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Research Papers",
       "title": "Recursive Self-Improvement of Agentic Systems for...",
       "url": "http://arxiv.org/abs/2612.40340v1"
@@ -4676,6 +4672,12 @@
       "subcat": "Models & Datasets",
       "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Lobsters Picks",
+      "title": "jank is being renamed to ClojureNative",
+      "url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"
     }
   ]
 }

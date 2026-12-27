@@ -2475,6 +2475,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog
 - **Link:** https://bernsteinbear.com/blog/lsra-datalog/
 
+**Added 2026-12-27**
+
+### [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+- **Source:** jank-lang.org | **Posted:** 2026-12-11 | **By:** jeaye
+- **Community:** 157 score, 23 comments on Lobsters
+- **Tags:** c++, clojure, compilers, lisp, plt
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative
+- **Link:** https://jank-lang.org/blog/2026-12-11-clojurenative/
+
 
 ## Security
 
