@@ -2533,6 +2533,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans
 - **Link:** https://sic.pm/about/purpose/
 
+**Added 2026-12-28**
+
+### [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
+- **Source:** eprint.iacr.org | **Posted:** 2026-12-27 | **By:** ahobson
+- **Community:** 16 score, 4 comments on Lobsters
+- **Tags:** cryptography
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512
+- **Link:** https://eprint.iacr.org/2026/3595
+
 
 ## Security
 
