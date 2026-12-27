@@ -1274,6 +1274,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/LeoKemp223/embed-ai-tool
 
+**Added 2026-12-28**
+
+### [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)
+- **Stats:** 4,152 stars | 486 forks | 49 open issues
+- **Language:** TypeScript | **Created:** 2026-12-09 | **License:** AGPL-3.0
+- **Topics:** 2d-animation, agent-skills, ai-agent, anime, arkit, avatar
+- **What it is:** LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
+- **Growth:** averaging ~218 stars/day since launch.
+- **Link:** https://github.com/Misakago/langcore-live2d-studio
+
 
 ## Other Cool Projects
 

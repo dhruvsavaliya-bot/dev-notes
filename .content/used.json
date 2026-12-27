@@ -1114,6 +1114,7 @@
     "https://github.com/MiniMax-AI/MFlashKV",
     "https://github.com/MiniMax-AI/MiniMax-H3",
     "https://github.com/Minireel/HGhub",
+    "https://github.com/Misakago/langcore-live2d-studio",
     "https://github.com/Miuzarte/ScrcpyForAndroid",
     "https://github.com/MoonshotAI/Kimi-K3",
     "https://github.com/MorpheApp/PotHelper",
@@ -4647,12 +4648,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Lobsters Picks",
-      "title": "Asahi Linux Progress Report: Linux 7.4",
-      "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "TypeScript",
       "title": "bowenliang123/dsh-context",
       "url": "https://github.com/bowenliang123/dsh-context"
@@ -4704,6 +4699,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: BUSE  Block Devices in Userspace",
       "url": "https://news.ycombinator.com/item?id=51037202"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "AI & Machine Learning",
+      "title": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
     }
   ]
 }
