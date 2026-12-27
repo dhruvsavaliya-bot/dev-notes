@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3298 entries and counting** · Last updated: 2026-12-27
+**3299 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 677 |
+| [Trending Projects](trending-projects/projects.md) | 678 |
 | [AI / LLM Notes](ai/notes.md) | 682 |
 | [Reading List](articles/reading-list.md) | 682 |
 | [Coding Tips](coding-tips/tips.md) | 678 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-27** · *AI & Machine Learning* — [lexmount/moli](https://github.com/lexmount/moli)
 - **2026-12-27** · *Career & Craft* — [The Token Economy](https://dev.to/dannwaneri/the-token-economy-3cd9)
 - **2026-12-27** · *TypeScript* — [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)
 - **2026-12-27** · *Lobsters Picks* — [Asahi Linux Progress Report: Linux 7.4](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4)
 - **2026-12-27** · *Research Papers* — [An EEG foundation model trained on 250,000 hours of...](http://arxiv.org/abs/2612.38557v1)
-- **2026-12-27** · *TypeScript* — [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
 ## How it works
 

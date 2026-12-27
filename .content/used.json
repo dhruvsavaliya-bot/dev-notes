@@ -1578,6 +1578,7 @@
     "https://github.com/lennney/stop-that-shit",
     "https://github.com/lerdb/HotDownloader",
     "https://github.com/lesnolie/Tigris",
+    "https://github.com/lexmount/moli",
     "https://github.com/lgse/strata",
     "https://github.com/lhlGitHub/threejs-architecture-effects",
     "https://github.com/liangmianya/dsh-synapse",
@@ -4638,12 +4639,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Models & Datasets",
-      "title": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
-      "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Lobsters Picks",
       "title": "Publishing Git repos with a static site generator",
       "url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
@@ -4695,6 +4690,12 @@
       "subcat": "Career & Craft",
       "title": "The Token Economy",
       "url": "https://dev.to/dannwaneri/the-token-economy-3cd9"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "AI & Machine Learning",
+      "title": "lexmount/moli",
+      "url": "https://github.com/lexmount/moli"
     }
   ]
 }

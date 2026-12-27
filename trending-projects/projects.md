@@ -1254,6 +1254,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~544 stars/day since launch.
 - **Link:** https://github.com/ACE-Music/ACE-Music-V1-Flash
 
+**Added 2026-12-27**
+
+### [lexmount/moli](https://github.com/lexmount/moli)
+- **Stats:** 25,622 stars | 772 forks | 1,413 open issues
+- **Language:** Rust | **Created:** 2026-08-10 | **License:** Apache-2.0
+- **Topics:** ai-agents, ai-tools, browser, browser-automation, cloud-browser, headless
+- **What it is:** Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
+- **Growth:** averaging ~184 stars/day since launch.
+- **Link:** https://github.com/lexmount/moli
+
 
 ## Other Cool Projects
 
