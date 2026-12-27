@@ -2414,6 +2414,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1
 
+**Added 2026-12-27**
+
+### [nokeepai/Qwen4-35B-A3B-Unbound-GGUF](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF)
+- **Stats:** 891 likes | 3,775,066 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-05
+- **Tags:** gguf, qwen4, qwen4_moe, moe, unbound, uncensored
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF
+
 
 ## LLMs
 
