@@ -683,6 +683,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography
 - **Link:** https://go.dev/blog/go-256ecc-pqc
 
+**Added 2026-12-28**
+
+### [linguo2625469/workbuddy2api-panel](https://github.com/linguo2625469/workbuddy2api-panel)
+- **Stats:** 5,244 stars | 1,846 forks | 17 open issues
+- **Language:** Go | **Created:** 2026-09-12 | **License:** MIT
+- **Topics:** admin-panel, codebuddy, gateway, golang, openai-api, reverse-proxy
+- **What it is:** 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
+- **Growth:** averaging ~49 stars/day since launch.
+- **Link:** https://github.com/linguo2625469/workbuddy2api-panel
+
 
 ## PHP
 

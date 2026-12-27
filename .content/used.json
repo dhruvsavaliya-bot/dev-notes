@@ -1585,6 +1585,7 @@
     "https://github.com/liangxiegame/QFramework",
     "https://github.com/libracoder/kiri",
     "https://github.com/ling-stack-org/ling-stack",
+    "https://github.com/linguo2625469/workbuddy2api-panel",
     "https://github.com/lingyired/status-trio",
     "https://github.com/lllucccian/Deekseep",
     "https://github.com/lnkiai/m3e-canvas",
@@ -4642,12 +4643,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Hacker News Picks",
-      "title": "Frontier AI arrives in laptop-sized open models...",
-      "url": "https://news.ycombinator.com/item?id=51062875"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "PHP",
       "title": "Royal Society Publishing Photography Competition...",
       "url": "https://news.ycombinator.com/item?id=50778103"
@@ -4699,6 +4694,12 @@
       "subcat": "Hacker News Picks",
       "title": "Is buffer overflow detection already clean in...",
       "url": "https://news.ycombinator.com/item?id=51066798"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Go",
+      "title": "linguo2625469/workbuddy2api-panel",
+      "url": "https://github.com/linguo2625469/workbuddy2api-panel"
     }
   ]
 }
