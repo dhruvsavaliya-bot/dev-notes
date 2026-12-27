@@ -2465,6 +2465,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/prxzq7/17_year_old_macos_bug
 - **Link:** https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
 
+**Added 2026-12-27**
+
+### [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
+- **Source:** bernsteinbear.com | **Posted:** 2026-12-19 | **By:** russel
+- **Community:** 16 score, 1 comments on Lobsters
+- **Tags:** compilers, logiclangs
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog
+- **Link:** https://bernsteinbear.com/blog/lsra-datalog/
+
 
 ## Security
 
