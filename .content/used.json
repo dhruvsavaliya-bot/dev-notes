@@ -272,6 +272,7 @@
     "https://alangrow.com/blog/a-decade-of-kill-bugs",
     "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
     "https://alexsci.com/blog/uuidv7-is-weird/",
+    "https://alexwlchan.net/2026/static-git/",
     "https://aleyan.com/projects/python-iceberg/",
     "https://alichraghi.github.io/blog/how-not-to-build-a-music-player",
     "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/",
@@ -2471,6 +2472,7 @@
     "https://lobste.rs/s/0rmq2f/link_previews_you",
     "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific",
     "https://lobste.rs/s/0yxkvs/postgres_19_is_late_it_s_ai_s_fault",
+    "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
     "https://lobste.rs/s/1dj9w1/actual_curl_rewrites_rust",
     "https://lobste.rs/s/1djqez/freebsd_15_2",
     "https://lobste.rs/s/1h5kuj/pharo_14_released",
@@ -4625,12 +4627,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Hacker News Picks",
-      "title": "Swarmholler: Search Anna's Archive and other book and...",
-      "url": "https://news.ycombinator.com/item?id=50954980"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Other Cool Projects",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid"
@@ -4682,6 +4678,12 @@
       "subcat": "Models & Datasets",
       "title": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
       "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Lobsters Picks",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
     }
   ]
 }

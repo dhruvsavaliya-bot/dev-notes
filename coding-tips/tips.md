@@ -713,6 +713,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver
 - **Link:** https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders
 
+**Added 2026-12-27**
+
+### [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
+- **Source:** alexwlchan.net | **Posted:** 2026-12-26 | **By:** hugoarnal
+- **Community:** 64 score, 10 comments on Lobsters
+- **Tags:** vcs
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site
+- **Link:** https://alexwlchan.net/2026/static-git/
+
 
 ## Show & Ask HN
 
