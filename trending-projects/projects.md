@@ -1264,6 +1264,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~184 stars/day since launch.
 - **Link:** https://github.com/lexmount/moli
 
+**Added 2026-12-28**
+
+### [LeoKemp223/embed-ai-tool](https://github.com/LeoKemp223/embed-ai-tool)
+- **Stats:** 1,138 stars | 194 forks | 3 open issues
+- **Language:** Python | **Created:** 2026-04-17 | **License:** None
+- **Topics:** aicoding, debug, embedded, embeded-systems, gdb, iar
+- **What it is:** 面向 AI 编程助手的嵌入式开发技能集，为大模型提供 MCU 固件开发全流程能力。涵盖多工具链构建（Keil / IAR / CMake / PlatformIO）、烧录、GDB 调试、串口监视、Modbus / CAN / VISA 协议调试、外设驱动适配及流水线编排，支持 Linux、macOS、Windows 三平台。
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/LeoKemp223/embed-ai-tool
+
 
 ## Other Cool Projects
 

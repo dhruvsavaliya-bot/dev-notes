@@ -1076,6 +1076,7 @@
     "https://github.com/LaoFeng-mouse/flyingmouse-format",
     "https://github.com/Lee-xeo/Claude-Cage",
     "https://github.com/LegadoTeam/legado",
+    "https://github.com/LeoKemp223/embed-ai-tool",
     "https://github.com/Leonxlnx/tastecode",
     "https://github.com/Leonxlnx/unlazy",
     "https://github.com/Lertaro/Lertaro",
@@ -4643,12 +4644,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "PHP",
-      "title": "Royal Society Publishing Photography Competition...",
-      "url": "https://news.ycombinator.com/item?id=50778103"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "TypeScript",
       "title": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park"
@@ -4700,6 +4695,12 @@
       "subcat": "Go",
       "title": "linguo2625469/workbuddy2api-panel",
       "url": "https://github.com/linguo2625469/workbuddy2api-panel"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "AI & Machine Learning",
+      "title": "LeoKemp223/embed-ai-tool",
+      "url": "https://github.com/LeoKemp223/embed-ai-tool"
     }
   ]
 }
