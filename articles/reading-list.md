@@ -1146,6 +1146,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50954980
 - **Link:** https://github.com/emberian/swarmholler
 
+**Added 2026-12-27**
+
+### [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+- **Source:** epoch.ai | **Posted:** 2026-12-26 | **By:** ksec
+- **Community:** 1021 points, 400 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51062875
+- **Link:** https://epoch.ai/data-insights/laptop-open-models-eci-gap
+
 
 ## Lobsters Picks
 
