@@ -2104,6 +2104,7 @@
     "https://huggingface.co/datasets/CodeDevX/Vibe-Coding-Instruct",
     "https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces",
     "https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus",
+    "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K",
     "https://huggingface.co/datasets/Dyfcalid/CAS-600K",
     "https://huggingface.co/datasets/Einsia/RoboUniverse-10K",
     "https://huggingface.co/datasets/FineEnvs/SmolDataEnvs",
@@ -4639,12 +4640,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Lobsters Picks",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Research Papers",
       "title": "How Models Memorize vs. Generalize: Intervening via...",
       "url": "http://arxiv.org/abs/2612.38506v1"
@@ -4696,6 +4691,12 @@
       "subcat": "AI & Machine Learning",
       "title": "lexmount/moli",
       "url": "https://github.com/lexmount/moli"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Models & Datasets",
+      "title": "Doxi-AI/NeoWorld-10K",
+      "url": "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K"
     }
   ]
 }
