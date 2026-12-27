@@ -693,6 +693,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~49 stars/day since launch.
 - **Link:** https://github.com/linguo2625469/workbuddy2api-panel
 
+**Added 2026-12-28**
+
+### [Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.](https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82)
+- **Author:** Art light | **Published:** Feb 7 | **Read time:** 5 min
+- **Community:** 122 reactions, 34 comments -- a top post in #go
+- **Tags:** go, rust, aws, cloud
+- **Summary:** For years, my cloud architecture felt… reasonable.   Go services AWS infrastructure Containers...
+- **Link:** https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82
+
 
 ## PHP
 

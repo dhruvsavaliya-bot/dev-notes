@@ -505,6 +505,7 @@
     "https://desktopdocs.com/?v=2025",
     "https://dev.java/learn/jvm/tool/garbage-collection/g1gc-overview/",
     "https://dev.to/aavelabs/building-a-production-grade-ai-web-app-in-2026-architecture-trade-offs-and-hard-won-lessons-4llg",
+    "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82",
     "https://dev.to/aavelabs/why-most-c-developers-still-misunderstand-memory-even-after-years-of-coding-5hg4",
     "https://dev.to/adamthedeveloper/dont-be-a-proxy-between-me-and-your-ai-mcn",
     "https://dev.to/adamthedeveloper/go-vs-java-the-minimalist-vs-the-enterprise-veteran-1gg3",
@@ -4654,12 +4655,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-27",
-      "subcat": "Hacker News Picks",
-      "title": "Is buffer overflow detection already clean in...",
-      "url": "https://news.ycombinator.com/item?id=51066798"
-    },
-    {
       "date": "2026-12-28",
       "subcat": "Go",
       "title": "linguo2625469/workbuddy2api-panel",
@@ -4712,6 +4707,12 @@
       "subcat": "Lobsters Picks",
       "title": "New Collision Attacks on SHA-512",
       "url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Go",
+      "title": "Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.",
+      "url": "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82"
     }
   ]
 }
