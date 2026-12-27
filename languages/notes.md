@@ -1370,6 +1370,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~80 stars/day since launch.
 - **Link:** https://github.com/apex-compute/ANR
 
+**Added 2026-12-27**
+
+### [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
+- **Source:** rysana.com | **Posted:** 2026-12-26 | **By:** magoghm
+- **Community:** 136 points, 122 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51066178
+- **Link:** https://rysana.com/ftlc
+
 
 ## Elixir
 

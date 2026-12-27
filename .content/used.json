@@ -4027,6 +4027,7 @@
     "https://news.ycombinator.com/item?id=51040075",
     "https://news.ycombinator.com/item?id=51048325",
     "https://news.ycombinator.com/item?id=51051890",
+    "https://news.ycombinator.com/item?id=51066178",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4171,6 +4172,7 @@
     "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
     "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
     "https://rust.facepunch.com/news/skin-deep#RustEngine",
+    "https://rysana.com/ftlc",
     "https://sable.moe/en/blog/link-previews-and-you/",
     "https://sael.net/flatpack/",
     "https://safe-c-project.github.io/",
@@ -4614,12 +4616,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "Lobsters Picks",
-      "title": "Freenet 1.0",
-      "url": "https://lobste.rs/s/dxvhd8/freenet_1_0"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Other Cool Projects",
       "title": "Hut-hzf/ung220z-tool",
       "url": "https://github.com/Hut-hzf/ung220z-tool"
@@ -4671,6 +4667,12 @@
       "subcat": "Models & Datasets",
       "title": "ideogram-ai/Ideogram-4.6-dev",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "C++",
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://news.ycombinator.com/item?id=51066178"
     }
   ]
 }
