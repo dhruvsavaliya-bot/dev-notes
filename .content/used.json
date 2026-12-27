@@ -219,6 +219,7 @@
     "http://arxiv.org/abs/2612.37095v1",
     "http://arxiv.org/abs/2612.37432v1",
     "http://arxiv.org/abs/2612.38506v1",
+    "http://arxiv.org/abs/2612.38557v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4633,12 +4634,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Models & Datasets",
-      "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
-      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Lobsters Picks",
       "title": "jank is being renamed to ClojureNative",
       "url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"
@@ -4690,6 +4685,12 @@
       "subcat": "TypeScript",
       "title": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Research Papers",
+      "title": "An EEG foundation model trained on 250,000 hours of...",
+      "url": "http://arxiv.org/abs/2612.38557v1"
     }
   ]
 }

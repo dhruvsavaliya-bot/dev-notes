@@ -1014,6 +1014,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.38506v1
 
+**Added 2026-12-27**
+
+### [An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center](http://arxiv.org/abs/2612.38557v1)
+- **Authors:** Maximilian Kalcher, Mario Tachikawa, Murezi Capaul, Kristina Koenig et al.
+- **Published:** 2026-12-23 | **Primary category:** cs.LG
+- **Categories:** cs.LG, q-bio.NC
+- **Abstract:** Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts. Foundation models could ease this burden by learning one representation reusable across many clinical tasks. Existing models, however, are limited in pretraining scale, rely on EEG-specific architectures and are often evaluated on data seen in pretraining. We pretrained a generic hierarchical vision transformer (EPI-250K), without...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.38557v1
+
 
 ## Models & Datasets
 

@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3294 entries and counting** · Last updated: 2026-12-27
+**3295 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 677 |
-| [AI / LLM Notes](ai/notes.md) | 681 |
+| [AI / LLM Notes](ai/notes.md) | 682 |
 | [Reading List](articles/reading-list.md) | 681 |
 | [Coding Tips](coding-tips/tips.md) | 677 |
 | [Language Notes](languages/notes.md) | 578 |
 
 ## Latest additions
 
+- **2026-12-27** · *Research Papers* — [An EEG foundation model trained on 250,000 hours of...](http://arxiv.org/abs/2612.38557v1)
 - **2026-12-27** · *TypeScript* — [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 - **2026-12-27** · *PHP* — [Royal Society Publishing Photography Competition...](https://news.ycombinator.com/item?id=50778103)
 - **2026-12-27** · *Hacker News Picks* — [Frontier AI arrives in laptop-sized open models...](https://news.ycombinator.com/item?id=51062875)
 - **2026-12-27** · *Research Papers* — [How Models Memorize vs. Generalize: Intervening via...](http://arxiv.org/abs/2612.38506v1)
-- **2026-12-27** · *Lobsters Picks* — [Publishing Git repos with a static site generator](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site)
 
 ## How it works
 
