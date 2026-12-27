@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3293 entries and counting** · Last updated: 2026-12-27
+**3294 entries and counting** · Last updated: 2026-12-27
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 681 |
 | [Reading List](articles/reading-list.md) | 681 |
 | [Coding Tips](coding-tips/tips.md) | 677 |
-| [Language Notes](languages/notes.md) | 577 |
+| [Language Notes](languages/notes.md) | 578 |
 
 ## Latest additions
 
+- **2026-12-27** · *TypeScript* — [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 - **2026-12-27** · *PHP* — [Royal Society Publishing Photography Competition...](https://news.ycombinator.com/item?id=50778103)
 - **2026-12-27** · *Hacker News Picks* — [Frontier AI arrives in laptop-sized open models...](https://news.ycombinator.com/item?id=51062875)
 - **2026-12-27** · *Research Papers* — [How Models Memorize vs. Generalize: Intervening via...](http://arxiv.org/abs/2612.38506v1)
 - **2026-12-27** · *Lobsters Picks* — [Publishing Git repos with a static site generator](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site)
-- **2026-12-27** · *Models & Datasets* — [OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF)
 
 ## How it works
 

@@ -1846,6 +1846,7 @@
     "https://github.com/trustno1-coder/VIctory-NVIDIA",
     "https://github.com/trycompai/crm",
     "https://github.com/trypostit/trypost",
+    "https://github.com/twobirdsfly/Hentai-Park",
     "https://github.com/tylertms/Stela",
     "https://github.com/typesafe-ai/skills",
     "https://github.com/tyr0nsur/Darner",
@@ -4632,12 +4633,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Lobsters Picks",
-      "title": "Linear scan register allocation in Datalog",
-      "url": "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Models & Datasets",
       "title": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
       "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1"
@@ -4689,6 +4684,12 @@
       "subcat": "PHP",
       "title": "Royal Society Publishing Photography Competition...",
       "url": "https://news.ycombinator.com/item?id=50778103"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "TypeScript",
+      "title": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
     }
   ]
 }

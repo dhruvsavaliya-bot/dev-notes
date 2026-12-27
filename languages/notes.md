@@ -1232,6 +1232,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~23 stars/day since launch.
 - **Link:** https://github.com/doop-design/doop
 
+**Added 2026-12-27**
+
+### [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+- **Stats:** 25,533 stars | 2,455 forks | 50 open issues
+- **Language:** TypeScript | **Created:** 2026-10-11 | **License:** AGPL-3.0
+- **Topics:** none listed
+- **What it is:** 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+- **Growth:** averaging ~331 stars/day since launch.
+- **Link:** https://github.com/twobirdsfly/Hentai-Park
+
 
 ## C++
 
