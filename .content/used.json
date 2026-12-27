@@ -1293,6 +1293,7 @@
     "https://github.com/anomalyco/hex",
     "https://github.com/anomalyco/opencode-rune",
     "https://github.com/anomalyco/rune",
+    "https://github.com/anshpay/simbox",
     "https://github.com/anteloc/ldraw-nova",
     "https://github.com/anthropics/commerce-agents",
     "https://github.com/anthropics/jacobian-lens",
@@ -4652,12 +4653,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "AI & Machine Learning",
-      "title": "lexmount/moli",
-      "url": "https://github.com/lexmount/moli"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Models & Datasets",
       "title": "Doxi-AI/NeoWorld-10K",
       "url": "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K"
@@ -4709,6 +4704,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Native macOS Immich App",
       "url": "https://news.ycombinator.com/item?id=51008514"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Web & Frontend",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox"
     }
   ]
 }

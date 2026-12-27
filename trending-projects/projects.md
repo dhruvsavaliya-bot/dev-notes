@@ -2500,6 +2500,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1,103 stars/day since launch.
 - **Link:** https://github.com/21ar/open-ui
 
+**Added 2026-12-28**
+
+### [anshpay/simbox](https://github.com/anshpay/simbox)
+- **Stats:** 3,799 stars | 344 forks | 10 open issues
+- **Language:** Python | **Created:** 2026-12-08 | **License:** MIT
+- **Topics:** apple, devtools, ios-simulator, kvm, linux, macos
+- **What it is:** Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
+- **Growth:** averaging ~189 stars/day since launch.
+- **Link:** https://github.com/anshpay/simbox
+
 
 ## Developer Tools
 
