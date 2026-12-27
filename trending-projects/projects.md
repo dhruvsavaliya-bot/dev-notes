@@ -2117,6 +2117,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~222 stars/day since launch.
 - **Link:** https://github.com/Hut-hzf/ung220z-tool
 
+**Added 2026-12-27**
+
+### [tiann/iDroid](https://github.com/tiann/iDroid)
+- **Stats:** 21,577 stars | 2,410 forks | 575 open issues
+- **Language:** C++ | **Created:** 2026-12-09 | **License:** GPL-3.0
+- **Topics:** android, homeview, ios, ios-on-android, ipados, macos
+- **What it is:** Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- **Growth:** averaging ~1,198 stars/day since launch.
+- **Link:** https://github.com/tiann/iDroid
+
 
 ## Web & Frontend
 

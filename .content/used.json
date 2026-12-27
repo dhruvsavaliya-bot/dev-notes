@@ -1830,6 +1830,7 @@
     "https://github.com/thebuggeddev/anatomy",
     "https://github.com/theconsensuslabs/noalloc",
     "https://github.com/thiagoaureliomartins-programador/chief-architect-premier",
+    "https://github.com/tiann/iDroid",
     "https://github.com/tim-today/tim-agent",
     "https://github.com/tldev/dorso",
     "https://github.com/tobi/walgit",
@@ -4612,12 +4613,6 @@
   "recent": [
     {
       "date": "2026-12-26",
-      "subcat": "AI & Machine Learning",
-      "title": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "date": "2026-12-26",
       "subcat": "Lobsters Picks",
       "title": "A 17 year old macOS bug",
       "url": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug"
@@ -4669,6 +4664,12 @@
       "subcat": "Hacker News Picks",
       "title": "Swarmholler: Search Anna's Archive and other book and...",
       "url": "https://news.ycombinator.com/item?id=50954980"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Other Cool Projects",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid"
     }
   ]
 }
