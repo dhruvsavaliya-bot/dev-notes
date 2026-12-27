@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3304 entries and counting** · Last updated: 2026-12-28
+**3305 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 679 |
 | [AI / LLM Notes](ai/notes.md) | 683 |
 | [Reading List](articles/reading-list.md) | 683 |
-| [Coding Tips](coding-tips/tips.md) | 678 |
+| [Coding Tips](coding-tips/tips.md) | 679 |
 | [Language Notes](languages/notes.md) | 581 |
 
 ## Latest additions
 
+- **2026-12-28** · *Show & Ask HN* — [Show HN: BUSE  Block Devices in Userspace](https://news.ycombinator.com/item?id=51037202)
 - **2026-12-28** · *Kotlin* — [ColdP/HyperChanger](https://github.com/ColdP/HyperChanger)
 - **2026-12-28** · *AI & Machine Learning* — [LeoKemp223/embed-ai-tool](https://github.com/LeoKemp223/embed-ai-tool)
 - **2026-12-28** · *Go* — [linguo2625469/workbuddy2api-panel](https://github.com/linguo2625469/workbuddy2api-panel)
 - **2026-12-27** · *Hacker News Picks* — [Is buffer overflow detection already clean in...](https://news.ycombinator.com/item?id=51066798)
-- **2026-12-27** · *Models & Datasets* — [Doxi-AI/NeoWorld-10K](https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K)
 
 ## How it works
 

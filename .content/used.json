@@ -1482,6 +1482,7 @@
     "https://github.com/graemeg/blaise",
     "https://github.com/gufo-org/gufo",
     "https://github.com/guillaumemeyer/watermarks-remover",
+    "https://github.com/guilt/buse",
     "https://github.com/gulivan/worker755",
     "https://github.com/gvzdv/claudish-to-english",
     "https://github.com/harikumar35626-hash/wondshare-recoverit",
@@ -4047,6 +4048,7 @@
     "https://news.ycombinator.com/item?id=51029028",
     "https://news.ycombinator.com/item?id=51035998",
     "https://news.ycombinator.com/item?id=51036170",
+    "https://news.ycombinator.com/item?id=51037202",
     "https://news.ycombinator.com/item?id=51039008",
     "https://news.ycombinator.com/item?id=51040075",
     "https://news.ycombinator.com/item?id=51048325",
@@ -4645,12 +4647,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Research Papers",
-      "title": "An EEG foundation model trained on 250,000 hours of...",
-      "url": "http://arxiv.org/abs/2612.38557v1"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Lobsters Picks",
       "title": "Asahi Linux Progress Report: Linux 7.4",
       "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"
@@ -4702,6 +4698,12 @@
       "subcat": "Kotlin",
       "title": "ColdP/HyperChanger",
       "url": "https://github.com/ColdP/HyperChanger"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: BUSE  Block Devices in Userspace",
+      "url": "https://news.ycombinator.com/item?id=51037202"
     }
   ]
 }

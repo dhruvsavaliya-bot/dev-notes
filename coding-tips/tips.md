@@ -2340,6 +2340,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51051890
 - **Link:** https://github.com/italianconcerto/roguelm
 
+**Added 2026-12-28**
+
+### [Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)
+- **Source:** github.com | **Posted:** 2026-12-24 | **By:** vkaku
+- **Community:** 84 points, 37 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51037202
+- **Link:** https://github.com/guilt/buse
+
 
 ## Productivity
 
