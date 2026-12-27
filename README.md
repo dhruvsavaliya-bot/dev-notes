@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3306 entries and counting** · Last updated: 2026-12-28
+**3307 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 680 |
 | [AI / LLM Notes](ai/notes.md) | 683 |
-| [Reading List](articles/reading-list.md) | 683 |
+| [Reading List](articles/reading-list.md) | 684 |
 | [Coding Tips](coding-tips/tips.md) | 679 |
 | [Language Notes](languages/notes.md) | 581 |
 
 ## Latest additions
 
+- **2026-12-28** · *Lobsters Picks* — [[sic] is by humans, for humans and about humans...](https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans)
 - **2026-12-28** · *AI & Machine Learning* — [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)
 - **2026-12-28** · *Show & Ask HN* — [Show HN: BUSE  Block Devices in Userspace](https://news.ycombinator.com/item?id=51037202)
 - **2026-12-28** · *Kotlin* — [ColdP/HyperChanger](https://github.com/ColdP/HyperChanger)
 - **2026-12-28** · *AI & Machine Learning* — [LeoKemp223/embed-ai-tool](https://github.com/LeoKemp223/embed-ai-tool)
-- **2026-12-28** · *Go* — [linguo2625469/workbuddy2api-panel](https://github.com/linguo2625469/workbuddy2api-panel)
 
 ## How it works
 

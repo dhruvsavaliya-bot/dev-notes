@@ -2523,6 +2523,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4
 - **Link:** https://asahilinux.org/2026/12/progress-report-7-4/
 
+**Added 2026-12-28**
+
+### [[sic] is by humans, for humans and about humans - statement of purpose](https://sic.pm/about/purpose/)
+- **Source:** sic.pm | **Posted:** 2026-12-26 | **By:** aka_dude
+- **Community:** 23 score, 4 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans
+- **Link:** https://sic.pm/about/purpose/
+
 
 ## Security
 

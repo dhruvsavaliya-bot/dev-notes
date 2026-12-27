@@ -2592,6 +2592,7 @@
     "https://lobste.rs/s/bmmj1e/let_s_build_brain",
     "https://lobste.rs/s/bmrool/proof_is_checked_lean",
     "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical",
+    "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
     "https://lobste.rs/s/bqllfe/your_cryptography_conspiracy_theory_is",
     "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent",
     "https://lobste.rs/s/brdwr2/redox_ring_buffers_project_summary",
@@ -4233,6 +4234,7 @@
     "https://shnatsel.github.io/state-of-simd-rust-2026/",
     "https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world/",
     "https://shukla.io/blog/2026-09/pun.html",
+    "https://sic.pm/about/purpose/",
     "https://signal.org/blog/protecting-your-privacy/",
     "https://signalandsilence.substack.com/p/i-think-someone-hacked-the-commissary",
     "https://signoregalilei.com/2026/07/26/the-most-official-water-costs-120000-a-gallon/",
@@ -4648,12 +4650,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "TypeScript",
-      "title": "bowenliang123/dsh-context",
-      "url": "https://github.com/bowenliang123/dsh-context"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Career & Craft",
       "title": "The Token Economy",
       "url": "https://dev.to/dannwaneri/the-token-economy-3cd9"
@@ -4705,6 +4701,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Lobsters Picks",
+      "title": "[sic] is by humans, for humans and about humans...",
+      "url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans"
     }
   ]
 }
