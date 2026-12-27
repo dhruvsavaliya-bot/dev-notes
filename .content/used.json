@@ -550,6 +550,7 @@
     "https://dev.to/dannwaneri/someone-else-pays-for-your-ai-access-5149",
     "https://dev.to/dannwaneri/super-intelligent-yes-men-are-we-training-ai-to-ignore-the-truth-epp",
     "https://dev.to/dannwaneri/the-gatekeeping-panic-what-ai-actually-threatens-in-software-development-5b9l",
+    "https://dev.to/dannwaneri/the-token-economy-3cd9",
     "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
     "https://dev.to/dannwaneri/you-stopped-reading-the-docs-now-you-dont-understand-the-systems-go1",
     "https://dev.to/debashish_ghosal/i-stopped-trusting-ai-agents-with-tools-so-i-built-a-gatekeeper-26fb",
@@ -4637,12 +4638,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "Lobsters Picks",
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Models & Datasets",
       "title": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
       "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
@@ -4694,6 +4689,12 @@
       "subcat": "TypeScript",
       "title": "bowenliang123/dsh-context",
       "url": "https://github.com/bowenliang123/dsh-context"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Career & Craft",
+      "title": "The Token Economy",
+      "url": "https://dev.to/dannwaneri/the-token-economy-3cd9"
     }
   ]
 }

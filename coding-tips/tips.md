@@ -2517,6 +2517,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Summary:** Writing a prompt isn't engineering. It's typing.  You type what you want. The AI figures out the rest...
 - **Link:** https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18
 
+**Added 2026-12-27**
+
+### [The Token Economy](https://dev.to/dannwaneri/the-token-economy-3cd9)
+- **Author:** Daniel Nwaneri | **Published:** Feb 26 | **Read time:** 4 min
+- **Community:** 78 reactions, 86 comments -- a top post in #career
+- **Tags:** ai, webdev, career, discuss
+- **Summary:** In 2161, time is money. Literally.  When you are born, a clock starts on your arm. One year. When it...
+- **Link:** https://dev.to/dannwaneri/the-token-economy-3cd9
+
 
 ## Testing
 
