@@ -972,6 +972,7 @@
     "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
     "https://github.com/CircuitLord/CircuitLordVRModInstaller",
     "https://github.com/CluvexStudio/Aether",
+    "https://github.com/ColdP/HyperChanger",
     "https://github.com/Contrastive-LM/CLM",
     "https://github.com/CopilotKit/OpenBot",
     "https://github.com/CopilotKit/openmuse",
@@ -4644,12 +4645,6 @@
   "recent": [
     {
       "date": "2026-12-27",
-      "subcat": "TypeScript",
-      "title": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park"
-    },
-    {
-      "date": "2026-12-27",
       "subcat": "Research Papers",
       "title": "An EEG foundation model trained on 250,000 hours of...",
       "url": "http://arxiv.org/abs/2612.38557v1"
@@ -4701,6 +4696,12 @@
       "subcat": "AI & Machine Learning",
       "title": "LeoKemp223/embed-ai-tool",
       "url": "https://github.com/LeoKemp223/embed-ai-tool"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Kotlin",
+      "title": "ColdP/HyperChanger",
+      "url": "https://github.com/ColdP/HyperChanger"
     }
   ]
 }

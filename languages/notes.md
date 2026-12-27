@@ -1102,6 +1102,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~14 stars/day since launch.
 - **Link:** https://github.com/lesnolie/Tigris
 
+**Added 2026-12-28**
+
+### [ColdP/HyperChanger](https://github.com/ColdP/HyperChanger)
+- **Stats:** 629 stars | 30 forks | 5 open issues
+- **Language:** Kotlin | **Created:** 2026-08-15 | **License:** AGPL-3.0
+- **Topics:** android, android-application, hyperos, kotlin, kotlin-android, lsposed
+- **What it is:** HyperChanger: The original LSPosed module for Xiaomi HyperOS 4 customization. Tweak Control Center, System UI, Lock Screen, and Camera on rooted devices.
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/ColdP/HyperChanger
+
 
 ## TypeScript
 
