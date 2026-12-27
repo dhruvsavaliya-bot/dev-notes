@@ -2396,6 +2396,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet
 
+**Added 2026-12-27**
+
+### [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)
+- **Stats:** 1,535 likes | 12,485 downloads
+- **Kind:** Hugging Face model | **Task:** image-to-image | **Created:** 2026-12-01
+- **Tags:** diffusers, safetensors, image-to-image, image-editing, text-to-image, image-generation
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+
 
 ## LLMs
 

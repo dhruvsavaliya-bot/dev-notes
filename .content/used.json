@@ -2277,6 +2277,7 @@
     "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted-GGUF",
     "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
     "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
     "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash",
     "https://huggingface.co/jaredpalmer/kev-4b",
     "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
@@ -4614,12 +4615,6 @@
     {
       "date": "2026-12-26",
       "subcat": "Lobsters Picks",
-      "title": "A 17 year old macOS bug",
-      "url": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug"
-    },
-    {
-      "date": "2026-12-26",
-      "subcat": "Lobsters Picks",
       "title": "Freenet 1.0",
       "url": "https://lobste.rs/s/dxvhd8/freenet_1_0"
     },
@@ -4670,6 +4665,12 @@
       "subcat": "Other Cool Projects",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "date": "2026-12-27",
+      "subcat": "Models & Datasets",
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     }
   ]
 }
