@@ -1284,6 +1284,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~218 stars/day since launch.
 - **Link:** https://github.com/Misakago/langcore-live2d-studio
 
+**Added 2026-12-28**
+
+### [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang)
+- **Stats:** 478 stars | 47 forks | 9 open issues
+- **Language:** TypeScript | **Created:** 2026-06-24 | **License:** MIT
+- **Topics:** ai-agents, architecture, cad, claude-code-plugin, cli, compiler
+- **What it is:** Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF) and tells it what's wrong. Open source, MIT.
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/ChanMeng666/archlang
+
 
 ## Other Cool Projects
 

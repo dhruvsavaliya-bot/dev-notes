@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3325 entries and counting** · Last updated: 2026-12-28
+**3326 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 683 |
+| [Trending Projects](trending-projects/projects.md) | 684 |
 | [AI / LLM Notes](ai/notes.md) | 687 |
 | [Reading List](articles/reading-list.md) | 686 |
 | [Coding Tips](coding-tips/tips.md) | 683 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
-- **2026-12-28** · *Productivity* — [Your Career Matters. So Does the Person Building It.](https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle)
-- **2026-12-28** · *Research Papers* — [Polyphase Looped Language Models](http://arxiv.org/abs/2612.39608v1)
-- **2026-12-28** · *Other Cool Projects* — [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
-- **2026-12-28** · *Java* — [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod)
-- **2026-12-28** · *Go* — [Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.](https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82)
+- **2026-12-28** · *AI & Machine Learning* — [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang)
+- **2026-12-28** · *Java* — [AnantPlay/android](https://github.com/AnantPlay/android)
+- **2026-12-28** · *Research Papers* — [Interpretable Speaker Verification via a Structured...](http://arxiv.org/abs/2612.39660v1)
+- **2026-12-28** · *Developer Tools* — [HeyPuter/everything](https://github.com/HeyPuter/everything)
+- **2026-12-28** · *Java* — [shellus/phonelink](https://github.com/shellus/phonelink)
 
 ## How it works
 

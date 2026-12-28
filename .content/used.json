@@ -976,6 +976,7 @@
     "https://github.com/ByteAsk/cli",
     "https://github.com/BytePioneer-AI/codex-host",
     "https://github.com/CAPCOM-TD-OSS/REDox",
+    "https://github.com/ChanMeng666/archlang",
     "https://github.com/Chlience/yt-dlp-tauri",
     "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
     "https://github.com/CircuitLord/CircuitLordVRModInstaller",
@@ -4674,36 +4675,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Lobsters Picks",
-      "title": "My vibe-coded Go WiFi supplicant gets me online",
-      "url": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me"
-    },
-    {
-      "date": "2026-12-28",
-      "subcat": "Models & Datasets",
-      "title": "LumineResearch/Lumine2-data",
-      "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data"
-    },
-    {
-      "date": "2026-12-28",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Endless focus music mixed with voices from...",
-      "url": "https://news.ycombinator.com/item?id=51006898"
-    },
-    {
-      "date": "2026-12-28",
-      "subcat": "Models & Datasets",
-      "title": "harborframework/terminal-bench",
-      "url": "https://huggingface.co/datasets/harborframework/terminal-bench"
-    },
-    {
-      "date": "2026-12-28",
-      "subcat": "Lobsters Picks",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Go",
       "title": "Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.",
       "url": "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82"
@@ -4731,6 +4702,36 @@
       "subcat": "Productivity",
       "title": "Your Career Matters. So Does the Person Building It.",
       "url": "https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Java",
+      "title": "shellus/phonelink",
+      "url": "https://github.com/shellus/phonelink"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Developer Tools",
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Research Papers",
+      "title": "Interpretable Speaker Verification via a Structured...",
+      "url": "http://arxiv.org/abs/2612.39660v1"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Java",
+      "title": "AnantPlay/android",
+      "url": "https://github.com/AnantPlay/android"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "AI & Machine Learning",
+      "title": "ChanMeng666/archlang",
+      "url": "https://github.com/ChanMeng666/archlang"
     }
   ]
 }
