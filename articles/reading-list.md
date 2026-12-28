@@ -1164,6 +1164,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51066798
 - **Link:** https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
 
+**Added 2026-12-28**
+
+### [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+- **Source:** tinyapps.org | **Posted:** 2026-12-27 | **By:** _mpn_
+- **Community:** 363 points, 77 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51073734
+- **Link:** https://tinyapps.org/
+
 
 ## Lobsters Picks
 

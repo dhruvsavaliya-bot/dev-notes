@@ -4082,6 +4082,7 @@
     "https://news.ycombinator.com/item?id=51062875",
     "https://news.ycombinator.com/item?id=51066178",
     "https://news.ycombinator.com/item?id=51066798",
+    "https://news.ycombinator.com/item?id=51073734",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4341,6 +4342,7 @@
     "https://thomasdullien.github.io/posts/2026-08-21-three-important-steps-in-my-maturation-process/",
     "https://tiki.li/blog/about_blqsort",
     "https://tildeweb.nl/~michiel/python-on-my-wrist.html",
+    "https://tinyapps.org/",
     "https://tinygo.org/blog/2026/tinygo-0.42-recover-is-real/",
     "https://tinysfo.com/",
     "https://tinyvalencia.com/",
@@ -4675,12 +4677,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Go",
-      "title": "Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.",
-      "url": "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Java",
       "title": "HyunSeob/droidpod",
       "url": "https://github.com/HyunSeob/droidpod"
@@ -4732,6 +4728,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ChanMeng666/archlang",
       "url": "https://github.com/ChanMeng666/archlang"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Hacker News Picks",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows...",
+      "url": "https://news.ycombinator.com/item?id=51073734"
     }
   ]
 }
