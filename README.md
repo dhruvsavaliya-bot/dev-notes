@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3347 entries and counting** · Last updated: 2026-12-29
+**3348 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 689 |
+| [Trending Projects](trending-projects/projects.md) | 690 |
 | [AI / LLM Notes](ai/notes.md) | 690 |
 | [Reading List](articles/reading-list.md) | 690 |
 | [Coding Tips](coding-tips/tips.md) | 688 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-29** · *AI & Machine Learning* — [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
 - **2026-12-29** · *Show & Ask HN* — [Show HN: A mashup between array-oriented lang and...](https://news.ycombinator.com/item?id=50809004)
 - **2026-12-29** · *Models & Datasets* — [jacobli/studybench-v1.0](https://huggingface.co/datasets/jacobli/studybench-v1.0)
 - **2026-12-29** · *Lobsters Picks* — [youre telling me a QR coded this?](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this)
 - **2026-12-29** · *AI & Machine Learning* — [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-- **2026-12-29** · *Show & Ask HN* — [Show HN: Tracking HN sentiment on AI labs and their...](https://news.ycombinator.com/item?id=51026332)
 
 ## How it works
 

@@ -1334,6 +1334,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~87 stars/day since launch.
 - **Link:** https://github.com/NVIDIA/NOCA
 
+**Added 2026-12-29**
+
+### [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+- **Stats:** 4,343 stars | 348 forks | 18 open issues
+- **Language:** Python | **Created:** 2026-12-04 | **License:** Apache-2.0
+- **Topics:** ai-agents, claude-code, code2video, codex, coding-agents, harness-engineering
+- **What it is:** Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD
+- **Growth:** averaging ~173 stars/day since launch.
+- **Link:** https://github.com/NVlabs/nanolize
+
 
 ## Other Cool Projects
 
