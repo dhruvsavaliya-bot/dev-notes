@@ -2498,6 +2498,12 @@ The best recent AI engineering content, organized by area.
 - **Tags:** benchmark, agents, terminal, code, evaluation, harbor
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/harborframework/terminal-bench
+### [Ash-Eriga/Inkling-2-Mini-Thinkingless](https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless)
+- **Stats:** 60 likes | 91 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-26
+- **Tags:** transformers, safetensors, inkling2_loop, image-text-to-text, inkling-2-mini, moe
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless
 
 
 ## LLMs
