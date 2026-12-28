@@ -1139,6 +1139,7 @@
     "https://github.com/N4darae/shrt",
     "https://github.com/NIyueeE/ds-free-api",
     "https://github.com/NVIDIA-Omniverse/usd-brep",
+    "https://github.com/NVIDIA/NOCA",
     "https://github.com/NVIDIA/cuml",
     "https://github.com/NVlabs/SoL-Pi",
     "https://github.com/Nanako0129/sepia",
@@ -4700,12 +4701,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Rust",
-      "title": "Announcing Rust 1.101.0",
-      "url": "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Swift",
       "title": "nikgrbn/finder-menu",
       "url": "https://github.com/nikgrbn/finder-menu"
@@ -4757,6 +4752,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Tracking HN sentiment on AI labs and their...",
       "url": "https://news.ycombinator.com/item?id=51026332"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA"
     }
   ]
 }

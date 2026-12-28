@@ -1324,6 +1324,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~29 stars/day since launch.
 - **Link:** https://github.com/chenglou/handwired
 
+**Added 2026-12-29**
+
+### [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+- **Stats:** 14,018 stars | 1,257 forks | 130 open issues
+- **Language:** Python | **Created:** 2026-07-21 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+- **Growth:** averaging ~87 stars/day since launch.
+- **Link:** https://github.com/NVIDIA/NOCA
+
 
 ## Other Cool Projects
 
