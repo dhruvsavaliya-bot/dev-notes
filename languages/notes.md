@@ -1019,6 +1019,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/AnantPlay/android
 
+**Added 2026-12-28**
+
+### [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
+- **Source:** fractalfir.github.io | **Posted:** 2026-12-27 | **By:** 355E3B
+- **Community:** 23 score, 2 comments on Lobsters
+- **Tags:** hardware, java
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/vbndef/arming_java_digging_into_obscure
+- **Link:** https://fractalfir.github.io/generated_html/jazelle.html
+
 
 ## Ruby
 

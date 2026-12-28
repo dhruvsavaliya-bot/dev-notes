@@ -884,6 +884,7 @@
     "https://fortran-lang.org/news/2026/09-15-Fortran-birthday/",
     "https://fortune.com/article/why-did-us-workers-just-take-home-smallest-share-of-capital-since-1947-lowest-ever-recorded/",
     "https://foxscript.org/",
+    "https://fractalfir.github.io/generated_html/jazelle.html",
     "https://frankwiles.com/posts/i-got-targeted/",
     "https://frantic.im/mirage/",
     "https://freedns.afraid.org/",
@@ -2925,6 +2926,7 @@
     "https://lobste.rs/s/uz2j2h/google_summer_code_2026_results",
     "https://lobste.rs/s/uzn2t6/mutex_poisoning_is_not_for_everyone",
     "https://lobste.rs/s/v3uidx/lock_your_github_actions",
+    "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure",
     "https://lobste.rs/s/vbx0g4/look_at_datastar",
     "https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for",
     "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand",
@@ -4663,12 +4665,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Web & Frontend",
-      "title": "anshpay/simbox",
-      "url": "https://github.com/anshpay/simbox"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Lobsters Picks",
       "title": "New Collision Attacks on SHA-512",
       "url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512"
@@ -4720,6 +4716,12 @@
       "subcat": "Java",
       "title": "AnantPlay/android",
       "url": "https://github.com/AnantPlay/android"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Java",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"
     }
   ]
 }
