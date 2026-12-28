@@ -723,6 +723,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site
 - **Link:** https://alexwlchan.net/2026/static-git/
 
+**Added 2026-12-28**
+
+### [Dither Programming Language](https://dither-lang.netlify.app/)
+- **Source:** dither-lang.netlify.app | **Posted:** 2026-12-27 | **By:** austin-schick
+- **Community:** 34 score, 2 comments on Lobsters
+- **Tags:** art, plt
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/8skmvv/dither_programming_language
+- **Link:** https://dither-lang.netlify.app/
+
 
 ## Show & Ask HN
 
