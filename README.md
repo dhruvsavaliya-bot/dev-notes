@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3337 entries and counting** · Last updated: 2026-12-28
+**3338 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 687 |
-| [AI / LLM Notes](ai/notes.md) | 688 |
+| [AI / LLM Notes](ai/notes.md) | 689 |
 | [Reading List](articles/reading-list.md) | 688 |
 | [Coding Tips](coding-tips/tips.md) | 685 |
 | [Language Notes](languages/notes.md) | 589 |
 
 ## Latest additions
 
+- **2026-12-28** · *Models & Datasets* — [AtomicChat/Qwen4-35B-A3B-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF)
 - **2026-12-28** · *AI & Machine Learning* — [Zaneham/Booth](https://github.com/Zaneham/Booth)
 - **2026-12-28** · *Lobsters Picks* — [Dither Programming Language](https://lobste.rs/s/8skmvv/dither_programming_language)
 - **2026-12-28** · *Swift* — [nikgrbn/finder-menu](https://github.com/nikgrbn/finder-menu)
 - **2026-12-28** · *Rust* — [Announcing Rust 1.101.0](https://lobste.rs/s/ccll5t/announcing_rust_1_101_0)
-- **2026-12-28** · *Lobsters Picks* — [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4)
 
 ## How it works
 

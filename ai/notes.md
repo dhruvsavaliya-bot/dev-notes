@@ -2505,6 +2505,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless
 
+**Added 2026-12-28**
+
+### [AtomicChat/Qwen4-35B-A3B-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF)
+- **Stats:** 193 likes | 1,343,582 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-04
+- **Tags:** gguf, llama-cpp, atomic-chat, qwen4, moe, multimodal
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF
+
 
 ## LLMs
 

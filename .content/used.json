@@ -2036,6 +2036,7 @@
     "https://huggingface.co/Amazon-FMR/Ergo",
     "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
     "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
     "https://huggingface.co/Cloudflare/clairic",
@@ -4691,12 +4692,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Models & Datasets",
-      "title": "Ash-Eriga/Inkling-2-Mini-Thinkingless",
-      "url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Productivity",
       "title": "I Used to Love Coding. Now I Just Prompt.",
       "url": "https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l"
@@ -4748,6 +4743,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Zaneham/Booth",
       "url": "https://github.com/Zaneham/Booth"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Models & Datasets",
+      "title": "AtomicChat/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF"
     }
   ]
 }
