@@ -2157,6 +2157,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1,198 stars/day since launch.
 - **Link:** https://github.com/tiann/iDroid
 
+**Added 2026-12-28**
+
+### [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
+- **Stats:** 6,245 stars | 533 forks | 37 open issues
+- **Language:** Python | **Created:** 2026-11-25 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
+- **Growth:** averaging ~189 stars/day since launch.
+- **Link:** https://github.com/baidu/Unlimited-SVG
+
 
 ## Web & Frontend
 
