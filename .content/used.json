@@ -1375,6 +1375,7 @@
     "https://github.com/celldock/celldock-for-mac",
     "https://github.com/chadyi/StudyOnTV",
     "https://github.com/chasmlol/SkyCraft",
+    "https://github.com/chenglou/handwired",
     "https://github.com/chengyi-ai/native-subtitle-quote-image",
     "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
@@ -4697,12 +4698,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "AI & Machine Learning",
-      "title": "lixiaoxiao9888-create/manju-laoli-skill",
-      "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Lobsters Picks",
       "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
       "url": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4"
@@ -4754,6 +4749,12 @@
       "subcat": "Lobsters Picks",
       "title": "30 years on Linux, and where I'm going from there",
       "url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "AI & Machine Learning",
+      "title": "chenglou/handwired",
+      "url": "https://github.com/chenglou/handwired"
     }
   ]
 }

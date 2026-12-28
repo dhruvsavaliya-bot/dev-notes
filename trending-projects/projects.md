@@ -1314,6 +1314,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/Zaneham/Booth
 
+**Added 2026-12-28**
+
+### [chenglou/handwired](https://github.com/chenglou/handwired)
+- **Stats:** 2,217 stars | 170 forks | 9 open issues
+- **Language:** TypeScript | **Created:** 2026-10-15 | **License:** MIT
+- **Topics:** compiler, differentiable-programming, javascript, neural-network, typescript, webgpu
+- **What it is:** Turn your regular JavaScript code into a neural net.
+- **Growth:** averaging ~29 stars/day since launch.
+- **Link:** https://github.com/chenglou/handwired
+
 
 ## Other Cool Projects
 
