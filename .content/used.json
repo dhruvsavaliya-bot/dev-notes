@@ -303,6 +303,7 @@
     "https://apnews.com/article/h1b-visa-program-vance-microsoft-e7b3a407f822702b269ee277d21343ea",
     "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
     "https://apnews.com/article/oregon-waterfall-for-sale-lawmakers-996de63462d49ec3ad9bee1629fb9488",
+    "https://apollo.rokas.dev/",
     "https://app.dealroom.co/news/feed/oracle-bans-ai-generated-code-from-openjdk-despite-ellison-s-claim-oracle-isn-t-writing-its-own-code",
     "https://apron.chat/",
     "https://arachnoid.com/lutusp/sailbook.html",
@@ -4058,6 +4059,7 @@
     "https://news.ycombinator.com/item?id=51002983",
     "https://news.ycombinator.com/item?id=51004044",
     "https://news.ycombinator.com/item?id=51006486",
+    "https://news.ycombinator.com/item?id=51006898",
     "https://news.ycombinator.com/item?id=51008514",
     "https://news.ycombinator.com/item?id=51010129",
     "https://news.ycombinator.com/item?id=51016411",
@@ -4670,12 +4672,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Other Cool Projects",
-      "title": "baidu/Unlimited-SVG",
-      "url": "https://github.com/baidu/Unlimited-SVG"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Research Papers",
       "title": "Polyphase Looped Language Models",
       "url": "http://arxiv.org/abs/2612.39608v1"
@@ -4727,6 +4723,12 @@
       "subcat": "Models & Datasets",
       "title": "LumineResearch/Lumine2-data",
       "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Endless focus music mixed with voices from...",
+      "url": "https://news.ycombinator.com/item?id=51006898"
     }
   ]
 }

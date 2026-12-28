@@ -2367,6 +2367,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=50893397
 - **Link:** https://github.com/gradiated/grad
 
+**Added 2026-12-28**
+
+### [Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control](https://apollo.rokas.dev/)
+- **Source:** apollo.rokas.dev | **Posted:** 2026-12-22 | **By:** prototo3
+- **Community:** 77 points, 39 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51006898
+- **Link:** https://apollo.rokas.dev/
+
 
 ## Productivity
 
