@@ -2220,6 +2220,7 @@
     "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
     "https://huggingface.co/datasets/greghavens/kimi-k3-coding-and-debugging-traces",
     "https://huggingface.co/datasets/groundedsi/RoboCap-10k",
+    "https://huggingface.co/datasets/harborframework/terminal-bench",
     "https://huggingface.co/datasets/harborframework/terminal-bench-2.0",
     "https://huggingface.co/datasets/harness-hub/UltraCyber",
     "https://huggingface.co/datasets/harness-hub/UltraTerminal",
@@ -4672,12 +4673,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Research Papers",
-      "title": "Polyphase Looped Language Models",
-      "url": "http://arxiv.org/abs/2612.39608v1"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Java",
       "title": "shellus/phonelink",
       "url": "https://github.com/shellus/phonelink"
@@ -4729,6 +4724,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Endless focus music mixed with voices from...",
       "url": "https://news.ycombinator.com/item?id=51006898"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Models & Datasets",
+      "title": "harborframework/terminal-bench",
+      "url": "https://huggingface.co/datasets/harborframework/terminal-bench"
     }
   ]
 }
