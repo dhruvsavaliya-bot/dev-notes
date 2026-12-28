@@ -2487,6 +2487,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Summary:** TL;DR  Tech has taught me many things over the years. It taught me how to learn new technologies,...
 - **Link:** https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle
 
+**Added 2026-12-28**
+
+### [I Used to Love Coding. Now I Just Prompt.](https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l)
+- **Author:** Harsh  | **Published:** Apr 24 | **Read time:** 5 min
+- **Community:** 133 reactions, 86 comments -- a top post in #productivity
+- **Tags:** ai, career, discuss, productivity
+- **Summary:** Last weekend, I opened my laptop.  No deadline. No client. No pressure. Just me, my keyboard, and a...
+- **Link:** https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l
+
 
 ## Career & Craft
 

@@ -618,6 +618,7 @@
     "https://dev.to/hadil/your-login-works-now-prove-who-did-what-26p5",
     "https://dev.to/hadil/youre-a-real-python-developer-only-if-94e",
     "https://dev.to/harsh2644/ai-made-coding-cheaper-so-why-is-building-software-still-so-expensive-59m",
+    "https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l",
     "https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18",
     "https://dev.to/harsh2644/you-dont-have-an-ai-problem-you-have-a-thinking-problem-5f07",
     "https://dev.to/harsh2644/youre-not-lazy-youre-time-blind-heres-how-lock-in-fixes-it-57ej",
@@ -4678,12 +4679,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Other Cool Projects",
-      "title": "baidu/Unlimited-SVG",
-      "url": "https://github.com/baidu/Unlimited-SVG"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Research Papers",
       "title": "Polyphase Looped Language Models",
       "url": "http://arxiv.org/abs/2612.39608v1"
@@ -4735,6 +4730,12 @@
       "subcat": "Models & Datasets",
       "title": "Ash-Eriga/Inkling-2-Mini-Thinkingless",
       "url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Productivity",
+      "title": "I Used to Love Coding. Now I Just Prompt.",
+      "url": "https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l"
     }
   ]
 }
