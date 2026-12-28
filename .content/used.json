@@ -2813,6 +2813,7 @@
     "https://lobste.rs/s/mpytbn/one_hash_bloom_filters",
     "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
     "https://lobste.rs/s/myuake/awesome_tunneling_list_tunneling",
+    "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust",
     "https://lobste.rs/s/n8reli/building_networking_switch_asic_chip",
     "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer",
     "https://lobste.rs/s/nbjo0i/creepy_crawlies",
@@ -4277,6 +4278,7 @@
     "https://slate.com/life/2026/11/cento-san-marzano-tomato-sauce-recipes-lawsuit.html",
     "https://slidebyside.com/",
     "https://smallcultfollowing.com/babysteps/blog/2026/10/10/modular-vs-external-proofs/",
+    "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
     "https://smoores.dev/post/no_npm_estee_is_not_a_typo/",
     "https://sneakernet.eu/",
     "https://so.long.thanks.fish/why-pi-when-i-have-an-old-phone/",
@@ -4680,12 +4682,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Productivity",
-      "title": "Your Career Matters. So Does the Person Building It.",
-      "url": "https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Java",
       "title": "shellus/phonelink",
       "url": "https://github.com/shellus/phonelink"
@@ -4737,6 +4733,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "can1357/pon",
       "url": "https://github.com/can1357/pon"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Rust",
+      "title": "2027 will be a pivotal year for Rust",
+      "url": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust"
     }
   ]
 }

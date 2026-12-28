@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3330 entries and counting** · Last updated: 2026-12-28
+**3331 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 688 |
 | [Reading List](articles/reading-list.md) | 687 |
 | [Coding Tips](coding-tips/tips.md) | 684 |
-| [Language Notes](languages/notes.md) | 586 |
+| [Language Notes](languages/notes.md) | 587 |
 
 ## Latest additions
 
+- **2026-12-28** · *Rust* — [2027 will be a pivotal year for Rust](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust)
 - **2026-12-28** · *Backend & Infrastructure* — [can1357/pon](https://github.com/can1357/pon)
 - **2026-12-28** · *Productivity* — [I Used to Love Coding. Now I Just Prompt.](https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l)
 - **2026-12-28** · *Models & Datasets* — [Ash-Eriga/Inkling-2-Mini-Thinkingless](https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless)
 - **2026-12-28** · *Hacker News Picks* — [Tinyapps.org: catalog of <1.44MB software for Windows...](https://news.ycombinator.com/item?id=51073734)
-- **2026-12-28** · *AI & Machine Learning* — [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang)
 
 ## How it works
 
