@@ -1024,6 +1024,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.38557v1
 
+**Added 2026-12-28**
+
+### [Polyphase Looped Language Models](http://arxiv.org/abs/2612.39608v1)
+- **Authors:** Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun et al.
+- **Published:** 2026-12-23 | **Primary category:** cs.CL
+- **Categories:** cs.CL
+- **Abstract:** A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast,...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.39608v1
+
 
 ## Models & Datasets
 

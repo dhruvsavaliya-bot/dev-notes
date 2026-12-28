@@ -220,6 +220,7 @@
     "http://arxiv.org/abs/2612.37432v1",
     "http://arxiv.org/abs/2612.38506v1",
     "http://arxiv.org/abs/2612.38557v1",
+    "http://arxiv.org/abs/2612.39608v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4658,12 +4659,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Kotlin",
-      "title": "ColdP/HyperChanger",
-      "url": "https://github.com/ColdP/HyperChanger"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Show & Ask HN",
       "title": "Show HN: BUSE  Block Devices in Userspace",
       "url": "https://news.ycombinator.com/item?id=51037202"
@@ -4715,6 +4710,12 @@
       "subcat": "Other Cool Projects",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Research Papers",
+      "title": "Polyphase Looped Language Models",
+      "url": "http://arxiv.org/abs/2612.39608v1"
     }
   ]
 }
