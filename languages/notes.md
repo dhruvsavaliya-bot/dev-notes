@@ -999,6 +999,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~59 stars/day since launch.
 - **Link:** https://github.com/HyunSeob/droidpod
 
+**Added 2026-12-28**
+
+### [shellus/phonelink](https://github.com/shellus/phonelink)
+- **Stats:** 827 stars | 156 forks | 3 open issues
+- **Language:** Java | **Created:** 2026-12-18 | **License:** MIT
+- **Topics:** android, esim, pwa, self-hosted, sms, webrtc
+- **What it is:** 把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.
+- **Growth:** averaging ~82 stars/day since launch.
+- **Link:** https://github.com/shellus/phonelink
+
 
 ## Ruby
 

@@ -1792,6 +1792,7 @@
     "https://github.com/shanselman/gputaskman",
     "https://github.com/shaobeichen/dsh-pocket",
     "https://github.com/shellhub-io/shellhub",
+    "https://github.com/shellus/phonelink",
     "https://github.com/shepherd-agents/shepherd",
     "https://github.com/sheprd-labs/sheprd",
     "https://github.com/shihabal3amri/DiPlay",
@@ -4659,12 +4660,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: BUSE  Block Devices in Userspace",
-      "url": "https://news.ycombinator.com/item?id=51037202"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "AI & Machine Learning",
       "title": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio"
@@ -4716,6 +4711,12 @@
       "subcat": "Research Papers",
       "title": "Polyphase Looped Language Models",
       "url": "http://arxiv.org/abs/2612.39608v1"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Java",
+      "title": "shellus/phonelink",
+      "url": "https://github.com/shellus/phonelink"
     }
   ]
 }
