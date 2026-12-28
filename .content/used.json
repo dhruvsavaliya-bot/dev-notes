@@ -401,6 +401,7 @@
     "https://blog.rust-lang.org/2026/11/11/gsoc-2026-results/",
     "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
     "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
+    "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
     "https://blog.sessionstack.com/how-javascript-works-event-loop-and-the-rise-of-async-programming-5-ways-to-better-coding-with-2f077c4438b5",
     "https://blog.startifact.com/posts/how-rust-changed-me/",
     "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
@@ -2629,6 +2630,7 @@
     "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
     "https://lobste.rs/s/cajuq6/python_s_experimental_jit_be_removed",
     "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
+    "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0",
     "https://lobste.rs/s/ccnirb/there_are_only_twelve_4x4_sudokus_cool",
     "https://lobste.rs/s/cd5gdk/i_got_targeted_trying_get_your",
     "https://lobste.rs/s/cdnepk/passkeys_attestation_trap",
@@ -4685,12 +4687,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Research Papers",
-      "title": "Interpretable Speaker Verification via a Structured...",
-      "url": "http://arxiv.org/abs/2612.39660v1"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Java",
       "title": "AnantPlay/android",
       "url": "https://github.com/AnantPlay/android"
@@ -4742,6 +4738,12 @@
       "subcat": "Lobsters Picks",
       "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
       "url": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Rust",
+      "title": "Announcing Rust 1.101.0",
+      "url": "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"
     }
   ]
 }

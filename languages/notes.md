@@ -550,6 +550,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust
 - **Link:** https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/
 
+**Added 2026-12-28**
+
+### [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+- **Source:** blog.rust-lang.org | **Posted:** 2026-12-24 | **By:** ettolrach
+- **Community:** 67 score, 11 comments on Lobsters
+- **Tags:** release, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ccll5t/announcing_rust_1_101_0
+- **Link:** https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
+
 
 ## Go
 
