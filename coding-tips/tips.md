@@ -2396,6 +2396,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51006898
 - **Link:** https://apollo.rokas.dev/
 
+**Added 2026-12-29**
+
+### [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+- **Source:** www.adriankrebs.ch | **Posted:** 2026-12-23 | **By:** hubraumhugo
+- **Community:** 498 points, 246 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51026332
+- **Link:** https://www.adriankrebs.ch/hn-lab-sentiment/
+
 
 ## Productivity
 

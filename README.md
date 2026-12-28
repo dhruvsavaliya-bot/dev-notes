@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3342 entries and counting** · Last updated: 2026-12-28
+**3343 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 688 |
 | [AI / LLM Notes](ai/notes.md) | 689 |
 | [Reading List](articles/reading-list.md) | 689 |
-| [Coding Tips](coding-tips/tips.md) | 686 |
+| [Coding Tips](coding-tips/tips.md) | 687 |
 | [Language Notes](languages/notes.md) | 590 |
 
 ## Latest additions
 
+- **2026-12-29** · *Show & Ask HN* — [Show HN: Tracking HN sentiment on AI labs and their...](https://news.ycombinator.com/item?id=51026332)
 - **2026-12-28** · *AI & Machine Learning* — [chenglou/handwired](https://github.com/chenglou/handwired)
 - **2026-12-28** · *Lobsters Picks* — [30 years on Linux, and where I'm going from there](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there)
 - **2026-12-28** · *Swift* — [rooootdev/mond](https://github.com/rooootdev/mond)
 - **2026-12-28** · *Hacker News Picks* — [Anthropic engineer confirms putting a trojan in...](https://news.ycombinator.com/item?id=51080837)
-- **2026-12-28** · *Models & Datasets* — [AtomicChat/Qwen4-35B-A3B-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF)
 
 ## How it works
 
