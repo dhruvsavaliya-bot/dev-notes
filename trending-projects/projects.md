@@ -1294,6 +1294,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2 stars/day since launch.
 - **Link:** https://github.com/ChanMeng666/archlang
 
+**Added 2026-12-28**
+
+### [lixiaoxiao9888-create/manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill)
+- **Stats:** 4,234 stars | 529 forks | 14 open issues
+- **Language:** Python | **Created:** 2026-08-15 | **License:** MIT
+- **Topics:** ai, ai-agent, ai-video, llm, openclaw, prompt-engineering
+- **What it is:** 漫剧老李 AIGC 短剧全流程工业化 Skill V9.0.0｜动态精简指令编译（≤6000 字零分支）× 9 条烧钱 P0 硬门禁 × Seedance 2.6 / 2.5 / 2.0 全通跑 × 制片级迷你工作台（Range 点播 / 一键高光 / 剪映字幕轨）｜1 总控 + 10 子技能 · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿
+- **Growth:** averaging ~31 stars/day since launch.
+- **Link:** https://github.com/lixiaoxiao9888-create/manju-laoli-skill
+
 
 ## Other Cool Projects
 

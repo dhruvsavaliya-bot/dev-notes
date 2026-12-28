@@ -1607,6 +1607,7 @@
     "https://github.com/ling-stack-org/ling-stack",
     "https://github.com/linguo2625469/workbuddy2api-panel",
     "https://github.com/lingyired/status-trio",
+    "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
     "https://github.com/lllucccian/Deekseep",
     "https://github.com/lnkiai/m3e-canvas",
     "https://github.com/lonewolf-im/lonewolf/releases/tag/v0.3.0",
@@ -4682,12 +4683,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Java",
-      "title": "shellus/phonelink",
-      "url": "https://github.com/shellus/phonelink"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Developer Tools",
       "title": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything"
@@ -4739,6 +4734,12 @@
       "subcat": "Rust",
       "title": "2027 will be a pivotal year for Rust",
       "url": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "AI & Machine Learning",
+      "title": "lixiaoxiao9888-create/manju-laoli-skill",
+      "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill"
     }
   ]
 }
