@@ -2514,6 +2514,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF
 
+**Added 2026-12-29**
+
+### [jacobli/studybench-v1.0](https://huggingface.co/datasets/jacobli/studybench-v1.0)
+- **Stats:** 96 likes | 441 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-22
+- **Tags:** code, question-answering, llm-evaluation, rubric-grading, agents
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/jacobli/studybench-v1.0
+
 
 ## LLMs
 
