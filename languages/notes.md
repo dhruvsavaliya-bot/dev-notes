@@ -989,6 +989,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=51048325
 - **Link:** https://japan.kfc.co.jp/news_release/8208
 
+**Added 2026-12-28**
+
+### [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod)
+- **Stats:** 1,070 stars | 161 forks | 14 open issues
+- **Language:** Java | **Created:** 2026-12-10 | **License:** MIT
+- **Topics:** accessibility, ai-agent, ai-agents, android, android-automation, mcp
+- **What it is:** Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.
+- **Growth:** averaging ~59 stars/day since launch.
+- **Link:** https://github.com/HyunSeob/droidpod
+
 
 ## Ruby
 

@@ -1044,6 +1044,7 @@
     "https://github.com/HolyArrs/HolyArrs",
     "https://github.com/Human-Agent-Society/reef",
     "https://github.com/Hut-hzf/ung220z-tool",
+    "https://github.com/HyunSeob/droidpod",
     "https://github.com/IBM/mcp-context-forge",
     "https://github.com/INK-Q/agy-fast",
     "https://github.com/IPedrax/BIMCraft",
@@ -4656,12 +4657,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Go",
-      "title": "linguo2625469/workbuddy2api-panel",
-      "url": "https://github.com/linguo2625469/workbuddy2api-panel"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "AI & Machine Learning",
       "title": "LeoKemp223/embed-ai-tool",
       "url": "https://github.com/LeoKemp223/embed-ai-tool"
@@ -4713,6 +4708,12 @@
       "subcat": "Go",
       "title": "Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.",
       "url": "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Java",
+      "title": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod"
     }
   ]
 }
