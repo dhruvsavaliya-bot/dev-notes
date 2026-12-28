@@ -2836,6 +2836,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~38 stars/day since launch.
 - **Link:** https://github.com/chadyi/StudyOnTV
 
+**Added 2026-12-28**
+
+### [can1357/pon](https://github.com/can1357/pon)
+- **Stats:** 588 stars | 21 forks | 2 open issues
+- **Language:** Rust | **Created:** 2026-07-02 | **License:** MIT
+- **Topics:** aot, compiler, cranelift, garbage-collector, jit, python
+- **What it is:** Python 3.14, compiled to metal — JIT & AoT native compiler and runtime in Rust. Cranelift backend, ruff parser, Green Tea GC, byte-exact differential testing against CPython.
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/can1357/pon
+
 
 ## Security
 

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3329 entries and counting** · Last updated: 2026-12-28
+**3330 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 684 |
+| [Trending Projects](trending-projects/projects.md) | 685 |
 | [AI / LLM Notes](ai/notes.md) | 688 |
 | [Reading List](articles/reading-list.md) | 687 |
 | [Coding Tips](coding-tips/tips.md) | 684 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-28** · *Backend & Infrastructure* — [can1357/pon](https://github.com/can1357/pon)
 - **2026-12-28** · *Productivity* — [I Used to Love Coding. Now I Just Prompt.](https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l)
 - **2026-12-28** · *Models & Datasets* — [Ash-Eriga/Inkling-2-Mini-Thinkingless](https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless)
 - **2026-12-28** · *Hacker News Picks* — [Tinyapps.org: catalog of <1.44MB software for Windows...](https://news.ycombinator.com/item?id=51073734)
 - **2026-12-28** · *AI & Machine Learning* — [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang)
-- **2026-12-28** · *Java* — [AnantPlay/android](https://github.com/AnantPlay/android)
 
 ## How it works
 

@@ -1360,6 +1360,7 @@
     "https://github.com/builtbybel/FluentTweaker",
     "https://github.com/caezium/burrow",
     "https://github.com/callstack/agent-device",
+    "https://github.com/can1357/pon",
     "https://github.com/carloslfu/slotstream",
     "https://github.com/carnot-tech/jinba-consulting-pptx-skill",
     "https://github.com/caru-ini/stack-diagram",
@@ -4679,12 +4680,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Research Papers",
-      "title": "Polyphase Looped Language Models",
-      "url": "http://arxiv.org/abs/2612.39608v1"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Productivity",
       "title": "Your Career Matters. So Does the Person Building It.",
       "url": "https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle"
@@ -4736,6 +4731,12 @@
       "subcat": "Productivity",
       "title": "I Used to Love Coding. Now I Just Prompt.",
       "url": "https://dev.to/harsh2644/i-used-to-love-coding-now-i-just-prompt-550l"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Backend & Infrastructure",
+      "title": "can1357/pon",
+      "url": "https://github.com/can1357/pon"
     }
   ]
 }
