@@ -1041,6 +1041,7 @@
     "https://github.com/HazAT/ultimate",
     "https://github.com/HazyResearch/ncm",
     "https://github.com/HelixDB/helix-foundry",
+    "https://github.com/HeyPuter/everything",
     "https://github.com/Hisn00w/ASu-skills",
     "https://github.com/HolyArrs/HolyArrs",
     "https://github.com/Human-Agent-Society/reef",
@@ -4660,12 +4661,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "AI & Machine Learning",
-      "title": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Lobsters Picks",
       "title": "[sic] is by humans, for humans and about humans...",
       "url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans"
@@ -4717,6 +4712,12 @@
       "subcat": "Java",
       "title": "shellus/phonelink",
       "url": "https://github.com/shellus/phonelink"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Developer Tools",
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything"
     }
   ]
 }

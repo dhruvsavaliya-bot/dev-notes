@@ -2683,6 +2683,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/Gimanh/taskview-community
 
+**Added 2026-12-28**
+
+### [HeyPuter/everything](https://github.com/HeyPuter/everything)
+- **Stats:** 14,817 stars | 1,500 forks | 89 open issues
+- **Language:** JavaScript | **Created:** 2026-10-13 | **License:** MIT
+- **Topics:** adobe, cad, microsoft, office, photoshop, saas
+- **What it is:** We're rebuilding and open-sourcing the world’s software from scratch.
+- **Growth:** averaging ~194 stars/day since launch.
+- **Link:** https://github.com/HeyPuter/everything
+
 
 ## Backend & Infrastructure
 
