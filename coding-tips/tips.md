@@ -2478,6 +2478,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Summary:** "Hey, how long will it take you to audit twenty open source repositories against the PR history on...
 - **Link:** https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8
 
+**Added 2026-12-28**
+
+### [Your Career Matters. So Does the Person Building It.](https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle)
+- **Author:** Hemapriya Kanagala | **Published:** Jul 6 | **Read time:** 13 min
+- **Community:** 113 reactions, 54 comments -- a top post in #productivity
+- **Tags:** discuss, career, productivity, mentalhealth
+- **Summary:** TL;DR  Tech has taught me many things over the years. It taught me how to learn new technologies,...
+- **Link:** https://dev.to/hemapriya_kanagala/your-career-matters-so-does-the-person-building-it-2jle
+
 
 ## Career & Craft
 
