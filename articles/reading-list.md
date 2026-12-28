@@ -2562,6 +2562,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me
 - **Link:** https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/
 
+**Added 2026-12-28**
+
+### [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
+- **Source:** jbkempf.com | **Posted:** 2026-12-27 | **By:** gnafuthegreat
+- **Community:** 15 score, 0 comments on Lobsters
+- **Tags:** historical, law
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4
+- **Link:** https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/
+
 
 ## Security
 
