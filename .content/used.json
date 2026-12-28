@@ -1253,6 +1253,7 @@
     "https://github.com/Yu9191/wloc",
     "https://github.com/Zabaca/peat",
     "https://github.com/Zagitta/gpu-unlock",
+    "https://github.com/Zaneham/Booth",
     "https://github.com/Zeejay0/gathered-scenes-zine-skill",
     "https://github.com/Zesty0wl/mac-performance-monitor",
     "https://github.com/ZiChuanLan/freebie-radar",
@@ -4690,12 +4691,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Hacker News Picks",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows...",
-      "url": "https://news.ycombinator.com/item?id=51073734"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Models & Datasets",
       "title": "Ash-Eriga/Inkling-2-Mini-Thinkingless",
       "url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless"
@@ -4747,6 +4742,12 @@
       "subcat": "Lobsters Picks",
       "title": "Dither Programming Language",
       "url": "https://lobste.rs/s/8skmvv/dither_programming_language"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "AI & Machine Learning",
+      "title": "Zaneham/Booth",
+      "url": "https://github.com/Zaneham/Booth"
     }
   ]
 }

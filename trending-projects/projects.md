@@ -1304,6 +1304,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~31 stars/day since launch.
 - **Link:** https://github.com/lixiaoxiao9888-create/manju-laoli-skill
 
+**Added 2026-12-28**
+
+### [Zaneham/Booth](https://github.com/Zaneham/Booth)
+- **Stats:** 1,764 stars | 121 forks | 173 open issues
+- **Language:** C | **Created:** 2026-02-16 | **License:** Apache-2.0
+- **Topics:** c99, compiler, cuda, fortran, gpu, ml
+- **What it is:** Open-source CUDA, Triton and HIP compiler targeting multiple GPU and CPU architectures.
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/Zaneham/Booth
+
 
 ## Other Cool Projects
 
