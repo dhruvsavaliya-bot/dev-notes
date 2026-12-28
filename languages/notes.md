@@ -1702,6 +1702,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~7 stars/day since launch.
 - **Link:** https://github.com/nikgrbn/finder-menu
 
+**Added 2026-12-28**
+
+### [rooootdev/mond](https://github.com/rooootdev/mond)
+- **Stats:** 736 stars | 91 forks | 47 open issues
+- **Language:** Swift | **Created:** 2026-07-17 | **License:** AGPL-3.0
+- **Topics:** none listed
+- **What it is:** Edit MobileGestalt on iOS 27.0 beta 1 - 4!
+- **Growth:** averaging ~4 stars/day since launch.
+- **Link:** https://github.com/rooootdev/mond
+
 
 ## Python
 

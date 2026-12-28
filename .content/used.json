@@ -1777,6 +1777,7 @@
     "https://github.com/robbietilton/Compositor",
     "https://github.com/rochus-keller/Micron",
     "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "https://github.com/rooootdev/mond",
     "https://github.com/rorkai/app-store-connect-cli-skills",
     "https://github.com/rorygallagher2024/glasshouse",
     "https://github.com/rossark0/rossark-motion-skill",
@@ -4694,12 +4695,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Backend & Infrastructure",
-      "title": "can1357/pon",
-      "url": "https://github.com/can1357/pon"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Rust",
       "title": "2027 will be a pivotal year for Rust",
       "url": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust"
@@ -4751,6 +4746,12 @@
       "subcat": "Hacker News Picks",
       "title": "Anthropic engineer confirms putting a trojan in...",
       "url": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Swift",
+      "title": "rooootdev/mond",
+      "url": "https://github.com/rooootdev/mond"
     }
   ]
 }
