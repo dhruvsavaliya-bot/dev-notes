@@ -733,6 +733,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/8skmvv/dither_programming_language
 - **Link:** https://dither-lang.netlify.app/
 
+**Added 2026-12-28**
+
+### [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
+- **Source:** chronicles.mad-scientist.club | **Posted:** 2026-12-27 | **By:** ggpsv
+- **Community:** 39 score, 14 comments on Lobsters
+- **Tags:** linux, netbsd
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there
+- **Link:** https://chronicles.mad-scientist.club/tales/xxx/
+
 
 ## Show & Ask HN
 

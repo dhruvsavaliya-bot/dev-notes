@@ -456,6 +456,7 @@
     "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
     "https://cherwellvalleymotorclub.app",
     "https://chipweinberger.com/articles/20260719-hardware-is-not-so-hard",
+    "https://chronicles.mad-scientist.club/tales/xxx/",
     "https://chsxf.dev/2022/08/28/5-tup-why-i-quit-using-swiftui.html",
     "https://chszlab.github.io/AgenticAlgorithmEngineering/",
     "https://chuck.is/paranoid/",
@@ -2705,6 +2706,7 @@
     "https://lobste.rs/s/fmawla/enlightenment_0_28_0_release",
     "https://lobste.rs/s/fo3c2p/now_we_are_rust",
     "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
+    "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there",
     "https://lobste.rs/s/fygpme/release_roto_v0_14_0",
     "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
     "https://lobste.rs/s/g0bf9i/java4shell_write_once_rce_everywhere",
@@ -4695,12 +4697,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Rust",
-      "title": "2027 will be a pivotal year for Rust",
-      "url": "https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "AI & Machine Learning",
       "title": "lixiaoxiao9888-create/manju-laoli-skill",
       "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill"
@@ -4752,6 +4748,12 @@
       "subcat": "Swift",
       "title": "rooootdev/mond",
       "url": "https://github.com/rooootdev/mond"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Lobsters Picks",
+      "title": "30 years on Linux, and where I'm going from there",
+      "url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"
     }
   ]
 }

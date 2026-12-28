@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3340 entries and counting** · Last updated: 2026-12-28
+**3341 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 687 |
 | [AI / LLM Notes](ai/notes.md) | 689 |
 | [Reading List](articles/reading-list.md) | 689 |
-| [Coding Tips](coding-tips/tips.md) | 685 |
+| [Coding Tips](coding-tips/tips.md) | 686 |
 | [Language Notes](languages/notes.md) | 590 |
 
 ## Latest additions
 
+- **2026-12-28** · *Lobsters Picks* — [30 years on Linux, and where I'm going from there](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there)
 - **2026-12-28** · *Swift* — [rooootdev/mond](https://github.com/rooootdev/mond)
 - **2026-12-28** · *Hacker News Picks* — [Anthropic engineer confirms putting a trojan in...](https://news.ycombinator.com/item?id=51080837)
 - **2026-12-28** · *Models & Datasets* — [AtomicChat/Qwen4-35B-A3B-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF)
 - **2026-12-28** · *AI & Machine Learning* — [Zaneham/Booth](https://github.com/Zaneham/Booth)
-- **2026-12-28** · *Lobsters Picks* — [Dither Programming Language](https://lobste.rs/s/8skmvv/dither_programming_language)
 
 ## How it works
 
