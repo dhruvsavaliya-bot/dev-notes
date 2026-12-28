@@ -1692,6 +1692,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50772977
 - **Link:** https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
 
+**Added 2026-12-28**
+
+### [nikgrbn/finder-menu](https://github.com/nikgrbn/finder-menu)
+- **Stats:** 602 stars | 45 forks | 19 open issues
+- **Language:** Swift | **Created:** 2026-10-09 | **License:** MIT
+- **Topics:** finder, finder-extension, macos, swift
+- **What it is:** Right-click menu for macOS Finder: New File, Open Terminal Here, Copy Path, Go to Parent Folder
+- **Growth:** averaging ~7 stars/day since launch.
+- **Link:** https://github.com/nikgrbn/finder-menu
+
 
 ## Python
 
