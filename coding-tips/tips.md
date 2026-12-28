@@ -2405,6 +2405,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51026332
 - **Link:** https://www.adriankrebs.ch/hn-lab-sentiment/
 
+**Added 2026-12-29**
+
+### [Show HN: A mashup between array-oriented lang and Korean Hangul](https://garo-lang.interjectedfuture.com/)
+- **Source:** garo-lang.interjectedfuture.com | **Posted:** 2026-12-08 | **By:** iamwil
+- **Community:** 113 points, 42 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50809004
+- **Link:** https://garo-lang.interjectedfuture.com/
+
 
 ## Productivity
 

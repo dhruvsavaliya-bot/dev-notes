@@ -905,6 +905,7 @@
     "https://gabrieloc.com/2026/09/15/perspective.html",
     "https://gamesbymason.com/blog/2024/6-years-in-rust-ama/#what-made-you-decide-to-use-rust",
     "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+    "https://garo-lang.interjectedfuture.com/",
     "https://gatezh.com/posts/macos-secure-enclave-ssh-keys/",
     "https://gaultier.github.io/blog/you_inherited_a_legacy_cpp_codebase_now_what.html",
     "https://gegell.github.io/posts/factorio-rng/",
@@ -4001,6 +4002,7 @@
     "https://news.ycombinator.com/item?id=50807506",
     "https://news.ycombinator.com/item?id=50808369",
     "https://news.ycombinator.com/item?id=50808749",
+    "https://news.ycombinator.com/item?id=50809004",
     "https://news.ycombinator.com/item?id=50814250",
     "https://news.ycombinator.com/item?id=50820868",
     "https://news.ycombinator.com/item?id=50822944",
@@ -4704,12 +4706,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "AI & Machine Learning",
-      "title": "Zaneham/Booth",
-      "url": "https://github.com/Zaneham/Booth"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Models & Datasets",
       "title": "AtomicChat/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF"
@@ -4761,6 +4757,12 @@
       "subcat": "Models & Datasets",
       "title": "jacobli/studybench-v1.0",
       "url": "https://huggingface.co/datasets/jacobli/studybench-v1.0"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: A mashup between array-oriented lang and...",
+      "url": "https://news.ycombinator.com/item?id=50809004"
     }
   ]
 }
