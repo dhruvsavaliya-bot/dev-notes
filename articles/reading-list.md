@@ -2581,6 +2581,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4
 - **Link:** https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/
 
+**Added 2026-12-29**
+
+### [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
+- **Source:** media.ccc.de | **Posted:** 2026-12-28 | **By:** hugoarnal
+- **Community:** 29 score, 4 comments on Lobsters
+- **Tags:** art, event, video
+- **Summary:** By @rebane2001
+- **Discussion:** https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this
+- **Link:** https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this
+
 
 ## Security
 
