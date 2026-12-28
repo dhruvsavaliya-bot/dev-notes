@@ -2543,6 +2543,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512
 - **Link:** https://eprint.iacr.org/2026/3595
 
+**Added 2026-12-28**
+
+### [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
+- **Source:** michael.stapelberg.ch | **Posted:** 2026-12-25 | **By:** stapelberg
+- **Community:** 41 score, 13 comments on Lobsters
+- **Tags:** go, networking
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me
+- **Link:** https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/
+
 
 ## Security
 

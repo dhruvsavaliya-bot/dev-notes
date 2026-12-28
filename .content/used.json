@@ -2596,6 +2596,7 @@
     "https://lobste.rs/s/bag41j/hanami_why_introductions",
     "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust",
     "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
+    "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me",
     "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog",
     "https://lobste.rs/s/bcfzer/hacking_nameof",
     "https://lobste.rs/s/bhfexs/freebsd_gus",
@@ -3068,6 +3069,7 @@
     "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
     "https://michael.bacarella.com/2026/11/16/janet-reno-vs-my-friend-coolio/",
     "https://michael.stapelberg.ch/posts/2026-09-06-dcs-fast-turbopfor-go-simd/",
+    "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
     "https://michidk.github.io/sidebyside/",
     "https://minimaxir.com/2026/10/cheap-llms/",
     "https://mistral.ai/news/voxtral-3/",
@@ -4667,12 +4669,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Go",
-      "title": "Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.",
-      "url": "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Java",
       "title": "HyunSeob/droidpod",
       "url": "https://github.com/HyunSeob/droidpod"
@@ -4724,6 +4720,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Grad  open-source post-training stack for...",
       "url": "https://news.ycombinator.com/item?id=50893397"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Lobsters Picks",
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "url": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me"
     }
   ]
 }
