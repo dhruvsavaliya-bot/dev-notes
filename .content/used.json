@@ -472,6 +472,7 @@
     "https://community.nlnetlabs.nl/t/release-roto-v0-14-0/3511",
     "https://comonad.com/reader/2026/turbo-haskell/",
     "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+    "https://conflagrate.software",
     "https://construct22.com/",
     "https://contralabs.com/frontierdesign",
     "https://copperhead.sh/",
@@ -2954,6 +2955,7 @@
     "https://lobste.rs/s/uutnr5/postgres_19_repack_built_online_table",
     "https://lobste.rs/s/uz2j2h/google_summer_code_2026_results",
     "https://lobste.rs/s/uzn2t6/mutex_poisoning_is_not_for_everyone",
+    "https://lobste.rs/s/v3eafa/conflagrate_software",
     "https://lobste.rs/s/v3uidx/lock_your_github_actions",
     "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure",
     "https://lobste.rs/s/vbx0g4/look_at_datastar",
@@ -4707,12 +4709,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Hacker News Picks",
-      "title": "Anthropic engineer confirms putting a trojan in...",
-      "url": "https://news.ycombinator.com/item?id=51080837"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Swift",
       "title": "rooootdev/mond",
       "url": "https://github.com/rooootdev/mond"
@@ -4764,6 +4760,12 @@
       "subcat": "AI & Machine Learning",
       "title": "NVlabs/nanolize",
       "url": "https://github.com/NVlabs/nanolize"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Lobsters Picks",
+      "title": "conflagrate.software",
+      "url": "https://lobste.rs/s/v3eafa/conflagrate_software"
     }
   ]
 }

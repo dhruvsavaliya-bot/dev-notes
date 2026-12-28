@@ -2591,6 +2591,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this
 - **Link:** https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this
 
+**Added 2026-12-29**
+
+### [conflagrate.software](https://conflagrate.software)
+- **Source:** conflagrate.software | **Posted:** 2026-12-27 | **By:** jakehamilton
+- **Community:** 38 score, 25 comments on Lobsters
+- **Tags:** culture
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/v3eafa/conflagrate_software
+- **Link:** https://conflagrate.software
+
 
 ## Security
 
