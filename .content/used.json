@@ -2134,6 +2134,7 @@
     "https://huggingface.co/datasets/AnewLabs/AnewDesignBench",
     "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
     "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design",
+    "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
     "https://huggingface.co/datasets/AxiomicLabs/DCLM-X",
     "https://huggingface.co/datasets/BodyMaps/CancerVerse",
     "https://huggingface.co/datasets/CMRobot/MotionDecode",
@@ -4709,12 +4710,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Swift",
-      "title": "rooootdev/mond",
-      "url": "https://github.com/rooootdev/mond"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Lobsters Picks",
       "title": "30 years on Linux, and where I'm going from there",
       "url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"
@@ -4766,6 +4761,12 @@
       "subcat": "Lobsters Picks",
       "title": "conflagrate.software",
       "url": "https://lobste.rs/s/v3eafa/conflagrate_software"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Models & Datasets",
+      "title": "ArnieRamesh/CounterStrike-Dataset",
+      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset"
     }
   ]
 }
