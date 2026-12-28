@@ -2481,6 +2481,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K
 
+**Added 2026-12-28**
+
+### [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data)
+- **Stats:** 684 likes | 167,465 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-30
+- **Tags:** gaming, gameplay, video, keyboard-and-mouse, generalist-agent, multimodal
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/LumineResearch/Lumine2-data
+
 
 ## LLMs
 

@@ -2150,6 +2150,7 @@
     "https://huggingface.co/datasets/LiquidAI/audio-fc",
     "https://huggingface.co/datasets/LocalLLaMA/typed-decisions",
     "https://huggingface.co/datasets/LouisGeist/MALiBU3D",
+    "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
     "https://huggingface.co/datasets/Manusagents/GPT-5.5-Gemini-3.1-Pro-Grok-4-Claude-Fable-5-Mythos-5-Qwen-3.7-Max-and-more-Distillation-Dataset",
     "https://huggingface.co/datasets/Maxwell-Jia/AIME_2024",
     "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023",
@@ -4669,12 +4670,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Java",
-      "title": "HyunSeob/droidpod",
-      "url": "https://github.com/HyunSeob/droidpod"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Other Cool Projects",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG"
@@ -4726,6 +4721,12 @@
       "subcat": "Lobsters Picks",
       "title": "My vibe-coded Go WiFi supplicant gets me online",
       "url": "https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Models & Datasets",
+      "title": "LumineResearch/Lumine2-data",
+      "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data"
     }
   ]
 }
