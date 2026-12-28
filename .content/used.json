@@ -944,6 +944,7 @@
     "https://github.com/AlexandrosGounis/pdfx",
     "https://github.com/Alvin9999-newpac/fanqiang",
     "https://github.com/Amansingh-afk/milli.nvim",
+    "https://github.com/AnantPlay/android",
     "https://github.com/AndrewDryga/emisar",
     "https://github.com/AndroidCSIDE/ACSIDE",
     "https://github.com/AnkioTomas/moon",
@@ -4662,12 +4663,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Native macOS Immich App",
-      "url": "https://news.ycombinator.com/item?id=51008514"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Web & Frontend",
       "title": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox"
@@ -4719,6 +4714,12 @@
       "subcat": "Research Papers",
       "title": "Interpretable Speaker Verification via a Structured...",
       "url": "http://arxiv.org/abs/2612.39660v1"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Java",
+      "title": "AnantPlay/android",
+      "url": "https://github.com/AnantPlay/android"
     }
   ]
 }

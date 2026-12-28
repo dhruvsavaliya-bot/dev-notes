@@ -1009,6 +1009,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~82 stars/day since launch.
 - **Link:** https://github.com/shellus/phonelink
 
+**Added 2026-12-28**
+
+### [AnantPlay/android](https://github.com/AnantPlay/android)
+- **Stats:** 483 stars | 40 forks | 9 open issues
+- **Language:** Java | **Created:** 2026-11-03 | **License:** MIT
+- **Topics:** android, android-tv, exoplayer, iptv, streaming
+- **What it is:** AnantPlay: any streaming site, a real player. A TV-first Android app with a native player, ad blocking, in-app WARP and IPTV. Ships with no sources: add them in Settings.
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/AnantPlay/android
+
 
 ## Ruby
 
