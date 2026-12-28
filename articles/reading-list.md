@@ -1173,6 +1173,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51073734
 - **Link:** https://tinyapps.org/
 
+**Added 2026-12-28**
+
+### [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+- **Source:** twitter.com | **Posted:** 2026-12-28 | **By:** stefan_
+- **Community:** 2283 points, 645 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51080837
+- **Link:** https://twitter.com/addyosmani/status/2137276318526148657
+
 
 ## Lobsters Picks
 
