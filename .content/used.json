@@ -221,6 +221,7 @@
     "http://arxiv.org/abs/2612.38506v1",
     "http://arxiv.org/abs/2612.38557v1",
     "http://arxiv.org/abs/2612.39608v1",
+    "http://arxiv.org/abs/2612.39660v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4661,12 +4662,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Lobsters Picks",
-      "title": "[sic] is by humans, for humans and about humans...",
-      "url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Native macOS Immich App",
       "url": "https://news.ycombinator.com/item?id=51008514"
@@ -4718,6 +4713,12 @@
       "subcat": "Developer Tools",
       "title": "HeyPuter/everything",
       "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Research Papers",
+      "title": "Interpretable Speaker Verification via a Structured...",
+      "url": "http://arxiv.org/abs/2612.39660v1"
     }
   ]
 }

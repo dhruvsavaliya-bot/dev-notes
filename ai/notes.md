@@ -1034,6 +1034,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.39608v1
 
+**Added 2026-12-28**
+
+### [Interpretable Speaker Verification via a Structured Speaker World Model](http://arxiv.org/abs/2612.39660v1)
+- **Authors:** Yang Liu, Florian Pinel, Li Wan, Ming Sun et al.
+- **Published:** 2026-12-23 | **Primary category:** cs.CL
+- **Categories:** cs.SD, cs.CL, cs.LG
+- **Abstract:** Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent se...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.39660v1
+
 
 ## Models & Datasets
 
