@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3319 entries and counting** · Last updated: 2026-12-28
+**3320 entries and counting** · Last updated: 2026-12-28
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 683 |
 | [AI / LLM Notes](ai/notes.md) | 685 |
 | [Reading List](articles/reading-list.md) | 685 |
-| [Coding Tips](coding-tips/tips.md) | 680 |
+| [Coding Tips](coding-tips/tips.md) | 681 |
 | [Language Notes](languages/notes.md) | 586 |
 
 ## Latest additions
 
+- **2026-12-28** · *Show & Ask HN* — [Show HN: Grad  open-source post-training stack for...](https://news.ycombinator.com/item?id=50893397)
 - **2026-12-28** · *Java* — [ARMing Java: digging into an obscure hardware JVM](https://lobste.rs/s/vbndef/arming_java_digging_into_obscure)
 - **2026-12-28** · *Java* — [AnantPlay/android](https://github.com/AnantPlay/android)
 - **2026-12-28** · *Research Papers* — [Interpretable Speaker Verification via a Structured...](http://arxiv.org/abs/2612.39660v1)
 - **2026-12-28** · *Developer Tools* — [HeyPuter/everything](https://github.com/HeyPuter/everything)
-- **2026-12-28** · *Java* — [shellus/phonelink](https://github.com/shellus/phonelink)
 
 ## How it works
 

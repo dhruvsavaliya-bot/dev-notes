@@ -2358,6 +2358,15 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://news.ycombinator.com/item?id=51008514
 - **Link:** https://semblense.ricobeck.de
 
+**Added 2026-12-28**
+
+### [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
+- **Source:** github.com | **Posted:** 2026-12-14 | **By:** james_impliu
+- **Community:** 234 points, 29 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50893397
+- **Link:** https://github.com/gradiated/grad
+
 
 ## Productivity
 

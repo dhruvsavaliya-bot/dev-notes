@@ -1490,6 +1490,7 @@
     "https://github.com/google-research/tabfm",
     "https://github.com/google/anneal",
     "https://github.com/google/elephant-goldfish-model",
+    "https://github.com/gradiated/grad",
     "https://github.com/graemeg/blaise",
     "https://github.com/gufo-org/gufo",
     "https://github.com/guillaumemeyer/watermarks-remover",
@@ -4006,6 +4007,7 @@
     "https://news.ycombinator.com/item?id=50883318",
     "https://news.ycombinator.com/item?id=50888309",
     "https://news.ycombinator.com/item?id=50890747",
+    "https://news.ycombinator.com/item?id=50893397",
     "https://news.ycombinator.com/item?id=50905886",
     "https://news.ycombinator.com/item?id=50906074",
     "https://news.ycombinator.com/item?id=50906571",
@@ -4665,12 +4667,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Lobsters Picks",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "Go",
       "title": "Go Made Me Fast. Rust Made Me Care. AWS Made Me Pay.",
       "url": "https://dev.to/aavelabs/go-made-me-fast-rust-made-me-care-aws-made-me-pay-2f82"
@@ -4722,6 +4718,12 @@
       "subcat": "Java",
       "title": "ARMing Java: digging into an obscure hardware JVM",
       "url": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"
+    },
+    {
+      "date": "2026-12-28",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Grad  open-source post-training stack for...",
+      "url": "https://news.ycombinator.com/item?id=50893397"
     }
   ]
 }
