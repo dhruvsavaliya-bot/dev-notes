@@ -2269,6 +2269,7 @@
     "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
     "https://huggingface.co/datasets/markov-ai/computer-use-large",
     "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet",
+    "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw",
     "https://huggingface.co/datasets/melissapan/harnesstax",
     "https://huggingface.co/datasets/meta-math/MetaMathQA",
     "https://huggingface.co/datasets/mithulaartigala/reasoning-corpus-4K-5M-v1",
@@ -4733,12 +4734,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Research Papers",
-      "title": "Hybrid Linear Bandits with Biased Offline Data",
-      "url": "http://arxiv.org/abs/2612.40103v1"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Lobsters Picks",
       "title": "Linux man-pages are no longer maintained due to lack...",
       "url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained"
@@ -4790,6 +4785,12 @@
       "subcat": "Hacker News Picks",
       "title": "Claude refuses to share information on Dario Amodei's...",
       "url": "https://news.ycombinator.com/item?id=50773686"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Models & Datasets",
+      "title": "maurienne-ai/annas_archive_index_2026-02-08_raw",
+      "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw"
     }
   ]
 }

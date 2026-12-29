@@ -2572,6 +2572,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
 
+**Added 2026-12-29**
+
+### [maurienne-ai/annas_archive_index_2026-02-08_raw](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw)
+- **Stats:** 223 likes | 4,385 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-21
+- **Tags:** bibliography, digital-preservation, metadata, digital-humanities
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw
+
 
 ## LLMs
 
