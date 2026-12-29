@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3351 entries and counting** · Last updated: 2026-12-29
+**3352 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 690 |
+| [Trending Projects](trending-projects/projects.md) | 691 |
 | [AI / LLM Notes](ai/notes.md) | 691 |
 | [Reading List](articles/reading-list.md) | 691 |
 | [Coding Tips](coding-tips/tips.md) | 688 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-29** · *AI & Machine Learning* — [droid-ash/finalrun-agent](https://github.com/droid-ash/finalrun-agent)
 - **2026-12-29** · *C#* — [RixyPow/netzapret](https://github.com/RixyPow/netzapret)
 - **2026-12-29** · *Models & Datasets* — [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset)
 - **2026-12-29** · *Lobsters Picks* — [conflagrate.software](https://lobste.rs/s/v3eafa/conflagrate_software)
 - **2026-12-29** · *AI & Machine Learning* — [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
-- **2026-12-29** · *Show & Ask HN* — [Show HN: A mashup between array-oriented lang and...](https://news.ycombinator.com/item?id=50809004)
 
 ## How it works
 

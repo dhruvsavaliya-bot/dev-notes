@@ -1344,6 +1344,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~173 stars/day since launch.
 - **Link:** https://github.com/NVlabs/nanolize
 
+**Added 2026-12-29**
+
+### [droid-ash/finalrun-agent](https://github.com/droid-ash/finalrun-agent)
+- **Stats:** 311 stars | 32 forks | 7 open issues
+- **Language:** TypeScript | **Created:** 2026-03-12 | **License:** Apache-2.0
+- **Topics:** android, android-test, android-testing, app, app-testing, e2e-testing
+- **What it is:** AI QA Agent for mobile apps
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/droid-ash/finalrun-agent
+
 
 ## Other Cool Projects
 

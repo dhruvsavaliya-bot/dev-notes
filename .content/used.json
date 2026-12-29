@@ -1441,6 +1441,7 @@
     "https://github.com/doop-design/doop",
     "https://github.com/dqev/reicon",
     "https://github.com/driceroland/Search",
+    "https://github.com/droid-ash/finalrun-agent",
     "https://github.com/drumih/turbo-fieldfare",
     "https://github.com/dsh-market/dsh-market",
     "https://github.com/dsh-tauri/deepseek-harness-desktop",
@@ -4710,12 +4711,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-28",
-      "subcat": "AI & Machine Learning",
-      "title": "chenglou/handwired",
-      "url": "https://github.com/chenglou/handwired"
-    },
-    {
       "date": "2026-12-29",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Tracking HN sentiment on AI labs and their...",
@@ -4768,6 +4763,12 @@
       "subcat": "C#",
       "title": "RixyPow/netzapret",
       "url": "https://github.com/RixyPow/netzapret"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "droid-ash/finalrun-agent",
+      "url": "https://github.com/droid-ash/finalrun-agent"
     }
   ]
 }
