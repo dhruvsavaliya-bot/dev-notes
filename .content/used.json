@@ -1887,6 +1887,7 @@
     "https://github.com/tester-army/e2e",
     "https://github.com/tfrce/thedaywefightback.js",
     "https://github.com/tgeorgiadis/quiver-launcher",
+    "https://github.com/the-shop/mitnc",
     "https://github.com/thebuggeddev/anatomy",
     "https://github.com/theconsensuslabs/noalloc",
     "https://github.com/thiagoaureliomartins-programador/chief-architect-premier",
@@ -4751,12 +4752,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Models & Datasets",
-      "title": "KETI-NLP/KoEVD",
-      "url": "https://huggingface.co/datasets/KETI-NLP/KoEVD"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "C++",
       "title": "Swordpdf/PS5SX2",
       "url": "https://github.com/Swordpdf/PS5SX2"
@@ -4808,6 +4803,12 @@
       "subcat": "Lobsters Picks",
       "title": "HTML Cheat Sheet",
       "url": "https://lobste.rs/s/jqfali/html_cheat_sheet"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc"
     }
   ]
 }

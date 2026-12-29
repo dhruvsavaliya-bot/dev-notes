@@ -1384,6 +1384,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~33 stars/day since launch.
 - **Link:** https://github.com/flohoeller/affectui
 
+**Added 2026-12-29**
+
+### [the-shop/mitnc](https://github.com/the-shop/mitnc)
+- **Stats:** 26,072 stars | 745 forks | 212 open issues
+- **Language:** N/A | **Created:** 2026-12-19 | **License:** NOASSERTION
+- **Topics:** none listed
+- **What it is:** MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
+- **Growth:** averaging ~2,607 stars/day since launch.
+- **Link:** https://github.com/the-shop/mitnc
+
 
 ## Other Cool Projects
 
