@@ -2467,6 +2467,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=50746009
 - **Link:** https://github.com/giovantenne/nixorium
 
+**Added 2026-12-29**
+
+### [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
+- **Source:** mesmer.tools | **Posted:** 2026-12-22 | **By:** mesmertech
+- **Community:** 246 points, 56 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51000025
+- **Link:** https://mesmer.tools/free-tools/tts-generator
+
 
 ## Productivity
 
