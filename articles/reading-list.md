@@ -2601,6 +2601,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/v3eafa/conflagrate_software
 - **Link:** https://conflagrate.software
 
+**Added 2026-12-29**
+
+### [Expose only share links of a private service with caddy](https://dataswamp.org/~solene/2026-10-21-caddy-forward-auth-public-share-links.html)
+- **Source:** dataswamp.org | **Posted:** 2026-10-22 | **By:** ggpsv
+- **Community:** 41 score, 6 comments on Lobsters
+- **Tags:** devops, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service
+- **Link:** https://dataswamp.org/~solene/2026-10-21-caddy-forward-auth-public-share-links.html
+
 
 ## Security
 
