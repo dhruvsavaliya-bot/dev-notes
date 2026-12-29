@@ -1209,6 +1209,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50773686
 - **Link:** https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
 
+**Added 2026-12-29**
+
+### [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
+- **Source:** twitter.com | **Posted:** 2026-12-25 | **By:** pr337h4m
+- **Community:** 1566 points, 502 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51046440
+- **Link:** https://twitter.com/wufang40615703/status/2136311263143874671
+
 
 ## Lobsters Picks
 

@@ -4129,6 +4129,7 @@
     "https://news.ycombinator.com/item?id=51037202",
     "https://news.ycombinator.com/item?id=51039008",
     "https://news.ycombinator.com/item?id=51040075",
+    "https://news.ycombinator.com/item?id=51046440",
     "https://news.ycombinator.com/item?id=51048325",
     "https://news.ycombinator.com/item?id=51051890",
     "https://news.ycombinator.com/item?id=51062875",
@@ -4418,6 +4419,7 @@
     "https://twitter.com/lemire/status/2091894299289874926",
     "https://twitter.com/moxie/status/2091218652133732491",
     "https://twitter.com/paulg/status/2091544343589060625",
+    "https://twitter.com/wufang40615703/status/2136311263143874671",
     "https://typefighter2.com/",
     "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
     "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
@@ -4736,12 +4738,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Research Papers",
-      "title": "The Hidden Cost of Telling a Retrieval-Augmented...",
-      "url": "http://arxiv.org/abs/2612.39682v1"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Lobsters Picks",
       "title": "OpenSSH: 10.7",
       "url": "https://lobste.rs/s/igzc2t/openssh_10_7"
@@ -4793,6 +4789,12 @@
       "subcat": "AI & Machine Learning",
       "title": "flohoeller/affectui",
       "url": "https://github.com/flohoeller/affectui"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Hacker News Picks",
+      "title": "Opus had silently removed full protein sequences from...",
+      "url": "https://news.ycombinator.com/item?id=51046440"
     }
   ]
 }
