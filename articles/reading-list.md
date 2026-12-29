@@ -2833,6 +2833,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** Hoi hoi! 👋 &nbsp;  I'm nyaomaru, a frontend engineer and OSS developer working mostly with...
 - **Link:** https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g
 
+**Added 2026-12-29**
+
+### [I Built a Visual System Design Reference — Switch Any Architecture Between AWS, Azure, GCP & Open Source](https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og)
+- **Author:** amananandrai | **Published:** Nov 2 | **Read time:** 8 min
+- **Community:** 95 reactions, 13 comments -- a top post in #opensource
+- **Tags:** systemdesign, webdev, opensource, showdev
+- **Summary:** I Built a Visual System Design Reference — Switch Any Architecture Between AWS, Azure, GCP...
+- **Link:** https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og
+
 
 ## Performance
 

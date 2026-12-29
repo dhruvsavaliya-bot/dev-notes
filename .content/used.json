@@ -527,6 +527,7 @@
     "https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3",
     "https://dev.to/akhourianmolkumar/windows-wont-let-you-own-winshifts-so-i-hooked-the-keyboard-in-python-248c",
     "https://dev.to/ale3oula/what-do-you-build-when-you-can-build-anything-4eg0",
+    "https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og",
     "https://dev.to/anchildress1/i-asked-for-a-portfolio-but-got-a-filing-cabinet-4ef8",
     "https://dev.to/anchildress1/i-recreated-management-with-ai-9-things-i-do-differently-3j8g",
     "https://dev.to/anchildress1/what-do-you-do-while-ai-codes-k8k",
@@ -4757,12 +4758,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "C++",
-      "title": "incoai/splash",
-      "url": "https://github.com/incoai/splash"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Show & Ask HN",
       "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled...",
       "url": "https://news.ycombinator.com/item?id=51000025"
@@ -4814,6 +4809,12 @@
       "subcat": "AI & Machine Learning",
       "title": "Jakeschincariol/replica-skill",
       "url": "https://github.com/Jakeschincariol/replica-skill"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Open Source",
+      "title": "I Built a Visual System Design Reference  Switch Any...",
+      "url": "https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og"
     }
   ]
 }
