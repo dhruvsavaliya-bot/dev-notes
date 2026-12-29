@@ -1191,6 +1191,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50856699
 - **Link:** https://github.com/charmbracelet/crush/releases/tag/v1.0.0
 
+**Added 2026-12-29**
+
+### [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+- **Source:** www.comentr.com | **Posted:** 2026-12-22 | **By:** hoodied
+- **Community:** 1776 points, 531 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51002442
+- **Link:** https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
+
 
 ## Lobsters Picks
 

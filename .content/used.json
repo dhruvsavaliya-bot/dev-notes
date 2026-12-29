@@ -4100,6 +4100,7 @@
     "https://news.ycombinator.com/item?id=50988579",
     "https://news.ycombinator.com/item?id=50991550",
     "https://news.ycombinator.com/item?id=51000903",
+    "https://news.ycombinator.com/item?id=51002442",
     "https://news.ycombinator.com/item?id=51002896",
     "https://news.ycombinator.com/item?id=51002983",
     "https://news.ycombinator.com/item?id=51004044",
@@ -4490,6 +4491,7 @@
     "https://www.circuithub.com/post/unveiling-the-grid",
     "https://www.claymath.org/news/navier-stokes-announcement/",
     "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
+    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "https://www.construction-physics.com/p/how-spacex-streamlined-the-raptor",
     "https://www.cppstories.com/2026/cpp26_contracts/",
     "https://www.cringebot3000.com/",
@@ -4725,12 +4727,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "AI & Machine Learning",
-      "title": "droid-ash/finalrun-agent",
-      "url": "https://github.com/droid-ash/finalrun-agent"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Research Papers",
       "title": "Coding rare failure modes in field reports when a...",
       "url": "http://arxiv.org/abs/2612.40128v1"
@@ -4782,6 +4778,12 @@
       "subcat": "Lobsters Picks",
       "title": "OpenSSH: 10.7",
       "url": "https://lobste.rs/s/igzc2t/openssh_10_7"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Hacker News Picks",
+      "title": "Claude won't finish an XSS audit on my own website...",
+      "url": "https://news.ycombinator.com/item?id=51002442"
     }
   ]
 }
