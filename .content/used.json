@@ -2289,6 +2289,7 @@
     "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw",
     "https://huggingface.co/datasets/melissapan/harnesstax",
     "https://huggingface.co/datasets/meta-math/MetaMathQA",
+    "https://huggingface.co/datasets/mikali/EdgeCase-EHR",
     "https://huggingface.co/datasets/mithulaartigala/reasoning-corpus-4K-5M-v1",
     "https://huggingface.co/datasets/mlfoundations/MINT-1T-HTML",
     "https://huggingface.co/datasets/monology/pile-uncopyrighted",
@@ -4769,12 +4770,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Open Source",
-      "title": "I Built a Visual System Design Reference  Switch Any...",
-      "url": "https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Models & Datasets",
       "title": "byteshape/Qwen3.8-27B-GGUF",
       "url": "https://huggingface.co/byteshape/Qwen3.8-27B-GGUF"
@@ -4826,6 +4821,12 @@
       "subcat": "Open Source",
       "title": "Who Tests the Tests? Building an Open Source Test...",
       "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Models & Datasets",
+      "title": "mikali/EdgeCase-EHR",
+      "url": "https://huggingface.co/datasets/mikali/EdgeCase-EHR"
     }
   ]
 }

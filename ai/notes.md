@@ -2626,6 +2626,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/byteshape/Qwen3.8-27B-GGUF
 
+**Added 2026-12-30**
+
+### [mikali/EdgeCase-EHR](https://huggingface.co/datasets/mikali/EdgeCase-EHR)
+- **Stats:** 115 likes | 380 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-24
+- **Tags:** clinical-nlp, case-reports, electronic-health-records
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/mikali/EdgeCase-EHR
+
 
 ## LLMs
 
