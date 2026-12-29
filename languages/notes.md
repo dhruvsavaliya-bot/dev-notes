@@ -1497,6 +1497,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=51066178
 - **Link:** https://rysana.com/ftlc
 
+**Added 2026-12-29**
+
+### [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2)
+- **Stats:** 1,800 stars | 162 forks | 42 open issues
+- **Language:** C++ | **Created:** 2026-09-25 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** A port of PCSX2 for PS5
+- **Growth:** averaging ~18 stars/day since launch.
+- **Link:** https://github.com/Swordpdf/PS5SX2
+
 
 ## Elixir
 

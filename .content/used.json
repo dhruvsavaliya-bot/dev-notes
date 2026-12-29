@@ -1220,6 +1220,7 @@
     "https://github.com/StartLuxLabs/StartLux-Decision",
     "https://github.com/Supermedo/uncharted_pc",
     "https://github.com/Swayingleaves/novanova-studio",
+    "https://github.com/Swordpdf/PS5SX2",
     "https://github.com/SynkraAI/aiox-core",
     "https://github.com/T-Auto/dsh-ops",
     "https://github.com/TIGER-AI-Lab/OpenResearcher",
@@ -4739,12 +4740,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Hacker News Picks",
-      "title": "Claude won't finish an XSS audit on my own website...",
-      "url": "https://news.ycombinator.com/item?id=51002442"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Research Papers",
       "title": "LiveDraft: Speculative Revision for Streaming...",
       "url": "http://arxiv.org/abs/2612.40183v1"
@@ -4796,6 +4791,12 @@
       "subcat": "Models & Datasets",
       "title": "KETI-NLP/KoEVD",
       "url": "https://huggingface.co/datasets/KETI-NLP/KoEVD"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "C++",
+      "title": "Swordpdf/PS5SX2",
+      "url": "https://github.com/Swordpdf/PS5SX2"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3371 entries and counting** · Last updated: 2026-12-29
+**3372 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 697 |
 | [Reading List](articles/reading-list.md) | 696 |
 | [Coding Tips](coding-tips/tips.md) | 692 |
-| [Language Notes](languages/notes.md) | 592 |
+| [Language Notes](languages/notes.md) | 593 |
 
 ## Latest additions
 
+- **2026-12-29** · *C++* — [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2)
 - **2026-12-29** · *Models & Datasets* — [KETI-NLP/KoEVD](https://huggingface.co/datasets/KETI-NLP/KoEVD)
 - **2026-12-29** · *Hacker News Picks* — [Opus had silently removed full protein sequences from...](https://news.ycombinator.com/item?id=51046440)
 - **2026-12-29** · *AI & Machine Learning* — [flohoeller/affectui](https://github.com/flohoeller/affectui)
 - **2026-12-29** · *Lobsters Picks* — [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
-- **2026-12-29** · *Models & Datasets* — [maurienne-ai/annas_archive_index_2026-02-08_raw](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw)
 
 ## How it works
 
