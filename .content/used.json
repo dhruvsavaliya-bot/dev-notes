@@ -1653,6 +1653,7 @@
     "https://github.com/makecindy/cindy",
     "https://github.com/makevoid/claude-make-an-anime",
     "https://github.com/maomada/KubeAtlas",
+    "https://github.com/margbug01/MyDouyin",
     "https://github.com/marorateb/burning-studio-desktop",
     "https://github.com/marselnenaj/tachyon",
     "https://github.com/matheuzgomes/gawain",
@@ -4762,12 +4763,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "HTML Cheat Sheet",
-      "url": "https://lobste.rs/s/jqfali/html_cheat_sheet"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc"
@@ -4819,6 +4814,12 @@
       "subcat": "Lobsters Picks",
       "title": "Continuwuity v26.11.0",
       "url": "https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Developer Tools",
+      "title": "margbug01/MyDouyin",
+      "url": "https://github.com/margbug01/MyDouyin"
     }
   ]
 }

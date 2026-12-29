@@ -2833,6 +2833,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~194 stars/day since launch.
 - **Link:** https://github.com/HeyPuter/everything
 
+**Added 2026-12-30**
+
+### [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)
+- **Stats:** 7,196 stars | 697 forks | 28 open issues
+- **Language:** Go | **Created:** 2026-11-15 | **License:** Apache-2.0
+- **Topics:** apple-silicon, avfoundation, cross-platform, danmaku, desktop-app, douyin
+- **What it is:** 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client
+- **Growth:** averaging ~159 stars/day since launch.
+- **Link:** https://github.com/margbug01/MyDouyin
+
 
 ## Backend & Infrastructure
 
