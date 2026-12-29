@@ -743,6 +743,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there
 - **Link:** https://chronicles.mad-scientist.club/tales/xxx/
 
+**Added 2026-12-29**
+
+### [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
+- **Source:** lwn.net | **Posted:** 2026-12-28 | **By:** nemoralis
+- **Community:** 31 score, 0 comments on Lobsters
+- **Tags:** linux
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained
+- **Link:** https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/
+
 
 ## Show & Ask HN
 
