@@ -3044,6 +3044,7 @@
     "https://lobste.rs/s/yes2hc/ideas_for_social_networks",
     "https://lobste.rs/s/ygp18d/hanami_why_model_citizens",
     "https://lobste.rs/s/yihs7m/understanding_org_s_latex_previews",
+    "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
     "https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me",
     "https://lobste.rs/s/yomksa/reflections_on_rust_llm_age",
     "https://lobste.rs/s/yoxodf/building_query_system",
@@ -4734,12 +4735,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "Linux man-pages are no longer maintained due to lack...",
-      "url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Hacker News Picks",
       "title": "Crush v1.0",
       "url": "https://news.ycombinator.com/item?id=50856699"
@@ -4791,6 +4786,12 @@
       "subcat": "Models & Datasets",
       "title": "maurienne-ai/annas_archive_index_2026-02-08_raw",
       "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Lobsters Picks",
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week"
     }
   ]
 }

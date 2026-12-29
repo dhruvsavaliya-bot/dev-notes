@@ -775,6 +775,18 @@ See y...
 - **Discussion:** https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup
 - **Link:** https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/
 
+**Added 2026-12-29**
+
+### [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
+- **Source:** lobste.rs | **Posted:** 2026-12-28 | **By:** caius
+- **Community:** 19 score, 30 comments on Lobsters
+- **Tags:** ask, programming
+- **Summary:** What are you doing this week? Feel free to share!
+
+Keep in mind it’s OK to do nothing at all, too.
+- **Discussion:** https://lobste.rs/s/ylovdt/what_are_you_doing_this_week
+- **Link:** https://lobste.rs/s/ylovdt/what_are_you_doing_this_week
+
 
 ## Show & Ask HN
 

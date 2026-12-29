@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3367 entries and counting** · Last updated: 2026-12-29
+**3368 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 693 |
 | [AI / LLM Notes](ai/notes.md) | 696 |
 | [Reading List](articles/reading-list.md) | 695 |
-| [Coding Tips](coding-tips/tips.md) | 691 |
+| [Coding Tips](coding-tips/tips.md) | 692 |
 | [Language Notes](languages/notes.md) | 592 |
 
 ## Latest additions
 
+- **2026-12-29** · *Lobsters Picks* — [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
 - **2026-12-29** · *Models & Datasets* — [maurienne-ai/annas_archive_index_2026-02-08_raw](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw)
 - **2026-12-29** · *Hacker News Picks* — [Claude refuses to share information on Dario Amodei's...](https://news.ycombinator.com/item?id=50773686)
 - **2026-12-29** · *AI & Machine Learning* — [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern)
 - **2026-12-29** · *Lobsters Picks* — [40c3 lobste.rs meetup](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup)
-- **2026-12-29** · *Research Papers* — [LiveDraft: Speculative Revision for Streaming...](http://arxiv.org/abs/2612.40183v1)
 
 ## How it works
 
