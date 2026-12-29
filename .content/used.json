@@ -3997,6 +3997,7 @@
     "https://news.ycombinator.com/item?id=50762625",
     "https://news.ycombinator.com/item?id=50765213",
     "https://news.ycombinator.com/item?id=50772977",
+    "https://news.ycombinator.com/item?id=50773686",
     "https://news.ycombinator.com/item?id=50773852",
     "https://news.ycombinator.com/item?id=50774390",
     "https://news.ycombinator.com/item?id=50775540",
@@ -4609,6 +4610,7 @@
     "https://www.raphaelbauer.com:443/posts/postgresql-everything/",
     "https://www.raptitude.com/2026/07/how-to-exist/",
     "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
+    "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
     "https://www.redox-os.org/news/nlnet-rb-summary/",
     "https://www.redox-os.org/news/this-month-261031/",
     "https://www.redox-os.org/news/this-month-261130/",
@@ -4731,12 +4733,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "AI & Machine Learning",
-      "title": "e2e-inc/e2e",
-      "url": "https://github.com/e2e-inc/e2e"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Research Papers",
       "title": "Hybrid Linear Bandits with Biased Offline Data",
       "url": "http://arxiv.org/abs/2612.40103v1"
@@ -4788,6 +4784,12 @@
       "subcat": "AI & Machine Learning",
       "title": "flizzywine/dsh-tavern",
       "url": "https://github.com/flizzywine/dsh-tavern"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Hacker News Picks",
+      "title": "Claude refuses to share information on Dario Amodei's...",
+      "url": "https://news.ycombinator.com/item?id=50773686"
     }
   ]
 }

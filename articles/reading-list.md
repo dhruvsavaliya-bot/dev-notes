@@ -1200,6 +1200,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51002442
 - **Link:** https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27
 
+**Added 2026-12-29**
+
+### [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/)
+- **Source:** www.reddit.com | **Posted:** 2026-12-05 | **By:** mgh2
+- **Community:** 165 points, 86 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50773686
+- **Link:** https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
+
 
 ## Lobsters Picks
 
