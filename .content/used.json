@@ -347,6 +347,7 @@
     "https://bd103.dev/blog/2026-10-07-c-for-rust-programmers/",
     "https://belkadan.com/blog/2026/12/realloc/",
     "https://ben.stolovitz.com/posts/reasons-not-emt-ranked/",
+    "https://bencane.com/posts/2026-11-25-failover-often/",
     "https://benjcal.space/blog/arp-tell-your-network-to-explain-itself/",
     "https://bento.page/slides/",
     "https://benwinding.github.io/encarta_95_web/#/article/Art",
@@ -2888,6 +2889,7 @@
     "https://lobste.rs/s/ocrjck/disregard_attacks",
     "https://lobste.rs/s/odnnzh/searching_for_pedagogical_materials_on",
     "https://lobste.rs/s/odrfgk/how_speed_up_rust_compiler_september_2026",
+    "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often",
     "https://lobste.rs/s/ogp1wf/inline_rendering_with_document",
     "https://lobste.rs/s/ojdbod/this_month_redox_november_2026",
     "https://lobste.rs/s/okk4bg/async_rust_where_does_scheduler_live",
@@ -4764,12 +4766,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Open Source",
-      "title": "I Compared 6 TypeScript Validation Libraries. Here's...",
-      "url": "https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Models & Datasets",
       "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF"
@@ -4821,6 +4817,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Read more \"noob\" stories and comments",
       "url": "https://news.ycombinator.com/item?id=51093184"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "If you want failover to work, use it often",
+      "url": "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often"
     }
   ]
 }

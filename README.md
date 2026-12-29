@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3391 entries and counting** · Last updated: 2026-12-30
+**3392 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 699 |
 | [AI / LLM Notes](ai/notes.md) | 701 |
-| [Reading List](articles/reading-list.md) | 699 |
+| [Reading List](articles/reading-list.md) | 700 |
 | [Coding Tips](coding-tips/tips.md) | 698 |
 | [Language Notes](languages/notes.md) | 594 |
 
 ## Latest additions
 
+- **2026-12-30** · *Lobsters Picks* — [If you want failover to work, use it often](https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often)
 - **2026-12-30** · *Show & Ask HN* — [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)
 - **2026-12-30** · *Developer Tools* — [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)
 - **2026-12-30** · *Lobsters Picks* — [Continuwuity v26.11.0](https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0)
 - **2026-12-30** · *Show & Ask HN* — [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
-- **2026-12-29** · *Models & Datasets* — [byteshape/Qwen3.8-27B-GGUF](https://huggingface.co/byteshape/Qwen3.8-27B-GGUF)
 
 ## How it works
 

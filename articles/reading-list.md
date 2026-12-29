@@ -2657,6 +2657,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0
 - **Link:** https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0
 
+**Added 2026-12-30**
+
+### [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- **Source:** bencane.com | **Posted:** 2026-11-29 | **By:** typesanitizer
+- **Community:** 23 score, 4 comments on Lobsters
+- **Tags:** distributed, practices
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often
+- **Link:** https://bencane.com/posts/2026-11-25-failover-often/
+
 
 ## Security
 
