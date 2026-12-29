@@ -222,6 +222,7 @@
     "http://arxiv.org/abs/2612.38557v1",
     "http://arxiv.org/abs/2612.39608v1",
     "http://arxiv.org/abs/2612.39660v1",
+    "http://arxiv.org/abs/2612.40103v1",
     "http://arxiv.org/abs/2612.40128v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
@@ -4717,12 +4718,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: A mashup between array-oriented lang and...",
-      "url": "https://news.ycombinator.com/item?id=50809004"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "NVlabs/nanolize",
       "url": "https://github.com/NVlabs/nanolize"
@@ -4774,6 +4769,12 @@
       "subcat": "AI & Machine Learning",
       "title": "e2e-inc/e2e",
       "url": "https://github.com/e2e-inc/e2e"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Research Papers",
+      "title": "Hybrid Linear Bandits with Biased Offline Data",
+      "url": "http://arxiv.org/abs/2612.40103v1"
     }
   ]
 }

@@ -1054,6 +1054,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.40128v1
 
+**Added 2026-12-29**
+
+### [Hybrid Linear Bandits with Biased Offline Data](http://arxiv.org/abs/2612.40103v1)
+- **Authors:** Kongchang Zhou, Zheshun Wu, Bochao Li, Wei Chen et al.
+- **Published:** 2026-12-24 | **Primary category:** cs.LG
+- **Categories:** cs.LG
+- **Abstract:** Linear bandits have been extensively studied due to their broad applications and solid theoretical foundations. However, purely online algorithms often suffer from high exploration costs, while purely offline approaches critically depend on the quality of offline data. To bridge this gap, we study a hybrid setting where (biased) offline data is available before online learning. We propose Hybrid LinUCB, an algorithm that leverages both offline and online information by constructing two confidenc...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.40103v1
+
 
 ## Models & Datasets
 
