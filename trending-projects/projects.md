@@ -1354,6 +1354,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1 stars/day since launch.
 - **Link:** https://github.com/droid-ash/finalrun-agent
 
+**Added 2026-12-29**
+
+### [e2e-inc/e2e](https://github.com/e2e-inc/e2e)
+- **Stats:** 15,433 stars | 916 forks | 159 open issues
+- **Language:** TypeScript | **Created:** 2026-07-22 | **License:** Apache-2.0
+- **Topics:** agentic-testing, ai-testing, automation-testing, e2e, e2e-testing, end-to-end-testing
+- **What it is:** e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
+- **Growth:** averaging ~96 stars/day since launch.
+- **Link:** https://github.com/e2e-inc/e2e
+
 
 ## Other Cool Projects
 

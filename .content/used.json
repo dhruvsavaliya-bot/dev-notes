@@ -1453,6 +1453,7 @@
     "https://github.com/dulaiduwang003/Pavise-Game",
     "https://github.com/duty1g/x64dbg-mcp-server",
     "https://github.com/dzhng/jevgrep",
+    "https://github.com/e2e-inc/e2e",
     "https://github.com/edenfunf/reelmimic",
     "https://github.com/edrisranjbar/lifeos",
     "https://github.com/egoist/mygo",
@@ -4716,12 +4717,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Models & Datasets",
-      "title": "jacobli/studybench-v1.0",
-      "url": "https://huggingface.co/datasets/jacobli/studybench-v1.0"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Show & Ask HN",
       "title": "Show HN: A mashup between array-oriented lang and...",
       "url": "https://news.ycombinator.com/item?id=50809004"
@@ -4773,6 +4768,12 @@
       "subcat": "C#",
       "title": "AwAUI/AwAUI",
       "url": "https://github.com/AwAUI/AwAUI"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "e2e-inc/e2e",
+      "url": "https://github.com/e2e-inc/e2e"
     }
   ]
 }

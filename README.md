@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3355 entries and counting** · Last updated: 2026-12-29
+**3356 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 691 |
+| [Trending Projects](trending-projects/projects.md) | 692 |
 | [AI / LLM Notes](ai/notes.md) | 692 |
 | [Reading List](articles/reading-list.md) | 692 |
 | [Coding Tips](coding-tips/tips.md) | 688 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-29** · *AI & Machine Learning* — [e2e-inc/e2e](https://github.com/e2e-inc/e2e)
 - **2026-12-29** · *C#* — [AwAUI/AwAUI](https://github.com/AwAUI/AwAUI)
 - **2026-12-29** · *Lobsters Picks* — [Expose only share links of a private service with caddy](https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service)
 - **2026-12-29** · *Research Papers* — [Coding rare failure modes in field reports when a...](http://arxiv.org/abs/2612.40128v1)
 - **2026-12-29** · *AI & Machine Learning* — [droid-ash/finalrun-agent](https://github.com/droid-ash/finalrun-agent)
-- **2026-12-29** · *C#* — [RixyPow/netzapret](https://github.com/RixyPow/netzapret)
 
 ## How it works
 
