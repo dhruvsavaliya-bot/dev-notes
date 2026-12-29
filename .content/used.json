@@ -1487,6 +1487,7 @@
     "https://github.com/firecrawl/anydoc",
     "https://github.com/firecrawl/cli",
     "https://github.com/flectar/mail",
+    "https://github.com/flizzywine/dsh-tavern",
     "https://github.com/fossaryhq/catalog",
     "https://github.com/foxhui/WebAI2API",
     "https://github.com/free-dam-man/agent-deploy-memory-muse",
@@ -4730,12 +4731,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "C#",
-      "title": "AwAUI/AwAUI",
-      "url": "https://github.com/AwAUI/AwAUI"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "e2e-inc/e2e",
       "url": "https://github.com/e2e-inc/e2e"
@@ -4787,6 +4782,12 @@
       "subcat": "Lobsters Picks",
       "title": "40c3 lobste.rs meetup",
       "url": "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "flizzywine/dsh-tavern",
+      "url": "https://github.com/flizzywine/dsh-tavern"
     }
   ]
 }

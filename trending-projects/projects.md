@@ -1364,6 +1364,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~96 stars/day since launch.
 - **Link:** https://github.com/e2e-inc/e2e
 
+**Added 2026-12-29**
+
+### [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern)
+- **Stats:** 2,119 stars | 154 forks | 11 open issues
+- **Language:** JavaScript | **Created:** 2026-08-16 | **License:** AGPL-3.0
+- **Topics:** agent, dsh-plugin, game, role-play, sillytavern
+- **What it is:** 基于DSH的Agent酒馆。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。 | An Agent-powered Tavern built on DSH. SillyTavern-compatible — import character cards and play. Faster, more stable, more alive. Any model, desktop & mobile.
+- **Growth:** averaging ~15 stars/day since launch.
+- **Link:** https://github.com/flizzywine/dsh-tavern
+
 
 ## Other Cool Projects
 
