@@ -1488,6 +1488,7 @@
     "https://github.com/firecrawl/cli",
     "https://github.com/flectar/mail",
     "https://github.com/flizzywine/dsh-tavern",
+    "https://github.com/flohoeller/affectui",
     "https://github.com/fossaryhq/catalog",
     "https://github.com/foxhui/WebAI2API",
     "https://github.com/free-dam-man/agent-deploy-memory-muse",
@@ -4735,12 +4736,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Hacker News Picks",
-      "title": "Crush v1.0",
-      "url": "https://news.ycombinator.com/item?id=50856699"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Research Papers",
       "title": "The Hidden Cost of Telling a Retrieval-Augmented...",
       "url": "http://arxiv.org/abs/2612.39682v1"
@@ -4792,6 +4787,12 @@
       "subcat": "Lobsters Picks",
       "title": "What are you doing this week?",
       "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "flohoeller/affectui",
+      "url": "https://github.com/flohoeller/affectui"
     }
   ]
 }

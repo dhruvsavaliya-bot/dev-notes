@@ -1374,6 +1374,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~15 stars/day since launch.
 - **Link:** https://github.com/flizzywine/dsh-tavern
 
+**Added 2026-12-29**
+
+### [flohoeller/affectui](https://github.com/flohoeller/affectui)
+- **Stats:** 2,947 stars | 188 forks | 0 open issues
+- **Language:** TypeScript | **Created:** 2026-10-03 | **License:** MIT
+- **Topics:** agent-ui, ai, ai-agents, ai-ui, animation, components
+- **What it is:** UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source.
+- **Growth:** averaging ~33 stars/day since launch.
+- **Link:** https://github.com/flohoeller/affectui
+
 
 ## Other Cool Projects
 
