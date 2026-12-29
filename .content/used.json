@@ -225,6 +225,7 @@
     "http://arxiv.org/abs/2612.39682v1",
     "http://arxiv.org/abs/2612.40103v1",
     "http://arxiv.org/abs/2612.40128v1",
+    "http://arxiv.org/abs/2612.40183v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4727,12 +4728,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Research Papers",
-      "title": "Coding rare failure modes in field reports when a...",
-      "url": "http://arxiv.org/abs/2612.40128v1"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Lobsters Picks",
       "title": "Expose only share links of a private service with caddy",
       "url": "https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service"
@@ -4784,6 +4779,12 @@
       "subcat": "Hacker News Picks",
       "title": "Claude won't finish an XSS audit on my own website...",
       "url": "https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Research Papers",
+      "title": "LiveDraft: Speculative Revision for Streaming...",
+      "url": "http://arxiv.org/abs/2612.40183v1"
     }
   ]
 }

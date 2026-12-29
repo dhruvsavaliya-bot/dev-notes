@@ -1074,6 +1074,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.39682v1
 
+**Added 2026-12-29**
+
+### [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](http://arxiv.org/abs/2612.40183v1)
+- **Authors:** Pengan Chen, Kaisheng Zheng, Liang Hong, Lixia Yi et al.
+- **Published:** 2026-12-24 | **Primary category:** cs.CL
+- **Categories:** cs.CL, cs.AI, cs.CV
+- **Abstract:** Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the trigger-then-decode loop decodes every update from scratch; each update costs a full serial decoding pass, and premature or redundant outputs accumulate. We introduce LiveDraft, a training-free inference framework that reformulates streaming...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.40183v1
+
 
 ## Models & Datasets
 
