@@ -2617,6 +2617,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF
 
+**Added 2026-12-29**
+
+### [byteshape/Qwen3.8-27B-GGUF](https://huggingface.co/byteshape/Qwen3.8-27B-GGUF)
+- **Stats:** 236 likes | 3,041,782 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-08-18
+- **Tags:** transformers, gguf, qwen3.8, byteshape, shapelearn, mtp
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/byteshape/Qwen3.8-27B-GGUF
+
 
 ## LLMs
 

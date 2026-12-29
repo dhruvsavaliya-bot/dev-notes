@@ -2145,6 +2145,7 @@
     "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
     "https://huggingface.co/briaai/Fibo-2.0-dev",
     "https://huggingface.co/bytedance-research/Lance",
+    "https://huggingface.co/byteshape/Qwen3.8-27B-GGUF",
     "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
     "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2",
@@ -4758,12 +4759,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled...",
-      "url": "https://news.ycombinator.com/item?id=51000025"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Other Cool Projects",
       "title": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
       "url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop"
@@ -4815,6 +4810,12 @@
       "subcat": "Open Source",
       "title": "I Built a Visual System Design Reference  Switch Any...",
       "url": "https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Models & Datasets",
+      "title": "byteshape/Qwen3.8-27B-GGUF",
+      "url": "https://huggingface.co/byteshape/Qwen3.8-27B-GGUF"
     }
   ]
 }
