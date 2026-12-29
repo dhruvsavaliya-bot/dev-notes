@@ -2862,6 +2862,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** I Built a Visual System Design Reference — Switch Any Architecture Between AWS, Azure, GCP...
 - **Link:** https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og
 
+**Added 2026-12-30**
+
+### [Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)
+- **Author:** Alicia Marianne Gonçalves | **Published:** Dec 7 | **Read time:** 8 min
+- **Community:** 103 reactions, 20 comments -- a top post in #opensource
+- **Tags:** testing, opensource, ai, devops
+- **Summary:** Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...
+- **Link:** https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4
+
 
 ## Performance
 

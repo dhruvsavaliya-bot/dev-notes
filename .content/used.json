@@ -686,6 +686,7 @@
     "https://dev.to/m4rri4nne/from-genin-to-kage-understanding-the-test-pyramid-with-naruto-jbk",
     "https://dev.to/m4rri4nne/rewriting-my-first-nunit-api-tests-cleaner-faster-better-24fa",
     "https://dev.to/m4rri4nne/self-healing-playwright-building-a-locator-healing-wrapper-with-ai-part-1-lip",
+    "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
     "https://dev.to/maame-codes/devops-from-scratch-a-students-diary-entry-00-5b71",
     "https://dev.to/maame-codes/i-fixed-the-bug-then-my-pipeline-refused-to-run-4c7i",
     "https://dev.to/maame-codes/localhost-is-a-lie-everything-uni-missed-about-real-world-tech-66n",
@@ -4768,12 +4769,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "AI & Machine Learning",
-      "title": "Jakeschincariol/replica-skill",
-      "url": "https://github.com/Jakeschincariol/replica-skill"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Open Source",
       "title": "I Built a Visual System Design Reference  Switch Any...",
       "url": "https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og"
@@ -4825,6 +4820,12 @@
       "subcat": "Other Cool Projects",
       "title": "tiwariphilip52/sidefx-houdini-education",
       "url": "https://github.com/tiwariphilip52/sidefx-houdini-education"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Open Source",
+      "title": "Who Tests the Tests? Building an Open Source Test...",
+      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
     }
   ]
 }
