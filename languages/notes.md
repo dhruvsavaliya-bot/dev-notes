@@ -1612,6 +1612,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50765213
 - **Link:** https://rust.facepunch.com/news/skin-deep#RustEngine
 
+**Added 2026-12-29**
+
+### [RixyPow/netzapret](https://github.com/RixyPow/netzapret)
+- **Stats:** 416 stars | 9 forks | 2 open issues
+- **Language:** C# | **Created:** 2026-08-24 | **License:** MIT
+- **Topics:** amneziawg, censorship, censorship-bypass, censorship-resistance, dpi-bypass, russia
+- **What it is:** Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена.
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/RixyPow/netzapret
+
 
 ## Swift
 

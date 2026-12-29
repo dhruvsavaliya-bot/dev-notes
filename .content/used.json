@@ -1183,6 +1183,7 @@
     "https://github.com/RevylAI/greenlight",
     "https://github.com/Rion-Wu-tech/wechat-intelligence-hub",
     "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "https://github.com/RixyPow/netzapret",
     "https://github.com/Rizzo-AI-Academy/rizzo-flow",
     "https://github.com/Rizzo-AI-Academy/rizzo-pii",
     "https://github.com/RoutineMiku/apkstart",
@@ -4710,12 +4711,6 @@
   "recent": [
     {
       "date": "2026-12-28",
-      "subcat": "Lobsters Picks",
-      "title": "30 years on Linux, and where I'm going from there",
-      "url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"
-    },
-    {
-      "date": "2026-12-28",
       "subcat": "AI & Machine Learning",
       "title": "chenglou/handwired",
       "url": "https://github.com/chenglou/handwired"
@@ -4767,6 +4762,12 @@
       "subcat": "Models & Datasets",
       "title": "ArnieRamesh/CounterStrike-Dataset",
       "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "C#",
+      "title": "RixyPow/netzapret",
+      "url": "https://github.com/RixyPow/netzapret"
     }
   ]
 }
