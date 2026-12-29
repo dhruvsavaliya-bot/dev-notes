@@ -2496,6 +2496,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51000025
 - **Link:** https://mesmer.tools/free-tools/tts-generator
 
+**Added 2026-12-30**
+
+### [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-24 | **By:** Bluestein
+- **Community:** 1648 points, 483 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51039205
+- **Link:** https://news.ycombinator.com/item?id=51039205
+
 
 ## Productivity
 

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3387 entries and counting** · Last updated: 2026-12-29
+**3388 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 698 |
 | [AI / LLM Notes](ai/notes.md) | 701 |
 | [Reading List](articles/reading-list.md) | 698 |
-| [Coding Tips](coding-tips/tips.md) | 696 |
+| [Coding Tips](coding-tips/tips.md) | 697 |
 | [Language Notes](languages/notes.md) | 594 |
 
 ## Latest additions
 
+- **2026-12-30** · *Show & Ask HN* — [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 - **2026-12-29** · *Models & Datasets* — [byteshape/Qwen3.8-27B-GGUF](https://huggingface.co/byteshape/Qwen3.8-27B-GGUF)
 - **2026-12-29** · *Open Source* — [I Built a Visual System Design Reference  Switch Any...](https://dev.to/amananandrai/i-built-a-visual-system-design-reference-switch-any-architecture-between-aws-azure-gcp-open-55og)
 - **2026-12-29** · *AI & Machine Learning* — [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)
 - **2026-12-29** · *Lobsters Picks* — [Why you can't just run a newer OS on your phone (or...](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone)
-- **2026-12-29** · *Models & Datasets* — [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)
 
 ## How it works
 
