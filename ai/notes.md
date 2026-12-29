@@ -1064,6 +1064,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.40103v1
 
+**Added 2026-12-29**
+
+### [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](http://arxiv.org/abs/2612.39682v1)
+- **Authors:** Talal Ashraf Butt, Muhammad Iqbal
+- **Published:** 2026-12-23 | **Primary category:** cs.CL
+- **Categories:** cs.CL, cs.CR, cs.IR
+- **Abstract:** Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.39682v1
+
 
 ## Models & Datasets
 

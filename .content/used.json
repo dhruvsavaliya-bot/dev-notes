@@ -222,6 +222,7 @@
     "http://arxiv.org/abs/2612.38557v1",
     "http://arxiv.org/abs/2612.39608v1",
     "http://arxiv.org/abs/2612.39660v1",
+    "http://arxiv.org/abs/2612.39682v1",
     "http://arxiv.org/abs/2612.40103v1",
     "http://arxiv.org/abs/2612.40128v1",
     "http://arxiv.org/abs/2612.40340v1",
@@ -4722,12 +4723,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Models & Datasets",
-      "title": "ArnieRamesh/CounterStrike-Dataset",
-      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "C#",
       "title": "RixyPow/netzapret",
       "url": "https://github.com/RixyPow/netzapret"
@@ -4779,6 +4774,12 @@
       "subcat": "Hacker News Picks",
       "title": "Crush v1.0",
       "url": "https://news.ycombinator.com/item?id=50856699"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Research Papers",
+      "title": "The Hidden Cost of Telling a Retrieval-Augmented...",
+      "url": "http://arxiv.org/abs/2612.39682v1"
     }
   ]
 }

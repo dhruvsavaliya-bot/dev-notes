@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3359 entries and counting** · Last updated: 2026-12-29
+**3360 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 692 |
-| [AI / LLM Notes](ai/notes.md) | 693 |
+| [AI / LLM Notes](ai/notes.md) | 694 |
 | [Reading List](articles/reading-list.md) | 693 |
 | [Coding Tips](coding-tips/tips.md) | 689 |
 | [Language Notes](languages/notes.md) | 592 |
 
 ## Latest additions
 
+- **2026-12-29** · *Research Papers* — [The Hidden Cost of Telling a Retrieval-Augmented...](http://arxiv.org/abs/2612.39682v1)
 - **2026-12-29** · *Hacker News Picks* — [Crush v1.0](https://news.ycombinator.com/item?id=50856699)
 - **2026-12-29** · *Lobsters Picks* — [Linux man-pages are no longer maintained due to lack...](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained)
 - **2026-12-29** · *Research Papers* — [Hybrid Linear Bandits with Biased Offline Data](http://arxiv.org/abs/2612.40103v1)
 - **2026-12-29** · *AI & Machine Learning* — [e2e-inc/e2e](https://github.com/e2e-inc/e2e)
-- **2026-12-29** · *C#* — [AwAUI/AwAUI](https://github.com/AwAUI/AwAUI)
 
 ## How it works
 
