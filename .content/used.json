@@ -1899,6 +1899,7 @@
     "https://github.com/thiagoaureliomartins-programador/chief-architect-premier",
     "https://github.com/tiann/iDroid",
     "https://github.com/tim-today/tim-agent",
+    "https://github.com/tiwariphilip52/sidefx-houdini-education",
     "https://github.com/tldev/dorso",
     "https://github.com/tobi/walgit",
     "https://github.com/totec448-spec/chat-on-steroids",
@@ -4767,12 +4768,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "Why you can't just run a newer OS on your phone (or...",
-      "url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "Jakeschincariol/replica-skill",
       "url": "https://github.com/Jakeschincariol/replica-skill"
@@ -4824,6 +4819,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Best book you read in 2026?",
       "url": "https://news.ycombinator.com/item?id=51008021"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Other Cool Projects",
+      "title": "tiwariphilip52/sidefx-houdini-education",
+      "url": "https://github.com/tiwariphilip52/sidefx-houdini-education"
     }
   ]
 }

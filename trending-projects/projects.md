@@ -2307,6 +2307,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1,000 stars/day since launch.
 - **Link:** https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop
 
+**Added 2026-12-30**
+
+### [tiwariphilip52/sidefx-houdini-education](https://github.com/tiwariphilip52/sidefx-houdini-education)
+- **Stats:** 693 stars | 0 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-12-14 | **License:** NOASSERTION
+- **Topics:** 3d, education, guide-sidefx-houdini, houdini, houdini-education, sidefx
+- **What it is:** SideFX Houdini Education packages the company's procedural 3D animation and VFX toolset for students and instructors, with node-based modeling and simulation workflows available on Windows.
+- **Growth:** averaging ~43 stars/day since launch.
+- **Link:** https://github.com/tiwariphilip52/sidefx-houdini-education
+
 
 ## Web & Frontend
 
