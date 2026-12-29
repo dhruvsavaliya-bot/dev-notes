@@ -753,6 +753,16 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained
 - **Link:** https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/
 
+**Added 2026-12-29**
+
+### [OpenSSH: 10.7](https://www.openssh.org/releasenotes.html)
+- **Source:** www.openssh.org | **Posted:** 2026-12-28 | **By:** telemachus
+- **Community:** 28 score, 4 comments on Lobsters
+- **Tags:** release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/igzc2t/openssh_10_7
+- **Link:** https://www.openssh.org/releasenotes.html
+
 
 ## Show & Ask HN
 

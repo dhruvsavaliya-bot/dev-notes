@@ -2762,6 +2762,7 @@
     "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
     "https://lobste.rs/s/iczq80/minisign_2_is_here",
     "https://lobste.rs/s/idktfu/go_turns_17",
+    "https://lobste.rs/s/igzc2t/openssh_10_7",
     "https://lobste.rs/s/ii1gzp/how_false_smoke_alarm_almost_drowned_jane",
     "https://lobste.rs/s/iii8sl/micro_language_implementation_calcium",
     "https://lobste.rs/s/ikt7eo/demise_deno",
@@ -4582,6 +4583,7 @@
     "https://www.oist.jp/news-center/news/2026/9/18/new-form-plastic-pollution-discovered-shores-vulnerable-coral-reefs",
     "https://www.onirom.fr/wiki/codegolf/x-87/",
     "https://www.openbsd.org/80.html",
+    "https://www.openssh.org/releasenotes.html",
     "https://www.openwall.com/lists/oss-security/2026/11/25/9",
     "https://www.opsian.com/blog/javas-new-zgc-is-very-exciting/",
     "https://www.ownyourphone.org/",
@@ -4723,12 +4725,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "C#",
-      "title": "RixyPow/netzapret",
-      "url": "https://github.com/RixyPow/netzapret"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "droid-ash/finalrun-agent",
       "url": "https://github.com/droid-ash/finalrun-agent"
@@ -4780,6 +4776,12 @@
       "subcat": "Research Papers",
       "title": "The Hidden Cost of Telling a Retrieval-Augmented...",
       "url": "http://arxiv.org/abs/2612.39682v1"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Lobsters Picks",
+      "title": "OpenSSH: 10.7",
+      "url": "https://lobste.rs/s/igzc2t/openssh_10_7"
     }
   ]
 }
