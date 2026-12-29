@@ -875,6 +875,7 @@
     "https://erlef.org/blog/security/atom-exhaustion",
     "https://essenceia.github.io/projects/expresso/",
     "https://etodd.io/2026/03/22/magic-link-pitfalls/",
+    "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
     "https://exitpath-ruddy.vercel.app/",
     "https://exquisite.tube/w/3QQimMdswWJxrsPaJtak2u",
     "https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html",
@@ -2830,6 +2831,7 @@
     "https://lobste.rs/s/m43bas/how_do_you_actually_self_host_securely",
     "https://lobste.rs/s/m6fw0x/netbsd_adds_new_emacs_like_text_editor",
     "https://lobste.rs/s/m7gqr6/per_vognsen_on_effect_avx_512_on_lexing",
+    "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup",
     "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
     "https://lobste.rs/s/maqsgl/what_are_you_doing_this_week",
     "https://lobste.rs/s/me75ey/jailbreaking_switch_2",
@@ -4728,12 +4730,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "Expose only share links of a private service with caddy",
-      "url": "https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "C#",
       "title": "AwAUI/AwAUI",
       "url": "https://github.com/AwAUI/AwAUI"
@@ -4785,6 +4781,12 @@
       "subcat": "Research Papers",
       "title": "LiveDraft: Speculative Revision for Streaming...",
       "url": "http://arxiv.org/abs/2612.40183v1"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Lobsters Picks",
+      "title": "40c3 lobste.rs meetup",
+      "url": "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3363 entries and counting** · Last updated: 2026-12-29
+**3364 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 692 |
 | [AI / LLM Notes](ai/notes.md) | 695 |
 | [Reading List](articles/reading-list.md) | 694 |
-| [Coding Tips](coding-tips/tips.md) | 690 |
+| [Coding Tips](coding-tips/tips.md) | 691 |
 | [Language Notes](languages/notes.md) | 592 |
 
 ## Latest additions
 
+- **2026-12-29** · *Lobsters Picks* — [40c3 lobste.rs meetup](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup)
 - **2026-12-29** · *Research Papers* — [LiveDraft: Speculative Revision for Streaming...](http://arxiv.org/abs/2612.40183v1)
 - **2026-12-29** · *Hacker News Picks* — [Claude won't finish an XSS audit on my own website...](https://news.ycombinator.com/item?id=51002442)
 - **2026-12-29** · *Lobsters Picks* — [OpenSSH: 10.7](https://lobste.rs/s/igzc2t/openssh_10_7)
 - **2026-12-29** · *Research Papers* — [The Hidden Cost of Telling a Retrieval-Augmented...](http://arxiv.org/abs/2612.39682v1)
-- **2026-12-29** · *Hacker News Picks* — [Crush v1.0](https://news.ycombinator.com/item?id=50856699)
 
 ## How it works
 

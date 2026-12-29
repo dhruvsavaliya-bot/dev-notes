@@ -763,6 +763,18 @@ I'd like to improve however and I hope some of you know of any good tutorials, b
 - **Discussion:** https://lobste.rs/s/igzc2t/openssh_10_7
 - **Link:** https://www.openssh.org/releasenotes.html
 
+**Added 2026-12-29**
+
+### [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
+- **Source:** events.ccc.de | **Posted:** 2026-12-28 | **By:** felixs
+- **Community:** 35 score, 0 comments on Lobsters
+- **Tags:** event
+- **Summary:** Since it seems a few community members are present on 40C3, we've created a self-organized session for a meetup on [day 3 between 13:30 and 15:00](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/) at the [Milliways Dome](https://40c3.c3nav.de/l/milliways/) (registration in the schedule ongoing). I will be hanging around there, probably with some self-made lobste.rs sign. 
+
+See y...
+- **Discussion:** https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup
+- **Link:** https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/
+
 
 ## Show & Ask HN
 
