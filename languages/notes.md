@@ -1622,6 +1622,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/RixyPow/netzapret
 
+**Added 2026-12-29**
+
+### [AwAUI/AwAUI](https://github.com/AwAUI/AwAUI)
+- **Stats:** 564 stars | 61 forks | 18 open issues
+- **Language:** C# | **Created:** 2026-11-22 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Pure C# cross-platform UI engine: .awaui components, CSS, self-drawn rendering, and built-in DevTools.
+- **Growth:** averaging ~15 stars/day since launch.
+- **Link:** https://github.com/AwAUI/AwAUI
+
 
 ## Swift
 

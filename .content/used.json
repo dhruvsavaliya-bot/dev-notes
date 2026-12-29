@@ -965,6 +965,7 @@
     "https://github.com/Arjun-Ingole/hop",
     "https://github.com/AstrBotDevs/AstrBot-desktop",
     "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+    "https://github.com/AwAUI/AwAUI",
     "https://github.com/Axolotl-Launcher/Axolotl",
     "https://github.com/Azzurriii/egron",
     "https://github.com/BOMWiki/partmode",
@@ -4715,12 +4716,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "youre telling me a QR coded this?",
-      "url": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Models & Datasets",
       "title": "jacobli/studybench-v1.0",
       "url": "https://huggingface.co/datasets/jacobli/studybench-v1.0"
@@ -4772,6 +4767,12 @@
       "subcat": "Lobsters Picks",
       "title": "Expose only share links of a private service with caddy",
       "url": "https://lobste.rs/s/tu5ynp/expose_only_share_links_private_service"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "C#",
+      "title": "AwAUI/AwAUI",
+      "url": "https://github.com/AwAUI/AwAUI"
     }
   ]
 }
