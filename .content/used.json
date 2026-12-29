@@ -222,6 +222,7 @@
     "http://arxiv.org/abs/2612.38557v1",
     "http://arxiv.org/abs/2612.39608v1",
     "http://arxiv.org/abs/2612.39660v1",
+    "http://arxiv.org/abs/2612.40128v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4712,12 +4713,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their...",
-      "url": "https://news.ycombinator.com/item?id=51026332"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA"
@@ -4769,6 +4764,12 @@
       "subcat": "AI & Machine Learning",
       "title": "droid-ash/finalrun-agent",
       "url": "https://github.com/droid-ash/finalrun-agent"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Research Papers",
+      "title": "Coding rare failure modes in field reports when a...",
+      "url": "http://arxiv.org/abs/2612.40128v1"
     }
   ]
 }

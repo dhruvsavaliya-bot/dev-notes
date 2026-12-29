@@ -1044,6 +1044,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.39660v1
 
+**Added 2026-12-29**
+
+### [Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree](http://arxiv.org/abs/2612.40128v1)
+- **Authors:** Jongkwan Choi
+- **Published:** 2026-12-24 | **Primary category:** cs.LG
+- **Categories:** cs.LG, cs.CL
+- **Abstract:** Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them on many other reports. We propose an agreement rule: a rare code is placed only when it is the highest-ranked rare code within the classifier's top five and an LLM that answers without seeing this ranking names it. We test it with two open-weight LLM...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.40128v1
+
 
 ## Models & Datasets
 
