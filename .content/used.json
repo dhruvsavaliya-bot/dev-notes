@@ -720,6 +720,7 @@
     "https://dev.to/nikolas_dimitroulakis_d23/we-described-our-api-twice-once-for-humans-once-for-agents-4e4g",
     "https://dev.to/nyaomaru/how-do-we-extract-the-why-from-a-pr-into-a-changelog-with-jev-52pk",
     "https://dev.to/nyaomaru/how-do-you-validate-unknown-in-typescript-without-a-schema-library-1a11",
+    "https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g",
     "https://dev.to/nyaomaru/is-kit-reached-100-stars-heres-what-changed-since-50-49pf",
     "https://dev.to/nyaomaru/is-kit-reached-50-stars-heres-how-we-use-it-in-production-2i5b",
     "https://dev.to/nyaomaru/learn-number-of-islands-invert-binary-tree-and-course-schedule-with-step-by-step-visualization-in-5947",
@@ -4752,12 +4753,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "C++",
-      "title": "Swordpdf/PS5SX2",
-      "url": "https://github.com/Swordpdf/PS5SX2"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Nixorium  NixOS fleet management, in daily...",
       "url": "https://news.ycombinator.com/item?id=50746009"
@@ -4809,6 +4804,12 @@
       "subcat": "AI & Machine Learning",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Open Source",
+      "title": "I Compared 6 TypeScript Validation Libraries. Here's...",
+      "url": "https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g"
     }
   ]
 }

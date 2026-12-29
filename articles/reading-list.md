@@ -2824,6 +2824,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** The ideal contributor   As an open-source maintainer, you imagine the ideal contributor as...
 - **Link:** https://dev.to/wasp/a-maintainers-advice-on-contributing-to-open-source-in-2026-4ea1
 
+**Added 2026-12-29**
+
+### [I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔](https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g)
+- **Author:** nyaomaru | **Published:** Oct 28 | **Read time:** 14 min
+- **Community:** 131 reactions, 55 comments -- a top post in #opensource
+- **Tags:** typescript, opensource, webdev, frontend
+- **Summary:** Hoi hoi! 👋 &nbsp;  I'm nyaomaru, a frontend engineer and OSS developer working mostly with...
+- **Link:** https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g
+
 
 ## Performance
 
