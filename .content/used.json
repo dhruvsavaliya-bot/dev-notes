@@ -2370,6 +2370,7 @@
     "https://huggingface.co/microsoft/OmniParser-v2.0",
     "https://huggingface.co/microsoft/TRELLIS-image-large",
     "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "https://huggingface.co/mistralai/Timestral-209M",
     "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit",
@@ -4743,12 +4744,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "AI & Machine Learning",
-      "title": "flizzywine/dsh-tavern",
-      "url": "https://github.com/flizzywine/dsh-tavern"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Hacker News Picks",
       "title": "Claude refuses to share information on Dario Amodei's...",
       "url": "https://news.ycombinator.com/item?id=50773686"
@@ -4800,6 +4795,12 @@
       "subcat": "Other Cool Projects",
       "title": "vanwayplus/open_solved_jepa",
       "url": "https://github.com/vanwayplus/open_solved_jepa"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Models & Datasets",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     }
   ]
 }

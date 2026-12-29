@@ -2590,6 +2590,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/KETI-NLP/KoEVD
 
+**Added 2026-12-29**
+
+### [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+- **Stats:** 1,132 likes | 13,604 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-16
+- **Tags:** vLLM, conversational, image-text-to-text, en, fr, de
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+
 
 ## LLMs
 
