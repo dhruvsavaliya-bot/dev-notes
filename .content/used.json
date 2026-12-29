@@ -1507,6 +1507,7 @@
     "https://github.com/getmydia/mydia",
     "https://github.com/gfire-sigs/gvx",
     "https://github.com/gianklug/esp-dect",
+    "https://github.com/giovantenne/nixorium",
     "https://github.com/gitroomhq/postiz-agent",
     "https://github.com/glanderness/BeefTV",
     "https://github.com/gmkurtzer/ginux",
@@ -3997,6 +3998,7 @@
     "https://news.ycombinator.com/item?id=50742379",
     "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
+    "https://news.ycombinator.com/item?id=50746009",
     "https://news.ycombinator.com/item?id=50750642",
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
@@ -4740,12 +4742,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Research Papers",
-      "title": "LiveDraft: Speculative Revision for Streaming...",
-      "url": "http://arxiv.org/abs/2612.40183v1"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Lobsters Picks",
       "title": "40c3 lobste.rs meetup",
       "url": "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup"
@@ -4797,6 +4793,12 @@
       "subcat": "C++",
       "title": "Swordpdf/PS5SX2",
       "url": "https://github.com/Swordpdf/PS5SX2"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Nixorium  NixOS fleet management, in daily...",
+      "url": "https://news.ycombinator.com/item?id=50746009"
     }
   ]
 }

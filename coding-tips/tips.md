@@ -2458,6 +2458,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=50809004
 - **Link:** https://garo-lang.interjectedfuture.com/
 
+**Added 2026-12-29**
+
+### [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)
+- **Source:** github.com | **Posted:** 2026-12-03 | **By:** zener79
+- **Community:** 154 points, 53 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50746009
+- **Link:** https://github.com/giovantenne/nixorium
+
 
 ## Productivity
 
