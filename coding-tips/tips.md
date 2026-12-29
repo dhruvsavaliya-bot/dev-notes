@@ -2505,6 +2505,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51039205
 - **Link:** https://news.ycombinator.com/item?id=51039205
 
+**Added 2026-12-30**
+
+### [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-28 | **By:** Purplestein
+- **Community:** 93 points, 28 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51093184
+- **Link:** https://news.ycombinator.com/item?id=51093184
+
 
 ## Productivity
 

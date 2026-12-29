@@ -4160,6 +4160,7 @@
     "https://news.ycombinator.com/item?id=51066798",
     "https://news.ycombinator.com/item?id=51073734",
     "https://news.ycombinator.com/item?id=51080837",
+    "https://news.ycombinator.com/item?id=51093184",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4763,12 +4764,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "AI & Machine Learning",
-      "title": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Open Source",
       "title": "I Compared 6 TypeScript Validation Libraries. Here's...",
       "url": "https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g"
@@ -4820,6 +4815,12 @@
       "subcat": "Developer Tools",
       "title": "margbug01/MyDouyin",
       "url": "https://github.com/margbug01/MyDouyin"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Read more \"noob\" stories and comments",
+      "url": "https://news.ycombinator.com/item?id=51093184"
     }
   ]
 }
