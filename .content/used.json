@@ -1912,6 +1912,7 @@
     "https://github.com/usewhale/Whale",
     "https://github.com/v-modal/vmodal_sdk_swift_iphoneduo",
     "https://github.com/valqore/valqore",
+    "https://github.com/vanwayplus/open_solved_jepa",
     "https://github.com/vasu-devs/JustHireMe",
     "https://github.com/vercel-labs/eve-software-factory-template",
     "https://github.com/vercel-labs/fx",
@@ -4742,12 +4743,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "40c3 lobste.rs meetup",
-      "url": "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "flizzywine/dsh-tavern",
       "url": "https://github.com/flizzywine/dsh-tavern"
@@ -4799,6 +4794,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Nixorium  NixOS fleet management, in daily...",
       "url": "https://news.ycombinator.com/item?id=50746009"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Other Cool Projects",
+      "title": "vanwayplus/open_solved_jepa",
+      "url": "https://github.com/vanwayplus/open_solved_jepa"
     }
   ]
 }

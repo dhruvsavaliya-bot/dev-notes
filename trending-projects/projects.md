@@ -2267,6 +2267,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~189 stars/day since launch.
 - **Link:** https://github.com/baidu/Unlimited-SVG
 
+**Added 2026-12-29**
+
+### [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)
+- **Stats:** 984 stars | 187 forks | 5 open issues
+- **Language:** Python | **Created:** 2026-12-14 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** Open 'Solved JEPA'
+- **Growth:** averaging ~65 stars/day since launch.
+- **Link:** https://github.com/vanwayplus/open_solved_jepa
+
 
 ## Web & Frontend
 
