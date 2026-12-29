@@ -787,6 +787,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/ylovdt/what_are_you_doing_this_week
 - **Link:** https://lobste.rs/s/ylovdt/what_are_you_doing_this_week
 
+**Added 2026-12-29**
+
+### [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html)
+- **Source:** syntaxsimplified.com | **Posted:** 2026-12-28 | **By:** andyc
+- **Community:** 20 score, 4 comments on Lobsters
+- **Tags:** web
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/jqfali/html_cheat_sheet
+- **Link:** https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html
+
 
 ## Show & Ask HN
 
