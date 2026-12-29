@@ -2277,6 +2277,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~65 stars/day since launch.
 - **Link:** https://github.com/vanwayplus/open_solved_jepa
 
+**Added 2026-12-29**
+
+### [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop)
+- **Stats:** 1,000 stars | 0 forks | 0 open issues
+- **Language:** HTML | **Created:** 2026-12-29 | **License:** None
+- **Topics:** lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
+- **What it is:** Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+- **Growth:** averaging ~1,000 stars/day since launch.
+- **Link:** https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop
+
 
 ## Web & Frontend
 

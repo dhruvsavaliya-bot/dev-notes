@@ -964,6 +964,7 @@
     "https://github.com/AndroidCSIDE/ACSIDE",
     "https://github.com/AnkioTomas/moon",
     "https://github.com/Apakottur/unref",
+    "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop",
     "https://github.com/ApodexAI/FrontierAgent",
     "https://github.com/AprilNEA/OpenLogi",
     "https://github.com/Arjun-Ingole/hop",
@@ -4747,12 +4748,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Lobsters Picks",
-      "title": "What are you doing this week?",
-      "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "AI & Machine Learning",
       "title": "flohoeller/affectui",
       "url": "https://github.com/flohoeller/affectui"
@@ -4804,6 +4799,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled...",
       "url": "https://news.ycombinator.com/item?id=51000025"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Other Cool Projects",
+      "title": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+      "url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop"
     }
   ]
 }
