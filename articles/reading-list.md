@@ -1182,6 +1182,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51080837
 - **Link:** https://twitter.com/addyosmani/status/2137276318526148657
 
+**Added 2026-12-29**
+
+### [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
+- **Source:** github.com | **Posted:** 2026-12-11 | **By:** andreynering
+- **Community:** 269 points, 162 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50856699
+- **Link:** https://github.com/charmbracelet/crush/releases/tag/v1.0.0
+
 
 ## Lobsters Picks
 
