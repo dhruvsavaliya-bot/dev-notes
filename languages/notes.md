@@ -1507,6 +1507,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~18 stars/day since launch.
 - **Link:** https://github.com/Swordpdf/PS5SX2
 
+**Added 2026-12-29**
+
+### [incoai/splash](https://github.com/incoai/splash)
+- **Stats:** 5,276 stars | 593 forks | 427 open issues
+- **Language:** C++ | **Created:** 2026-09-18 | **License:** Apache-2.0
+- **Topics:** apple-silicon, coding-agents, llm-inference, macos, metal, speculative-decoding
+- **What it is:** A local inference engine for Apple silicon, built around the model.
+- **Growth:** averaging ~51 stars/day since launch.
+- **Link:** https://github.com/incoai/splash
+
 
 ## Elixir
 

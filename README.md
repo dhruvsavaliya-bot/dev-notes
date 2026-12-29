@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3375 entries and counting** · Last updated: 2026-12-29
+**3376 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 698 |
 | [Reading List](articles/reading-list.md) | 696 |
 | [Coding Tips](coding-tips/tips.md) | 693 |
-| [Language Notes](languages/notes.md) | 593 |
+| [Language Notes](languages/notes.md) | 594 |
 
 ## Latest additions
 
+- **2026-12-29** · *C++* — [incoai/splash](https://github.com/incoai/splash)
 - **2026-12-29** · *Models & Datasets* — [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
 - **2026-12-29** · *Other Cool Projects* — [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa)
 - **2026-12-29** · *Show & Ask HN* — [Show HN: Nixorium  NixOS fleet management, in daily...](https://news.ycombinator.com/item?id=50746009)
 - **2026-12-29** · *C++* — [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2)
-- **2026-12-29** · *Models & Datasets* — [KETI-NLP/KoEVD](https://huggingface.co/datasets/KETI-NLP/KoEVD)
 
 ## How it works
 

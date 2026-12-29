@@ -1554,6 +1554,7 @@
     "https://github.com/illegalstudio/elephc",
     "https://github.com/img2threejs/img2threejs",
     "https://github.com/imsai-sh/zhuzhiliao",
+    "https://github.com/incoai/splash",
     "https://github.com/indexable-inc/blaze",
     "https://github.com/inkeep/open-knowledge",
     "https://github.com/internet-court/internet-court-skill",
@@ -4744,12 +4745,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Hacker News Picks",
-      "title": "Claude refuses to share information on Dario Amodei's...",
-      "url": "https://news.ycombinator.com/item?id=50773686"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Models & Datasets",
       "title": "maurienne-ai/annas_archive_index_2026-02-08_raw",
       "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw"
@@ -4801,6 +4796,12 @@
       "subcat": "Models & Datasets",
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "C++",
+      "title": "incoai/splash",
+      "url": "https://github.com/incoai/splash"
     }
   ]
 }
