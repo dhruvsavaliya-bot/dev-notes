@@ -2608,6 +2608,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
 
+**Added 2026-12-29**
+
+### [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)
+- **Stats:** 757 likes | 3,455,618 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-07
+- **Tags:** gguf, qwen4, moe, imatrix, gsq, rco
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF
+
 
 ## LLMs
 

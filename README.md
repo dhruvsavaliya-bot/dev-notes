@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3382 entries and counting** · Last updated: 2026-12-29
+**3383 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 697 |
-| [AI / LLM Notes](ai/notes.md) | 699 |
+| [AI / LLM Notes](ai/notes.md) | 700 |
 | [Reading List](articles/reading-list.md) | 697 |
 | [Coding Tips](coding-tips/tips.md) | 695 |
 | [Language Notes](languages/notes.md) | 594 |
 
 ## Latest additions
 
+- **2026-12-29** · *Models & Datasets* — [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)
 - **2026-12-29** · *Open Source* — [I Compared 6 TypeScript Validation Libraries. Here's...](https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g)
 - **2026-12-29** · *AI & Machine Learning* — [the-shop/mitnc](https://github.com/the-shop/mitnc)
 - **2026-12-29** · *Lobsters Picks* — [HTML Cheat Sheet](https://lobste.rs/s/jqfali/html_cheat_sheet)
 - **2026-12-29** · *Models & Datasets* — [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
-- **2026-12-29** · *Other Cool Projects* — [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop)
 
 ## How it works
 

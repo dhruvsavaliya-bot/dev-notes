@@ -2412,6 +2412,7 @@
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-mlx-2bit",
     "https://huggingface.co/prompthero/openjourney",
     "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+    "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
     "https://huggingface.co/speridlabs/idol",
     "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
     "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
@@ -4753,12 +4754,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Nixorium  NixOS fleet management, in daily...",
-      "url": "https://news.ycombinator.com/item?id=50746009"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Other Cool Projects",
       "title": "vanwayplus/open_solved_jepa",
       "url": "https://github.com/vanwayplus/open_solved_jepa"
@@ -4810,6 +4805,12 @@
       "subcat": "Open Source",
       "title": "I Compared 6 TypeScript Validation Libraries. Here's...",
       "url": "https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Models & Datasets",
+      "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF"
     }
   ]
 }
