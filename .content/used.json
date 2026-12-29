@@ -1075,6 +1075,7 @@
     "https://github.com/IntegralPilot/rustc_codegen_jvm",
     "https://github.com/Intrect-io/OpenSwarm",
     "https://github.com/ItsNotRexed/Hookshot",
+    "https://github.com/Jakeschincariol/replica-skill",
     "https://github.com/Jakeschincariol/youtube-agent-skill",
     "https://github.com/Jaksenc/icon-design",
     "https://github.com/Javis603/token-monitor",
@@ -4756,12 +4757,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "Models & Datasets",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "C++",
       "title": "incoai/splash",
       "url": "https://github.com/incoai/splash"
@@ -4813,6 +4808,12 @@
       "subcat": "Lobsters Picks",
       "title": "Why you can't just run a newer OS on your phone (or...",
       "url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "AI & Machine Learning",
+      "title": "Jakeschincariol/replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill"
     }
   ]
 }

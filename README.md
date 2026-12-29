@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3384 entries and counting** · Last updated: 2026-12-29
+**3385 entries and counting** · Last updated: 2026-12-29
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 697 |
+| [Trending Projects](trending-projects/projects.md) | 698 |
 | [AI / LLM Notes](ai/notes.md) | 700 |
 | [Reading List](articles/reading-list.md) | 697 |
 | [Coding Tips](coding-tips/tips.md) | 696 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-29** · *AI & Machine Learning* — [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)
 - **2026-12-29** · *Lobsters Picks* — [Why you can't just run a newer OS on your phone (or...](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone)
 - **2026-12-29** · *Models & Datasets* — [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)
 - **2026-12-29** · *Open Source* — [I Compared 6 TypeScript Validation Libraries. Here's...](https://dev.to/nyaomaru/i-compared-6-typescript-validation-libraries-heres-what-surprised-me-325g)
 - **2026-12-29** · *AI & Machine Learning* — [the-shop/mitnc](https://github.com/the-shop/mitnc)
-- **2026-12-29** · *Lobsters Picks* — [HTML Cheat Sheet](https://lobste.rs/s/jqfali/html_cheat_sheet)
 
 ## How it works
 

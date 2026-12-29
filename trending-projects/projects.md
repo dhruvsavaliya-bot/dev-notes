@@ -1394,6 +1394,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~2,607 stars/day since launch.
 - **Link:** https://github.com/the-shop/mitnc
 
+**Added 2026-12-29**
+
+### [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)
+- **Stats:** 13,232 stars | 2,414 forks | 64 open issues
+- **Language:** Python | **Created:** 2026-10-03 | **License:** MIT
+- **Topics:** agent, agent-skills, app-clone, claude, claude-code, claude-skills
+- **What it is:** Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
+- **Growth:** averaging ~152 stars/day since launch.
+- **Link:** https://github.com/Jakeschincariol/replica-skill
+
 
 ## Other Cool Projects
 
