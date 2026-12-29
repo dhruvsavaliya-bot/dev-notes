@@ -2388,6 +2388,7 @@
     "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
     "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
     "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4",
     "https://huggingface.co/openbmb/MiniCPM-V-2_6",
     "https://huggingface.co/openbmb/MiniCPM5-2B",
@@ -4748,12 +4749,6 @@
   "recent": [
     {
       "date": "2026-12-29",
-      "subcat": "AI & Machine Learning",
-      "title": "flohoeller/affectui",
-      "url": "https://github.com/flohoeller/affectui"
-    },
-    {
-      "date": "2026-12-29",
       "subcat": "Hacker News Picks",
       "title": "Opus had silently removed full protein sequences from...",
       "url": "https://news.ycombinator.com/item?id=51046440"
@@ -4805,6 +4800,12 @@
       "subcat": "Other Cool Projects",
       "title": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
       "url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop"
+    },
+    {
+      "date": "2026-12-29",
+      "subcat": "Models & Datasets",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
     }
   ]
 }

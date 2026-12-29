@@ -2599,6 +2599,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
 
+**Added 2026-12-29**
+
+### [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
+- **Stats:** 1,311 likes | 25,566 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-18
+- **Tags:** transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron-labs-cascade-3
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+
 
 ## LLMs
 
