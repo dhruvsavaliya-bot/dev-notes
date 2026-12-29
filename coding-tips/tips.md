@@ -2514,6 +2514,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51093184
 - **Link:** https://news.ycombinator.com/item?id=51093184
 
+**Added 2026-12-30**
+
+### [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-22 | **By:** Insanity
+- **Community:** 508 points, 696 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51008021
+- **Link:** https://news.ycombinator.com/item?id=51008021
+
 
 ## Productivity
 
