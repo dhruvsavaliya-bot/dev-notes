@@ -797,6 +797,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/jqfali/html_cheat_sheet
 - **Link:** https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html
 
+**Added 2026-12-29**
+
+### [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
+- **Source:** sporks.space | **Posted:** 2026-12-28 | **By:** calvin
+- **Community:** 64 score, 16 comments on Lobsters
+- **Tags:** hardware, osdev
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone
+- **Link:** https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/
+
 
 ## Show & Ask HN
 
