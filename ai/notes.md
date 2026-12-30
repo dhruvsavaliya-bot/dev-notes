@@ -1094,6 +1094,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.38662v1
 
+**Added 2026-12-30**
+
+### [Security Reference Architecture of a Quantum-Centric Supercomputing System](http://arxiv.org/abs/2612.38593v1)
+- **Authors:** Frederico Araujo, Jonathan Bootle, Beat Buesser, Phillip Gajland et al.
+- **Published:** 2026-12-23 | **Primary category:** cs.CR
+- **Categories:** cs.CR
+- **Abstract:** Quantum-centric supercomputing (QCSC) combines classical and quantum compute resources in scientific workflows in- creasingly shaped by autonomous agents and cross-organizational collaboration. Securing these workflows requires governing agent authority, preserving stakeholder restrictions on shared assets and assuring execution across computational and physical-control boundaries. We present a security reference architecture grounded in a representative quantum workload simulation. We develop a...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.38593v1
+
 
 ## Models & Datasets
 

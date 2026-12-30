@@ -220,6 +220,7 @@
     "http://arxiv.org/abs/2612.37432v1",
     "http://arxiv.org/abs/2612.38506v1",
     "http://arxiv.org/abs/2612.38557v1",
+    "http://arxiv.org/abs/2612.38593v1",
     "http://arxiv.org/abs/2612.38662v1",
     "http://arxiv.org/abs/2612.39608v1",
     "http://arxiv.org/abs/2612.39660v1",
@@ -4793,12 +4794,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Security",
-      "title": "LiteLoaderCC/LiteloaderCC",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "Building a statically typed shell",
       "url": "https://lobste.rs/s/dcizs5/building_statically_typed_shell"
@@ -4850,6 +4845,12 @@
       "subcat": "Other Cool Projects",
       "title": "udaymitchell06/spitfire-audio-hans-zimmer-strings",
       "url": "https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Research Papers",
+      "title": "Security Reference Architecture of a Quantum-Centric...",
+      "url": "http://arxiv.org/abs/2612.38593v1"
     }
   ]
 }
