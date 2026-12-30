@@ -1104,6 +1104,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.38593v1
 
+**Added 2026-12-30**
+
+### [RelLens: Relational Reasoning for Floating-Point Constraint Solving](http://arxiv.org/abs/2612.01505v2)
+- **Authors:** Junjie Li, Yufeng Zhang, Kenli Li, Zhenbang Chen et al.
+- **Published:** 2026-12-01 | **Primary category:** cs.PL
+- **Categories:** cs.LO, cs.PL
+- **Abstract:** We present Rellens, a floating-point constraint solver that extends interval-based CP with relational reasoning. To support this reasoning, we develop rounding-aware Taylor models for arithmetic expressions in floating-point constraints. Each Taylor model consists of a polynomial part and an interval remainder. The former captures dependencies among the original variables, while the latter bounds higher-order terms and accumulated rounding errors. Building on these models, Rellens strengthens fl...
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.01505v2
+
 
 ## Models & Datasets
 

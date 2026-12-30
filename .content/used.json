@@ -183,6 +183,7 @@
     "http://arxiv.org/abs/2612.00417v1",
     "http://arxiv.org/abs/2612.01098v1",
     "http://arxiv.org/abs/2612.01151v1",
+    "http://arxiv.org/abs/2612.01505v2",
     "http://arxiv.org/abs/2612.01540v2",
     "http://arxiv.org/abs/2612.01665v1",
     "http://arxiv.org/abs/2612.02543v1",
@@ -4807,12 +4808,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Other Cool Projects",
-      "title": "udaymitchell06/spitfire-audio-hans-zimmer-strings",
-      "url": "https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Research Papers",
       "title": "Security Reference Architecture of a Quantum-Centric...",
       "url": "http://arxiv.org/abs/2612.38593v1"
@@ -4864,6 +4859,12 @@
       "subcat": "Lobsters Picks",
       "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
       "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Research Papers",
+      "title": "RelLens: Relational Reasoning for Floating-Point...",
+      "url": "http://arxiv.org/abs/2612.01505v2"
     }
   ]
 }
