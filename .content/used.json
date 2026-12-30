@@ -632,6 +632,7 @@
     "https://dev.to/hadil/6-lessons-every-developer-should-learn-3d5l",
     "https://dev.to/hadil/angular-datagrid-a-free-open-source-ag-grid-alternative-built-for-scale-5gkm",
     "https://dev.to/hadil/bifrost-the-fastest-llm-gateway-for-production-ready-ai-systems-40x-faster-than-litellm-2i51",
+    "https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6",
     "https://dev.to/hadil/i-used-react-datagrid-to-build-a-real-space-mission-explorer-4g8b",
     "https://dev.to/hadil/the-15-git-commands-every-software-engineer-uses-and-why-they-matter-more-than-you-think-c51",
     "https://dev.to/hadil/the-hard-truth-about-learning-to-code-that-no-one-tells-you-15c1",
@@ -4811,12 +4812,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Developer Tools",
-      "title": "InlitX/GymMane",
-      "url": "https://github.com/InlitX/GymMane"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "Glibc cbrt is not monotonic",
       "url": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
@@ -4868,6 +4863,12 @@
       "subcat": "Research Papers",
       "title": "Proceedings Combined 33rd International Workshop on...",
       "url": "http://arxiv.org/abs/2611.38883v1"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Security",
+      "title": "Enterprise SSO for B2B SaaS: How to Prepare Before...",
+      "url": "https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6"
     }
   ]
 }

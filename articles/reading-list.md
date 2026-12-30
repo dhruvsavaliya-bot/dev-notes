@@ -2764,6 +2764,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** You ask your AI assistant how to do something. It gives you clean, confident code, with an install...
 - **Link:** https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67
 
+**Added 2026-12-30**
+
+### [Enterprise SSO for B2B SaaS: How to Prepare Before Your First Big Customer Asks](https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6)
+- **Author:** Hadil Ben Abdallah | **Published:** Nov 12 | **Read time:** 16 min
+- **Community:** 80 reactions, 7 comments -- a top post in #security
+- **Tags:** keycloak, saas, security, webdev
+- **Summary:** Enterprise SSO for B2B SaaS often becomes a requirement as your product attracts larger customers. A...
+- **Link:** https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6
+
 
 ## Web Development
 
