@@ -1434,6 +1434,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~163 stars/day since launch.
 - **Link:** https://github.com/stencil-hq/tern
 
+**Added 2026-12-31**
+
+### [yetone/alma](https://github.com/yetone/alma)
+- **Stats:** 8,262 stars | 1,319 forks | 1,247 open issues
+- **Language:** Go | **Created:** 2026-12-24 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- **Growth:** averaging ~1,180 stars/day since launch.
+- **Link:** https://github.com/yetone/alma
+
 
 ## Other Cool Projects
 

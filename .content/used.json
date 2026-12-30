@@ -2001,6 +2001,7 @@
     "https://github.com/yappologistic/Spun",
     "https://github.com/ybblab/Jiumi",
     "https://github.com/yc-software/qm",
+    "https://github.com/yetone/alma",
     "https://github.com/yetone/alma-relay",
     "https://github.com/yetone/cumora",
     "https://github.com/yetone/magpie",
@@ -4813,12 +4814,6 @@
     {
       "date": "2026-12-30",
       "subcat": "Lobsters Picks",
-      "title": "Glibc cbrt is not monotonic",
-      "url": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
-    },
-    {
-      "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
       "title": "Why I love Julia",
       "url": "https://lobste.rs/s/hmqabp/why_i_love_julia"
     },
@@ -4869,6 +4864,12 @@
       "subcat": "Security",
       "title": "Enterprise SSO for B2B SaaS: How to Prepare Before...",
       "url": "https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "AI & Machine Learning",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma"
     }
   ]
 }

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3425 entries and counting** · Last updated: 2026-12-30
+**3426 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 707 |
+| [Trending Projects](trending-projects/projects.md) | 708 |
 | [AI / LLM Notes](ai/notes.md) | 707 |
 | [Reading List](articles/reading-list.md) | 708 |
 | [Coding Tips](coding-tips/tips.md) | 707 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-31** · *AI & Machine Learning* — [yetone/alma](https://github.com/yetone/alma)
 - **2026-12-30** · *Security* — [Enterprise SSO for B2B SaaS: How to Prepare Before...](https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6)
 - **2026-12-30** · *Research Papers* — [Proceedings Combined 33rd International Workshop on...](http://arxiv.org/abs/2611.38883v1)
 - **2026-12-30** · *Other Cool Projects* — [WaEnhancerX/WaEnhancer](https://github.com/WaEnhancerX/WaEnhancer)
 - **2026-12-30** · *Security* — [1 in 5 Packages Your AI Suggests Don't Exist...](https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67)
-- **2026-12-30** · *Research Papers* — [RelLens: Relational Reasoning for Floating-Point...](http://arxiv.org/abs/2612.01505v2)
 
 ## How it works
 
