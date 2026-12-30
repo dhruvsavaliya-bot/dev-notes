@@ -4133,6 +4133,7 @@
     "https://news.ycombinator.com/item?id=50952276",
     "https://news.ycombinator.com/item?id=50953555",
     "https://news.ycombinator.com/item?id=50954980",
+    "https://news.ycombinator.com/item?id=50957838",
     "https://news.ycombinator.com/item?id=50962809",
     "https://news.ycombinator.com/item?id=50968353",
     "https://news.ycombinator.com/item?id=50972864",
@@ -4786,12 +4787,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "PHP",
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://news.ycombinator.com/item?id=50925121"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "Nice Plaintext Formats",
       "url": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats"
@@ -4843,6 +4838,12 @@
       "subcat": "AI & Machine Learning",
       "title": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Assert  A new way to review software",
+      "url": "https://news.ycombinator.com/item?id=50957838"
     }
   ]
 }

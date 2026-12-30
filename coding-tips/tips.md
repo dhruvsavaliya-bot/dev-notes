@@ -2551,6 +2551,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=50919111
 - **Link:** https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd
 
+**Added 2026-12-30**
+
+### [Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-18 | **By:** devinplumb
+- **Community:** 73 points, 45 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50957838
+- **Link:** https://news.ycombinator.com/item?id=50957838
+
 
 ## Productivity
 
