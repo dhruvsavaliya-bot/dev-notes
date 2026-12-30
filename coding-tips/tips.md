@@ -2600,6 +2600,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=50957838
 - **Link:** https://news.ycombinator.com/item?id=50957838
 
+**Added 2026-12-31**
+
+### [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-22 | **By:** surprisetalk
+- **Community:** 1064 points, 131 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51008888
+- **Link:** https://news.ycombinator.com/item?id=51008888
+
 
 ## Productivity
 

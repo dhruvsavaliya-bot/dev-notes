@@ -4181,6 +4181,7 @@
     "https://news.ycombinator.com/item?id=51006898",
     "https://news.ycombinator.com/item?id=51008021",
     "https://news.ycombinator.com/item?id=51008514",
+    "https://news.ycombinator.com/item?id=51008888",
     "https://news.ycombinator.com/item?id=51010129",
     "https://news.ycombinator.com/item?id=51016411",
     "https://news.ycombinator.com/item?id=51019938",
@@ -4813,12 +4814,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "Why I love Julia",
-      "url": "https://lobste.rs/s/hmqabp/why_i_love_julia"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "AI & Machine Learning",
       "title": "stencil-hq/tern",
       "url": "https://github.com/stencil-hq/tern"
@@ -4870,6 +4865,12 @@
       "subcat": "AI & Machine Learning",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Show & Ask HN",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888"
     }
   ]
 }
