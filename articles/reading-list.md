@@ -1218,6 +1218,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51046440
 - **Link:** https://twitter.com/wufang40615703/status/2136311263143874671
 
+**Added 2026-12-30**
+
+### [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+- **Source:** media.ccc.de | **Posted:** 2026-12-29 | **By:** layer8
+- **Community:** 152 points, 75 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51108394
+- **Link:** https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal
+
 
 ## Lobsters Picks
 

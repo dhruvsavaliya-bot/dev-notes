@@ -3141,6 +3141,7 @@
     "https://mcmah309.github.io/posts/the-missing-piece-in-rust-error-handling/",
     "https://mechanicalrabbit.github.io/FunSQL.jl/stable/two-kinds-of-sql-query-builders/#Two-Kinds-of-SQL-Query-Builders",
     "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+    "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
     "https://media.ccc.de/v/matrix-conference-2026-99070-a-vision-for-a-next-generation-timeline",
     "https://memories.gallery/",
     "https://meowdisplay.app/",
@@ -4171,6 +4172,7 @@
     "https://news.ycombinator.com/item?id=51073734",
     "https://news.ycombinator.com/item?id=51080837",
     "https://news.ycombinator.com/item?id=51093184",
+    "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4775,12 +4777,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Developer Tools",
-      "title": "margbug01/MyDouyin",
-      "url": "https://github.com/margbug01/MyDouyin"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Read more \"noob\" stories and comments",
       "url": "https://news.ycombinator.com/item?id=51093184"
@@ -4832,6 +4828,12 @@
       "subcat": "AI & Machine Learning",
       "title": "locraftapp/locavatar",
       "url": "https://github.com/locraftapp/locavatar"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Hacker News Picks",
+      "title": "We have forgotten that privacy is a means, not a goal...",
+      "url": "https://news.ycombinator.com/item?id=51108394"
     }
   ]
 }

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3399 entries and counting** · Last updated: 2026-12-30
+**3400 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 701 |
 | [AI / LLM Notes](ai/notes.md) | 702 |
-| [Reading List](articles/reading-list.md) | 701 |
+| [Reading List](articles/reading-list.md) | 702 |
 | [Coding Tips](coding-tips/tips.md) | 700 |
 | [Language Notes](languages/notes.md) | 595 |
 
 ## Latest additions
 
+- **2026-12-30** · *Hacker News Picks* — [We have forgotten that privacy is a means, not a goal...](https://news.ycombinator.com/item?id=51108394)
 - **2026-12-30** · *AI & Machine Learning* — [locraftapp/locavatar](https://github.com/locraftapp/locavatar)
 - **2026-12-30** · *Lobsters Picks* — [Nice Plaintext Formats](https://lobste.rs/s/c8ufwt/nice_plaintext_formats)
 - **2026-12-30** · *PHP* — [Upcoming Critical PHP Security Release](https://news.ycombinator.com/item?id=50925121)
 - **2026-12-30** · *Models & Datasets* — [mikali/EdgeCase-EHR](https://huggingface.co/datasets/mikali/EdgeCase-EHR)
-- **2026-12-30** · *Open Source* — [Who Tests the Tests? Building an Open Source Test...](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)
 
 ## How it works
 
