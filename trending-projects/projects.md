@@ -2923,6 +2923,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~19 stars/day since launch.
 - **Link:** https://github.com/InlitX/GymMane
 
+**Added 2026-12-31**
+
+### [martins9429/eve-ng](https://github.com/martins9429/eve-ng)
+- **Stats:** 756 stars | 0 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-12-13 | **License:** NOASSERTION
+- **Topics:** eve, eve-ng, eve-ng-2026, eve-ng-demo, eve-ng-desktop, eve-ng-pc
+- **What it is:** Eve Ng is a self-hosted network emulator for building virtual network labs. Supports multi-vendor device images, topology design and lab sharing, with Windows client access.
+- **Growth:** averaging ~42 stars/day since launch.
+- **Link:** https://github.com/martins9429/eve-ng
+
 
 ## Backend & Infrastructure
 

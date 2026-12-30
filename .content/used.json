@@ -1677,6 +1677,7 @@
     "https://github.com/margbug01/MyDouyin",
     "https://github.com/marorateb/burning-studio-desktop",
     "https://github.com/marselnenaj/tachyon",
+    "https://github.com/martins9429/eve-ng",
     "https://github.com/matheuzgomes/gawain",
     "https://github.com/mattprusak/autoresearch-genealogy",
     "https://github.com/mayswind/ezbookkeeping",
@@ -4817,12 +4818,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-      "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Research Papers",
       "title": "RelLens: Relational Reasoning for Floating-Point...",
       "url": "http://arxiv.org/abs/2612.01505v2"
@@ -4874,6 +4869,12 @@
       "subcat": "Lobsters Picks",
       "title": "The next wave of software innovation will come from...",
       "url": "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Developer Tools",
+      "title": "martins9429/eve-ng",
+      "url": "https://github.com/martins9429/eve-ng"
     }
   ]
 }
