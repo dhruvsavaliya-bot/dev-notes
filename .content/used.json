@@ -1872,6 +1872,7 @@
     "https://github.com/software-mansion-labs/goldie",
     "https://github.com/srizzon/git-city",
     "https://github.com/stablyai/orca",
+    "https://github.com/stencil-hq/tern",
     "https://github.com/storytold/cadcraft",
     "https://github.com/storytold/craft-anything",
     "https://github.com/storytold/craft-launcher",
@@ -4802,12 +4803,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "Insecure RSA Keys in China's Passport-issuing...",
-      "url": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Research Papers",
       "title": "Query-Free Adversarial Face Generation via...",
       "url": "http://arxiv.org/abs/2612.38662v1"
@@ -4859,6 +4854,12 @@
       "subcat": "Lobsters Picks",
       "title": "Why I love Julia",
       "url": "https://lobste.rs/s/hmqabp/why_i_love_julia"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "AI & Machine Learning",
+      "title": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern"
     }
   ]
 }

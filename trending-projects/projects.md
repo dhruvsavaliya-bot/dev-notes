@@ -1424,6 +1424,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~316 stars/day since launch.
 - **Link:** https://github.com/sai2fast/zword
 
+**Added 2026-12-30**
+
+### [stencil-hq/tern](https://github.com/stencil-hq/tern)
+- **Stats:** 3,591 stars | 430 forks | 999 open issues
+- **Language:** Rust | **Created:** 2026-12-08 | **License:** MIT
+- **Topics:** ai-agents, cross-platform, developer-tools, gpu-rendering, remote-terminal, rust
+- **What it is:** ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+- **Growth:** averaging ~163 stars/day since launch.
+- **Link:** https://github.com/stencil-hq/tern
+
 
 ## Other Cool Projects
 
