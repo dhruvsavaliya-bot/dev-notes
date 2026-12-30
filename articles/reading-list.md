@@ -2716,6 +2716,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for
 - **Link:** https://carette.xyz/posts/how_do_i_compute/
 
+**Added 2026-12-31**
+
+### [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
+- **Source:** serce.me | **Posted:** 2026-12-29 | **By:** serce
+- **Community:** 27 score, 44 comments on Lobsters
+- **Tags:** performance, programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come
+- **Link:** https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
+
 
 ## Security
 

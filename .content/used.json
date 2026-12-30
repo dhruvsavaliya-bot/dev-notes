@@ -2927,6 +2927,7 @@
     "https://lobste.rs/s/odrfgk/how_speed_up_rust_compiler_september_2026",
     "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often",
     "https://lobste.rs/s/ogp1wf/inline_rendering_with_document",
+    "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come",
     "https://lobste.rs/s/ojdbod/this_month_redox_november_2026",
     "https://lobste.rs/s/okk4bg/async_rust_where_does_scheduler_live",
     "https://lobste.rs/s/ooshl8/entirety_let_over_lambda_is_now_freely",
@@ -4377,6 +4378,7 @@
     "https://seg6.space/underlay/",
     "https://semblense.ricobeck.de",
     "https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace",
+    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
     "https://seriot.ch/security/macos_securityd_system.html",
     "https://servo.org/blog/2026/11/05/september-in-servo/",
     "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
@@ -4816,12 +4818,6 @@
     {
       "date": "2026-12-30",
       "subcat": "Lobsters Picks",
-      "title": "How I compute: an opinionated nerd post for computer...",
-      "url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for"
-    },
-    {
-      "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
       "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
       "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
     },
@@ -4872,6 +4868,12 @@
       "subcat": "LLMs",
       "title": "Comparing the 5 Best LLM Gateways for Routing, Cost...",
       "url": "https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Lobsters Picks",
+      "title": "The next wave of software innovation will come from...",
+      "url": "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come"
     }
   ]
 }
