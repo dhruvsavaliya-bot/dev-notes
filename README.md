@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3421 entries and counting** · Last updated: 2026-12-30
+**3422 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 706 |
 | [AI / LLM Notes](ai/notes.md) | 706 |
-| [Reading List](articles/reading-list.md) | 706 |
+| [Reading List](articles/reading-list.md) | 707 |
 | [Coding Tips](coding-tips/tips.md) | 707 |
 | [Language Notes](languages/notes.md) | 596 |
 
 ## Latest additions
 
+- **2026-12-30** · *Security* — [1 in 5 Packages Your AI Suggests Don't Exist...](https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67)
 - **2026-12-30** · *Research Papers* — [RelLens: Relational Reasoning for Floating-Point...](http://arxiv.org/abs/2612.01505v2)
 - **2026-12-30** · *Lobsters Picks* — [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam)
 - **2026-12-30** · *Lobsters Picks* — [How I compute: an opinionated nerd post for computer...](https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for)
 - **2026-12-30** · *AI & Machine Learning* — [stencil-hq/tern](https://github.com/stencil-hq/tern)
-- **2026-12-30** · *Lobsters Picks* — [Why I love Julia](https://lobste.rs/s/hmqabp/why_i_love_julia)
 
 ## How it works
 

@@ -2755,6 +2755,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** How a single AGENTS.md or CLAUDE.md file in your Downloads folder or a pull request can silently hijack your AI coding agent, steal OAuth tokens, and execute shell commands—plus how to lock down your local workflow.
 - **Link:** https://dev.to/johnnylemonny/one-markdown-file-can-hijack-your-ai-coding-agent-the-hidden-cost-of-blindly-trusting-agentsmd-167n
 
+**Added 2026-12-30**
+
+### [1 in 5 Packages Your AI Suggests Don't Exist. Attackers Know Which Ones.](https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67)
+- **Author:** James Anderson | **Published:** Sep 30 | **Read time:** 7 min
+- **Community:** 52 reactions, 42 comments -- a top post in #security
+- **Tags:** security, ai, discuss, webdev
+- **Summary:** You ask your AI assistant how to do something. It gives you clean, confident code, with an install...
+- **Link:** https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67
+
 
 ## Web Development
 

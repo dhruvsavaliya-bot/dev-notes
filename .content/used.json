@@ -665,6 +665,7 @@
     "https://dev.to/james_anderson_h/most-ai-agents-are-just-if-statements-in-a-trench-coat-3960",
     "https://dev.to/james_anderson_h/people-are-vibe-coding-clones-of-every-paid-app-what-actually-survives-38ak",
     "https://dev.to/james_anderson_h/prompt-injection-is-the-new-sql-injection-and-were-not-ready-4ea4",
+    "https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67",
     "https://dev.to/james_anderson_h/the-7-walls-javascript-hits-and-how-webassembly-gets-past-them-3khk",
     "https://dev.to/james_anderson_h/the-quiet-weight-of-working-in-tech-in-the-ai-era-551g",
     "https://dev.to/jasmin/an-llm-api-call-in-4-gifs-33b1",
@@ -4808,12 +4809,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Research Papers",
-      "title": "Security Reference Architecture of a Quantum-Centric...",
-      "url": "http://arxiv.org/abs/2612.38593v1"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "PHP",
       "title": "Legado em 2026: A corrida da modernizao, IA e a regra...",
       "url": "https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d"
@@ -4865,6 +4860,12 @@
       "subcat": "Research Papers",
       "title": "RelLens: Relational Reasoning for Floating-Point...",
       "url": "http://arxiv.org/abs/2612.01505v2"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Security",
+      "title": "1 in 5 Packages Your AI Suggests Don't Exist...",
+      "url": "https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67"
     }
   ]
 }
