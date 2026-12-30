@@ -4104,6 +4104,7 @@
     "https://news.ycombinator.com/item?id=50914988",
     "https://news.ycombinator.com/item?id=50922488",
     "https://news.ycombinator.com/item?id=50924255",
+    "https://news.ycombinator.com/item?id=50925121",
     "https://news.ycombinator.com/item?id=50927814",
     "https://news.ycombinator.com/item?id=50927980",
     "https://news.ycombinator.com/item?id=50933107",
@@ -4636,6 +4637,7 @@
     "https://www.pgedge.com/blog/burnt-toast",
     "https://www.phoronix.com/news/X.Org-Server-26.1",
     "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
+    "https://www.php.net/archive/2026.php",
     "https://www.php.net/archive/2026.php#2026-10-21-5",
     "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
     "https://www.primeintellect.ai/blog/prime-agent",
@@ -4769,12 +4771,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-29",
-      "subcat": "Models & Datasets",
-      "title": "byteshape/Qwen3.8-27B-GGUF",
-      "url": "https://huggingface.co/byteshape/Qwen3.8-27B-GGUF"
-    },
-    {
       "date": "2026-12-30",
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Merry Christmas",
@@ -4827,6 +4823,12 @@
       "subcat": "Models & Datasets",
       "title": "mikali/EdgeCase-EHR",
       "url": "https://huggingface.co/datasets/mikali/EdgeCase-EHR"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "PHP",
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://news.ycombinator.com/item?id=50925121"
     }
   ]
 }

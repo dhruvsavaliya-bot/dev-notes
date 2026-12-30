@@ -872,6 +872,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50778103
 - **Link:** https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/
 
+**Added 2026-12-30**
+
+### [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php)
+- **Source:** www.php.net | **Posted:** 2026-12-16 | **By:** xd
+- **Community:** 375 points, 244 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50925121
+- **Link:** https://www.php.net/archive/2026.php
+
 
 ## Java
 
