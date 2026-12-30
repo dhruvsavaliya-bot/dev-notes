@@ -487,6 +487,7 @@
     "https://cr.yp.to/2025/fil-c.html",
     "https://cretezy.com/2026/ad-free-android-tv",
     "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+    "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
     "https://csixty4.medium.com/pick-is-a-living-fossil-of-computer-history-36d74408d557",
     "https://css-tricks.com/css-tricks-has-a-new-owner/",
     "https://cursor.com/blog/agent-swarm-model-economics",
@@ -2706,6 +2707,7 @@
     "https://lobste.rs/s/d09iy3/compile_time_dependent_types",
     "https://lobste.rs/s/d1c8zn/plasma_6_8_released_kde_s_30th_birthday",
     "https://lobste.rs/s/d3ubhd/billion_query_per_second_lookup_tables_c",
+    "https://lobste.rs/s/dcizs5/building_statically_typed_shell",
     "https://lobste.rs/s/ddtqtn/nist_elliptic_curves_seeds_bounty_has",
     "https://lobste.rs/s/de02yg/sarasa_gothic_mono",
     "https://lobste.rs/s/dfieqa/bringing_uv_ty_together",
@@ -4780,12 +4782,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Best book you read in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51008021"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Other Cool Projects",
       "title": "tiwariphilip52/sidefx-houdini-education",
       "url": "https://github.com/tiwariphilip52/sidefx-houdini-education"
@@ -4837,6 +4833,12 @@
       "subcat": "Security",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "Building a statically typed shell",
+      "url": "https://lobste.rs/s/dcizs5/building_statically_typed_shell"
     }
   ]
 }

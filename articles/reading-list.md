@@ -2676,6 +2676,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often
 - **Link:** https://bencane.com/posts/2026-11-25-failover-often/
 
+**Added 2026-12-30**
+
+### [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
+- **Source:** crowdhailer.me | **Posted:** 2026-12-29 | **By:** crowdhailer
+- **Community:** 20 score, 9 comments on Lobsters
+- **Tags:** editors, plt
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/dcizs5/building_statically_typed_shell
+- **Link:** https://crowdhailer.me/2026-12-29/statically-typed-shell/
+
 
 ## Security
 
