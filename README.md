@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3403 entries and counting** · Last updated: 2026-12-30
+**3404 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 702 |
-| [AI / LLM Notes](ai/notes.md) | 702 |
+| [AI / LLM Notes](ai/notes.md) | 703 |
 | [Reading List](articles/reading-list.md) | 703 |
 | [Coding Tips](coding-tips/tips.md) | 701 |
 | [Language Notes](languages/notes.md) | 595 |
 
 ## Latest additions
 
+- **2026-12-30** · *Models & Datasets* — [saltlux/EthicsAI-K-Culture-VQA](https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA)
 - **2026-12-30** · *Lobsters Picks* — [Building a statically typed shell](https://lobste.rs/s/dcizs5/building_statically_typed_shell)
 - **2026-12-30** · *Security* — [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
 - **2026-12-30** · *Show & Ask HN* — [Show HN: Pi, Claude Code and OpenCode plugin that...](https://news.ycombinator.com/item?id=51001491)
 - **2026-12-30** · *Hacker News Picks* — [We have forgotten that privacy is a means, not a goal...](https://news.ycombinator.com/item?id=51108394)
-- **2026-12-30** · *AI & Machine Learning* — [locraftapp/locavatar](https://github.com/locraftapp/locavatar)
 
 ## How it works
 

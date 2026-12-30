@@ -2329,6 +2329,7 @@
     "https://huggingface.co/datasets/pixparse/idl-wds",
     "https://huggingface.co/datasets/polydata5/polymarket-updown-5m-ws",
     "https://huggingface.co/datasets/r0b0tlab/qwen3.8-max-glm5.2-kimi-k3-distillation",
+    "https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA",
     "https://huggingface.co/datasets/scenario-labs/3d-collection",
     "https://huggingface.co/datasets/secemp9/arxiv-complete",
     "https://huggingface.co/datasets/shibing624/medical",
@@ -4782,12 +4783,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Other Cool Projects",
-      "title": "tiwariphilip52/sidefx-houdini-education",
-      "url": "https://github.com/tiwariphilip52/sidefx-houdini-education"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Open Source",
       "title": "Who Tests the Tests? Building an Open Source Test...",
       "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
@@ -4839,6 +4834,12 @@
       "subcat": "Lobsters Picks",
       "title": "Building a statically typed shell",
       "url": "https://lobste.rs/s/dcizs5/building_statically_typed_shell"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Models & Datasets",
+      "title": "saltlux/EthicsAI-K-Culture-VQA",
+      "url": "https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA"
     }
   ]
 }

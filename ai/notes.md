@@ -2635,6 +2635,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/mikali/EdgeCase-EHR
 
+**Added 2026-12-30**
+
+### [saltlux/EthicsAI-K-Culture-VQA](https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA)
+- **Stats:** 84 likes | 1,236 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-02
+- **Tags:** korean-culture, multiple-choice, multimodal, synthetic
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA
+
 
 ## LLMs
 
