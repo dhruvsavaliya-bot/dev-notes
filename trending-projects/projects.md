@@ -1404,6 +1404,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~152 stars/day since launch.
 - **Link:** https://github.com/Jakeschincariol/replica-skill
 
+**Added 2026-12-30**
+
+### [locraftapp/locavatar](https://github.com/locraftapp/locavatar)
+- **Stats:** 741 stars | 139 forks | 2 open issues
+- **Language:** C++ | **Created:** 2026-12-09 | **License:** NOASSERTION
+- **Topics:** h3, live-avatar, minmax-h3, realtime, sensenova-realita, videocharacterswap
+- **What it is:** Real-time local AI avatars, powered by Vidu S3/ SenseNova-Realita (H3)/Pi H3. Runs on your device. Supports Linux, Windows, and macOS.
+- **Growth:** averaging ~35 stars/day since launch.
+- **Link:** https://github.com/locraftapp/locavatar
+
 
 ## Other Cool Projects
 

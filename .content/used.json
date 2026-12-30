@@ -1643,6 +1643,7 @@
     "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
     "https://github.com/lllucccian/Deekseep",
     "https://github.com/lnkiai/m3e-canvas",
+    "https://github.com/locraftapp/locavatar",
     "https://github.com/lonewolf-im/lonewolf/releases/tag/v0.3.0",
     "https://github.com/longbridge/nsh",
     "https://github.com/looplj/reveric",
@@ -4774,12 +4775,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "Continuwuity v26.11.0",
-      "url": "https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Developer Tools",
       "title": "margbug01/MyDouyin",
       "url": "https://github.com/margbug01/MyDouyin"
@@ -4831,6 +4826,12 @@
       "subcat": "Lobsters Picks",
       "title": "Nice Plaintext Formats",
       "url": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "AI & Machine Learning",
+      "title": "locraftapp/locavatar",
+      "url": "https://github.com/locraftapp/locavatar"
     }
   ]
 }
