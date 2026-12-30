@@ -3028,3 +3028,13 @@ Fast-growing open-source repos, organized by domain.
 - **What it is:** Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.
 - **Growth:** averaging ~50 stars/day since launch.
 - **Link:** https://github.com/open-web-security/open-suite
+
+**Added 2026-12-30**
+
+### [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
+- **Stats:** 3,200 stars | 314 forks | 8 open issues
+- **Language:** JavaScript | **Created:** 2026-12-23 | **License:** NOASSERTION
+- **Topics:** anthropic, anthropic-claude, claude, claude-code, network, network-analysis
+- **What it is:** 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+- **Growth:** averaging ~457 stars/day since launch.
+- **Link:** https://github.com/LiteLoaderCC/LiteloaderCC

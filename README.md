@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3401 entries and counting** · Last updated: 2026-12-30
+**3402 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 701 |
+| [Trending Projects](trending-projects/projects.md) | 702 |
 | [AI / LLM Notes](ai/notes.md) | 702 |
 | [Reading List](articles/reading-list.md) | 702 |
 | [Coding Tips](coding-tips/tips.md) | 701 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-30** · *Security* — [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
 - **2026-12-30** · *Show & Ask HN* — [Show HN: Pi, Claude Code and OpenCode plugin that...](https://news.ycombinator.com/item?id=51001491)
 - **2026-12-30** · *Hacker News Picks* — [We have forgotten that privacy is a means, not a goal...](https://news.ycombinator.com/item?id=51108394)
 - **2026-12-30** · *AI & Machine Learning* — [locraftapp/locavatar](https://github.com/locraftapp/locavatar)
 - **2026-12-30** · *Lobsters Picks* — [Nice Plaintext Formats](https://lobste.rs/s/c8ufwt/nice_plaintext_formats)
-- **2026-12-30** · *PHP* — [Upcoming Critical PHP Security Release](https://news.ycombinator.com/item?id=50925121)
 
 ## How it works
 

@@ -1119,6 +1119,7 @@
     "https://github.com/LiamGvchi/gc-minimal-zine-poster",
     "https://github.com/LightningRAG/LightningRAG",
     "https://github.com/Lilpez/LPZ-Framegen",
+    "https://github.com/LiteLoaderCC/LiteloaderCC",
     "https://github.com/LordixDemon/apple_watch_connector",
     "https://github.com/LoreanXavier/pt-pc",
     "https://github.com/LosaLosSantos/aurelio-finance",
@@ -4779,12 +4780,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "If you want failover to work, use it often",
-      "url": "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Best book you read in 2026?",
       "url": "https://news.ycombinator.com/item?id=51008021"
@@ -4836,6 +4831,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that...",
       "url": "https://news.ycombinator.com/item?id=51001491"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Security",
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
     }
   ]
 }
