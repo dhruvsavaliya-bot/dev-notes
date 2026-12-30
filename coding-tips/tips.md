@@ -807,6 +807,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone
 - **Link:** https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/
 
+**Added 2026-12-30**
+
+### [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
+- **Source:** aartaka.me | **Posted:** 2026-12-29 | **By:** vamolessa
+- **Community:** 15 score, 10 comments on Lobsters
+- **Tags:** a11y, retrocomputing
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/c8ufwt/nice_plaintext_formats
+- **Link:** https://aartaka.me/plaintext-formats.html
+
 
 ## Show & Ask HN
 

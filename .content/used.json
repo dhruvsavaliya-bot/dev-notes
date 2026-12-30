@@ -266,6 +266,7 @@
     "https://a5geo.org/blog/2026/10/14/a5-v1",
     "https://aaronmallen.me/writing/hanami-why-introductions",
     "https://aaronmallen.me/writing/hanami-why-model-citizens",
+    "https://aartaka.me/plaintext-formats.html",
     "https://aatishb.com/myriad/lets-build-a-brain/",
     "https://acceptmarkdown.com/",
     "https://acid.vegas/blog/pushing-the-limits-with-getaddrinfo/",
@@ -2676,6 +2677,7 @@
     "https://lobste.rs/s/c0yniy/stalwart_v1_0_fastest_mail_server_on",
     "https://lobste.rs/s/c2ouz0/2026_is_exciting_year_for_rust_compiler_me",
     "https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal",
+    "https://lobste.rs/s/c8ufwt/nice_plaintext_formats",
     "https://lobste.rs/s/cajuq6/python_s_experimental_jit_be_removed",
     "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
     "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0",
@@ -4772,12 +4774,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "Continuwuity v26.11.0",
       "url": "https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"
@@ -4829,6 +4825,12 @@
       "subcat": "PHP",
       "title": "Upcoming Critical PHP Security Release",
       "url": "https://news.ycombinator.com/item?id=50925121"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "Nice Plaintext Formats",
+      "url": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats"
     }
   ]
 }
