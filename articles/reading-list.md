@@ -2686,6 +2686,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/dcizs5/building_statically_typed_shell
 - **Link:** https://crowdhailer.me/2026-12-29/statically-typed-shell/
 
+**Added 2026-12-30**
+
+### [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
+- **Source:** blog.hboeck.de | **Posted:** 2026-12-28 | **By:** hanno
+- **Community:** 92 score, 21 comments on Lobsters
+- **Tags:** cryptography, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport
+- **Link:** https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html
+
 
 ## Security
 

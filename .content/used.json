@@ -381,6 +381,7 @@
     "https://blog.google/security/chrome-stronger-with-every-update/",
     "https://blog.gradle.org/the-petty-reason-we-didnt-end-up-using-jj-at-gradle",
     "https://blog.haskell.org/foldl-and-foldr/",
+    "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
     "https://blog.ikaes.de/yet-another-way-to-invoke-functions-without-parentheses/",
     "https://blog.janestreet.com/writing-a-dsl-for-high-performance-parallel-programming-in-oxcaml/",
     "https://blog.jetbrains.com/idea/2026/08/intellij-idea-goes-lsp/",
@@ -2979,6 +2980,7 @@
     "https://lobste.rs/s/ta2ojd/letter_from_machine_learning_engineer",
     "https://lobste.rs/s/tfjoxv/actual_budget",
     "https://lobste.rs/s/tfywf1/openbsd_top_1_adds_flag_show_chroot_pledge",
+    "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
     "https://lobste.rs/s/tlwot6/generalized_riemann_hypothesis_proof",
     "https://lobste.rs/s/tmr7jp/extend_lua_with_zig_1_hello_world",
     "https://lobste.rs/s/tp0zlk/stackless_floodfill_automation_2023",
@@ -4787,12 +4789,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "Nice Plaintext Formats",
-      "url": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "AI & Machine Learning",
       "title": "locraftapp/locavatar",
       "url": "https://github.com/locraftapp/locavatar"
@@ -4844,6 +4840,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Assert  A new way to review software",
       "url": "https://news.ycombinator.com/item?id=50957838"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "Insecure RSA Keys in China's Passport-issuing...",
+      "url": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"
     }
   ]
 }

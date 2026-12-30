@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3407 entries and counting** · Last updated: 2026-12-30
+**3408 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 703 |
 | [AI / LLM Notes](ai/notes.md) | 703 |
-| [Reading List](articles/reading-list.md) | 703 |
+| [Reading List](articles/reading-list.md) | 704 |
 | [Coding Tips](coding-tips/tips.md) | 703 |
 | [Language Notes](languages/notes.md) | 595 |
 
 ## Latest additions
 
+- **2026-12-30** · *Lobsters Picks* — [Insecure RSA Keys in China's Passport-issuing...](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport)
 - **2026-12-30** · *Show & Ask HN* — [Show HN: Assert  A new way to review software](https://news.ycombinator.com/item?id=50957838)
 - **2026-12-30** · *AI & Machine Learning* — [sai2fast/zword](https://github.com/sai2fast/zword)
 - **2026-12-30** · *Show & Ask HN* — [Show HN: I made a Gmail extension that finds out the...](https://news.ycombinator.com/item?id=50919111)
 - **2026-12-30** · *Models & Datasets* — [saltlux/EthicsAI-K-Culture-VQA](https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA)
-- **2026-12-30** · *Lobsters Picks* — [Building a statically typed shell](https://lobste.rs/s/dcizs5/building_statically_typed_shell)
 
 ## How it works
 
