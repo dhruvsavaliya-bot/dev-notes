@@ -220,6 +220,7 @@
     "http://arxiv.org/abs/2612.37432v1",
     "http://arxiv.org/abs/2612.38506v1",
     "http://arxiv.org/abs/2612.38557v1",
+    "http://arxiv.org/abs/2612.38662v1",
     "http://arxiv.org/abs/2612.39608v1",
     "http://arxiv.org/abs/2612.39660v1",
     "http://arxiv.org/abs/2612.39682v1",
@@ -4789,12 +4790,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "AI & Machine Learning",
-      "title": "locraftapp/locavatar",
-      "url": "https://github.com/locraftapp/locavatar"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Hacker News Picks",
       "title": "We have forgotten that privacy is a means, not a goal...",
       "url": "https://news.ycombinator.com/item?id=51108394"
@@ -4846,6 +4841,12 @@
       "subcat": "Lobsters Picks",
       "title": "Insecure RSA Keys in China's Passport-issuing...",
       "url": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Research Papers",
+      "title": "Query-Free Adversarial Face Generation via...",
+      "url": "http://arxiv.org/abs/2612.38662v1"
     }
   ]
 }

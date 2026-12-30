@@ -1084,6 +1084,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.40183v1
 
+**Added 2026-12-30**
+
+### [Query-Free Adversarial Face Generation via Reference-Conditioned Composition](http://arxiv.org/abs/2612.38662v1)
+- **Authors:** Chanwoo Hwang, Seunghun Paik, Changjin Kim, Jae Hong Seo
+- **Published:** 2026-12-23 | **Primary category:** cs.CR
+- **Categories:** cs.CR, cs.CV, cs.LG
+- **Abstract:** Face recognition is widely deployed for identity verification in security-sensitive applications. Verification accepts faces whose representations lie sufficiently close to a reference, defining an acceptance region in a space learned to discriminate identities. Attribute information remains encoded alongside identity even though this objective neither specifies it nor explicitly constrains its variation within the accepted region. Motivated by this coexistence, we study query-free adversarial f...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.38662v1
+
 
 ## Models & Datasets
 
