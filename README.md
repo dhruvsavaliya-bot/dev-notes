@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3416 entries and counting** · Last updated: 2026-12-30
+**3417 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 705 |
 | [AI / LLM Notes](ai/notes.md) | 705 |
 | [Reading List](articles/reading-list.md) | 705 |
-| [Coding Tips](coding-tips/tips.md) | 705 |
+| [Coding Tips](coding-tips/tips.md) | 706 |
 | [Language Notes](languages/notes.md) | 596 |
 
 ## Latest additions
 
+- **2026-12-30** · *Lobsters Picks* — [Why I love Julia](https://lobste.rs/s/hmqabp/why_i_love_julia)
 - **2026-12-30** · *Lobsters Picks* — [Glibc cbrt is not monotonic](https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic)
 - **2026-12-30** · *Developer Tools* — [InlitX/GymMane](https://github.com/InlitX/GymMane)
 - **2026-12-30** · *Lobsters Picks* — [oss-security - CVE-2026-157840 "ConfusedTCP": Linux...](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp)
 - **2026-12-30** · *PHP* — [Legado em 2026: A corrida da modernizao, IA e a regra...](https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d)
-- **2026-12-30** · *Research Papers* — [Security Reference Architecture of a Quantum-Centric...](http://arxiv.org/abs/2612.38593v1)
 
 ## How it works
 

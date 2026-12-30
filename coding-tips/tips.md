@@ -837,6 +837,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp
 - **Link:** https://www.openwall.com/lists/oss-security/2026/12/29/9
 
+**Added 2026-12-30**
+
+### [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
+- **Source:** blog.ofdisorder.de | **Posted:** 2026-12-30 | **By:** crmsnbleyd
+- **Community:** 17 score, 1 comments on Lobsters
+- **Tags:** programming
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/hmqabp/why_i_love_julia
+- **Link:** https://blog.ofdisorder.de/blogs/006.html
+
 
 ## Show & Ask HN
 

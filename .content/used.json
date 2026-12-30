@@ -397,6 +397,7 @@
     "https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/",
     "https://blog.netbsd.org/tnf/entry/netbsd_9_5_released_and",
     "https://blog.nns.ee/2026/11/02/renault-hack/",
+    "https://blog.ofdisorder.de/blogs/006.html",
     "https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/",
     "https://blog.ovalerio.net/archives/3359",
     "https://blog.python.org/2026/09/language-summit-2026-rust-for-cpython/",
@@ -2797,6 +2798,7 @@
     "https://lobste.rs/s/hd72yt/software_is_slow_because_bad_design_not",
     "https://lobste.rs/s/hge0sd/browser_tabs_as_container_runtime",
     "https://lobste.rs/s/hgicaq/please_implement_quorum_database",
+    "https://lobste.rs/s/hmqabp/why_i_love_julia",
     "https://lobste.rs/s/hplfis/examining_macos_gcc_binary",
     "https://lobste.rs/s/hrsyjf/11_nanoseconds_per_word_ridiculously",
     "https://lobste.rs/s/hsmtyg/security_advisories_multiple",
@@ -4800,12 +4802,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Assert  A new way to review software",
-      "url": "https://news.ycombinator.com/item?id=50957838"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "Insecure RSA Keys in China's Passport-issuing...",
       "url": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"
@@ -4857,6 +4853,12 @@
       "subcat": "Lobsters Picks",
       "title": "Glibc cbrt is not monotonic",
       "url": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "Why I love Julia",
+      "url": "https://lobste.rs/s/hmqabp/why_i_love_julia"
     }
   ]
 }
