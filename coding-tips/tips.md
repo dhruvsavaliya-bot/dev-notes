@@ -827,6 +827,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug
 - **Link:** https://wakefield.co/research/glibc-local-privilege-escalation
 
+**Added 2026-12-30**
+
+### [oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+- **Source:** www.openwall.com | **Posted:** 2026-12-29 | **By:** ndr
+- **Community:** 22 score, 3 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp
+- **Link:** https://www.openwall.com/lists/oss-security/2026/12/29/9
+
 
 ## Show & Ask HN
 

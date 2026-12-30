@@ -2565,6 +2565,7 @@
     "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
     "https://lobste.rs/s/0g9ctg/lightbulb_computer_reimagining_spatial",
     "https://lobste.rs/s/0gvyif/software_developers_are_not_okay",
+    "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp",
     "https://lobste.rs/s/0ltzfu/capitulation_address_realise_software",
     "https://lobste.rs/s/0ouxwf/libghostty_1_0",
     "https://lobste.rs/s/0rmq2f/link_previews_you",
@@ -4653,6 +4654,7 @@
     "https://www.openbsd.org/80.html",
     "https://www.openssh.org/releasenotes.html",
     "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+    "https://www.openwall.com/lists/oss-security/2026/12/29/9",
     "https://www.opsian.com/blog/javas-new-zgc-is-very-exciting/",
     "https://www.ownyourphone.org/",
     "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
@@ -4795,12 +4797,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Models & Datasets",
-      "title": "saltlux/EthicsAI-K-Culture-VQA",
-      "url": "https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Show & Ask HN",
       "title": "Show HN: I made a Gmail extension that finds out the...",
       "url": "https://news.ycombinator.com/item?id=50919111"
@@ -4852,6 +4848,12 @@
       "subcat": "PHP",
       "title": "Legado em 2026: A corrida da modernizao, IA e a regra...",
       "url": "https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux...",
+      "url": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp"
     }
   ]
 }
