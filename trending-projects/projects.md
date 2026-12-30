@@ -2357,6 +2357,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~44 stars/day since launch.
 - **Link:** https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings
 
+**Added 2026-12-30**
+
+### [WaEnhancerX/WaEnhancer](https://github.com/WaEnhancerX/WaEnhancer)
+- **Stats:** 719 stars | 27 forks | 77 open issues
+- **Language:** Kotlin | **Created:** 2026-10-07 | **License:** Apache-2.0
+- **Topics:** android, android-customization, kernelsu, lsposed, lsposed-module, magisk
+- **What it is:** WhatsApp tools for Android
+- **Growth:** averaging ~8 stars/day since launch.
+- **Link:** https://github.com/WaEnhancerX/WaEnhancer
+
 
 ## Web & Frontend
 
