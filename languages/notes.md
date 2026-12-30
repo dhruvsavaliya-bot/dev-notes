@@ -881,6 +881,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50925121
 - **Link:** https://www.php.net/archive/2026.php
 
+**Added 2026-12-30**
+
+### [Legado em 2026: A corrida da modernização, IA e a regra de negócio](https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d)
+- **Author:** Ravi Barbosa | **Published:** Dec 8 | **Read time:** 9 min
+- **Community:** 98 reactions, 3 comments -- a top post in #php
+- **Tags:** braziliandevs, php, delphi, ai
+- **Summary:** O problema de um sistema legado quase nunca é a linguagem. É a regra de negócio que ninguém...
+- **Link:** https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d
+
 
 ## Java
 

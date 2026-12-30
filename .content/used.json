@@ -553,6 +553,7 @@
     "https://dev.to/ayush_singh321/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd",
     "https://dev.to/ayush_singh321/i-made-my-rag-safer-it-got-worse-under-load-3olm",
     "https://dev.to/ayush_singh_9b0d83152be5b/a-two-line-function-caught-ai-collusion-better-than-the-ai-did-3nmd",
+    "https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d",
     "https://dev.to/ben/long-live-rails-3p21",
     "https://dev.to/ben/the-myth-of-the-post-documentation-era-39al",
     "https://dev.to/ben/when-is-a-side-project-worth-committing-to-5ec7",
@@ -4794,12 +4795,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "Building a statically typed shell",
-      "url": "https://lobste.rs/s/dcizs5/building_statically_typed_shell"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Models & Datasets",
       "title": "saltlux/EthicsAI-K-Culture-VQA",
       "url": "https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA"
@@ -4851,6 +4846,12 @@
       "subcat": "Research Papers",
       "title": "Security Reference Architecture of a Quantum-Centric...",
       "url": "http://arxiv.org/abs/2612.38593v1"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "PHP",
+      "title": "Legado em 2026: A corrida da modernizao, IA e a regra...",
+      "url": "https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d"
     }
   ]
 }
