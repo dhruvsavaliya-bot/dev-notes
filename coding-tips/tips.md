@@ -2609,6 +2609,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51008888
 - **Link:** https://news.ycombinator.com/item?id=51008888
 
+**Added 2026-12-31**
+
+### [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-28 | **By:** amarlearning
+- **Community:** 1031 points, 697 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51090202
+- **Link:** https://news.ycombinator.com/item?id=51090202
+
 
 ## Productivity
 

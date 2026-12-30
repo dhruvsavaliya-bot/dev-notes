@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3430 entries and counting** · Last updated: 2026-12-31
+**3431 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 709 |
 | [AI / LLM Notes](ai/notes.md) | 708 |
 | [Reading List](articles/reading-list.md) | 709 |
-| [Coding Tips](coding-tips/tips.md) | 708 |
+| [Coding Tips](coding-tips/tips.md) | 709 |
 | [Language Notes](languages/notes.md) | 596 |
 
 ## Latest additions
 
+- **2026-12-31** · *Show & Ask HN* — [Ask HN: Is requiring Full Disk Access for a coding...](https://news.ycombinator.com/item?id=51090202)
 - **2026-12-31** · *Developer Tools* — [martins9429/eve-ng](https://github.com/martins9429/eve-ng)
 - **2026-12-31** · *Lobsters Picks* — [The next wave of software innovation will come from...](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come)
 - **2026-12-31** · *LLMs* — [Comparing the 5 Best LLM Gateways for Routing, Cost...](https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3)
 - **2026-12-31** · *Show & Ask HN* — [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
-- **2026-12-31** · *AI & Machine Learning* — [yetone/alma](https://github.com/yetone/alma)
 
 ## How it works
 

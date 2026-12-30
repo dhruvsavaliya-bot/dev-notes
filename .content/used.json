@@ -4208,6 +4208,7 @@
     "https://news.ycombinator.com/item?id=51066798",
     "https://news.ycombinator.com/item?id=51073734",
     "https://news.ycombinator.com/item?id=51080837",
+    "https://news.ycombinator.com/item?id=51090202",
     "https://news.ycombinator.com/item?id=51093184",
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4818,12 +4819,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Research Papers",
-      "title": "RelLens: Relational Reasoning for Floating-Point...",
-      "url": "http://arxiv.org/abs/2612.01505v2"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Security",
       "title": "1 in 5 Packages Your AI Suggests Don't Exist...",
       "url": "https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67"
@@ -4875,6 +4870,12 @@
       "subcat": "Developer Tools",
       "title": "martins9429/eve-ng",
       "url": "https://github.com/martins9429/eve-ng"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding...",
+      "url": "https://news.ycombinator.com/item?id=51090202"
     }
   ]
 }
