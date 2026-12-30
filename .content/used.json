@@ -583,6 +583,7 @@
     "https://dev.to/dev_kiran/local-ai-code-review-before-a-pr-tools-that-catch-bugs-before-you-push-b8e",
     "https://dev.to/dev_kiran/shift-left-code-review-how-qodo-turns-your-coding-agent-into-its-own-first-reviewer-58fc",
     "https://dev.to/devstackcommunity/best-ai-web-scraper-tools-in-2026-i-tested-7-these-are-worth-it-n2e",
+    "https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3",
     "https://dev.to/devstackhub/i-compared-11-best-ai-design-to-code-tools-for-my-client-projects-4alo",
     "https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-4-ghost-in-the-machine-winners-nok",
     "https://dev.to/devteam/congrats-to-the-kaggle-benchmarking-challenge-winners-2moh",
@@ -4814,12 +4815,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "AI & Machine Learning",
-      "title": "stencil-hq/tern",
-      "url": "https://github.com/stencil-hq/tern"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "How I compute: an opinionated nerd post for computer...",
       "url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for"
@@ -4871,6 +4866,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Upvote interesting stories on /newest",
       "url": "https://news.ycombinator.com/item?id=51008888"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "LLMs",
+      "title": "Comparing the 5 Best LLM Gateways for Routing, Cost...",
+      "url": "https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3"
     }
   ]
 }

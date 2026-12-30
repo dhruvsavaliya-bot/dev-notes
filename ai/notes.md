@@ -2696,6 +2696,16 @@ The best recent AI engineering content, organized by area.
 - **Summary:** AI costs are confusing. Providers give you a lot of numbers and nothing to actually know how much you are going to pay in the long run. There is no point in these input/cached/output token prices if you have no idea how many reasoning tokens you'll spend on your tasks. How much will be cached. We are going to review the real-world usage of 27 frontier models.
 - **Link:** https://dev.to/hiper2d/how-much-does-it-cost-to-run-a-text-game-with-llms-57o7
 
+**Added 2026-12-31**
+
+### [Comparing the 5 Best LLM Gateways for Routing, Cost Control, & Security](https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3)
+- **Author:** Dev Stack Hub | **Published:** Dec 3 | **Read time:** 10 min
+- **Community:** 55 reactions, 47 comments -- a top post in #llm
+- **Tags:** ai, llm, api, discuss
+- **Summary:** LiteLLM, OpenRouter, and Cloudflare AI Gateway are the three LLM gateways I would shortlist first....
+- **Link:** https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3
+
+
 ## AI Engineering
 
 **Added 2026-11-16**
