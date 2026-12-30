@@ -1432,6 +1432,7 @@
     "https://github.com/dataelement/dsh-desktop",
     "https://github.com/datawhalechina/how-agentic",
     "https://github.com/davidondrej/skills",
+    "https://github.com/day50-dev/unrefuse",
     "https://github.com/dbreunig/nesformer",
     "https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course",
     "https://github.com/deepfounder-ai/desigma",
@@ -4140,6 +4141,7 @@
     "https://news.ycombinator.com/item?id=50991550",
     "https://news.ycombinator.com/item?id=51000025",
     "https://news.ycombinator.com/item?id=51000903",
+    "https://news.ycombinator.com/item?id=51001491",
     "https://news.ycombinator.com/item?id=51002442",
     "https://news.ycombinator.com/item?id=51002896",
     "https://news.ycombinator.com/item?id=51002983",
@@ -4777,12 +4779,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Read more \"noob\" stories and comments",
-      "url": "https://news.ycombinator.com/item?id=51093184"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "If you want failover to work, use it often",
       "url": "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often"
@@ -4834,6 +4830,12 @@
       "subcat": "Hacker News Picks",
       "title": "We have forgotten that privacy is a means, not a goal...",
       "url": "https://news.ycombinator.com/item?id=51108394"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that...",
+      "url": "https://news.ycombinator.com/item?id=51001491"
     }
   ]
 }

@@ -2533,6 +2533,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51008021
 - **Link:** https://news.ycombinator.com/item?id=51008021
 
+**Added 2026-12-30**
+
+### [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
+- **Source:** github.com | **Posted:** 2026-12-22 | **By:** kristopolous
+- **Community:** 144 points, 28 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51001491
+- **Link:** https://github.com/day50-dev/unrefuse
+
 
 ## Productivity
 
