@@ -462,6 +462,7 @@
     "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
     "https://cherwellvalleymotorclub.app",
     "https://chipweinberger.com/articles/20260719-hardware-is-not-so-hard",
+    "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
     "https://chronicles.mad-scientist.club/tales/xxx/",
     "https://chsxf.dev/2022/08/28/5-tup-why-i-quit-using-swiftui.html",
     "https://chszlab.github.io/AgenticAlgorithmEngineering/",
@@ -4111,6 +4112,7 @@
     "https://news.ycombinator.com/item?id=50914441",
     "https://news.ycombinator.com/item?id=50914832",
     "https://news.ycombinator.com/item?id=50914988",
+    "https://news.ycombinator.com/item?id=50919111",
     "https://news.ycombinator.com/item?id=50922488",
     "https://news.ycombinator.com/item?id=50924255",
     "https://news.ycombinator.com/item?id=50925121",
@@ -4783,12 +4785,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Open Source",
-      "title": "Who Tests the Tests? Building an Open Source Test...",
-      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Models & Datasets",
       "title": "mikali/EdgeCase-EHR",
       "url": "https://huggingface.co/datasets/mikali/EdgeCase-EHR"
@@ -4840,6 +4836,12 @@
       "subcat": "Models & Datasets",
       "title": "saltlux/EthicsAI-K-Culture-VQA",
       "url": "https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: I made a Gmail extension that finds out the...",
+      "url": "https://news.ycombinator.com/item?id=50919111"
     }
   ]
 }

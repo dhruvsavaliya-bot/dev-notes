@@ -2542,6 +2542,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51001491
 - **Link:** https://github.com/day50-dev/unrefuse
 
+**Added 2026-12-30**
+
+### [Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd)
+- **Source:** chromewebstore.google.com | **Posted:** 2026-12-16 | **By:** coding-maniac
+- **Community:** 105 points, 6 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50919111
+- **Link:** https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd
+
 
 ## Productivity
 
