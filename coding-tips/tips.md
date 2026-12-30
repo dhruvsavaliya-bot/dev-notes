@@ -847,6 +847,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/hmqabp/why_i_love_julia
 - **Link:** https://blog.ofdisorder.de/blogs/006.html
 
+**Added 2026-12-30**
+
+### [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
+- **Source:** gleam.run | **Posted:** 2026-12-30 | **By:** seafoamteal
+- **Community:** 22 score, 1 comments on Lobsters
+- **Tags:** release
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam
+- **Link:** https://gleam.run/news/banning-zerover-and-verifying-semver/
+
 
 ## Show & Ask HN
 

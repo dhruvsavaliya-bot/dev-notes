@@ -2019,6 +2019,7 @@
     "https://github.com/zion-sati/NetWasm",
     "https://github.com/zortos293/Lichii",
     "https://gitlab.com/snipedbywifi/terminactory",
+    "https://gleam.run/news/banning-zerover-and-verifying-semver/",
     "https://gleam.run/news/gleam-doesnt-compile-to-erlang-source-anymore/",
     "https://global.fujitsu/en-global/pr/news/2026/09/14-02",
     "https://go.dev/blog/17years",
@@ -2827,6 +2828,7 @@
     "https://lobste.rs/s/iqhxz6/i_was_wrong_about_dark_mode",
     "https://lobste.rs/s/iufma5/parsing_json_at_tens_gigabytes_per_second",
     "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
+    "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam",
     "https://lobste.rs/s/j63dme/meridian_experimental_web_browser_built",
     "https://lobste.rs/s/j7kltq/turbo_haskell",
     "https://lobste.rs/s/jbnmj9/chatgpt_now_knows_what_you_do_on_other",
@@ -4805,12 +4807,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "glibc local privilege escalation bug",
-      "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Other Cool Projects",
       "title": "udaymitchell06/spitfire-audio-hans-zimmer-strings",
       "url": "https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"
@@ -4862,6 +4858,12 @@
       "subcat": "Lobsters Picks",
       "title": "How I compute: an opinionated nerd post for computer...",
       "url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
     }
   ]
 }

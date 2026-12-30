@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3419 entries and counting** · Last updated: 2026-12-30
+**3420 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 706 |
 | [AI / LLM Notes](ai/notes.md) | 705 |
 | [Reading List](articles/reading-list.md) | 706 |
-| [Coding Tips](coding-tips/tips.md) | 706 |
+| [Coding Tips](coding-tips/tips.md) | 707 |
 | [Language Notes](languages/notes.md) | 596 |
 
 ## Latest additions
 
+- **2026-12-30** · *Lobsters Picks* — [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam)
 - **2026-12-30** · *Lobsters Picks* — [How I compute: an opinionated nerd post for computer...](https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for)
 - **2026-12-30** · *AI & Machine Learning* — [stencil-hq/tern](https://github.com/stencil-hq/tern)
 - **2026-12-30** · *Lobsters Picks* — [Why I love Julia](https://lobste.rs/s/hmqabp/why_i_love_julia)
 - **2026-12-30** · *Lobsters Picks* — [Glibc cbrt is not monotonic](https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic)
-- **2026-12-30** · *Developer Tools* — [InlitX/GymMane](https://github.com/InlitX/GymMane)
 
 ## How it works
 
