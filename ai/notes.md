@@ -1114,6 +1114,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.01505v2
 
+**Added 2026-12-30**
+
+### [Proceedings Combined 33rd International Workshop on Expressiveness in Concurrency and 23rd Workshop on Structural Operational Semantics](http://arxiv.org/abs/2611.38883v1)
+- **Authors:** Giorgio Bacci, Anna Philippou
+- **Published:** 2026-11-28 | **Primary category:** cs.PL
+- **Categories:** cs.LO, cs.PL
+- **Abstract:** This volume contains the proceedings of EXPRESS/SOS 2026: the Combined 33rd International Workshop on Expressiveness in Concurrency and the 23rd Workshop on Structural Operational Semantics, which was held in Liverpool, UK, as an affiliated workshop of CONFEST 2026. The EXPRESS/SOS workshop series aims at bringing together researchers interested in the formal semantics of systems and programming concepts, and in the expressiveness of computational models.
+- **Why it's here:** fresh off arXiv cs.PL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2611.38883v1
+
 
 ## Models & Datasets
 

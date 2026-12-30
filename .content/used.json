@@ -179,6 +179,7 @@
     "http://arxiv.org/abs/2611.38379v1",
     "http://arxiv.org/abs/2611.38411v1",
     "http://arxiv.org/abs/2611.38568v1",
+    "http://arxiv.org/abs/2611.38883v1",
     "http://arxiv.org/abs/2611.41554v1",
     "http://arxiv.org/abs/2612.00417v1",
     "http://arxiv.org/abs/2612.01098v1",
@@ -4810,12 +4811,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Lobsters Picks",
-      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux...",
-      "url": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Developer Tools",
       "title": "InlitX/GymMane",
       "url": "https://github.com/InlitX/GymMane"
@@ -4867,6 +4862,12 @@
       "subcat": "Other Cool Projects",
       "title": "WaEnhancerX/WaEnhancer",
       "url": "https://github.com/WaEnhancerX/WaEnhancer"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Research Papers",
+      "title": "Proceedings Combined 33rd International Workshop on...",
+      "url": "http://arxiv.org/abs/2611.38883v1"
     }
   ]
 }
