@@ -2706,6 +2706,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic
 - **Link:** https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic
 
+**Added 2026-12-30**
+
+### [How I compute: an opinionated nerd post for computer nerds](https://carette.xyz/posts/how_do_i_compute/)
+- **Source:** carette.xyz | **Posted:** 2026-12-12 | **By:** LucidLynx
+- **Community:** 22 score, 8 comments on Lobsters
+- **Tags:** culture, linux
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for
+- **Link:** https://carette.xyz/posts/how_do_i_compute/
+
 
 ## Security
 

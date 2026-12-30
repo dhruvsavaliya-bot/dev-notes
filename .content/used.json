@@ -451,6 +451,7 @@
     "https://calnewport.com/its-time-to-investigate-the-ai-labs/",
     "https://calpaterson.com/disregard.html",
     "https://canonical.com/blog/zephyr-lts-announcement",
+    "https://carette.xyz/posts/how_do_i_compute/",
     "https://carette.xyz/posts/minimal_swift_kernel_on_qemu/",
     "https://carette.xyz/posts/money_vs_justice/",
     "https://carrierexplode.com/",
@@ -2774,6 +2775,7 @@
     "https://lobste.rs/s/g2ktrq/chasing_o2_pessimization_antcc",
     "https://lobste.rs/s/gajtrm/debunking_faster_than_rust_malicious",
     "https://lobste.rs/s/gejy85/adapting_cpython_for_yk",
+    "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for",
     "https://lobste.rs/s/gfm0xn/new_go_api_for_json",
     "https://lobste.rs/s/ggpwfi/it_s_enough_vibecoding_tag_crossed_from",
     "https://lobste.rs/s/gj5obq/open_graph_images_with_astro_typst",
@@ -4803,12 +4805,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Research Papers",
-      "title": "Query-Free Adversarial Face Generation via...",
-      "url": "http://arxiv.org/abs/2612.38662v1"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Lobsters Picks",
       "title": "glibc local privilege escalation bug",
       "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
@@ -4860,6 +4856,12 @@
       "subcat": "AI & Machine Learning",
       "title": "stencil-hq/tern",
       "url": "https://github.com/stencil-hq/tern"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "How I compute: an opinionated nerd post for computer...",
+      "url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for"
     }
   ]
 }
