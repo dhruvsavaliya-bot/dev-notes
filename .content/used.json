@@ -1083,6 +1083,7 @@
     "https://github.com/INK-Q/agy-fast",
     "https://github.com/IPedrax/BIMCraft",
     "https://github.com/Ikaleio/lm-detector",
+    "https://github.com/InlitX/GymMane",
     "https://github.com/IntegralPilot/rustc_codegen_jvm",
     "https://github.com/Intrect-io/OpenSwarm",
     "https://github.com/ItsNotRexed/Hookshot",
@@ -4797,12 +4798,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: I made a Gmail extension that finds out the...",
-      "url": "https://news.ycombinator.com/item?id=50919111"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "AI & Machine Learning",
       "title": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword"
@@ -4854,6 +4849,12 @@
       "subcat": "Lobsters Picks",
       "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux...",
       "url": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Developer Tools",
+      "title": "InlitX/GymMane",
+      "url": "https://github.com/InlitX/GymMane"
     }
   ]
 }

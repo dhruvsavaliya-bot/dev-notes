@@ -2883,6 +2883,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~159 stars/day since launch.
 - **Link:** https://github.com/margbug01/MyDouyin
 
+**Added 2026-12-30**
+
+### [InlitX/GymMane](https://github.com/InlitX/GymMane)
+- **Stats:** 2,812 stars | 329 forks | 35 open issues
+- **Language:** Dart | **Created:** 2026-08-05 | **License:** GPL-3.0
+- **Topics:** android, bodybuilding, dart, exercises, f-droid, fitness
+- **What it is:** Offline gym log for Android. No account, no ads, no internet.
+- **Growth:** averaging ~19 stars/day since launch.
+- **Link:** https://github.com/InlitX/GymMane
+
 
 ## Backend & Infrastructure
 
