@@ -1924,6 +1924,7 @@
     "https://github.com/tylertms/Stela",
     "https://github.com/typesafe-ai/skills",
     "https://github.com/tyr0nsur/Darner",
+    "https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings",
     "https://github.com/ultracontext/ultracontext",
     "https://github.com/unicity-aos/aos-ce",
     "https://github.com/unreallabsai/unreal-agent",
@@ -4792,12 +4793,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that...",
-      "url": "https://news.ycombinator.com/item?id=51001491"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Security",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
@@ -4849,6 +4844,12 @@
       "subcat": "Lobsters Picks",
       "title": "glibc local privilege escalation bug",
       "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Other Cool Projects",
+      "title": "udaymitchell06/spitfire-audio-hans-zimmer-strings",
+      "url": "https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"
     }
   ]
 }

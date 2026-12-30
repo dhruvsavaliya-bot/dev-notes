@@ -2337,6 +2337,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~43 stars/day since launch.
 - **Link:** https://github.com/tiwariphilip52/sidefx-houdini-education
 
+**Added 2026-12-30**
+
+### [udaymitchell06/spitfire-audio-hans-zimmer-strings](https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings)
+- **Stats:** 718 stars | 0 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-12-14 | **License:** NOASSERTION
+- **Topics:** audio, audio-dsp, audio-effect, audio-engine, audio-mixing, audio-synthesis
+- **What it is:** Spitfire Audio Hans Zimmer Strings; orchestral string library for Windows desktop; 344 players across 60 articulations, ensemble and divisi sections, cinematic scoring. Film and game composers.
+- **Growth:** averaging ~44 stars/day since launch.
+- **Link:** https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings
+
 
 ## Web & Frontend
 
