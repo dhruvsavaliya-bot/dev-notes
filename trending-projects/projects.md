@@ -1414,6 +1414,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~35 stars/day since launch.
 - **Link:** https://github.com/locraftapp/locavatar
 
+**Added 2026-12-30**
+
+### [sai2fast/zword](https://github.com/sai2fast/zword)
+- **Stats:** 7,285 stars | 929 forks | 99 open issues
+- **Language:** Rust | **Created:** 2026-12-07 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+- **Growth:** averaging ~316 stars/day since launch.
+- **Link:** https://github.com/sai2fast/zword
+
 
 ## Other Cool Projects
 

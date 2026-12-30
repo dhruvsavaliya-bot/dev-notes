@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3405 entries and counting** · Last updated: 2026-12-30
+**3406 entries and counting** · Last updated: 2026-12-30
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 702 |
+| [Trending Projects](trending-projects/projects.md) | 703 |
 | [AI / LLM Notes](ai/notes.md) | 703 |
 | [Reading List](articles/reading-list.md) | 703 |
 | [Coding Tips](coding-tips/tips.md) | 702 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-30** · *AI & Machine Learning* — [sai2fast/zword](https://github.com/sai2fast/zword)
 - **2026-12-30** · *Show & Ask HN* — [Show HN: I made a Gmail extension that finds out the...](https://news.ycombinator.com/item?id=50919111)
 - **2026-12-30** · *Models & Datasets* — [saltlux/EthicsAI-K-Culture-VQA](https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA)
 - **2026-12-30** · *Lobsters Picks* — [Building a statically typed shell](https://lobste.rs/s/dcizs5/building_statically_typed_shell)
 - **2026-12-30** · *Security* — [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)
-- **2026-12-30** · *Show & Ask HN* — [Show HN: Pi, Claude Code and OpenCode plugin that...](https://news.ycombinator.com/item?id=51001491)
 
 ## How it works
 

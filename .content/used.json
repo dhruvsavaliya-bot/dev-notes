@@ -1828,6 +1828,7 @@
     "https://github.com/s1dashu/quiet-md",
     "https://github.com/saadkamal/opensky",
     "https://github.com/safijari/openpuck",
+    "https://github.com/sai2fast/zword",
     "https://github.com/samuelit0davila/fifa-street-pc-port",
     "https://github.com/sandbox-quantum/switch",
     "https://github.com/sapientinc/PRAXIST",
@@ -4785,12 +4786,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Models & Datasets",
-      "title": "mikali/EdgeCase-EHR",
-      "url": "https://huggingface.co/datasets/mikali/EdgeCase-EHR"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "PHP",
       "title": "Upcoming Critical PHP Security Release",
       "url": "https://news.ycombinator.com/item?id=50925121"
@@ -4842,6 +4837,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: I made a Gmail extension that finds out the...",
       "url": "https://news.ycombinator.com/item?id=50919111"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "AI & Machine Learning",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword"
     }
   ]
 }
