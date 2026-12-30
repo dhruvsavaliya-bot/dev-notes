@@ -2696,6 +2696,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport
 - **Link:** https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html
 
+**Added 2026-12-30**
+
+### [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)
+- **Source:** nick-black.com | **Posted:** 2026-12-26 | **By:** fanf
+- **Community:** 52 score, 15 comments on Lobsters
+- **Tags:** linux, math
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic
+- **Link:** https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic
+
 
 ## Security
 

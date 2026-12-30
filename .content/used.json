@@ -2787,6 +2787,7 @@
     "https://lobste.rs/s/gvy5gz/why_is_this_fingerprinting_script",
     "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust",
     "https://lobste.rs/s/gytcvn/why_externalized_proofs_cyclic_trait",
+    "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic",
     "https://lobste.rs/s/h6webg/ladybird_is_now_alpha",
     "https://lobste.rs/s/h8tghc/cursor_pointer_on_buttons",
     "https://lobste.rs/s/haq46t/squalk_old_school_forum_engine_built_on",
@@ -4205,6 +4206,7 @@
     "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
     "https://nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html",
     "https://nicholascharriere.com/blog/being-ambitious-and-being-a-dad/",
+    "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
     "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
     "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
     "https://niklasroy.com/gtc/",
@@ -4798,12 +4800,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "AI & Machine Learning",
-      "title": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Assert  A new way to review software",
       "url": "https://news.ycombinator.com/item?id=50957838"
@@ -4855,6 +4851,12 @@
       "subcat": "Developer Tools",
       "title": "InlitX/GymMane",
       "url": "https://github.com/InlitX/GymMane"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
     }
   ]
 }
