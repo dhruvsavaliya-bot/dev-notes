@@ -2849,6 +2849,7 @@
     "https://lobste.rs/s/l6g7j1/typed_indexes_zig",
     "https://lobste.rs/s/lcldxn/rustc_codegen_jvm_rust_compiler_backend",
     "https://lobste.rs/s/lcytmk/nix_quiz",
+    "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
     "https://lobste.rs/s/leqwqu/github_actions_accepts_invalid_yaml",
     "https://lobste.rs/s/lfen2h/living_weimar_era_ruby",
     "https://lobste.rs/s/lfusbg/atom_exhaustion_is_not_footgun_it_s_one",
@@ -4497,6 +4498,7 @@
     "https://vincent.bernat.ch/en/blog/2026-go-netip-addrto6",
     "https://virtuallyfun.com/2026/10/29/my-favourite-powermac-is-a-nintendo-wii/",
     "https://voxelmanip.se/2026/10/24/building-java-me-apps-with-modern-tooling/",
+    "https://wakefield.co/research/glibc-local-privilege-escalation",
     "https://wasmer.io/posts/running-php-blazingly-fast-at-the-edge-with-wasm",
     "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
     "https://weirdgloop.org/blog/google-jail",
@@ -4790,12 +4792,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Hacker News Picks",
-      "title": "We have forgotten that privacy is a means, not a goal...",
-      "url": "https://news.ycombinator.com/item?id=51108394"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that...",
       "url": "https://news.ycombinator.com/item?id=51001491"
@@ -4847,6 +4843,12 @@
       "subcat": "Research Papers",
       "title": "Query-Free Adversarial Face Generation via...",
       "url": "http://arxiv.org/abs/2612.38662v1"
+    },
+    {
+      "date": "2026-12-30",
+      "subcat": "Lobsters Picks",
+      "title": "glibc local privilege escalation bug",
+      "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
     }
   ]
 }

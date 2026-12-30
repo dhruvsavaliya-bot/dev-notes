@@ -817,6 +817,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/c8ufwt/nice_plaintext_formats
 - **Link:** https://aartaka.me/plaintext-formats.html
 
+**Added 2026-12-30**
+
+### [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
+- **Source:** wakefield.co | **Posted:** 2026-12-29 | **By:** radex
+- **Community:** 33 score, 10 comments on Lobsters
+- **Tags:** linux, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug
+- **Link:** https://wakefield.co/research/glibc-local-privilege-escalation
+
 
 ## Show & Ask HN
 
