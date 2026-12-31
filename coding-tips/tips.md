@@ -2682,6 +2682,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51083345
 - **Link:** https://news.ycombinator.com/item?id=51083345
 
+**Added 2027-01-01**
+
+### [Show HN: Chorus Review – multimodal review to solve the code review bottleneck](https://buildwithchorus.com/review)
+- **Source:** buildwithchorus.com | **Posted:** 2026-12-29 | **By:** arielr
+- **Community:** 80 points, 1 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51098368
+- **Link:** https://buildwithchorus.com/review
+
 
 ## Productivity
 

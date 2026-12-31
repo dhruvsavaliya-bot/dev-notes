@@ -439,6 +439,7 @@
     "https://bugs.chromium.org/p/chromium/issues/detail?id=896897&desc=2#c23",
     "https://bugstage.dev",
     "https://bui.preetham.top/charts/",
+    "https://buildwithchorus.com/review",
     "https://bun.com/blog/bun-v1.4",
     "https://burntsushi.net/jiff/",
     "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/",
@@ -4246,6 +4247,7 @@
     "https://news.ycombinator.com/item?id=51083345",
     "https://news.ycombinator.com/item?id=51090202",
     "https://news.ycombinator.com/item?id=51093184",
+    "https://news.ycombinator.com/item?id=51098368",
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4862,12 +4864,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Swift",
-      "title": "Japan's smartphone act at one year: app fees fall, 4%...",
-      "url": "https://news.ycombinator.com/item?id=50983461"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Other Cool Projects",
       "title": "ycnaFancy/dshlauncher",
       "url": "https://github.com/ycnaFancy/dshlauncher"
@@ -4919,6 +4915,12 @@
       "subcat": "Models & Datasets",
       "title": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GG...",
       "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Chorus Review  multimodal review to solve...",
+      "url": "https://news.ycombinator.com/item?id=51098368"
     }
   ]
 }
