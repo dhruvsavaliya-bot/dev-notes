@@ -2738,6 +2738,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/subash/H3-Vanish-Anything
 
+**Added 2027-01-01**
+
+### [Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF)
+- **Stats:** 274 likes | 409,345 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-27
+- **Tags:** gguf, llama.cpp, unsloth, finetune, muse-glimmer, abliterated
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF
+
 
 ## LLMs
 
