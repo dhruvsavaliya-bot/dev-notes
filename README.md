@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3431 entries and counting** · Last updated: 2026-12-31
+**3432 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 709 |
-| [AI / LLM Notes](ai/notes.md) | 708 |
+| [AI / LLM Notes](ai/notes.md) | 709 |
 | [Reading List](articles/reading-list.md) | 709 |
 | [Coding Tips](coding-tips/tips.md) | 709 |
 | [Language Notes](languages/notes.md) | 596 |
 
 ## Latest additions
 
+- **2026-12-31** · *Models & Datasets* — [AtomicChat/MAGI-2-W3A8](https://huggingface.co/AtomicChat/MAGI-2-W3A8)
 - **2026-12-31** · *Show & Ask HN* — [Ask HN: Is requiring Full Disk Access for a coding...](https://news.ycombinator.com/item?id=51090202)
 - **2026-12-31** · *Developer Tools* — [martins9429/eve-ng](https://github.com/martins9429/eve-ng)
 - **2026-12-31** · *Lobsters Picks* — [The next wave of software innovation will come from...](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come)
 - **2026-12-31** · *LLMs* — [Comparing the 5 Best LLM Gateways for Routing, Cost...](https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3)
-- **2026-12-31** · *Show & Ask HN* — [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 
 ## How it works
 

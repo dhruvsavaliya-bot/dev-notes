@@ -2095,6 +2095,7 @@
     "https://huggingface.co/Amazon-FMR/Ergo",
     "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
     "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/BreezeBlue/Breeze-TTS-2",
@@ -4819,12 +4820,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Security",
-      "title": "1 in 5 Packages Your AI Suggests Don't Exist...",
-      "url": "https://dev.to/james_anderson_h/slopsquatting-your-ai-invented-a-package-and-an-attacker-was-waiting-1g67"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Other Cool Projects",
       "title": "WaEnhancerX/WaEnhancer",
       "url": "https://github.com/WaEnhancerX/WaEnhancer"
@@ -4876,6 +4871,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is requiring Full Disk Access for a coding...",
       "url": "https://news.ycombinator.com/item?id=51090202"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Models & Datasets",
+      "title": "AtomicChat/MAGI-2-W3A8",
+      "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8"
     }
   ]
 }
