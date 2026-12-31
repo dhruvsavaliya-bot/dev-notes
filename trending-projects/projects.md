@@ -2750,6 +2750,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~189 stars/day since launch.
 - **Link:** https://github.com/anshpay/simbox
 
+**Added 2026-12-31**
+
+### [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo)
+- **Stats:** 2,190 stars | 219 forks | 177 open issues
+- **Language:** TypeScript | **Created:** 2026-10-10 | **License:** AGPL-3.0
+- **Topics:** caldav, end-to-end-encryption, golang, gtd, kanban, local-first
+- **What it is:** Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.
+- **Growth:** averaging ~26 stars/day since launch.
+- **Link:** https://github.com/OpenTodoApp/OpenTodo
+
 
 ## Developer Tools
 

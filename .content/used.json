@@ -1189,6 +1189,7 @@
     "https://github.com/OpenBMB/StaffDeck",
     "https://github.com/OpenMili/aimili-vpngate",
     "https://github.com/OpenNHP/opennhp",
+    "https://github.com/OpenTodoApp/OpenTodo",
     "https://github.com/OpenWAM-Official/OpenWAM",
     "https://github.com/OpenYSM/OpenYSM",
     "https://github.com/Optiscaler-Client/Optiscaler-Client",
@@ -4840,12 +4841,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: gpucc  An experimental fully GPU-based C...",
-      "url": "https://news.ycombinator.com/item?id=51079151"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Models & Datasets",
       "title": "Inception3D/HABI-12K",
       "url": "https://huggingface.co/datasets/Inception3D/HABI-12K"
@@ -4897,6 +4892,12 @@
       "subcat": "Models & Datasets",
       "title": "RPGForgeAI/librivox-character-voices",
       "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Web & Frontend",
+      "title": "OpenTodoApp/OpenTodo",
+      "url": "https://github.com/OpenTodoApp/OpenTodo"
     }
   ]
 }
