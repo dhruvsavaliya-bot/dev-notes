@@ -2212,6 +2212,7 @@
     "https://huggingface.co/datasets/HuggingFaceCode/stack-v3-train",
     "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
     "https://huggingface.co/datasets/HumynLabs/airline-customersupport-Hinglish-audio",
+    "https://huggingface.co/datasets/Inception3D/HABI-12K",
     "https://huggingface.co/datasets/InternRobotics/GameRealm",
     "https://huggingface.co/datasets/Jackrong/Qwen3.8-2.4T-A95B-Distill",
     "https://huggingface.co/datasets/JaimeMaLangue/JML-Hackathon-fon-asr-data",
@@ -4829,12 +4830,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Lobsters Picks",
-      "title": "The next wave of software innovation will come from...",
-      "url": "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Developer Tools",
       "title": "martins9429/eve-ng",
       "url": "https://github.com/martins9429/eve-ng"
@@ -4886,6 +4881,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: gpucc  An experimental fully GPU-based C...",
       "url": "https://news.ycombinator.com/item?id=51079151"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Models & Datasets",
+      "title": "Inception3D/HABI-12K",
+      "url": "https://huggingface.co/datasets/Inception3D/HABI-12K"
     }
   ]
 }
