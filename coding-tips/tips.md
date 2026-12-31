@@ -2664,6 +2664,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51010356
 - **Link:** https://www.designshippers.com/apple/#walk
 
+**Added 2026-12-31**
+
+### [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-19 | **By:** qwertyforce
+- **Community:** 454 points, 167 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50960937
+- **Link:** https://news.ycombinator.com/item?id=50960937
+
 
 ## Productivity
 
