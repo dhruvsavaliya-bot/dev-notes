@@ -2953,6 +2953,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~42 stars/day since launch.
 - **Link:** https://github.com/martins9429/eve-ng
 
+**Added 2026-12-31**
+
+### [reylosql/reylo](https://github.com/reylosql/reylo)
+- **Stats:** 2,140 stars | 34 forks | 23 open issues
+- **Language:** Rust | **Created:** 2026-10-21 | **License:** MIT
+- **Topics:** clickhouse, migrations, mysql, postgresql, rust, sql
+- **What it is:** Import .sql files into TypeScript with full type inference and zero codegen.
+- **Growth:** averaging ~30 stars/day since launch.
+- **Link:** https://github.com/reylosql/reylo
+
 
 ## Backend & Infrastructure
 
