@@ -4122,6 +4122,7 @@
     "https://news.ycombinator.com/item?id=50865757",
     "https://news.ycombinator.com/item?id=50872798",
     "https://news.ycombinator.com/item?id=50873078",
+    "https://news.ycombinator.com/item?id=50873515",
     "https://news.ycombinator.com/item?id=50874752",
     "https://news.ycombinator.com/item?id=50876124",
     "https://news.ycombinator.com/item?id=50880426",
@@ -4304,6 +4305,7 @@
     "https://picomq.com/",
     "https://pkg.go.dev/golang.org/x/tools/go/analysis",
     "https://ploum.net/2026-11-12-anti-marketing-gemini.html",
+    "https://plus.maths.org/myths-maths-golden-ratio",
     "https://po-ru.com/2026/07/29/it-doesnt-matter-whether-matz-is-nice",
     "https://po-ru.com/2026/10/18/why-im-no-longer-updating-this-repository",
     "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
@@ -4820,12 +4822,6 @@
   "recent": [
     {
       "date": "2026-12-30",
-      "subcat": "Other Cool Projects",
-      "title": "WaEnhancerX/WaEnhancer",
-      "url": "https://github.com/WaEnhancerX/WaEnhancer"
-    },
-    {
-      "date": "2026-12-30",
       "subcat": "Research Papers",
       "title": "Proceedings Combined 33rd International Workshop on...",
       "url": "http://arxiv.org/abs/2611.38883v1"
@@ -4877,6 +4873,12 @@
       "subcat": "Models & Datasets",
       "title": "AtomicChat/MAGI-2-W3A8",
       "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Hacker News Picks",
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://news.ycombinator.com/item?id=50873515"
     }
   ]
 }

@@ -1227,6 +1227,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51108394
 - **Link:** https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal
 
+**Added 2026-12-31**
+
+### [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio)
+- **Source:** plus.maths.org | **Posted:** 2026-12-13 | **By:** vismit2000
+- **Community:** 245 points, 81 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50873515
+- **Link:** https://plus.maths.org/myths-maths-golden-ratio
+
 
 ## Lobsters Picks
 
