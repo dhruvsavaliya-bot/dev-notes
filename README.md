@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3434 entries and counting** · Last updated: 2026-12-31
+**3435 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 709 |
+| [Trending Projects](trending-projects/projects.md) | 710 |
 | [AI / LLM Notes](ai/notes.md) | 709 |
 | [Reading List](articles/reading-list.md) | 710 |
 | [Coding Tips](coding-tips/tips.md) | 710 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2026-12-31** · *Other Cool Projects* — [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 - **2026-12-31** · *Lobsters Picks* — [Troomi Wireless: "Military-Grade Security" for Kids...](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security)
 - **2026-12-31** · *Hacker News Picks* — [Myths of Maths: The Golden Ratio](https://news.ycombinator.com/item?id=50873515)
 - **2026-12-31** · *Models & Datasets* — [AtomicChat/MAGI-2-W3A8](https://huggingface.co/AtomicChat/MAGI-2-W3A8)
 - **2026-12-31** · *Show & Ask HN* — [Ask HN: Is requiring Full Disk Access for a coding...](https://news.ycombinator.com/item?id=51090202)
-- **2026-12-31** · *Developer Tools* — [martins9429/eve-ng](https://github.com/martins9429/eve-ng)
 
 ## How it works
 

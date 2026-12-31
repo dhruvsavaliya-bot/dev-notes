@@ -2377,6 +2377,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~8 stars/day since launch.
 - **Link:** https://github.com/WaEnhancerX/WaEnhancer
 
+**Added 2026-12-31**
+
+### [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
+- **Stats:** 1,177 stars | 396 forks | 6 open issues
+- **Language:** Objective-C | **Created:** 2026-12-25 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~196 stars/day since launch.
+- **Link:** https://github.com/Revealer-team/Terminus
+
 
 ## Web & Frontend
 

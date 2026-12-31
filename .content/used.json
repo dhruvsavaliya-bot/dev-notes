@@ -1210,6 +1210,7 @@
     "https://github.com/RafliAbdulHaliim/sylenth-1-enhancement-suite",
     "https://github.com/Renhuai123/ziwei-doushu",
     "https://github.com/ResistanceTo/MiniWatts",
+    "https://github.com/Revealer-team/Terminus",
     "https://github.com/RevylAI/greenlight",
     "https://github.com/Rion-Wu-tech/wechat-intelligence-hub",
     "https://github.com/RitOnchain/awesome-free-ai-apis",
@@ -4823,12 +4824,6 @@
   ],
   "recent": [
     {
-      "date": "2026-12-30",
-      "subcat": "Security",
-      "title": "Enterprise SSO for B2B SaaS: How to Prepare Before...",
-      "url": "https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6"
-    },
-    {
       "date": "2026-12-31",
       "subcat": "AI & Machine Learning",
       "title": "yetone/alma",
@@ -4881,6 +4876,12 @@
       "subcat": "Lobsters Picks",
       "title": "Troomi Wireless: \"Military-Grade Security\" for Kids...",
       "url": "https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Other Cool Projects",
+      "title": "Revealer-team/Terminus",
+      "url": "https://github.com/Revealer-team/Terminus"
     }
   ]
 }
