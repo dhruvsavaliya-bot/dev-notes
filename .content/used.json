@@ -1055,6 +1055,7 @@
     "https://github.com/Fei-Away/Codex-Dream-Skin",
     "https://github.com/Fei-Craft/DS-Bot",
     "https://github.com/Fei2411/DS-Bot",
+    "https://github.com/Feiyudevs/MiHomeHub",
     "https://github.com/Fervent-Tempo/AF-Media-Bar",
     "https://github.com/Flaminis/Dalaran",
     "https://github.com/FlashML-org/FreeVideo",
@@ -4858,12 +4859,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Walk through Apple's first office",
-      "url": "https://news.ycombinator.com/item?id=51010356"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Java",
       "title": "hxreborn/morphe-patches",
       "url": "https://github.com/hxreborn/morphe-patches"
@@ -4915,6 +4910,12 @@
       "subcat": "Swift",
       "title": "Tell HN: Anthropic doesn't need you forever",
       "url": "https://news.ycombinator.com/item?id=51025030"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Other Cool Projects",
+      "title": "Feiyudevs/MiHomeHub",
+      "url": "https://github.com/Feiyudevs/MiHomeHub"
     }
   ]
 }

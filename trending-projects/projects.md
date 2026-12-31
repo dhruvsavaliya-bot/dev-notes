@@ -2427,6 +2427,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/sdcb/SimdPaddleOCR
 
+**Added 2026-12-31**
+
+### [Feiyudevs/MiHomeHub](https://github.com/Feiyudevs/MiHomeHub)
+- **Stats:** 664 stars | 59 forks | 14 open issues
+- **Language:** C# | **Created:** 2026-11-12 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** 米家控制中心 · 一款基于 Avalonia 的 Windows 桌面智能家居控制应用
+- **Growth:** averaging ~13 stars/day since launch.
+- **Link:** https://github.com/Feiyudevs/MiHomeHub
+
 
 ## Web & Frontend
 
