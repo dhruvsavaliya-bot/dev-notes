@@ -1876,6 +1876,7 @@
     "https://github.com/shuo4476-ship-it/muse-active-learning",
     "https://github.com/shy3130/tick-stock-panel",
     "https://github.com/siglake/siglake",
+    "https://github.com/simbasjungles/free-my-tv",
     "https://github.com/simoarpe/ziggity",
     "https://github.com/simonlin1212/a-stock-data",
     "https://github.com/simplexai-labs/linger",
@@ -4842,12 +4843,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "AI & Machine Learning",
-      "title": "rustyardorg/rustyard",
-      "url": "https://github.com/rustyardorg/rustyard"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "TypeScript",
       "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
       "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0"
@@ -4899,6 +4894,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Java",
+      "title": "simbasjungles/free-my-tv",
+      "url": "https://github.com/simbasjungles/free-my-tv"
     }
   ]
 }

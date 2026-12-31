@@ -1067,6 +1067,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/vbndef/arming_java_digging_into_obscure
 - **Link:** https://fractalfir.github.io/generated_html/jazelle.html
 
+**Added 2026-12-31**
+
+### [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv)
+- **Stats:** 7,452 stars | 1,349 forks | 129 open issues
+- **Language:** Java | **Created:** 2026-10-19 | **License:** MIT
+- **Topics:** android-tv, claude-code, google-tv, home-screen, launcher, no-ads
+- **What it is:** A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
+- **Growth:** averaging ~102 stars/day since launch.
+- **Link:** https://github.com/simbasjungles/free-my-tv
+
 
 ## Ruby
 
