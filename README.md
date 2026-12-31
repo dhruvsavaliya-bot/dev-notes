@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3444 entries and counting** · Last updated: 2026-12-31
+**3445 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 712 |
 | [AI / LLM Notes](ai/notes.md) | 712 |
 | [Reading List](articles/reading-list.md) | 711 |
-| [Coding Tips](coding-tips/tips.md) | 711 |
+| [Coding Tips](coding-tips/tips.md) | 712 |
 | [Language Notes](languages/notes.md) | 598 |
 
 ## Latest additions
 
+- **2026-12-31** · *Show & Ask HN* — [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
 - **2026-12-31** · *Developer Tools* — [reylosql/reylo](https://github.com/reylosql/reylo)
 - **2026-12-31** · *Models & Datasets* — [KETI-NLP/KoEVD-Vision100](https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100)
 - **2026-12-31** · *Lobsters Picks* — [How to install Anubis on SteamOS](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos)
 - **2026-12-31** · *TypeScript* — [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
-- **2026-12-31** · *AI & Machine Learning* — [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)
 
 ## How it works
 

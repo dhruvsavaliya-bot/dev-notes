@@ -2637,6 +2637,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51079151
 - **Link:** https://github.com/kklemon/gpucc
 
+**Added 2026-12-31**
+
+### [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-26 | **By:** pacarvalho
+- **Community:** 361 points, 335 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51063238
+- **Link:** https://news.ycombinator.com/item?id=51063238
+
 
 ## Productivity
 
