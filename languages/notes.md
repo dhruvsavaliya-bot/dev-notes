@@ -1359,6 +1359,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~42 stars/day since launch.
 - **Link:** https://github.com/bowenliang123/dsh-context
 
+**Added 2026-12-31**
+
+### [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
+- **Author:** Shubhra Pokhariya | **Published:** Dec 23 | **Read time:** 9 min
+- **Community:** 69 reactions, 59 comments -- a top post in #typescript
+- **Tags:** react, javascript, webdev, typescript
+- **Summary:** I put an &lt;input&gt; inside &lt;Activity mode="hidden"&gt; and opened DevTools. The input was right...
+- **Link:** https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p
+
 
 ## C++
 

@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3436 entries and counting** · Last updated: 2026-12-31
+**3437 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 710 |
 | [Reading List](articles/reading-list.md) | 710 |
 | [Coding Tips](coding-tips/tips.md) | 710 |
-| [Language Notes](languages/notes.md) | 596 |
+| [Language Notes](languages/notes.md) | 597 |
 
 ## Latest additions
 
+- **2026-12-31** · *TypeScript* — [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p)
 - **2026-12-31** · *Models & Datasets* — [HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive](https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive)
 - **2026-12-31** · *Other Cool Projects* — [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 - **2026-12-31** · *Lobsters Picks* — [Troomi Wireless: "Military-Grade Security" for Kids...](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security)
 - **2026-12-31** · *Hacker News Picks* — [Myths of Maths: The Golden Ratio](https://news.ycombinator.com/item?id=50873515)
-- **2026-12-31** · *Models & Datasets* — [AtomicChat/MAGI-2-W3A8](https://huggingface.co/AtomicChat/MAGI-2-W3A8)
 
 ## How it works
 

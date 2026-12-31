@@ -765,6 +765,7 @@
     "https://dev.to/sarvar_04/nexpath-review-the-prompt-quality-layer-for-cursor-windsurf-and-claude-code-353n",
     "https://dev.to/sheships/8-posts-by-women-on-dev-that-deserve-more-than-a-once-a-year-spotlight-27dc",
     "https://dev.to/shubhradev/react-19s-useactionstate-showed-me-why-disabling-my-submit-button-was-never-enough-53jd",
+    "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
     "https://dev.to/sizzlebop/i-built-a-local-ai-music-studio-3fb9",
     "https://dev.to/sizzlebop/turn-your-github-contribution-graph-into-an-ascii-city-ic5",
     "https://dev.to/smtahosin/python-thinks-different-what-actually-happens-inside-your-code-visual-guide-241l",
@@ -4826,12 +4827,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Show & Ask HN",
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "LLMs",
       "title": "Comparing the 5 Best LLM Gateways for Routing, Cost...",
       "url": "https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3"
@@ -4883,6 +4878,12 @@
       "subcat": "Models & Datasets",
       "title": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive",
       "url": "https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "TypeScript",
+      "title": "React ref is null but the element is in the DOM?",
+      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p"
     }
   ]
 }
