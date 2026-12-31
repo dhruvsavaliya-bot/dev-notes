@@ -2221,6 +2221,7 @@
     "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1",
     "https://huggingface.co/datasets/Jannchie/bilibili-creator-stats",
     "https://huggingface.co/datasets/KETI-NLP/KoEVD",
+    "https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100",
     "https://huggingface.co/datasets/KORMo-VL/EVIDENT",
     "https://huggingface.co/datasets/KORMo-VL/Ko-Online-Mind2Web",
     "https://huggingface.co/datasets/KeremTT/FABLE-5.2-MAX-DATABASE",
@@ -4834,12 +4835,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Hacker News Picks",
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://news.ycombinator.com/item?id=50873515"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Lobsters Picks",
       "title": "Troomi Wireless: \"Military-Grade Security\" for Kids...",
       "url": "https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security"
@@ -4891,6 +4886,12 @@
       "subcat": "Lobsters Picks",
       "title": "How to install Anubis on SteamOS",
       "url": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Models & Datasets",
+      "title": "KETI-NLP/KoEVD-Vision100",
+      "url": "https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100"
     }
   ]
 }

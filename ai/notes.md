@@ -2711,6 +2711,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/Inception3D/HABI-12K
 
+**Added 2026-12-31**
+
+### [KETI-NLP/KoEVD-Vision100](https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100)
+- **Stats:** 108 likes | 776 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-30
+- **Tags:** ethics, safety, synthetic, multiple-choice, koevd, korean
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100
+
 
 ## LLMs
 

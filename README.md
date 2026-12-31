@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3442 entries and counting** · Last updated: 2026-12-31
+**3443 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 711 |
-| [AI / LLM Notes](ai/notes.md) | 711 |
+| [AI / LLM Notes](ai/notes.md) | 712 |
 | [Reading List](articles/reading-list.md) | 711 |
 | [Coding Tips](coding-tips/tips.md) | 711 |
 | [Language Notes](languages/notes.md) | 598 |
 
 ## Latest additions
 
+- **2026-12-31** · *Models & Datasets* — [KETI-NLP/KoEVD-Vision100](https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100)
 - **2026-12-31** · *Lobsters Picks* — [How to install Anubis on SteamOS](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos)
 - **2026-12-31** · *TypeScript* — [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
 - **2026-12-31** · *AI & Machine Learning* — [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)
 - **2026-12-31** · *Models & Datasets* — [Inception3D/HABI-12K](https://huggingface.co/datasets/Inception3D/HABI-12K)
-- **2026-12-31** · *Show & Ask HN* — [Show HN: gpucc  An experimental fully GPU-based C...](https://news.ycombinator.com/item?id=51079151)
 
 ## How it works
 
