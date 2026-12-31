@@ -4193,6 +4193,7 @@
     "https://news.ycombinator.com/item?id=50977135",
     "https://news.ycombinator.com/item?id=50977377",
     "https://news.ycombinator.com/item?id=50977627",
+    "https://news.ycombinator.com/item?id=50983461",
     "https://news.ycombinator.com/item?id=50983558",
     "https://news.ycombinator.com/item?id=50988579",
     "https://news.ycombinator.com/item?id=50991550",
@@ -4511,6 +4512,7 @@
     "https://titleart.dvy.io/",
     "https://tk.inc/blog/l4-in-small-pieces/",
     "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks",
+    "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
     "https://transactional.blog/talk/please-implement-a-quorum-database",
     "https://tratt.net/laurie/blog/2026/adapting_cpython_for_yk.html",
     "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
@@ -4850,12 +4852,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Models & Datasets",
-      "title": "RPGForgeAI/librivox-character-voices",
-      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Web & Frontend",
       "title": "OpenTodoApp/OpenTodo",
       "url": "https://github.com/OpenTodoApp/OpenTodo"
@@ -4907,6 +4903,12 @@
       "subcat": "Web Development",
       "title": "I Programmed an AI in 6502 Assembly - It Worked",
       "url": "https://dev.to/newellpaul/i-programmed-an-ai-in-6502-assembly-it-worked-gpi"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Swift",
+      "title": "Japan's smartphone act at one year: app fees fall, 4%...",
+      "url": "https://news.ycombinator.com/item?id=50983461"
     }
   ]
 }

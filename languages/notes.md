@@ -1808,6 +1808,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~4 stars/day since launch.
 - **Link:** https://github.com/rooootdev/mond
 
+**Added 2026-12-31**
+
+### [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
+- **Source:** tokyobrief.com | **Posted:** 2026-12-21 | **By:** tomclancy
+- **Community:** 307 points, 122 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50983461
+- **Link:** https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+
 
 ## Python
 
