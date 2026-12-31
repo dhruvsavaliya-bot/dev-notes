@@ -2747,6 +2747,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF
 
+**Added 2027-01-01**
+
+### [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)
+- **Stats:** 1,318 likes | 627,716 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-16
+- **Tags:** gguf, loyal, ternary, conversational, tool-use, reasoning
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/LoyalAI/loyal-6gb
+
 
 ## LLMs
 
