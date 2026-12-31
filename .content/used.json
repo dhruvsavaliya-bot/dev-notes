@@ -2465,6 +2465,7 @@
     "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
     "https://huggingface.co/speridlabs/idol",
     "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "https://huggingface.co/subash/H3-Vanish-Anything",
     "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
     "https://huggingface.co/tencent/Hunyuan3D-2.1",
     "https://huggingface.co/tencent/Hy-Nomas",
@@ -4845,12 +4846,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Models & Datasets",
-      "title": "KETI-NLP/KoEVD-Vision100",
-      "url": "https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Developer Tools",
       "title": "reylosql/reylo",
       "url": "https://github.com/reylosql/reylo"
@@ -4902,6 +4897,12 @@
       "subcat": "AI & Machine Learning",
       "title": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Models & Datasets",
+      "title": "subash/H3-Vanish-Anything",
+      "url": "https://huggingface.co/subash/H3-Vanish-Anything"
     }
   ]
 }

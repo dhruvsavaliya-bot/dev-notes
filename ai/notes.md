@@ -2729,6 +2729,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
 
+**Added 2026-12-31**
+
+### [subash/H3-Vanish-Anything](https://huggingface.co/subash/H3-Vanish-Anything)
+- **Stats:** 243 likes | 3,596 downloads
+- **Kind:** Hugging Face model | **Task:** video-to-video | **Created:** 2026-12-27
+- **Tags:** minimax-h3, lora, comfyui, video-to-video, object-removal, video-inpainting
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/subash/H3-Vanish-Anything
+
 
 ## LLMs
 

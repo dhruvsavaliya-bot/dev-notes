@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3452 entries and counting** · Last updated: 2026-12-31
+**3453 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 714 |
-| [AI / LLM Notes](ai/notes.md) | 713 |
+| [AI / LLM Notes](ai/notes.md) | 714 |
 | [Reading List](articles/reading-list.md) | 713 |
 | [Coding Tips](coding-tips/tips.md) | 713 |
 | [Language Notes](languages/notes.md) | 599 |
 
 ## Latest additions
 
+- **2026-12-31** · *Models & Datasets* — [subash/H3-Vanish-Anything](https://huggingface.co/subash/H3-Vanish-Anything)
 - **2026-12-31** · *AI & Machine Learning* — [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)
 - **2026-12-31** · *Web Development* — [When AI Writes the Code Who Takes Responsibility?](https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc)
 - **2026-12-31** · *Java* — [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv)
 - **2026-12-31** · *Show & Ask HN* — [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
-- **2026-12-31** · *Web & Frontend* — [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo)
 
 ## How it works
 
