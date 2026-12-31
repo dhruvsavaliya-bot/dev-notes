@@ -2628,6 +2628,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51090202
 - **Link:** https://news.ycombinator.com/item?id=51090202
 
+**Added 2026-12-31**
+
+### [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
+- **Source:** github.com | **Posted:** 2026-12-27 | **By:** kklemon
+- **Community:** 132 points, 68 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51079151
+- **Link:** https://github.com/kklemon/gpucc
+
 
 ## Productivity
 

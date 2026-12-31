@@ -1634,6 +1634,7 @@
     "https://github.com/kitsumed/ShizuCallRecorder",
     "https://github.com/kividbio/kividb",
     "https://github.com/kkk-bot/HowToGetAlong",
+    "https://github.com/kklemon/gpucc",
     "https://github.com/klad-app/klad",
     "https://github.com/komi-store/komi-store",
     "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
@@ -4213,6 +4214,7 @@
     "https://news.ycombinator.com/item?id=51066178",
     "https://news.ycombinator.com/item?id=51066798",
     "https://news.ycombinator.com/item?id=51073734",
+    "https://news.ycombinator.com/item?id=51079151",
     "https://news.ycombinator.com/item?id=51080837",
     "https://news.ycombinator.com/item?id=51090202",
     "https://news.ycombinator.com/item?id=51093184",
@@ -4827,12 +4829,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "LLMs",
-      "title": "Comparing the 5 Best LLM Gateways for Routing, Cost...",
-      "url": "https://dev.to/devstackhub/comparing-the-5-best-llm-gateways-for-routing-cost-control-security-mi3"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Lobsters Picks",
       "title": "The next wave of software innovation will come from...",
       "url": "https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come"
@@ -4884,6 +4880,12 @@
       "subcat": "TypeScript",
       "title": "React ref is null but the element is in the DOM?",
       "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: gpucc  An experimental fully GPU-based C...",
+      "url": "https://news.ycombinator.com/item?id=51079151"
     }
   ]
 }
