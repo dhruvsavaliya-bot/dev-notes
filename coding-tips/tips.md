@@ -857,6 +857,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam
 - **Link:** https://gleam.run/news/banning-zerover-and-verifying-semver/
 
+**Added 2026-12-31**
+
+### [Troomi Wireless: "Military-Grade Security" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
+- **Source:** pentester.ca | **Posted:** 2026-12-30 | **By:** nogweii
+- **Community:** 21 score, 5 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security
+- **Link:** https://pentester.ca/blog/troomi
+
 
 ## Show & Ask HN
 
