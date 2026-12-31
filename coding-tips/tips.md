@@ -2691,6 +2691,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51098368
 - **Link:** https://buildwithchorus.com/review
 
+**Added 2027-01-01**
+
+### [Show HN: Rarewords – How rare is your voacbulary?](https://pzlgames.com/games/rarewords/)
+- **Source:** pzlgames.com | **Posted:** 2026-12-23 | **By:** pompomsheep
+- **Community:** 101 points, 78 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51020168
+- **Link:** https://pzlgames.com/games/rarewords/
+
 
 ## Productivity
 

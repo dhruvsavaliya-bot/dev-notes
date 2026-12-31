@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3469 entries and counting** · Last updated: 2027-01-01
+**3470 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 718 |
 | [AI / LLM Notes](ai/notes.md) | 716 |
 | [Reading List](articles/reading-list.md) | 714 |
-| [Coding Tips](coding-tips/tips.md) | 717 |
+| [Coding Tips](coding-tips/tips.md) | 718 |
 | [Language Notes](languages/notes.md) | 604 |
 
 ## Latest additions
 
+- **2027-01-01** · *Show & Ask HN* — [Show HN: Rarewords  How rare is your voacbulary?](https://news.ycombinator.com/item?id=51020168)
 - **2027-01-01** · *Models & Datasets* — [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)
 - **2027-01-01** · *AI & Machine Learning* — [pgrundev/pgbot](https://github.com/pgrundev/pgbot)
 - **2027-01-01** · *Show & Ask HN* — [Show HN: Chorus Review  multimodal review to solve...](https://news.ycombinator.com/item?id=51098368)
 - **2027-01-01** · *Models & Datasets* — [Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GG...](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF)
-- **2027-01-01** · *PHP* — [Jensen Huangs defiant approach during appearance...](https://news.ycombinator.com/item?id=50753804)
 
 ## How it works
 

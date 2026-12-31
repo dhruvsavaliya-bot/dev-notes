@@ -4222,6 +4222,7 @@
     "https://news.ycombinator.com/item?id=51010356",
     "https://news.ycombinator.com/item?id=51016411",
     "https://news.ycombinator.com/item?id=51019938",
+    "https://news.ycombinator.com/item?id=51020168",
     "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025030",
     "https://news.ycombinator.com/item?id=51025885",
@@ -4366,6 +4367,7 @@
     "https://puszke.itch.io/asepritemodelmaker",
     "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
     "https://pydantic.dev/articles/dynamic-shredding-2026-01-26",
+    "https://pzlgames.com/games/rarewords/",
     "https://quebec.yarn.so",
     "https://queue.acm.org/detail.cfm?id=3807963",
     "https://queue.acm.org/doi/10.1145/3831361",
@@ -4866,12 +4868,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Swift",
-      "title": "Warn HN: Vultr server down for 3 days, support...",
-      "url": "https://news.ycombinator.com/item?id=51031812"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Other Cool Projects",
       "title": "sdcb/SimdPaddleOCR",
       "url": "https://github.com/sdcb/SimdPaddleOCR"
@@ -4923,6 +4919,12 @@
       "subcat": "Models & Datasets",
       "title": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Rarewords  How rare is your voacbulary?",
+      "url": "https://news.ycombinator.com/item?id=51020168"
     }
   ]
 }
