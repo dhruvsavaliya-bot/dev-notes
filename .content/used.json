@@ -3013,6 +3013,7 @@
     "https://lobste.rs/s/srb0dp/marginalia_search_money_c_rust_ai_stuff",
     "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography",
     "https://lobste.rs/s/sxlf4a/goodbye_google",
+    "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth",
     "https://lobste.rs/s/ta2ojd/letter_from_machine_learning_engineer",
     "https://lobste.rs/s/tfjoxv/actual_budget",
     "https://lobste.rs/s/tfywf1/openbsd_top_1_adds_flag_show_chroot_pledge",
@@ -3177,6 +3178,7 @@
     "https://matduggan.com/otel-isnt-going-well-and-i-made-a-spreadsheet-about-it/",
     "https://matduggan.com/what-does-my-dream-os-ui-look-like/",
     "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+    "https://mathstodon.xyz/@byorgey/117673139818437657",
     "https://matklad.github.io/2026/09/19/finding-bugs.html",
     "https://matklad.github.io/2026/10/29/pub-calls-pub.html",
     "https://mattbee.mataroa.blog/p/someones-impersonating-this-blog/",
@@ -4837,12 +4839,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Models & Datasets",
-      "title": "HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive",
-      "url": "https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "TypeScript",
       "title": "React ref is null but the element is in the DOM?",
       "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p"
@@ -4894,6 +4890,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What is with the whole stop reading code posts?",
       "url": "https://news.ycombinator.com/item?id=51063238"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Lobsters Picks",
+      "title": "The story of my reward check from Don Knuth",
+      "url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth"
     }
   ]
 }

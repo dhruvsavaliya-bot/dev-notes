@@ -2745,6 +2745,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos
 - **Link:** https://xeiaso.net/blog/2026/anubis-steam-deck/
 
+**Added 2026-12-31**
+
+### [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
+- **Source:** mathstodon.xyz | **Posted:** 2026-12-30 | **By:** ehamberg
+- **Community:** 48 score, 0 comments on Lobsters
+- **Tags:** person
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth
+- **Link:** https://mathstodon.xyz/@byorgey/117673139818437657
+
 
 ## Security
 
