@@ -787,6 +787,7 @@
     "https://dev.to/sylwia-lask/what-if-your-ai-agent-never-had-to-leave-the-browser-demo--5g",
     "https://dev.to/sylwia-lask/will-webassembly-kill-javascript-lets-find-out-live-demo-43ln",
     "https://dev.to/sylwia-lask/yes-0-no-javascript-isnt-broken-14ob",
+    "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
     "https://dev.to/the_nortern_dev/my-2026-tech-stack-is-boring-as-hell-and-that-is-the-point-20c1",
     "https://dev.to/the_nortern_dev/the-cloud-exit-strategy-how-to-run-a-production-saas-for-5month-51fi",
     "https://dev.to/thebitforge/10-javascript-console-methods-you-didnt-know-existed-and-how-theyll-save-you-hours-of-debugging-4a7c",
@@ -4831,12 +4832,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding...",
-      "url": "https://news.ycombinator.com/item?id=51090202"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Models & Datasets",
       "title": "AtomicChat/MAGI-2-W3A8",
       "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8"
@@ -4888,6 +4883,12 @@
       "subcat": "AI & Machine Learning",
       "title": "rustyardorg/rustyard",
       "url": "https://github.com/rustyardorg/rustyard"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "TypeScript",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0"
     }
   ]
 }

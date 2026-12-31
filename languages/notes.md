@@ -1368,6 +1368,15 @@ Top community posts, organized by programming language.
 - **Summary:** I put an &lt;input&gt; inside &lt;Activity mode="hidden"&gt; and opened DevTools. The input was right...
 - **Link:** https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p
 
+**Added 2026-12-31**
+
+### [Yes, December Has 32 Days. No, JavaScript Isn't Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- **Author:** Sylwia Laskowska | **Published:** Dec 27 | **Read time:** 6 min
+- **Community:** 188 reactions, 122 comments -- a top post in #typescript
+- **Tags:** javascript, typescript, webdev, node
+- **Summary:** The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...
+- **Link:** https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0
+
 
 ## C++
 
