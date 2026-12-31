@@ -2417,6 +2417,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~40 stars/day since launch.
 - **Link:** https://github.com/ycnaFancy/dshlauncher
 
+**Added 2026-12-31**
+
+### [sdcb/SimdPaddleOCR](https://github.com/sdcb/SimdPaddleOCR)
+- **Stats:** 681 stars | 92 forks | 4 open issues
+- **Language:** C# | **Created:** 2026-09-05 | **License:** Apache-2.0
+- **Topics:** avx512, csharp, document-layout-analysis, dotnet, metal, native-aot
+- **What it is:** PaddleOCR (PP-OCRv6) in pure C# for .NET: text, layout & reading order, tables, seals, page unwarp, 11 languages. Built-in managed ONNX engine with hand-written SIMD kernels; no Paddle Inference, ONNX Runtime or OpenCV native libraries. x64, ARM64, Vulkan/Metal GPU, WebAssembly.
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/sdcb/SimdPaddleOCR
+
 
 ## Web & Frontend
 
