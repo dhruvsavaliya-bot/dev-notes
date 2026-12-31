@@ -2244,6 +2244,7 @@
     "https://huggingface.co/datasets/PentesterFlow/OffsecCyber",
     "https://huggingface.co/datasets/Quran-Lab/quran-tajweed-phonetics",
     "https://huggingface.co/datasets/Qwen/BlenderWorld",
+    "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
     "https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark",
     "https://huggingface.co/datasets/Rapidata/multi-step-image-edit-identity-drift-human-feedback-benchmark",
     "https://huggingface.co/datasets/Sandflow/sand3d-nature",
@@ -4839,12 +4840,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "TypeScript",
-      "title": "React ref is null but the element is in the DOM?",
-      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Show & Ask HN",
       "title": "Show HN: gpucc  An experimental fully GPU-based C...",
       "url": "https://news.ycombinator.com/item?id=51079151"
@@ -4896,6 +4891,12 @@
       "subcat": "Lobsters Picks",
       "title": "The story of my reward check from Don Knuth",
       "url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Models & Datasets",
+      "title": "RPGForgeAI/librivox-character-voices",
+      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices"
     }
   ]
 }

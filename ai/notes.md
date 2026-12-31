@@ -2720,6 +2720,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100
 
+**Added 2026-12-31**
+
+### [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices)
+- **Stats:** 825 likes | 35,388 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-03
+- **Tags:** voice-cloning, tts, librivox, libritts, vctk, characters
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+
 
 ## LLMs
 
