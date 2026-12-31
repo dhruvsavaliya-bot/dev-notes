@@ -2015,6 +2015,7 @@
     "https://github.com/yappologistic/Spun",
     "https://github.com/ybblab/Jiumi",
     "https://github.com/yc-software/qm",
+    "https://github.com/ycnaFancy/dshlauncher",
     "https://github.com/yetone/alma",
     "https://github.com/yetone/alma-relay",
     "https://github.com/yetone/cumora",
@@ -4852,12 +4853,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Web & Frontend",
-      "title": "OpenTodoApp/OpenTodo",
-      "url": "https://github.com/OpenTodoApp/OpenTodo"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767"
@@ -4909,6 +4904,12 @@
       "subcat": "Swift",
       "title": "Japan's smartphone act at one year: app fees fall, 4%...",
       "url": "https://news.ycombinator.com/item?id=50983461"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Other Cool Projects",
+      "title": "ycnaFancy/dshlauncher",
+      "url": "https://github.com/ycnaFancy/dshlauncher"
     }
   ]
 }

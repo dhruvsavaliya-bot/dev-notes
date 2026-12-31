@@ -2407,6 +2407,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~196 stars/day since launch.
 - **Link:** https://github.com/Revealer-team/Terminus
 
+**Added 2026-12-31**
+
+### [ycnaFancy/dshlauncher](https://github.com/ycnaFancy/dshlauncher)
+- **Stats:** 805 stars | 35 forks | 2 open issues
+- **Language:** C# | **Created:** 2026-12-11 | **License:** MIT
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~40 stars/day since launch.
+- **Link:** https://github.com/ycnaFancy/dshlauncher
+
 
 ## Web & Frontend
 
