@@ -4084,6 +4084,7 @@
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=50746009",
     "https://news.ycombinator.com/item?id=50750642",
+    "https://news.ycombinator.com/item?id=50753804",
     "https://news.ycombinator.com/item?id=50760079",
     "https://news.ycombinator.com/item?id=50762625",
     "https://news.ycombinator.com/item?id=50765213",
@@ -4725,6 +4726,7 @@
     "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
     "https://www.php.net/archive/2026.php",
     "https://www.php.net/archive/2026.php#2026-10-21-5",
+    "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
     "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
     "https://www.primeintellect.ai/blog/prime-agent",
     "https://www.prux.org/posts/goodbye-swift-hello-rust/",
@@ -4859,12 +4861,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Java",
-      "title": "hxreborn/morphe-patches",
-      "url": "https://github.com/hxreborn/morphe-patches"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Web Development",
       "title": "I Programmed an AI in 6502 Assembly - It Worked",
       "url": "https://dev.to/newellpaul/i-programmed-an-ai-in-6502-assembly-it-worked-gpi"
@@ -4916,6 +4912,12 @@
       "subcat": "Other Cool Projects",
       "title": "Feiyudevs/MiHomeHub",
       "url": "https://github.com/Feiyudevs/MiHomeHub"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "PHP",
+      "title": "Jensen Huangs defiant approach during appearance...",
+      "url": "https://news.ycombinator.com/item?id=50753804"
     }
   ]
 }

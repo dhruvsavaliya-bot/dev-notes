@@ -890,6 +890,15 @@ Top community posts, organized by programming language.
 - **Summary:** O problema de um sistema legado quase nunca é a linguagem. É a regra de negócio que ninguém...
 - **Link:** https://dev.to/barbosaravi/legado-em-2026-a-corrida-da-modernizacao-ia-e-a-regra-de-negocio-o0d
 
+**Added 2027-01-01**
+
+### [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031)
+- **Source:** www.politico.com | **Posted:** 2026-12-03 | **By:** JumpCrisscross
+- **Community:** 311 points, 990 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50753804
+- **Link:** https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031
+
 
 ## Java
 
