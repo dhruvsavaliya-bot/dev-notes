@@ -1572,6 +1572,7 @@
     "https://github.com/huaxialucaicaizi/ai-startup-skills",
     "https://github.com/hugohe3/ppt-master",
     "https://github.com/humanitas-labs/quill",
+    "https://github.com/hxreborn/morphe-patches",
     "https://github.com/hyphatech/spindle",
     "https://github.com/hypit-ai/hypit",
     "https://github.com/hyscaler/HyCanvas",
@@ -4848,12 +4849,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Lobsters Picks",
       "title": "The story of my reward check from Don Knuth",
       "url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth"
@@ -4905,6 +4900,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Walk through Apple's first office",
       "url": "https://news.ycombinator.com/item?id=51010356"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Java",
+      "title": "hxreborn/morphe-patches",
+      "url": "https://github.com/hxreborn/morphe-patches"
     }
   ]
 }

@@ -1077,6 +1077,16 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~102 stars/day since launch.
 - **Link:** https://github.com/simbasjungles/free-my-tv
 
+**Added 2026-12-31**
+
+### [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches)
+- **Stats:** 995 stars | 68 forks | 30 open issues
+- **Language:** Java | **Created:** 2026-07-17 | **License:** GPL-3.0
+- **Topics:** adblock, amoled, android, bereal, duolingo, morphe
+- **What it is:** 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.
+- **Growth:** averaging ~5 stars/day since launch.
+- **Link:** https://github.com/hxreborn/morphe-patches
+
 
 ## Ruby
 
