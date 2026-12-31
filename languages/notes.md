@@ -1826,6 +1826,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=51031812
 - **Link:** https://news.ycombinator.com/item?id=51031812
 
+**Added 2026-12-31**
+
+### [Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-23 | **By:** ianmatson
+- **Community:** 262 points, 371 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51025030
+- **Link:** https://news.ycombinator.com/item?id=51025030
+
 
 ## Python
 

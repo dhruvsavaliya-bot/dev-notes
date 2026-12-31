@@ -4217,6 +4217,7 @@
     "https://news.ycombinator.com/item?id=51016411",
     "https://news.ycombinator.com/item?id=51019938",
     "https://news.ycombinator.com/item?id=51022222",
+    "https://news.ycombinator.com/item?id=51025030",
     "https://news.ycombinator.com/item?id=51025885",
     "https://news.ycombinator.com/item?id=51026332",
     "https://news.ycombinator.com/item?id=51027595",
@@ -4857,12 +4858,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Models & Datasets",
-      "title": "subash/H3-Vanish-Anything",
-      "url": "https://huggingface.co/subash/H3-Vanish-Anything"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Walk through Apple's first office",
       "url": "https://news.ycombinator.com/item?id=51010356"
@@ -4914,6 +4909,12 @@
       "subcat": "Show & Ask HN",
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Swift",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030"
     }
   ]
 }
