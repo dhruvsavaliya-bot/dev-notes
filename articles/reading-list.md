@@ -2869,6 +2869,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** Hoi hoi! 😸  YAY!!! 🎉🎉🎉  is-kit is now listed on the official Standard Schema website!!!              ...
 - **Link:** https://dev.to/necoz/is-kit-joins-standard-schema-5o4
 
+**Added 2026-12-31**
+
+### [When AI Writes the Code… Who Takes Responsibility?](https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc)
+- **Author:** Subhrangsu Bera | **Published:** Mar 10 | **Read time:** 4 min
+- **Community:** 67 reactions, 61 comments -- a top post in #webdev
+- **Tags:** ai, programming, agents, webdev
+- **Summary:** Late one night in Kolkata, a developer sat staring at a glowing screen.  That developer was me.  Two...
+- **Link:** https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc
+
 
 ## Backend
 

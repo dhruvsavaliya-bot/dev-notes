@@ -776,6 +776,7 @@
     "https://dev.to/startupcafe/tips-to-work-on-your-side-project-while-working-full-time-n50",
     "https://dev.to/startupcafe/your-private-search-engine-might-run-on-bing-this-one-builds-its-own-index-4all",
     "https://dev.to/stherzada/como-eu-aprendi-a-aprender-e-por-que-a-ia-nao-veio-pra-pensar-por-voce-fhg",
+    "https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc",
     "https://dev.to/sylwia-lask/10-git-commands-youll-wish-you-knew-earlier-4fcp",
     "https://dev.to/sylwia-lask/20-agentic-ai-terms-every-developer-should-know-explained-simply-jii",
     "https://dev.to/sylwia-lask/7-productivity-tips-that-sound-wrong-but-actually-work-5602",
@@ -4843,12 +4844,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "TypeScript",
-      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Lobsters Picks",
       "title": "How to install Anubis on SteamOS",
       "url": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"
@@ -4900,6 +4895,12 @@
       "subcat": "Java",
       "title": "simbasjungles/free-my-tv",
       "url": "https://github.com/simbasjungles/free-my-tv"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Web Development",
+      "title": "When AI Writes the Code Who Takes Responsibility?",
+      "url": "https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc"
     }
   ]
 }

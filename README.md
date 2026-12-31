@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3450 entries and counting** · Last updated: 2026-12-31
+**3451 entries and counting** · Last updated: 2026-12-31
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 713 |
 | [AI / LLM Notes](ai/notes.md) | 713 |
-| [Reading List](articles/reading-list.md) | 712 |
+| [Reading List](articles/reading-list.md) | 713 |
 | [Coding Tips](coding-tips/tips.md) | 713 |
 | [Language Notes](languages/notes.md) | 599 |
 
 ## Latest additions
 
+- **2026-12-31** · *Web Development* — [When AI Writes the Code Who Takes Responsibility?](https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc)
 - **2026-12-31** · *Java* — [simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv)
 - **2026-12-31** · *Show & Ask HN* — [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 - **2026-12-31** · *Web & Frontend* — [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo)
 - **2026-12-31** · *Models & Datasets* — [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices)
-- **2026-12-31** · *Lobsters Picks* — [The story of my reward check from Don Knuth](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth)
 
 ## How it works
 
