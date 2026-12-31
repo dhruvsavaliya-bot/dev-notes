@@ -4230,6 +4230,7 @@
     "https://news.ycombinator.com/item?id=51090202",
     "https://news.ycombinator.com/item?id=51093184",
     "https://news.ycombinator.com/item?id=51108394",
+    "https://news.ycombinator.com/item?id=51109767",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4841,12 +4842,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Models & Datasets",
-      "title": "Inception3D/HABI-12K",
-      "url": "https://huggingface.co/datasets/Inception3D/HABI-12K"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "AI & Machine Learning",
       "title": "rustyardorg/rustyard",
       "url": "https://github.com/rustyardorg/rustyard"
@@ -4898,6 +4893,12 @@
       "subcat": "Web & Frontend",
       "title": "OpenTodoApp/OpenTodo",
       "url": "https://github.com/OpenTodoApp/OpenTodo"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767"
     }
   ]
 }

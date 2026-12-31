@@ -2646,6 +2646,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51063238
 - **Link:** https://news.ycombinator.com/item?id=51063238
 
+**Added 2026-12-31**
+
+### [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-29 | **By:** ex-aws-dude
+- **Community:** 832 points, 541 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51109767
+- **Link:** https://news.ycombinator.com/item?id=51109767
+
 
 ## Productivity
 
