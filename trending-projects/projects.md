@@ -1444,6 +1444,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1,180 stars/day since launch.
 - **Link:** https://github.com/yetone/alma
 
+**Added 2026-12-31**
+
+### [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)
+- **Stats:** 2,091 stars | 199 forks | 54 open issues
+- **Language:** Rust | **Created:** 2026-12-14 | **License:** MIT
+- **Topics:** ai-agents, app-store, cli, cross-platform, desktop-app, developer-tools
+- **What it is:** Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
+- **Growth:** averaging ~123 stars/day since launch.
+- **Link:** https://github.com/rustyardorg/rustyard
+
 
 ## Other Cool Projects
 

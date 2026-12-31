@@ -1841,6 +1841,7 @@
     "https://github.com/runvendo/vendo",
     "https://github.com/rushiranpise/morphe-patches",
     "https://github.com/rust-lang/rust/blob/main/tests/ui/parser/bastion-of-the-turbofish.rs",
+    "https://github.com/rustyardorg/rustyard",
     "https://github.com/s1dashu/ip-as-logo-skill",
     "https://github.com/s1dashu/quiet-md",
     "https://github.com/saadkamal/opensky",
@@ -4830,12 +4831,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Developer Tools",
-      "title": "martins9429/eve-ng",
-      "url": "https://github.com/martins9429/eve-ng"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Is requiring Full Disk Access for a coding...",
       "url": "https://news.ycombinator.com/item?id=51090202"
@@ -4887,6 +4882,12 @@
       "subcat": "Models & Datasets",
       "title": "Inception3D/HABI-12K",
       "url": "https://huggingface.co/datasets/Inception3D/HABI-12K"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "AI & Machine Learning",
+      "title": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard"
     }
   ]
 }
