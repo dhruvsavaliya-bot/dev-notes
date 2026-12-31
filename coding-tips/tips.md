@@ -2673,6 +2673,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=50960937
 - **Link:** https://news.ycombinator.com/item?id=50960937
 
+**Added 2026-12-31**
+
+### [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-28 | **By:** eayurt
+- **Community:** 2129 points, 887 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51083345
+- **Link:** https://news.ycombinator.com/item?id=51083345
+
 
 ## Productivity
 

@@ -4239,6 +4239,7 @@
     "https://news.ycombinator.com/item?id=51073734",
     "https://news.ycombinator.com/item?id=51079151",
     "https://news.ycombinator.com/item?id=51080837",
+    "https://news.ycombinator.com/item?id=51083345",
     "https://news.ycombinator.com/item?id=51090202",
     "https://news.ycombinator.com/item?id=51093184",
     "https://news.ycombinator.com/item?id=51108394",
@@ -4856,12 +4857,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "AI & Machine Learning",
-      "title": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Models & Datasets",
       "title": "subash/H3-Vanish-Anything",
       "url": "https://huggingface.co/subash/H3-Vanish-Anything"
@@ -4913,6 +4908,12 @@
       "subcat": "Other Cool Projects",
       "title": "sdcb/SimdPaddleOCR",
       "url": "https://github.com/sdcb/SimdPaddleOCR"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Show & Ask HN",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345"
     }
   ]
 }
