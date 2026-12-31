@@ -2878,6 +2878,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Summary:** Late one night in Kolkata, a developer sat staring at a glowing screen.  That developer was me.  Two...
 - **Link:** https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc
 
+**Added 2026-12-31**
+
+### [I Programmed an AI in 6502 Assembly - It Worked](https://dev.to/newellpaul/i-programmed-an-ai-in-6502-assembly-it-worked-gpi)
+- **Author:** Paul Newell | **Published:** May 6 | **Read time:** 5 min
+- **Community:** 59 reactions, 12 comments -- a top post in #webdev
+- **Tags:** ai, webdev, programming, productivity
+- **Summary:** In 1975 the 6502 processed 8-bit values through memory and control flow. A Claude Code skill now uses...
+- **Link:** https://dev.to/newellpaul/i-programmed-an-ai-in-6502-assembly-it-worked-gpi
+
 
 ## Backend
 

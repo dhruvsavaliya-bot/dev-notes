@@ -733,6 +733,7 @@
     "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
     "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
     "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0",
+    "https://dev.to/newellpaul/i-programmed-an-ai-in-6502-assembly-it-worked-gpi",
     "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj",
     "https://dev.to/nikolas_dimitroulakis_d23/we-described-our-api-twice-once-for-humans-once-for-agents-4e4g",
     "https://dev.to/nyaomaru/how-do-we-extract-the-why-from-a-pr-into-a-changelog-with-jev-52pk",
@@ -4849,12 +4850,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Lobsters Picks",
-      "title": "The story of my reward check from Don Knuth",
-      "url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Models & Datasets",
       "title": "RPGForgeAI/librivox-character-voices",
       "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices"
@@ -4906,6 +4901,12 @@
       "subcat": "Java",
       "title": "hxreborn/morphe-patches",
       "url": "https://github.com/hxreborn/morphe-patches"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Web Development",
+      "title": "I Programmed an AI in 6502 Assembly - It Worked",
+      "url": "https://dev.to/newellpaul/i-programmed-an-ai-in-6502-assembly-it-worked-gpi"
     }
   ]
 }
