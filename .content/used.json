@@ -2945,6 +2945,7 @@
     "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities",
     "https://lobste.rs/s/owsnms/sshole_when_are_we_finally_going_get_rid_c",
     "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
+    "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos",
     "https://lobste.rs/s/paryb7/rails_is_done",
     "https://lobste.rs/s/pct003/gram_3_8_0_released",
     "https://lobste.rs/s/pdecff/sneakernet",
@@ -4800,6 +4801,7 @@
     "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
     "https://x86.cx/blog/redanger",
     "https://xcancel.com/__alpoge__/status/2079028340955197566",
+    "https://xeiaso.net/blog/2026/anubis-steam-deck/",
     "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
     "https://xenodium.com/my-emacs-31-contributions",
     "https://xkcd.com/3338/",
@@ -4830,12 +4832,6 @@
     "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
   ],
   "recent": [
-    {
-      "date": "2026-12-31",
-      "subcat": "Models & Datasets",
-      "title": "AtomicChat/MAGI-2-W3A8",
-      "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8"
-    },
     {
       "date": "2026-12-31",
       "subcat": "Hacker News Picks",
@@ -4889,6 +4885,12 @@
       "subcat": "TypeScript",
       "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
       "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Lobsters Picks",
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"
     }
   ]
 }

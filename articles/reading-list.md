@@ -2735,6 +2735,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come
 - **Link:** https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
 
+**Added 2026-12-31**
+
+### [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+- **Source:** xeiaso.net | **Posted:** 2026-12-30 | **By:** cadey
+- **Community:** 17 score, 2 comments on Lobsters
+- **Tags:** devops, linux
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos
+- **Link:** https://xeiaso.net/blog/2026/anubis-steam-deck/
+
 
 ## Security
 
