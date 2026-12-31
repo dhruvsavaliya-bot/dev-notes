@@ -1454,6 +1454,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~123 stars/day since launch.
 - **Link:** https://github.com/rustyardorg/rustyard
 
+**Added 2026-12-31**
+
+### [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)
+- **Stats:** 2,140 stars | 64 forks | 2 open issues
+- **Language:** TypeScript | **Created:** 2026-12-29 | **License:** MIT
+- **Topics:** ai-agents, chatgpt, claude, cursor, desktop-app, electron
+- **What it is:** GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+- **Growth:** averaging ~1,070 stars/day since launch.
+- **Link:** https://github.com/andrew-babo/gflow4ai
+
 
 ## Other Cool Projects
 

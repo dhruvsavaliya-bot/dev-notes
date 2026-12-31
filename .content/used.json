@@ -1339,6 +1339,7 @@
     "https://github.com/amosblomqvist/learn",
     "https://github.com/amosblomqvist/learnharness",
     "https://github.com/anderspitman/awesome-tunneling",
+    "https://github.com/andrew-babo/gflow4ai",
     "https://github.com/andrew-babo/muse4ai",
     "https://github.com/andrewboldi/tmux-restore",
     "https://github.com/andrewyng/openworker",
@@ -4844,12 +4845,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Lobsters Picks",
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Models & Datasets",
       "title": "KETI-NLP/KoEVD-Vision100",
       "url": "https://huggingface.co/datasets/KETI-NLP/KoEVD-Vision100"
@@ -4901,6 +4896,12 @@
       "subcat": "Web Development",
       "title": "When AI Writes the Code Who Takes Responsibility?",
       "url": "https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "AI & Machine Learning",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai"
     }
   ]
 }
