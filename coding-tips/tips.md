@@ -2655,6 +2655,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51109767
 - **Link:** https://news.ycombinator.com/item?id=51109767
 
+**Added 2026-12-31**
+
+### [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)
+- **Source:** www.designshippers.com | **Posted:** 2026-12-22 | **By:** krm01
+- **Community:** 62 points, 8 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51010356
+- **Link:** https://www.designshippers.com/apple/#walk
+
 
 ## Productivity
 
