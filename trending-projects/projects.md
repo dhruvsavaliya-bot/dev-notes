@@ -1464,6 +1464,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~1,070 stars/day since launch.
 - **Link:** https://github.com/andrew-babo/gflow4ai
 
+**Added 2027-01-01**
+
+### [pgrundev/pgbot](https://github.com/pgrundev/pgbot)
+- **Stats:** 1,568 stars | 88 forks | 23 open issues
+- **Language:** Go | **Created:** 2026-08-11 | **License:** NOASSERTION
+- **Topics:** ai, data-analysis, database, postgres, postgresql, postgresql-database
+- **What it is:** Postgres intelligence for ai agents
+- **Growth:** averaging ~10 stars/day since launch.
+- **Link:** https://github.com/pgrundev/pgbot
+
 
 ## Other Cool Projects
 
