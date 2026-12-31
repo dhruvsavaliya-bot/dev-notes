@@ -4221,6 +4221,7 @@
     "https://news.ycombinator.com/item?id=51027595",
     "https://news.ycombinator.com/item?id=51028083",
     "https://news.ycombinator.com/item?id=51029028",
+    "https://news.ycombinator.com/item?id=51031812",
     "https://news.ycombinator.com/item?id=51035998",
     "https://news.ycombinator.com/item?id=51036170",
     "https://news.ycombinator.com/item?id=51037202",
@@ -4854,12 +4855,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Java",
-      "title": "simbasjungles/free-my-tv",
-      "url": "https://github.com/simbasjungles/free-my-tv"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Web Development",
       "title": "When AI Writes the Code Who Takes Responsibility?",
       "url": "https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc"
@@ -4911,6 +4906,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937"
+    },
+    {
+      "date": "2026-12-31",
+      "subcat": "Swift",
+      "title": "Warn HN: Vultr server down for 3 days, support...",
+      "url": "https://news.ycombinator.com/item?id=51031812"
     }
   ]
 }

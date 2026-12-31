@@ -1817,6 +1817,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=50983461
 - **Link:** https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
 
+**Added 2026-12-31**
+
+### [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-24 | **By:** nojs
+- **Community:** 255 points, 161 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51031812
+- **Link:** https://news.ycombinator.com/item?id=51031812
+
 
 ## Python
 
