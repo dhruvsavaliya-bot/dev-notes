@@ -2457,6 +2457,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~13 stars/day since launch.
 - **Link:** https://github.com/Feiyudevs/MiHomeHub
 
+**Added 2027-01-01**
+
+### [nikitin-aarav/autodesk-cfd-2026](https://github.com/nikitin-aarav/autodesk-cfd-2026)
+- **Stats:** 821 stars | 0 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-12-14 | **License:** NOASSERTION
+- **Topics:** 3d-modeling, ansys-cfx-2026, autodesk, autodesk-cfd-2026, autodesk-cfd-2026-cad, autodesk-cfd-2026-cfd
+- **What it is:** For CFD engineers, Autodesk Cfd 2026 is the Windows app that runs incompressible and compressible flow simulations and post-processes results.
+- **Growth:** averaging ~45 stars/day since launch.
+- **Link:** https://github.com/nikitin-aarav/autodesk-cfd-2026
+
 
 ## Web & Frontend
 

@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3486 entries and counting** · Last updated: 2027-01-01
+**3487 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 719 |
+| [Trending Projects](trending-projects/projects.md) | 720 |
 | [AI / LLM Notes](ai/notes.md) | 720 |
 | [Reading List](articles/reading-list.md) | 719 |
 | [Coding Tips](coding-tips/tips.md) | 721 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2027-01-01** · *Other Cool Projects* — [nikitin-aarav/autodesk-cfd-2026](https://github.com/nikitin-aarav/autodesk-cfd-2026)
 - **2027-01-01** · *Hacker News Picks* — [Grok 5](https://news.ycombinator.com/item?id=51138528)
 - **2027-01-01** · *Lobsters Picks* — [ChatGPT Desktop uploads local code with training and...](https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with)
 - **2027-01-01** · *Research Papers* — [Classical Obfuscation of Quantum Channels](http://arxiv.org/abs/2612.41419v1)
 - **2027-01-01** · *Hacker News Picks* — [Home Assistant, beyond the light switch](https://news.ycombinator.com/item?id=51133521)
-- **2027-01-01** · *Lobsters Picks* — [Building a tiny proof checker](https://lobste.rs/s/yapdmp/building_tiny_proof_checker)
 
 ## How it works
 
