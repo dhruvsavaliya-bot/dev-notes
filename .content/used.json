@@ -780,6 +780,7 @@
     "https://dev.to/stherzada/como-eu-aprendi-a-aprender-e-por-que-a-ia-nao-veio-pra-pensar-por-voce-fhg",
     "https://dev.to/subhrangsu_dev/when-ai-writes-the-code-who-takes-responsibility-19fc",
     "https://dev.to/sylwia-lask/10-git-commands-youll-wish-you-knew-earlier-4fcp",
+    "https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e",
     "https://dev.to/sylwia-lask/20-agentic-ai-terms-every-developer-should-know-explained-simply-jii",
     "https://dev.to/sylwia-lask/7-productivity-tips-that-sound-wrong-but-actually-work-5602",
     "https://dev.to/sylwia-lask/ai-is-already-better-at-coding-than-most-software-developers-4hno",
@@ -4868,12 +4869,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Other Cool Projects",
-      "title": "sdcb/SimdPaddleOCR",
-      "url": "https://github.com/sdcb/SimdPaddleOCR"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Show & Ask HN",
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345"
@@ -4925,6 +4920,12 @@
       "subcat": "Show & Ask HN",
       "title": "Show HN: Rarewords  How rare is your voacbulary?",
       "url": "https://news.ycombinator.com/item?id=51020168"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "JavaScript",
+      "title": "16 Modern JavaScript Features That Might Blow Your Mind",
+      "url": "https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e"
     }
   ]
 }

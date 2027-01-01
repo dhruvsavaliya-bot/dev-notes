@@ -187,6 +187,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/dm2el7/t_973_by_p01
 - **Link:** http://www.p01.org/T%2B973/
 
+**Added 2027-01-01**
+
+### [16 Modern JavaScript Features That Might Blow Your Mind](https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e)
+- **Author:** Sylwia Laskowska | **Published:** Feb 25 '26 | **Read time:** 5 min
+- **Community:** 258 reactions, 115 comments -- a top post in #javascript
+- **Tags:** javascript, frontend, node
+- **Summary:** Ah, what a time to be alive! As usual, I’ve taken way too much on my plate — there were just too many...
+- **Link:** https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e
+
 
 ## Rust
 
