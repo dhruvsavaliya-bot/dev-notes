@@ -1437,6 +1437,7 @@
     "https://github.com/citizenhicks/mobius",
     "https://github.com/clawwork-ai/ClawWork",
     "https://github.com/clipy-recorder/clipy",
+    "https://github.com/cloudflare/forge",
     "https://github.com/cloudflare/kitesurf",
     "https://github.com/cloudflare/nimbus",
     "https://github.com/cloudflare/security-audit-skill",
@@ -4906,12 +4907,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Other Cool Projects",
-      "title": "nikitin-aarav/autodesk-cfd-2026",
-      "url": "https://github.com/nikitin-aarav/autodesk-cfd-2026"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Lobsters Picks",
       "title": "Drawing 2D SDFs as if they were vector shapes",
       "url": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector"
@@ -4963,6 +4958,12 @@
       "subcat": "Hacker News Picks",
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://news.ycombinator.com/item?id=50744609"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Other Cool Projects",
+      "title": "cloudflare/forge",
+      "url": "https://github.com/cloudflare/forge"
     }
   ]
 }

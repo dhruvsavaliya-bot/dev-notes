@@ -2467,6 +2467,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~45 stars/day since launch.
 - **Link:** https://github.com/nikitin-aarav/autodesk-cfd-2026
 
+**Added 2027-01-01**
+
+### [cloudflare/forge](https://github.com/cloudflare/forge)
+- **Stats:** 1,237 stars | 70 forks | 53 open issues
+- **Language:** TypeScript | **Created:** 2026-09-21 | **License:** Apache-2.0
+- **Topics:** none listed
+- **What it is:** No description provided.
+- **Growth:** averaging ~12 stars/day since launch.
+- **Link:** https://github.com/cloudflare/forge
+
 
 ## Web & Frontend
 
