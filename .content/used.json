@@ -2306,6 +2306,7 @@
     "https://huggingface.co/datasets/austin-starks/nexustrade-aurora-executor-v1",
     "https://huggingface.co/datasets/bakrianoo/jabarti-llm-dataset",
     "https://huggingface.co/datasets/basis-ai/basis-conversations-1500",
+    "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
     "https://huggingface.co/datasets/bigcode/the-stack-v2",
     "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
     "https://huggingface.co/datasets/ccore/CCORE-Web-Designs",
@@ -4914,12 +4915,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Lobsters Picks",
-      "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Research Papers",
       "title": "Federated QoS Forecasting for QoS-Critical Offline...",
       "url": "http://arxiv.org/abs/2612.35280v1"
@@ -4971,6 +4966,12 @@
       "subcat": "AI & Machine Learning",
       "title": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Models & Datasets",
+      "title": "basis-ai/basis-global-emotions",
+      "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions"
     }
   ]
 }

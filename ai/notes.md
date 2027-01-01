@@ -2823,6 +2823,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF
 
+**Added 2027-01-02**
+
+### [basis-ai/basis-global-emotions](https://huggingface.co/datasets/basis-ai/basis-global-emotions)
+- **Stats:** 298 likes | 41,728 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-10-08
+- **Tags:** audio, multilingual, emotional-speech, expressive-speech, emotion, delivery-style
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/basis-ai/basis-global-emotions
+
 
 ## LLMs
 
