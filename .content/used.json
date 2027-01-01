@@ -2331,6 +2331,7 @@
     "https://huggingface.co/datasets/jacobli/studybench-v1.0",
     "https://huggingface.co/datasets/laion/laion-audio-xl",
     "https://huggingface.co/datasets/llamaindex/ParseBench-2",
+    "https://huggingface.co/datasets/lllab/LLScenes",
     "https://huggingface.co/datasets/lmsys/chatbot_arena_conversations",
     "https://huggingface.co/datasets/m-a-p/Matrix",
     "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
@@ -4871,12 +4872,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Swift",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Other Cool Projects",
       "title": "Feiyudevs/MiHomeHub",
       "url": "https://github.com/Feiyudevs/MiHomeHub"
@@ -4928,6 +4923,12 @@
       "subcat": "Hacker News Picks",
       "title": "Researcher Used an iPhone Camera and AI to...",
       "url": "https://news.ycombinator.com/item?id=51103500"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Models & Datasets",
+      "title": "lllab/LLScenes",
+      "url": "https://huggingface.co/datasets/lllab/LLScenes"
     }
   ]
 }

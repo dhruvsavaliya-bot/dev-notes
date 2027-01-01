@@ -2756,6 +2756,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/LoyalAI/loyal-6gb
 
+**Added 2027-01-01**
+
+### [lllab/LLScenes](https://huggingface.co/datasets/lllab/LLScenes)
+- **Stats:** 306 likes | 46,317 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-12-17
+- **Tags:** none listed
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/lllab/LLScenes
+
 
 ## LLMs
 
