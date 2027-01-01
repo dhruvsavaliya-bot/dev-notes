@@ -2515,6 +2515,7 @@
     "https://huggingface.co/zai-org/GLM-5.3",
     "https://huggingface.co/zai-org/GLM-5.3-Flash",
     "https://huggingface.co/zai-org/chatglm3-6b",
+    "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
     "https://hugovk.dev/blog/2026/lock-github-actions/",
     "https://hugovk.dev/blog/2026/soft-deprecating-re.match/",
     "https://hy.tencent.ai/research/hymath?langVersion=en",
@@ -2802,6 +2803,7 @@
     "https://lobste.rs/s/ep5vsq/beating_compiler_at_signed_32_bit",
     "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions",
     "https://lobste.rs/s/erkjnx/gist_go_concurrency",
+    "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector",
     "https://lobste.rs/s/ezl1sa/running_law_firm_on_free_software_2026",
     "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from",
     "https://lobste.rs/s/f1nsnm/hacking_t_mobile_sidekick_20_years_too",
@@ -4892,12 +4894,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Models & Datasets",
-      "title": "Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
-      "url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Python",
       "title": "Necoz: The UFO Kingdom Python Loops",
       "url": "https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1"
@@ -4949,6 +4945,12 @@
       "subcat": "Other Cool Projects",
       "title": "nikitin-aarav/autodesk-cfd-2026",
       "url": "https://github.com/nikitin-aarav/autodesk-cfd-2026"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Lobsters Picks",
+      "title": "Drawing 2D SDFs as if they were vector shapes",
+      "url": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector"
     }
   ]
 }

@@ -2800,6 +2800,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth
 - **Link:** https://mathstodon.xyz/@byorgey/117673139818437657
 
+**Added 2027-01-01**
+
+### [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
+- **Source:** hugodaniel.com | **Posted:** 2026-12-30 | **By:** HugoDaniel
+- **Community:** 17 score, 7 comments on Lobsters
+- **Tags:** graphics, math
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector
+- **Link:** https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/
+
 
 ## Security
 
