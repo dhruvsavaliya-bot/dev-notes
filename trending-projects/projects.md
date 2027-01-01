@@ -1474,6 +1474,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~10 stars/day since launch.
 - **Link:** https://github.com/pgrundev/pgbot
 
+**Added 2027-01-01**
+
+### [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel)
+- **Stats:** 7,902 stars | 1,532 forks | 40 open issues
+- **Language:** Python | **Created:** 2026-02-07 | **License:** AGPL-3.0
+- **Topics:** agentic-workflow, ai-agent, ai-animation, ai-video-generator, content-creation, desktop
+- **What it is:** Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
+- **Growth:** averaging ~24 stars/day since launch.
+- **Link:** https://github.com/ArcReel/ArcReel
+
 
 ## Other Cool Projects
 
