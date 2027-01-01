@@ -2850,6 +2850,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~26 stars/day since launch.
 - **Link:** https://github.com/OpenTodoApp/OpenTodo
 
+**Added 2027-01-02**
+
+### [ppxb/miyabi](https://github.com/ppxb/miyabi)
+- **Stats:** 461 stars | 69 forks | 1 open issues
+- **Language:** Go | **Created:** 2026-09-03 | **License:** GPL-3.0
+- **Topics:** 115, dmm, emby, golang, javbus, javdb
+- **What it is:** 一站式 Jav 管理平台，支持 115/光鸭/PikPak/Emby/Jellyfin
+- **Growth:** averaging ~3 stars/day since launch.
+- **Link:** https://github.com/ppxb/miyabi
+
 
 ## Developer Tools
 

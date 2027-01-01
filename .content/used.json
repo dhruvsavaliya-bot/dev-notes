@@ -1831,6 +1831,7 @@
     "https://github.com/playopenz/OpenZ",
     "https://github.com/pollen-robotics/microduck",
     "https://github.com/postmanlabs/postman-app-support/issues/14370",
+    "https://github.com/ppxb/miyabi",
     "https://github.com/privastead/privastead",
     "https://github.com/prod-forge/backend",
     "https://github.com/punkpeye/awesome-remote-mcp-servers",
@@ -4917,12 +4918,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Java",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://news.ycombinator.com/item?id=51120999"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://news.ycombinator.com/item?id=50744609"
@@ -4974,6 +4969,12 @@
       "subcat": "Lobsters Picks",
       "title": "Spooky False Sharing at a Distance",
       "url": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Web & Frontend",
+      "title": "ppxb/miyabi",
+      "url": "https://github.com/ppxb/miyabi"
     }
   ]
 }
