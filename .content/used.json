@@ -232,6 +232,7 @@
     "http://arxiv.org/abs/2612.40183v1",
     "http://arxiv.org/abs/2612.40340v1",
     "http://arxiv.org/abs/2612.41217v1",
+    "http://arxiv.org/abs/2612.41419v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4886,12 +4887,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "AI & Machine Learning",
-      "title": "ArcReel/ArcReel",
-      "url": "https://github.com/ArcReel/ArcReel"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What skills do you want to develop or improve...",
       "url": "https://news.ycombinator.com/item?id=51067587"
@@ -4943,6 +4938,12 @@
       "subcat": "Hacker News Picks",
       "title": "Home Assistant, beyond the light switch",
       "url": "https://news.ycombinator.com/item?id=51133521"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Research Papers",
+      "title": "Classical Obfuscation of Quantum Channels",
+      "url": "http://arxiv.org/abs/2612.41419v1"
     }
   ]
 }

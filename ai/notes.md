@@ -1134,6 +1134,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.41217v1
 
+**Added 2027-01-01**
+
+### [Classical Obfuscation of Quantum Channels](http://arxiv.org/abs/2612.41419v1)
+- **Authors:** Atul Mantri
+- **Published:** 2026-12-24 | **Primary category:** cs.CR
+- **Categories:** quant-ph, cs.CR
+- **Abstract:** We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses. Prior obfuscators for general quantum circuits output a quantum state holding...
+- **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.41419v1
+
 
 ## Models & Datasets
 
