@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3491 entries and counting** · Last updated: 2027-01-01
+**3492 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 720 |
+| [Trending Projects](trending-projects/projects.md) | 721 |
 | [AI / LLM Notes](ai/notes.md) | 721 |
 | [Reading List](articles/reading-list.md) | 720 |
 | [Coding Tips](coding-tips/tips.md) | 722 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2027-01-01** · *Developer Tools* — [roundhouse-rb/roundhouse](https://github.com/roundhouse-rb/roundhouse)
 - **2027-01-01** · *Python* — [sqzw-x/amane](https://github.com/sqzw-x/amane)
 - **2027-01-01** · *Lobsters Picks* — [NetBSD with hardware 3d acceleration is working on...](https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is)
 - **2027-01-01** · *Models & Datasets* — [pengsonal/DeepSeek-V4-All-Devices-GGUF](https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF)
 - **2027-01-01** · *Lobsters Picks* — [Drawing 2D SDFs as if they were vector shapes](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector)
-- **2027-01-01** · *Other Cool Projects* — [nikitin-aarav/autodesk-cfd-2026](https://github.com/nikitin-aarav/autodesk-cfd-2026)
 
 ## How it works
 

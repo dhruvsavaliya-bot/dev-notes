@@ -3043,6 +3043,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~30 stars/day since launch.
 - **Link:** https://github.com/reylosql/reylo
 
+**Added 2027-01-01**
+
+### [roundhouse-rb/roundhouse](https://github.com/roundhouse-rb/roundhouse)
+- **Stats:** 590 stars | 66 forks | 111 open issues
+- **Language:** Rust | **Created:** 2026-04-17 | **License:** Apache-2.0
+- **Topics:** compiler, rails, ruby, rust, transpiler, type-inference
+- **What it is:** Rails as a specification; the deployment target is a build flag
+- **Growth:** averaging ~2 stars/day since launch.
+- **Link:** https://github.com/roundhouse-rb/roundhouse
+
 
 ## Backend & Infrastructure
 

@@ -1853,6 +1853,7 @@
     "https://github.com/rorkai/app-store-connect-cli-skills",
     "https://github.com/rorygallagher2024/glasshouse",
     "https://github.com/rossark0/rossark-motion-skill",
+    "https://github.com/roundhouse-rb/roundhouse",
     "https://github.com/royalbhati/sqltoerdiagram",
     "https://github.com/rpamis/comet",
     "https://github.com/rsutcliffe/nightwatch",
@@ -4898,12 +4899,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Lobsters Picks",
-      "title": "Building a tiny proof checker",
-      "url": "https://lobste.rs/s/yapdmp/building_tiny_proof_checker"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "Home Assistant, beyond the light switch",
       "url": "https://news.ycombinator.com/item?id=51133521"
@@ -4955,6 +4950,12 @@
       "subcat": "Python",
       "title": "sqzw-x/amane",
       "url": "https://github.com/sqzw-x/amane"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Developer Tools",
+      "title": "roundhouse-rb/roundhouse",
+      "url": "https://github.com/roundhouse-rb/roundhouse"
     }
   ]
 }
