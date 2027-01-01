@@ -867,6 +867,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security
 - **Link:** https://pentester.ca/blog/troomi
 
+**Added 2027-01-01**
+
+### [Building a tiny proof checker](https://bernsteinbear.com/blog/tiny-proof/)
+- **Source:** bernsteinbear.com | **Posted:** 2026-12-31 | **By:** eatonphil
+- **Community:** 35 score, 0 comments on Lobsters
+- **Tags:** formalmethods
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/yapdmp/building_tiny_proof_checker
+- **Link:** https://bernsteinbear.com/blog/tiny-proof/
+
 
 ## Show & Ask HN
 

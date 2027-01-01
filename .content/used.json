@@ -359,6 +359,7 @@
     "https://benwinding.github.io/encarta_95_web/#/article/Art",
     "https://bernsteinbear.com/blog/lsra-datalog/",
     "https://bernsteinbear.com/blog/object-shapes/",
+    "https://bernsteinbear.com/blog/tiny-proof/",
     "https://bertptrs.nl/2026/11/16/mutex-poisoning-is-not-for-everyone.html",
     "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
     "https://betterwispr.com/",
@@ -3134,6 +3135,7 @@
     "https://lobste.rs/s/y3hvme/inside_github_s_new_git_storage",
     "https://lobste.rs/s/y56k2b/beyond_linux_journey_through_open_source",
     "https://lobste.rs/s/y9vqdq/document_everything",
+    "https://lobste.rs/s/yapdmp/building_tiny_proof_checker",
     "https://lobste.rs/s/yba0yg/introducing_adaptive_dark_mode",
     "https://lobste.rs/s/yczems/emacs_finally_folds_my_liking",
     "https://lobste.rs/s/yervw7/this_month_redox_october_2026",
@@ -4882,12 +4884,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Hacker News Picks",
-      "title": "Researcher Used an iPhone Camera and AI to...",
-      "url": "https://news.ycombinator.com/item?id=51103500"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Models & Datasets",
       "title": "lllab/LLScenes",
       "url": "https://huggingface.co/datasets/lllab/LLScenes"
@@ -4939,6 +4935,12 @@
       "subcat": "Research Papers",
       "title": "What You Don't See Is What You Run: A Security...",
       "url": "http://arxiv.org/abs/2612.41217v1"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Lobsters Picks",
+      "title": "Building a tiny proof checker",
+      "url": "https://lobste.rs/s/yapdmp/building_tiny_proof_checker"
     }
   ]
 }
