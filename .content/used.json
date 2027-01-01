@@ -2476,6 +2476,7 @@
     "https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
     "https://huggingface.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
     "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP",
+    "https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF",
     "https://huggingface.co/poolside/Laguna-S-2.1",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf",
@@ -4894,12 +4895,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Python",
-      "title": "Necoz: The UFO Kingdom Python Loops",
-      "url": "https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://news.ycombinator.com/item?id=51136885"
@@ -4951,6 +4946,12 @@
       "subcat": "Lobsters Picks",
       "title": "Drawing 2D SDFs as if they were vector shapes",
       "url": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Models & Datasets",
+      "title": "pengsonal/DeepSeek-V4-All-Devices-GGUF",
+      "url": "https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF"
     }
   ]
 }

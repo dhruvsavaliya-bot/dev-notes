@@ -2794,6 +2794,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF
 
+**Added 2027-01-01**
+
+### [pengsonal/DeepSeek-V4-All-Devices-GGUF](https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF)
+- **Stats:** 256 likes | 195,453 downloads
+- **Kind:** Hugging Face model | **Task:** text-generation | **Created:** 2026-12-24
+- **Tags:** gguf, deepseek, deepseek-v4, uncensored, llama.cpp, local-llm
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF
+
 
 ## LLMs
 
