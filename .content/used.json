@@ -4262,6 +4262,7 @@
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
     "https://news.ycombinator.com/item?id=51135159",
+    "https://news.ycombinator.com/item?id=51136885",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4402,6 +4403,7 @@
     "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
     "https://research.meta.ai/blog/muse-wonder",
     "https://rikiyat.github.io/blog/weight-space-programming/",
+    "https://river.ai/river-1-base",
     "https://robert.ocallahan.org/2026/09/goodbye-google.html",
     "https://romshark.github.io/ux-immediate-intent/",
     "https://root.cern.ch/cling",
@@ -4879,12 +4881,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Rarewords  How rare is your voacbulary?",
-      "url": "https://news.ycombinator.com/item?id=51020168"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "JavaScript",
       "title": "16 Modern JavaScript Features That Might Blow Your Mind",
       "url": "https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e"
@@ -4936,6 +4932,12 @@
       "subcat": "Python",
       "title": "Necoz: The UFO Kingdom Python Loops",
       "url": "https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://news.ycombinator.com/item?id=51136885"
     }
   ]
 }

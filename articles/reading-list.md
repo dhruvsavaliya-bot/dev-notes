@@ -1254,6 +1254,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51135159
 - **Link:** https://nimony.org/version_6_0_0.html
 
+**Added 2027-01-01**
+
+### [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+- **Source:** river.ai | **Posted:** 2026-12-31 | **By:** jasondavies
+- **Community:** 787 points, 190 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51136885
+- **Link:** https://river.ai/river-1-base
+
 
 ## Lobsters Picks
 
