@@ -2748,6 +2748,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51020354
 - **Link:** https://news.ycombinator.com/item?id=51020354
 
+**Added 2027-01-02**
+
+### [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-31 | **By:** pranshuchittora
+- **Community:** 749 points, 261 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51130763
+- **Link:** https://news.ycombinator.com/item?id=51130763
+
 
 ## Productivity
 
