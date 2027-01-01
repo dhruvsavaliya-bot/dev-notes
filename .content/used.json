@@ -2114,6 +2114,7 @@
     "https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap",
     "https://huggingface.co/Amazon-FMR/Ergo",
     "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
+    "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
     "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
     "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
     "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF",
@@ -4877,12 +4878,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "AI & Machine Learning",
-      "title": "pgrundev/pgbot",
-      "url": "https://github.com/pgrundev/pgbot"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Models & Datasets",
       "title": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb"
@@ -4934,6 +4929,12 @@
       "subcat": "Hacker News Picks",
       "title": "Nimony 6.0.0  The final evolution of Nim",
       "url": "https://news.ycombinator.com/item?id=51135159"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Models & Datasets",
+      "title": "Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+      "url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF"
     }
   ]
 }

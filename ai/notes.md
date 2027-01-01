@@ -2765,6 +2765,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/datasets/lllab/LLScenes
 
+**Added 2027-01-01**
+
+### [Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF](https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF)
+- **Stats:** 52 likes | 56,634 downloads
+- **Kind:** Hugging Face model | **Task:** image-text-to-text | **Created:** 2026-12-26
+- **Tags:** gguf, inkling-2-mini, moe, looped-transformer, reasoning, thinkingless
+- **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF
+
 
 ## LLMs
 

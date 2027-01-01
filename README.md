@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3477 entries and counting** · Last updated: 2027-01-01
+**3478 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 719 |
-| [AI / LLM Notes](ai/notes.md) | 717 |
+| [AI / LLM Notes](ai/notes.md) | 718 |
 | [Reading List](articles/reading-list.md) | 716 |
 | [Coding Tips](coding-tips/tips.md) | 719 |
 | [Language Notes](languages/notes.md) | 606 |
 
 ## Latest additions
 
+- **2027-01-01** · *Models & Datasets* — [Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF](https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF)
 - **2027-01-01** · *Hacker News Picks* — [Nimony 6.0.0  The final evolution of Nim](https://news.ycombinator.com/item?id=51135159)
 - **2027-01-01** · *JavaScript* — [The Most Concerning AI Risk of 2026](https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d)
 - **2027-01-01** · *Show & Ask HN* — [Ask HN: What skills do you want to develop or improve...](https://news.ycombinator.com/item?id=51067587)
 - **2027-01-01** · *AI & Machine Learning* — [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel)
-- **2027-01-01** · *Models & Datasets* — [lllab/LLScenes](https://huggingface.co/datasets/lllab/LLScenes)
 
 ## How it works
 
