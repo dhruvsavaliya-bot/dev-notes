@@ -1281,6 +1281,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51138528
 - **Link:** https://spacexsi.com/news/grok-5
 
+**Added 2027-01-01**
+
+### [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+- **Source:** blog.cloudflare.com | **Posted:** 2026-12-03 | **By:** jupenur
+- **Community:** 930 points, 464 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50744609
+- **Link:** https://blog.cloudflare.com/project-quantum-leap/
+
 
 ## Lobsters Picks
 

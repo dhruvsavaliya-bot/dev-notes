@@ -374,6 +374,7 @@
     "https://blog.calif.io/p/iphone",
     "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "https://blog.cloudflare.com/kitesurf/",
+    "https://blog.cloudflare.com/project-quantum-leap/",
     "https://blog.cloudflare.com/typescript-rust-port/",
     "https://blog.codeberg.org/migrate-your-site-to-the-new-git-pages-backed-codeberg-pages-now-were-sunsetting-codeberg-pages-v2.html",
     "https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/",
@@ -4109,6 +4110,7 @@
     "https://news.ycombinator.com/item?id=50735795",
     "https://news.ycombinator.com/item?id=50736332",
     "https://news.ycombinator.com/item?id=50742379",
+    "https://news.ycombinator.com/item?id=50744609",
     "https://news.ycombinator.com/item?id=50744619",
     "https://news.ycombinator.com/item?id=50744748",
     "https://news.ycombinator.com/item?id=50746009",
@@ -4904,12 +4906,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Hacker News Picks",
-      "title": "Grok 5",
-      "url": "https://news.ycombinator.com/item?id=51138528"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Other Cool Projects",
       "title": "nikitin-aarav/autodesk-cfd-2026",
       "url": "https://github.com/nikitin-aarav/autodesk-cfd-2026"
@@ -4961,6 +4957,12 @@
       "subcat": "Java",
       "title": "Ladybird is now available for Windows",
       "url": "https://news.ycombinator.com/item?id=51120999"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://news.ycombinator.com/item?id=50744609"
     }
   ]
 }
