@@ -1144,6 +1144,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CR -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.41419v1
 
+**Added 2027-01-01**
+
+### [Federated QoS Forecasting for QoS-Critical Offline RAN Slice Scheduling](http://arxiv.org/abs/2612.35280v1)
+- **Authors:** Peyman Eftekhari, Seyyed Kasra Mortazavi, Reza Farahani, Robert Legenstein et al.
+- **Published:** 2026-12-21 | **Primary category:** cs.DC
+- **Categories:** cs.DC
+- **Abstract:** Radio access network (RAN) slicing must preserve quality of service (QoS) under time-varying traffic and noisy telemetry, while online trial-and-error control can be unsafe. We study whether next-step QoS forecasting can provide useful advance information for conservative scheduling when telemetry is distributed across RAN clusters. The framework first trains a cluster-level federated PatchTST forecaster without pooling raw client telemetry. Its next-step QoS estimate is then attached to the cur...
+- **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.35280v1
+
 
 ## Models & Datasets
 

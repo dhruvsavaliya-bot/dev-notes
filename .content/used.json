@@ -216,6 +216,7 @@
     "http://arxiv.org/abs/2612.34275v1",
     "http://arxiv.org/abs/2612.34411v1",
     "http://arxiv.org/abs/2612.34913v1",
+    "http://arxiv.org/abs/2612.35280v1",
     "http://arxiv.org/abs/2612.35541v1",
     "http://arxiv.org/abs/2612.36543v1",
     "http://arxiv.org/abs/2612.37095v1",
@@ -4901,12 +4902,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Research Papers",
-      "title": "Classical Obfuscation of Quantum Channels",
-      "url": "http://arxiv.org/abs/2612.41419v1"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Lobsters Picks",
       "title": "ChatGPT Desktop uploads local code with training and...",
       "url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
@@ -4958,6 +4953,12 @@
       "subcat": "Lobsters Picks",
       "title": "Sysadmins: Just use RSA-4096 and stop caring",
       "url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Research Papers",
+      "title": "Federated QoS Forecasting for QoS-Critical Offline...",
+      "url": "http://arxiv.org/abs/2612.35280v1"
     }
   ]
 }
