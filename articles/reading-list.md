@@ -2810,6 +2810,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector
 - **Link:** https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/
 
+**Added 2027-01-01**
+
+### [Sysadmins: Just use RSA-4096 and stop caring](https://just-use-rsa-4096-and-stop-caring.com/)
+- **Source:** just-use-rsa-4096-and-stop-caring.com | **Posted:** 2026-12-31 | **By:** FedericoSchonborn
+- **Community:** 37 score, 20 comments on Lobsters
+- **Tags:** cryptography, security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring
+- **Link:** https://just-use-rsa-4096-and-stop-caring.com/
+
 
 ## Security
 
