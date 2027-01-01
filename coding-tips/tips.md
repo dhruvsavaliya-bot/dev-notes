@@ -887,6 +887,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with
 - **Link:** https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
 
+**Added 2027-01-01**
+
+### [NetBSD with hardware 3d acceleration is working on the Wii U](https://mstdn.ca/@jmcneill/117878391142282560)
+- **Source:** mstdn.ca | **Posted:** 2026-12-31 | **By:** nomadlogic
+- **Community:** 31 score, 1 comments on Lobsters
+- **Tags:** graphics, netbsd
+- **Summary:** Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress.  Here he demo's hardware 3d acceleration and the ability to play ioquake3.
+- **Discussion:** https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is
+- **Link:** https://mstdn.ca/@jmcneill/117878391142282560
+
 
 ## Show & Ask HN
 
