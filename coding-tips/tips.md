@@ -2700,6 +2700,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51020168
 - **Link:** https://pzlgames.com/games/rarewords/
 
+**Added 2027-01-01**
+
+### [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-26 | **By:** meridion
+- **Community:** 65 points, 76 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51067587
+- **Link:** https://news.ycombinator.com/item?id=51067587
+
 
 ## Productivity
 

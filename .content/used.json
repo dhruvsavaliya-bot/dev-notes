@@ -4247,6 +4247,7 @@
     "https://news.ycombinator.com/item?id=51063238",
     "https://news.ycombinator.com/item?id=51066178",
     "https://news.ycombinator.com/item?id=51066798",
+    "https://news.ycombinator.com/item?id=51067587",
     "https://news.ycombinator.com/item?id=51073734",
     "https://news.ycombinator.com/item?id=51079151",
     "https://news.ycombinator.com/item?id=51080837",
@@ -4873,12 +4874,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "PHP",
-      "title": "Jensen Huangs defiant approach during appearance...",
-      "url": "https://news.ycombinator.com/item?id=50753804"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Models & Datasets",
       "title": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GG...",
       "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF"
@@ -4930,6 +4925,12 @@
       "subcat": "AI & Machine Learning",
       "title": "ArcReel/ArcReel",
       "url": "https://github.com/ArcReel/ArcReel"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: What skills do you want to develop or improve...",
+      "url": "https://news.ycombinator.com/item?id=51067587"
     }
   ]
 }
