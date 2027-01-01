@@ -234,6 +234,7 @@
     "http://arxiv.org/abs/2612.40340v1",
     "http://arxiv.org/abs/2612.41217v1",
     "http://arxiv.org/abs/2612.41419v1",
+    "http://arxiv.org/abs/2612.49870v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4908,12 +4909,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Models & Datasets",
-      "title": "pengsonal/DeepSeek-V4-All-Devices-GGUF",
-      "url": "https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Lobsters Picks",
       "title": "NetBSD with hardware 3d acceleration is working on...",
       "url": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is"
@@ -4965,6 +4960,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately...",
       "url": "https://news.ycombinator.com/item?id=51020354"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Research Papers",
+      "title": "Externalization: spectral encoding of morphosyntax...",
+      "url": "http://arxiv.org/abs/2612.49870v1"
     }
   ]
 }

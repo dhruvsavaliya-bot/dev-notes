@@ -1154,6 +1154,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.DC -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.35280v1
 
+**Added 2027-01-01**
+
+### [Externalization: spectral encoding of morphosyntax, parameter setting, and vocabulary insertion](http://arxiv.org/abs/2612.49870v1)
+- **Authors:** Isabella Senturia, Matilde Marcolli
+- **Published:** 2026-12-31 | **Primary category:** cs.CL
+- **Categories:** cs.CL
+- **Abstract:** This paper develops some aspects of Externalization within the mathematical model of Minimalism in generative linguistics, where Externalization is broadly understood as the bridge between the universal core mechanism of structure formation (Merge action on workspaces) to language specific parametric filtering, planarization, and vocabulary insertion. We encode the syntactic and morphological objects, through spectral graph theory applied to the leaf-distance-matrix (for the syntactic case) and ...
+- **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.49870v1
+
 
 ## Models & Datasets
 
