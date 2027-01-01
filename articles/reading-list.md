@@ -1236,6 +1236,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50873515
 - **Link:** https://plus.maths.org/myths-maths-golden-ratio
 
+**Added 2027-01-01**
+
+### [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
+- **Source:** petapixel.com | **Posted:** 2026-12-29 | **By:** bookofjoe
+- **Community:** 130 points, 94 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51103500
+- **Link:** https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/
+
 
 ## Lobsters Picks
 

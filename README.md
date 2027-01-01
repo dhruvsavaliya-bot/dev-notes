@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3471 entries and counting** · Last updated: 2027-01-01
+**3472 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 718 |
 | [AI / LLM Notes](ai/notes.md) | 716 |
-| [Reading List](articles/reading-list.md) | 714 |
+| [Reading List](articles/reading-list.md) | 715 |
 | [Coding Tips](coding-tips/tips.md) | 718 |
 | [Language Notes](languages/notes.md) | 605 |
 
 ## Latest additions
 
+- **2027-01-01** · *Hacker News Picks* — [Researcher Used an iPhone Camera and AI to...](https://news.ycombinator.com/item?id=51103500)
 - **2027-01-01** · *JavaScript* — [16 Modern JavaScript Features That Might Blow Your Mind](https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e)
 - **2027-01-01** · *Show & Ask HN* — [Show HN: Rarewords  How rare is your voacbulary?](https://news.ycombinator.com/item?id=51020168)
 - **2027-01-01** · *Models & Datasets* — [LoyalAI/loyal-6gb](https://huggingface.co/LoyalAI/loyal-6gb)
 - **2027-01-01** · *AI & Machine Learning* — [pgrundev/pgbot](https://github.com/pgrundev/pgbot)
-- **2027-01-01** · *Show & Ask HN* — [Show HN: Chorus Review  multimodal review to solve...](https://news.ycombinator.com/item?id=51098368)
 
 ## How it works
 

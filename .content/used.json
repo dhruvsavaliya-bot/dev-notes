@@ -4252,6 +4252,7 @@
     "https://news.ycombinator.com/item?id=51090202",
     "https://news.ycombinator.com/item?id=51093184",
     "https://news.ycombinator.com/item?id=51098368",
+    "https://news.ycombinator.com/item?id=51103500",
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4333,6 +4334,7 @@
     "https://pepsipu.com/blog/2026-10-switch2-jailbreak-ns2jb/",
     "https://permit.petercai.com/",
     "https://petal.live/",
+    "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
     "https://peterszentkiralyi.eu/darkplug/",
     "https://pharo.org/news/2026-10-26-Pharo14Release.html",
     "https://phoboslab.org/log/2026/11/n64-ulc-codec",
@@ -4869,12 +4871,6 @@
   "recent": [
     {
       "date": "2026-12-31",
-      "subcat": "Show & Ask HN",
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345"
-    },
-    {
-      "date": "2026-12-31",
       "subcat": "Swift",
       "title": "Tell HN: Anthropic doesn't need you forever",
       "url": "https://news.ycombinator.com/item?id=51025030"
@@ -4926,6 +4922,12 @@
       "subcat": "JavaScript",
       "title": "16 Modern JavaScript Features That Might Blow Your Mind",
       "url": "https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "Researcher Used an iPhone Camera and AI to...",
+      "url": "https://news.ycombinator.com/item?id=51103500"
     }
   ]
 }
