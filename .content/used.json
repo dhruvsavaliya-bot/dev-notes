@@ -4271,6 +4271,7 @@
     "https://news.ycombinator.com/item?id=51133521",
     "https://news.ycombinator.com/item?id=51135159",
     "https://news.ycombinator.com/item?id=51136885",
+    "https://news.ycombinator.com/item?id=51138528",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4479,6 +4480,7 @@
     "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/",
     "https://sofiabelen.github.io/projects/pointer-provenance-in-rust-vs-cpp/",
     "https://spacedaily.com/sd-v-astronauts-returning-from-six-month-missions-describe-a-persistent-observer-sensation-the-feeling-of-watching-their-own-lives-from-a-half-step-outside-the-frame-weeks-after-theyr/",
+    "https://spacexsi.com/news/grok-5",
     "https://sparkyniner.github.io/undertone/",
     "https://spectrum.ieee.org/are-self-driving-cars-safe",
     "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
@@ -4889,12 +4891,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "JavaScript",
-      "title": "The Most Concerning AI Risk of 2026",
-      "url": "https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "Nimony 6.0.0  The final evolution of Nim",
       "url": "https://news.ycombinator.com/item?id=51135159"
@@ -4946,6 +4942,12 @@
       "subcat": "Lobsters Picks",
       "title": "ChatGPT Desktop uploads local code with training and...",
       "url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "Grok 5",
+      "url": "https://news.ycombinator.com/item?id=51138528"
     }
   ]
 }

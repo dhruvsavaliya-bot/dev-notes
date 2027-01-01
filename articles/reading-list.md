@@ -1272,6 +1272,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51133521
 - **Link:** https://dr-knz.net/ha/
 
+**Added 2027-01-01**
+
+### [Grok 5](https://spacexsi.com/news/grok-5)
+- **Source:** spacexsi.com | **Posted:** 2026-12-31 | **By:** jdoliner
+- **Community:** 908 points, 650 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51138528
+- **Link:** https://spacexsi.com/news/grok-5
+
 
 ## Lobsters Picks
 
