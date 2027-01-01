@@ -764,6 +764,7 @@
     "https://dev.to/robertobutti/the-next-evolution-of-software-developers-2idh",
     "https://dev.to/roic/roicai-complete-guide-financial-data-api-pricing-endpoints-and-the-36-tool-mcp-server-6fl",
     "https://dev.to/rudratosh/can-a-local-llm-replace-claude-code-the-benchmark-everyone-quotes-is-the-wrong-one-2kna",
+    "https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d",
     "https://dev.to/sarvar_04/nexpath-review-the-prompt-quality-layer-for-cursor-windsurf-and-claude-code-353n",
     "https://dev.to/sheships/8-posts-by-women-on-dev-that-deserve-more-than-a-once-a-year-spotlight-27dc",
     "https://dev.to/shubhradev/react-19s-useactionstate-showed-me-why-disabling-my-submit-button-was-never-enough-53jd",
@@ -4874,12 +4875,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Models & Datasets",
-      "title": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GG...",
-      "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Show & Ask HN",
       "title": "Show HN: Chorus Review  multimodal review to solve...",
       "url": "https://news.ycombinator.com/item?id=51098368"
@@ -4931,6 +4926,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: What skills do you want to develop or improve...",
       "url": "https://news.ycombinator.com/item?id=51067587"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "JavaScript",
+      "title": "The Most Concerning AI Risk of 2026",
+      "url": "https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d"
     }
   ]
 }

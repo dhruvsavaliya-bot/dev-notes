@@ -196,6 +196,15 @@ Top community posts, organized by programming language.
 - **Summary:** Ah, what a time to be alive! As usual, I’ve taken way too much on my plate — there were just too many...
 - **Link:** https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e
 
+**Added 2027-01-01**
+
+### [The Most Concerning AI Risk of 2026](https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d)
+- **Author:** Sacha Greif | **Published:** May 22 '26 | **Read time:** 4 min
+- **Community:** 77 reactions, 42 comments -- a top post in #javascript
+- **Tags:** ai, javascript, news, webdev
+- **Summary:** 7000+ dev developers shared their thoughts about AI in the recent State of Web Dev AI survey.
+- **Link:** https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d
+
 
 ## Rust
 
