@@ -1114,6 +1114,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~5 stars/day since launch.
 - **Link:** https://github.com/hxreborn/morphe-patches
 
+**Added 2027-01-01**
+
+### [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- **Source:** ladybird.org | **Posted:** 2026-12-30 | **By:** frabjoused
+- **Community:** 1273 points, 606 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51120999
+- **Link:** https://ladybird.org/posts/windows-alpha/
+
 
 ## Ruby
 

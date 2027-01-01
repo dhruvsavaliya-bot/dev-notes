@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3494 entries and counting** · Last updated: 2027-01-01
+**3495 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 722 |
 | [Reading List](articles/reading-list.md) | 721 |
 | [Coding Tips](coding-tips/tips.md) | 722 |
-| [Language Notes](languages/notes.md) | 608 |
+| [Language Notes](languages/notes.md) | 609 |
 
 ## Latest additions
 
+- **2027-01-01** · *Java* — [Ladybird is now available for Windows](https://news.ycombinator.com/item?id=51120999)
 - **2027-01-01** · *Research Papers* — [Federated QoS Forecasting for QoS-Critical Offline...](http://arxiv.org/abs/2612.35280v1)
 - **2027-01-01** · *Lobsters Picks* — [Sysadmins: Just use RSA-4096 and stop caring](https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring)
 - **2027-01-01** · *Developer Tools* — [roundhouse-rb/roundhouse](https://github.com/roundhouse-rb/roundhouse)
 - **2027-01-01** · *Python* — [sqzw-x/amane](https://github.com/sqzw-x/amane)
-- **2027-01-01** · *Lobsters Picks* — [NetBSD with hardware 3d acceleration is working on...](https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is)
 
 ## How it works
 

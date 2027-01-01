@@ -2584,6 +2584,7 @@
     "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
     "https://labs.ycombinator.com/projects/games/index.html",
     "https://ladybird.org/posts/alpha/",
+    "https://ladybird.org/posts/windows-alpha/",
     "https://lambdacreate.com/posts/held-together-by-spare-time",
     "https://lapcatsoftware.com/articles/2026/9/1.html",
     "https://larstofus.com/2025/11/16/how-to-run-a-city-builder-on-12-5-mhz/",
@@ -4279,6 +4280,7 @@
     "https://news.ycombinator.com/item?id=51103500",
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
+    "https://news.ycombinator.com/item?id=51120999",
     "https://news.ycombinator.com/item?id=51133521",
     "https://news.ycombinator.com/item?id=51135159",
     "https://news.ycombinator.com/item?id=51136885",
@@ -4902,12 +4904,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Lobsters Picks",
-      "title": "ChatGPT Desktop uploads local code with training and...",
-      "url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "Grok 5",
       "url": "https://news.ycombinator.com/item?id=51138528"
@@ -4959,6 +4955,12 @@
       "subcat": "Research Papers",
       "title": "Federated QoS Forecasting for QoS-Critical Offline...",
       "url": "http://arxiv.org/abs/2612.35280v1"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Java",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://news.ycombinator.com/item?id=51120999"
     }
   ]
 }
