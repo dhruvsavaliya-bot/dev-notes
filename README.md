@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3482 entries and counting** · Last updated: 2027-01-01
+**3483 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 719 |
 | [AI / LLM Notes](ai/notes.md) | 719 |
-| [Reading List](articles/reading-list.md) | 717 |
+| [Reading List](articles/reading-list.md) | 718 |
 | [Coding Tips](coding-tips/tips.md) | 720 |
 | [Language Notes](languages/notes.md) | 607 |
 
 ## Latest additions
 
+- **2027-01-01** · *Hacker News Picks* — [Home Assistant, beyond the light switch](https://news.ycombinator.com/item?id=51133521)
 - **2027-01-01** · *Lobsters Picks* — [Building a tiny proof checker](https://lobste.rs/s/yapdmp/building_tiny_proof_checker)
 - **2027-01-01** · *Research Papers* — [What You Don't See Is What You Run: A Security...](http://arxiv.org/abs/2612.41217v1)
 - **2027-01-01** · *Hacker News Picks* — [River-1-Base: 2.66T-parameter open-weight model](https://news.ycombinator.com/item?id=51136885)
 - **2027-01-01** · *Python* — [Necoz: The UFO Kingdom Python Loops](https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1)
-- **2027-01-01** · *Models & Datasets* — [Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF](https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF)
 
 ## How it works
 

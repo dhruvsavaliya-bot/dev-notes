@@ -872,6 +872,7 @@
     "https://dontwordle.com/",
     "https://dosdays.co.uk/topics/Software/borland_turbo_basic.php",
     "https://doug.sh/posts/gpu-bars-behind-a-pcie-switch/",
+    "https://dr-knz.net/ha/",
     "https://draftmux.raine.dev/",
     "https://dragdropmath.com/",
     "https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers",
@@ -4264,6 +4265,7 @@
     "https://news.ycombinator.com/item?id=51103500",
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
+    "https://news.ycombinator.com/item?id=51133521",
     "https://news.ycombinator.com/item?id=51135159",
     "https://news.ycombinator.com/item?id=51136885",
     "https://news.ycombinator.com/item?id=5673032",
@@ -4884,12 +4886,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Models & Datasets",
-      "title": "lllab/LLScenes",
-      "url": "https://huggingface.co/datasets/lllab/LLScenes"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "AI & Machine Learning",
       "title": "ArcReel/ArcReel",
       "url": "https://github.com/ArcReel/ArcReel"
@@ -4941,6 +4937,12 @@
       "subcat": "Lobsters Picks",
       "title": "Building a tiny proof checker",
       "url": "https://lobste.rs/s/yapdmp/building_tiny_proof_checker"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://news.ycombinator.com/item?id=51133521"
     }
   ]
 }

@@ -1263,6 +1263,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51136885
 - **Link:** https://river.ai/river-1-base
 
+**Added 2027-01-01**
+
+### [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
+- **Source:** dr-knz.net | **Posted:** 2026-12-31 | **By:** knz42
+- **Community:** 153 points, 82 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51133521
+- **Link:** https://dr-knz.net/ha/
+
 
 ## Lobsters Picks
 
