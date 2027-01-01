@@ -1290,6 +1290,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=50744609
 - **Link:** https://blog.cloudflare.com/project-quantum-leap/
 
+**Added 2027-01-01**
+
+### [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- **Source:** github.com | **Posted:** 2026-12-31 | **By:** jacquesm
+- **Community:** 1358 points, 2 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51130170
+- **Link:** https://github.com/DavidBellamy/claude-sift-beacon-evidence
+
 
 ## Lobsters Picks
 

@@ -1041,6 +1041,7 @@
     "https://github.com/D3voz/openjutsu",
     "https://github.com/DataDog/pup",
     "https://github.com/Dataherald/dataherald",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "https://github.com/DavidHDev/canvas-ui",
     "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
     "https://github.com/DhvanilPatel/swarm-cursors",
@@ -4288,6 +4289,7 @@
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
     "https://news.ycombinator.com/item?id=51120999",
+    "https://news.ycombinator.com/item?id=51130170",
     "https://news.ycombinator.com/item?id=51133521",
     "https://news.ycombinator.com/item?id=51135159",
     "https://news.ycombinator.com/item?id=51136885",
@@ -4911,12 +4913,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Python",
-      "title": "sqzw-x/amane",
-      "url": "https://github.com/sqzw-x/amane"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Developer Tools",
       "title": "roundhouse-rb/roundhouse",
       "url": "https://github.com/roundhouse-rb/roundhouse"
@@ -4968,6 +4964,12 @@
       "subcat": "Java",
       "title": "Project Skymetal: Incrementally Porting Bazel from...",
       "url": "https://news.ycombinator.com/item?id=51052680"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://news.ycombinator.com/item?id=51130170"
     }
   ]
 }
