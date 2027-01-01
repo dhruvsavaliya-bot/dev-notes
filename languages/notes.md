@@ -1123,6 +1123,15 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=51120999
 - **Link:** https://ladybird.org/posts/windows-alpha/
 
+**Added 2027-01-01**
+
+### [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)
+- **Source:** github.com | **Posted:** 2026-12-25 | **By:** ejboy
+- **Community:** 203 points, 52 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51052680
+- **Link:** https://github.com/bazelbuild/bazel/issues/32824
+
 
 ## Ruby
 

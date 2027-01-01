@@ -1401,6 +1401,7 @@
     "https://github.com/baidu/Unlimited-SVG",
     "https://github.com/bashalarmistalt/decimen-optical-transfer",
     "https://github.com/basketikun/infinite-canvas",
+    "https://github.com/bazelbuild/bazel/issues/32824",
     "https://github.com/beamivalice/sushi",
     "https://github.com/benfred/py-spy",
     "https://github.com/bherbruck/solidcraft",
@@ -4270,6 +4271,7 @@
     "https://news.ycombinator.com/item?id=51046440",
     "https://news.ycombinator.com/item?id=51048325",
     "https://news.ycombinator.com/item?id=51051890",
+    "https://news.ycombinator.com/item?id=51052680",
     "https://news.ycombinator.com/item?id=51062875",
     "https://news.ycombinator.com/item?id=51063238",
     "https://news.ycombinator.com/item?id=51066178",
@@ -4909,12 +4911,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Lobsters Picks",
-      "title": "NetBSD with hardware 3d acceleration is working on...",
-      "url": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Python",
       "title": "sqzw-x/amane",
       "url": "https://github.com/sqzw-x/amane"
@@ -4966,6 +4962,12 @@
       "subcat": "Research Papers",
       "title": "Externalization: spectral encoding of morphosyntax...",
       "url": "http://arxiv.org/abs/2612.49870v1"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Java",
+      "title": "Project Skymetal: Incrementally Porting Bazel from...",
+      "url": "https://news.ycombinator.com/item?id=51052680"
     }
   ]
 }
