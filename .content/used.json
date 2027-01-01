@@ -1895,6 +1895,7 @@
     "https://github.com/sheprd-labs/sheprd",
     "https://github.com/shihabal3amri/DiPlay",
     "https://github.com/shilapi/xcertplay",
+    "https://github.com/shinyobjectz/raea",
     "https://github.com/shirudo-dev/shirudo",
     "https://github.com/shreyas-bangera/streamtube",
     "https://github.com/shuo4476-ship-it/muse-active-learning",
@@ -4913,12 +4914,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Developer Tools",
-      "title": "roundhouse-rb/roundhouse",
-      "url": "https://github.com/roundhouse-rb/roundhouse"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Lobsters Picks",
       "title": "Sysadmins: Just use RSA-4096 and stop caring",
       "url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
@@ -4970,6 +4965,12 @@
       "subcat": "Hacker News Picks",
       "title": "Claude Sift Beacon Evidence",
       "url": "https://news.ycombinator.com/item?id=51130170"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "AI & Machine Learning",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea"
     }
   ]
 }

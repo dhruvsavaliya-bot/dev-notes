@@ -1484,6 +1484,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~24 stars/day since launch.
 - **Link:** https://github.com/ArcReel/ArcReel
 
+**Added 2027-01-01**
+
+### [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
+- **Stats:** 10,181 stars | 723 forks | 27 open issues
+- **Language:** TypeScript | **Created:** 2026-10-18 | **License:** NOASSERTION
+- **Topics:** 3d, agent-skills, ai-agents, ai-video, bevy, claude-code
+- **What it is:** Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+- **Growth:** averaging ~135 stars/day since launch.
+- **Link:** https://github.com/shinyobjectz/raea
+
 
 ## Other Cool Projects
 
