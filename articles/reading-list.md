@@ -1245,6 +1245,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51103500
 - **Link:** https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/
 
+**Added 2027-01-01**
+
+### [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+- **Source:** nimony.org | **Posted:** 2026-12-31 | **By:** SJMG
+- **Community:** 153 points, 48 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51135159
+- **Link:** https://nimony.org/version_6_0_0.html
+
 
 ## Lobsters Picks
 

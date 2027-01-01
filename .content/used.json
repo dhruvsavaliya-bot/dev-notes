@@ -4259,6 +4259,7 @@
     "https://news.ycombinator.com/item?id=51103500",
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
+    "https://news.ycombinator.com/item?id=51135159",
     "https://news.ycombinator.com/item?id=5673032",
     "https://news.ycombinator.com/item?id=6214553",
     "https://news.ycombinator.com/item?id=6821576",
@@ -4277,6 +4278,7 @@
     "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
     "https://niklasroy.com/gtc/",
     "https://nikolays.github.io/PGSimCity/",
+    "https://nimony.org/version_6_0_0.html",
     "https://nitter.click/AikidoSecurity/status/2113759110625906950?__galadriel=lPmlGl9id4oAd5UeBwMhlYKArHyr6lR2IDGujPwB5HV2kQ1aLoPWFd5A9sGuzNcmrp8fUso8qygmHcKTDZ8MNHWqQ3bDJcycV87xp_0VypzQLYj6O_RRHlZuQqj33oASGY2YLSoAiMjeOZN40h7Stf8AG7DPrGZbAPVKUXy36HoMudRbvwF3_r2uYNmfJMhpKzywQDM6Ab8",
     "https://nnethercote.github.io/2026/09/30/how-to-speed-up-the-rust-compiler-in-september-2026.html",
     "https://nnethercote.github.io/2026/11/04/how-to-speed-up-the-rust-compiler-in-november-2026.html",
@@ -4875,12 +4877,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Show & Ask HN",
-      "title": "Show HN: Chorus Review  multimodal review to solve...",
-      "url": "https://news.ycombinator.com/item?id=51098368"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "AI & Machine Learning",
       "title": "pgrundev/pgbot",
       "url": "https://github.com/pgrundev/pgbot"
@@ -4932,6 +4928,12 @@
       "subcat": "JavaScript",
       "title": "The Most Concerning AI Risk of 2026",
       "url": "https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Hacker News Picks",
+      "title": "Nimony 6.0.0  The final evolution of Nim",
+      "url": "https://news.ycombinator.com/item?id=51135159"
     }
   ]
 }
