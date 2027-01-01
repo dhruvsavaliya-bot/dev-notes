@@ -3102,6 +3102,7 @@
     "https://lobste.rs/s/wgoato/decade_kill_bugs",
     "https://lobste.rs/s/whzj8z/jep_544_ahead_time_code_compilation",
     "https://lobste.rs/s/wi4nnl/railway_security_disclosure_wednesday",
+    "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with",
     "https://lobste.rs/s/wn293o/interactive_refactoring_gopls",
     "https://lobste.rs/s/wno4h3/understanding_nix_flakes",
     "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025",
@@ -3235,6 +3236,7 @@
     "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
     "https://momentic.ai/",
     "https://monkeyisland.pages.dev/",
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "https://moreisdifferent.blog/p/detecting-random-number-generator",
     "https://movq.de/blog/postings/2026-10-31/0/POSTING-en.html",
     "https://mrdoob.github.io/codevember-2026/01/",
@@ -4887,12 +4889,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: What skills do you want to develop or improve...",
-      "url": "https://news.ycombinator.com/item?id=51067587"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "JavaScript",
       "title": "The Most Concerning AI Risk of 2026",
       "url": "https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d"
@@ -4944,6 +4940,12 @@
       "subcat": "Research Papers",
       "title": "Classical Obfuscation of Quantum Channels",
       "url": "http://arxiv.org/abs/2612.41419v1"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Lobsters Picks",
+      "title": "ChatGPT Desktop uploads local code with training and...",
+      "url": "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
     }
   ]
 }

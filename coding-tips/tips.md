@@ -877,6 +877,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/yapdmp/building_tiny_proof_checker
 - **Link:** https://bernsteinbear.com/blog/tiny-proof/
 
+**Added 2027-01-01**
+
+### [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- **Source:** mooth.ai | **Posted:** 2026-12-31 | **By:** dhruvp
+- **Community:** 20 score, 4 comments on Lobsters
+- **Tags:** security
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with
+- **Link:** https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+
 
 ## Show & Ask HN
 
