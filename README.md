@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3503 entries and counting** · Last updated: 2027-01-02
+**3504 entries and counting** · Last updated: 2027-01-02
 
 ## Categories
 
@@ -12,17 +12,17 @@ the Hugging Face Hub.
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 723 |
 | [AI / LLM Notes](ai/notes.md) | 724 |
-| [Reading List](articles/reading-list.md) | 723 |
+| [Reading List](articles/reading-list.md) | 724 |
 | [Coding Tips](coding-tips/tips.md) | 723 |
 | [Language Notes](languages/notes.md) | 610 |
 
 ## Latest additions
 
+- **2027-01-02** · *Lobsters Picks* — [Spooky False Sharing at a Distance](https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance)
 - **2027-01-02** · *Models & Datasets* — [basis-ai/basis-global-emotions](https://huggingface.co/datasets/basis-ai/basis-global-emotions)
 - **2027-01-01** · *AI & Machine Learning* — [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
 - **2027-01-01** · *Hacker News Picks* — [Claude Sift Beacon Evidence](https://news.ycombinator.com/item?id=51130170)
 - **2027-01-01** · *Java* — [Project Skymetal: Incrementally Porting Bazel from...](https://news.ycombinator.com/item?id=51052680)
-- **2027-01-01** · *Research Papers* — [Externalization: spectral encoding of morphosyntax...](http://arxiv.org/abs/2612.49870v1)
 
 ## How it works
 

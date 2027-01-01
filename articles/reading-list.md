@@ -2838,6 +2838,16 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring
 - **Link:** https://just-use-rsa-4096-and-stop-caring.com/
 
+**Added 2027-01-02**
+
+### [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
+- **Source:** orlp.net | **Posted:** 2026-12-27 | **By:** fanf
+- **Community:** 15 score, 3 comments on Lobsters
+- **Tags:** mac, performance
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance
+- **Link:** https://orlp.net/blog/spooky-false-sharing/
+
 
 ## Security
 

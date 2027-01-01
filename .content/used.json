@@ -2968,6 +2968,7 @@
     "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
     "https://lobste.rs/s/nfy9ny/l4_small_pieces",
     "https://lobste.rs/s/nne5uh/netherlands_is_building_its_own_linux_os",
+    "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
     "https://lobste.rs/s/nuepys/what_requirements_don_t_you_have",
     "https://lobste.rs/s/nuoce5/next_level_benchmarking_overfitting",
     "https://lobste.rs/s/nxspz6/no_man_is_island",
@@ -4359,6 +4360,7 @@
     "https://opensourcesecurity.io/2026/10-embargo/",
     "https://ordinaryabundance.com/",
     "https://orionbrowser.com/",
+    "https://orlp.net/blog/spooky-false-sharing/",
     "https://ornith.ai/ornith_1_5.html",
     "https://oss.lsantos.dev/proton-drive-linux-fs/",
     "https://osw-alliance.net/en/",
@@ -4915,12 +4917,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Research Papers",
-      "title": "Federated QoS Forecasting for QoS-Critical Offline...",
-      "url": "http://arxiv.org/abs/2612.35280v1"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Java",
       "title": "Ladybird is now available for Windows",
       "url": "https://news.ycombinator.com/item?id=51120999"
@@ -4972,6 +4968,12 @@
       "subcat": "Models & Datasets",
       "title": "basis-ai/basis-global-emotions",
       "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Lobsters Picks",
+      "title": "Spooky False Sharing at a Distance",
+      "url": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
     }
   ]
 }
