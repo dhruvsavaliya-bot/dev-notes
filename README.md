@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3506 entries and counting** · Last updated: 2027-01-02
+**3507 entries and counting** · Last updated: 2027-01-02
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 724 |
-| [AI / LLM Notes](ai/notes.md) | 724 |
+| [AI / LLM Notes](ai/notes.md) | 725 |
 | [Reading List](articles/reading-list.md) | 724 |
 | [Coding Tips](coding-tips/tips.md) | 724 |
 | [Language Notes](languages/notes.md) | 610 |
 
 ## Latest additions
 
+- **2027-01-02** · *Research Papers* — [Target-Specific Semi-Supervised Learning under...](http://arxiv.org/abs/2612.49742v1)
 - **2027-01-02** · *Show & Ask HN* — [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
 - **2027-01-02** · *Web & Frontend* — [ppxb/miyabi](https://github.com/ppxb/miyabi)
 - **2027-01-02** · *Lobsters Picks* — [Spooky False Sharing at a Distance](https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance)
 - **2027-01-02** · *Models & Datasets* — [basis-ai/basis-global-emotions](https://huggingface.co/datasets/basis-ai/basis-global-emotions)
-- **2027-01-01** · *AI & Machine Learning* — [shinyobjectz/raea](https://github.com/shinyobjectz/raea)
 
 ## How it works
 

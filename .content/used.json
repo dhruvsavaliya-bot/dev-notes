@@ -234,6 +234,7 @@
     "http://arxiv.org/abs/2612.40340v1",
     "http://arxiv.org/abs/2612.41217v1",
     "http://arxiv.org/abs/2612.41419v1",
+    "http://arxiv.org/abs/2612.49742v1",
     "http://arxiv.org/abs/2612.49870v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
@@ -4919,12 +4920,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Other Cool Projects",
-      "title": "cloudflare/forge",
-      "url": "https://github.com/cloudflare/forge"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately...",
       "url": "https://news.ycombinator.com/item?id=51020354"
@@ -4976,6 +4971,12 @@
       "subcat": "Show & Ask HN",
       "title": "Tell HN: Happy New Year",
       "url": "https://news.ycombinator.com/item?id=51130763"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Research Papers",
+      "title": "Target-Specific Semi-Supervised Learning under...",
+      "url": "http://arxiv.org/abs/2612.49742v1"
     }
   ]
 }

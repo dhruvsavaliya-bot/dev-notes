@@ -1164,6 +1164,16 @@ The best recent AI engineering content, organized by area.
 - **Why it's here:** fresh off arXiv cs.CL -- where the research behind next year's tooling shows up first.
 - **Link:** http://arxiv.org/abs/2612.49870v1
 
+**Added 2027-01-02**
+
+### [Target-Specific Semi-Supervised Learning under Complementary Label Coverage](http://arxiv.org/abs/2612.49742v1)
+- **Authors:** Hengyao Xu, Tao Tan
+- **Published:** 2026-12-31 | **Primary category:** cs.LG
+- **Categories:** stat.ME, cs.LG, math.ST
+- **Abstract:** Multi-site predictive models often face complementary label coverage, where each site's labeling propensity vanishes on positive-measure regions while their union covers deployment support. Such structural zeros disable single-site importance weighting and block local baseline extrapolation. In a general multi-site partially linear model, we establish point identification, sharp partial-identification intervals, a fiber $\mathrm{TV}=0$ minimax lower bound, and the full-rank efficient influence f...
+- **Why it's here:** fresh off arXiv cs.LG -- where the research behind next year's tooling shows up first.
+- **Link:** http://arxiv.org/abs/2612.49742v1
+
 
 ## Models & Datasets
 
