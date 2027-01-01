@@ -231,6 +231,7 @@
     "http://arxiv.org/abs/2612.40128v1",
     "http://arxiv.org/abs/2612.40183v1",
     "http://arxiv.org/abs/2612.40340v1",
+    "http://arxiv.org/abs/2612.41217v1",
     "http://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
     "http://blog.nozomi.space/posts/sw2_dock/",
     "http://blogs.msdn.com/b/csharpfaq/archive/2014/11/20/new-features-in-c-6.aspx",
@@ -4881,12 +4882,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "JavaScript",
-      "title": "16 Modern JavaScript Features That Might Blow Your Mind",
-      "url": "https://dev.to/sylwia-lask/16-modern-javascript-features-that-might-blow-your-mind-4h5e"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "Researcher Used an iPhone Camera and AI to...",
       "url": "https://news.ycombinator.com/item?id=51103500"
@@ -4938,6 +4933,12 @@
       "subcat": "Hacker News Picks",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Research Papers",
+      "title": "What You Don't See Is What You Run: A Security...",
+      "url": "http://arxiv.org/abs/2612.41217v1"
     }
   ]
 }
