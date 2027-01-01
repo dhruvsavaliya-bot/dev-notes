@@ -2026,6 +2026,16 @@ Top community posts, organized by programming language.
 - **Summary:** Chapter 1: A Mysterious UFO Appears   It was an ordinary evening. I was sitting peacefully,...
 - **Link:** https://dev.to/necoz/necoz-the-ufo-kingdom-python-loops-hd1
 
+**Added 2027-01-01**
+
+### [sqzw-x/amane](https://github.com/sqzw-x/amane)
+- **Stats:** 1,898 stars | 199 forks | 178 open issues
+- **Language:** Python | **Created:** 2026-08-23 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** AI 时代的私人影库
+- **Growth:** averaging ~14 stars/day since launch.
+- **Link:** https://github.com/sqzw-x/amane
+
 
 ## SQL & Databases
 

@@ -1903,6 +1903,7 @@
     "https://github.com/smithersai/claude-p",
     "https://github.com/snuri00/ps2-web-recomp",
     "https://github.com/software-mansion-labs/goldie",
+    "https://github.com/sqzw-x/amane",
     "https://github.com/srizzon/git-city",
     "https://github.com/stablyai/orca",
     "https://github.com/stencil-hq/tern",
@@ -4897,12 +4898,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Research Papers",
-      "title": "What You Don't See Is What You Run: A Security...",
-      "url": "http://arxiv.org/abs/2612.41217v1"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Lobsters Picks",
       "title": "Building a tiny proof checker",
       "url": "https://lobste.rs/s/yapdmp/building_tiny_proof_checker"
@@ -4954,6 +4949,12 @@
       "subcat": "Lobsters Picks",
       "title": "NetBSD with hardware 3d acceleration is working on...",
       "url": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Python",
+      "title": "sqzw-x/amane",
+      "url": "https://github.com/sqzw-x/amane"
     }
   ]
 }
