@@ -2739,6 +2739,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51067587
 - **Link:** https://news.ycombinator.com/item?id=51067587
 
+**Added 2027-01-01**
+
+### [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-23 | **By:** fouc
+- **Community:** 542 points, 444 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51020354
+- **Link:** https://news.ycombinator.com/item?id=51020354
+
 
 ## Productivity
 

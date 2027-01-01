@@ -4251,6 +4251,7 @@
     "https://news.ycombinator.com/item?id=51016411",
     "https://news.ycombinator.com/item?id=51019938",
     "https://news.ycombinator.com/item?id=51020168",
+    "https://news.ycombinator.com/item?id=51020354",
     "https://news.ycombinator.com/item?id=51022222",
     "https://news.ycombinator.com/item?id=51025030",
     "https://news.ycombinator.com/item?id=51025885",
@@ -4907,12 +4908,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Lobsters Picks",
-      "title": "Drawing 2D SDFs as if they were vector shapes",
-      "url": "https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Models & Datasets",
       "title": "pengsonal/DeepSeek-V4-All-Devices-GGUF",
       "url": "https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF"
@@ -4964,6 +4959,12 @@
       "subcat": "Other Cool Projects",
       "title": "cloudflare/forge",
       "url": "https://github.com/cloudflare/forge"
+    },
+    {
+      "date": "2027-01-01",
+      "subcat": "Show & Ask HN",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately...",
+      "url": "https://news.ycombinator.com/item?id=51020354"
     }
   ]
 }

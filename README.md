@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3497 entries and counting** · Last updated: 2027-01-01
+**3498 entries and counting** · Last updated: 2027-01-01
 
 ## Categories
 
@@ -13,16 +13,16 @@ the Hugging Face Hub.
 | [Trending Projects](trending-projects/projects.md) | 722 |
 | [AI / LLM Notes](ai/notes.md) | 722 |
 | [Reading List](articles/reading-list.md) | 722 |
-| [Coding Tips](coding-tips/tips.md) | 722 |
+| [Coding Tips](coding-tips/tips.md) | 723 |
 | [Language Notes](languages/notes.md) | 609 |
 
 ## Latest additions
 
+- **2027-01-01** · *Show & Ask HN* — [Ask HN: Will "AI Safety and Guardrails" ultimately...](https://news.ycombinator.com/item?id=51020354)
 - **2027-01-01** · *Other Cool Projects* — [cloudflare/forge](https://github.com/cloudflare/forge)
 - **2027-01-01** · *Hacker News Picks* — [Cloudflare will be fully post-quantum in 2027](https://news.ycombinator.com/item?id=50744609)
 - **2027-01-01** · *Java* — [Ladybird is now available for Windows](https://news.ycombinator.com/item?id=51120999)
 - **2027-01-01** · *Research Papers* — [Federated QoS Forecasting for QoS-Critical Offline...](http://arxiv.org/abs/2612.35280v1)
-- **2027-01-01** · *Lobsters Picks* — [Sysadmins: Just use RSA-4096 and stop caring](https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring)
 
 ## How it works
 
