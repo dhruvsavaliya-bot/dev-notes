@@ -1504,6 +1504,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~47 stars/day since launch.
 - **Link:** https://github.com/millionco/react-doctor
 
+**Added 2027-01-02**
+
+### [leemysw/yovoice](https://github.com/leemysw/yovoice)
+- **Stats:** 2,696 stars | 235 forks | 9 open issues
+- **Language:** TypeScript | **Created:** 2026-09-15 | **License:** Apache-2.0
+- **Topics:** ai-music, audio, desktop-app, local-ai, macos, mcp
+- **What it is:** Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
+- **Growth:** averaging ~24 stars/day since launch.
+- **Link:** https://github.com/leemysw/yovoice
+
 
 ## Other Cool Projects
 

@@ -1672,6 +1672,7 @@
     "https://github.com/laoma528/awesome-zhuiju-free",
     "https://github.com/laramint/laravel-brain",
     "https://github.com/laravel/rust",
+    "https://github.com/leemysw/yovoice",
     "https://github.com/lemomo-ai/lemo-opuscar",
     "https://github.com/lennney/stop-that-shit",
     "https://github.com/lerdb/HotDownloader",
@@ -4942,12 +4943,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Web & Frontend",
-      "title": "SarthakRawat-1/sketchbook-ui",
-      "url": "https://github.com/SarthakRawat-1/sketchbook-ui"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Swift",
       "title": "Lunarion31/Sweep",
       "url": "https://github.com/Lunarion31/Sweep"
@@ -4999,6 +4994,12 @@
       "subcat": "Models & Datasets",
       "title": "codepawl/rocketbox-avatars-glb",
       "url": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "AI & Machine Learning",
+      "title": "leemysw/yovoice",
+      "url": "https://github.com/leemysw/yovoice"
     }
   ]
 }
