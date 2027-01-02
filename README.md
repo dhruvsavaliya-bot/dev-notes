@@ -4,7 +4,7 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3517 entries and counting** · Last updated: 2027-01-02
+**3518 entries and counting** · Last updated: 2027-01-02
 
 ## Categories
 
@@ -14,15 +14,15 @@ the Hugging Face Hub.
 | [AI / LLM Notes](ai/notes.md) | 726 |
 | [Reading List](articles/reading-list.md) | 726 |
 | [Coding Tips](coding-tips/tips.md) | 726 |
-| [Language Notes](languages/notes.md) | 613 |
+| [Language Notes](languages/notes.md) | 614 |
 
 ## Latest additions
 
+- **2027-01-02** · *Rust* — [Rusts LLM policy doesnt work](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work)
 - **2027-01-02** · *Hacker News Picks* — [3D printing: How we print our own server parts](https://news.ycombinator.com/item?id=51122560)
 - **2027-01-02** · *Show & Ask HN* — [Ask HN: Do you notice any change in the quality of...](https://news.ycombinator.com/item?id=50934336)
 - **2027-01-02** · *Swift* — [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep)
 - **2027-01-02** · *Web & Frontend* — [SarthakRawat-1/sketchbook-ui](https://github.com/SarthakRawat-1/sketchbook-ui)
-- **2027-01-02** · *Models & Datasets* — [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF)
 
 ## How it works
 

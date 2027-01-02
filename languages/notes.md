@@ -578,6 +578,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/ccll5t/announcing_rust_1_101_0
 - **Link:** https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
 
+**Added 2027-01-02**
+
+### [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
+- **Source:** txt.ltdk.xyz | **Posted:** 2026-12-27 | **By:** herabit
+- **Community:** 48 score, 48 comments on Lobsters
+- **Tags:** culture, practices, rant, rust
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work
+- **Link:** https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/
+
 
 ## Go
 
