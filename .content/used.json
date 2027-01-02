@@ -4307,6 +4307,7 @@
     "https://news.ycombinator.com/item?id=51122560",
     "https://news.ycombinator.com/item?id=51130170",
     "https://news.ycombinator.com/item?id=51130763",
+    "https://news.ycombinator.com/item?id=51131916",
     "https://news.ycombinator.com/item?id=51133521",
     "https://news.ycombinator.com/item?id=51135159",
     "https://news.ycombinator.com/item?id=51136885",
@@ -4935,12 +4936,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Ruby",
-      "title": "Ruby 4.1 changes",
-      "url": "https://lobste.rs/s/leains/ruby_4_1_changes"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "AI & Machine Learning",
       "title": "millionco/react-doctor",
       "url": "https://github.com/millionco/react-doctor"
@@ -4992,6 +4987,12 @@
       "subcat": "Rust",
       "title": "Rusts LLM policy doesnt work",
       "url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Show & Ask HN",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916"
     }
   ]
 }

@@ -2775,6 +2775,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=50934336
 - **Link:** https://news.ycombinator.com/item?id=50934336
 
+**Added 2027-01-02**
+
+### [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-31 | **By:** daniel_j
+- **Community:** 498 points, 803 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51131916
+- **Link:** https://news.ycombinator.com/item?id=51131916
+
 
 ## Productivity
 
