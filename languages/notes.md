@@ -1211,6 +1211,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://lobste.rs/s/jiv1c5/pencils_down_eyes_open_rails_developer
 - **Link:** https://caio.ca/blog/pencils-down-eyes-open-rails-world
 
+**Added 2027-01-02**
+
+### [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
+- **Source:** rubyreferences.github.io | **Posted:** 2026-12-31 | **By:** squadette
+- **Community:** 15 score, 0 comments on Lobsters
+- **Tags:** ruby
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/leains/ruby_4_1_changes
+- **Link:** https://rubyreferences.github.io/rubychanges/4.1.html
+
 
 ## Kotlin
 
