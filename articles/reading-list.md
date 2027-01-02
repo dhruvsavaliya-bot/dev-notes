@@ -1308,6 +1308,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51146328
 - **Link:** https://news.ycombinator.com/item?id=51146328
 
+**Added 2027-01-02**
+
+### [3D printing: How we print our own server parts](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/)
+- **Source:** www.hetzner.com | **Posted:** 2026-12-30 | **By:** _____k
+- **Community:** 113 points, 41 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51122560
+- **Link:** https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/
+
 
 ## Lobsters Picks
 

@@ -4303,6 +4303,7 @@
     "https://news.ycombinator.com/item?id=51108394",
     "https://news.ycombinator.com/item?id=51109767",
     "https://news.ycombinator.com/item?id=51120999",
+    "https://news.ycombinator.com/item?id=51122560",
     "https://news.ycombinator.com/item?id=51130170",
     "https://news.ycombinator.com/item?id=51130763",
     "https://news.ycombinator.com/item?id=51133521",
@@ -4726,6 +4727,7 @@
     "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
     "https://www.gr.inc/releases/relic",
     "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+    "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
     "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
     "https://www.igalia.com/2026/08/19/Linux-72-Released.html",
     "https://www.ign.com/articles/nintendo-takes-down-switch-emulators-and-mod-chip-firmware-in-massive-github-dmca-sweep",
@@ -4931,12 +4933,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Research Papers",
-      "title": "Target-Specific Semi-Supervised Learning under...",
-      "url": "http://arxiv.org/abs/2612.49742v1"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "C++",
       "title": "FTLC is a _fast_ C and C++ compiler",
       "url": "https://news.ycombinator.com/item?id=51056627"
@@ -4988,6 +4984,12 @@
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Do you notice any change in the quality of...",
       "url": "https://news.ycombinator.com/item?id=50934336"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Hacker News Picks",
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://news.ycombinator.com/item?id=51122560"
     }
   ]
 }
