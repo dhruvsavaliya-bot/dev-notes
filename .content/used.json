@@ -1870,6 +1870,7 @@
     "https://github.com/rushiranpise/morphe-patches",
     "https://github.com/rust-lang/rust/blob/main/tests/ui/parser/bastion-of-the-turbofish.rs",
     "https://github.com/rustyardorg/rustyard",
+    "https://github.com/rysana-os/ftlc",
     "https://github.com/s1dashu/ip-as-logo-skill",
     "https://github.com/s1dashu/quiet-md",
     "https://github.com/saadkamal/opensky",
@@ -4278,6 +4279,7 @@
     "https://news.ycombinator.com/item?id=51048325",
     "https://news.ycombinator.com/item?id=51051890",
     "https://news.ycombinator.com/item?id=51052680",
+    "https://news.ycombinator.com/item?id=51056627",
     "https://news.ycombinator.com/item?id=51062875",
     "https://news.ycombinator.com/item?id=51063238",
     "https://news.ycombinator.com/item?id=51066178",
@@ -4920,12 +4922,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Show & Ask HN",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately...",
-      "url": "https://news.ycombinator.com/item?id=51020354"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Research Papers",
       "title": "Externalization: spectral encoding of morphosyntax...",
       "url": "http://arxiv.org/abs/2612.49870v1"
@@ -4977,6 +4973,12 @@
       "subcat": "Research Papers",
       "title": "Target-Specific Semi-Supervised Learning under...",
       "url": "http://arxiv.org/abs/2612.49742v1"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "C++",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://news.ycombinator.com/item?id=51056627"
     }
   ]
 }

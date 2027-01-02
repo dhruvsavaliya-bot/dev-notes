@@ -1618,6 +1618,15 @@ Top community posts, organized by programming language.
 - **Growth:** averaging ~51 stars/day since launch.
 - **Link:** https://github.com/incoai/splash
 
+**Added 2027-01-02**
+
+### [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
+- **Source:** github.com | **Posted:** 2026-12-26 | **By:** sean_pedersen
+- **Community:** 87 points, 85 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51056627
+- **Link:** https://github.com/rysana-os/ftlc
+
 
 ## Elixir
 
