@@ -1969,6 +1969,7 @@
     "https://github.com/trailofbits/CoBRA",
     "https://github.com/triglav-os/gem",
     "https://github.com/trinodb/trino",
+    "https://github.com/trivedinatalie/spitfire-audio-ola",
     "https://github.com/truefoundry/trueforge",
     "https://github.com/trustno1-coder/VIctory-NVIDIA",
     "https://github.com/trycompai/crm",
@@ -4938,12 +4939,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Show & Ask HN",
-      "title": "Astra refuses to write code",
-      "url": "https://news.ycombinator.com/item?id=51004152"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Hacker News Picks",
       "title": "Ask HN: What career will you switch to when AI...",
       "url": "https://news.ycombinator.com/item?id=51146328"
@@ -4995,6 +4990,12 @@
       "subcat": "Hacker News Picks",
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://news.ycombinator.com/item?id=51093131"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Backend & Infrastructure",
+      "title": "trivedinatalie/spitfire-audio-ola",
+      "url": "https://github.com/trivedinatalie/spitfire-audio-ola"
     }
   ]
 }

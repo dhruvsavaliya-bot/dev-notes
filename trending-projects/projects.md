@@ -3246,6 +3246,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/can1357/pon
 
+**Added 2027-01-02**
+
+### [trivedinatalie/spitfire-audio-ola](https://github.com/trivedinatalie/spitfire-audio-ola)
+- **Stats:** 878 stars | 0 forks | 0 open issues
+- **Language:** Rust | **Created:** 2026-12-14 | **License:** NOASSERTION
+- **Topics:** audio, audio-dsp, audio-effect, beginner-spitfire-audio-ola, music-production, ola
+- **What it is:** Spitfire Audio Ola is a vocal synthesis instrument plugin. Includes a morphing vocal engine, real-time formant shaping and a phrase sequencer on Windows.
+- **Growth:** averaging ~46 stars/day since launch.
+- **Link:** https://github.com/trivedinatalie/spitfire-audio-ola
+
 
 ## Security
 
