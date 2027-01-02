@@ -4289,6 +4289,7 @@
     "https://news.ycombinator.com/item?id=51040075",
     "https://news.ycombinator.com/item?id=51046440",
     "https://news.ycombinator.com/item?id=51048325",
+    "https://news.ycombinator.com/item?id=51051252",
     "https://news.ycombinator.com/item?id=51051890",
     "https://news.ycombinator.com/item?id=51052680",
     "https://news.ycombinator.com/item?id=51056627",
@@ -4454,6 +4455,7 @@
     "https://reecoute.fr/tech_blog/2026-09-28_my-experience-writing-automated-tests-for-a-spa",
     "https://refactoringenglish.com/blog/anti-patterns-software-blogging/",
     "https://refactoringenglish.com/blog/tech-stack-first-book/",
+    "https://rejigged.app/",
     "https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/",
     "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
     "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
@@ -4943,12 +4945,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Swift",
-      "title": "Lunarion31/Sweep",
-      "url": "https://github.com/Lunarion31/Sweep"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Show & Ask HN",
       "title": "Ask HN: Do you notice any change in the quality of...",
       "url": "https://news.ycombinator.com/item?id=50934336"
@@ -5000,6 +4996,12 @@
       "subcat": "AI & Machine Learning",
       "title": "leemysw/yovoice",
       "url": "https://github.com/leemysw/yovoice"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Show & Ask HN",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you...",
+      "url": "https://news.ycombinator.com/item?id=51051252"
     }
   ]
 }

@@ -2784,6 +2784,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51131916
 - **Link:** https://news.ycombinator.com/item?id=51131916
 
+**Added 2027-01-02**
+
+### [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
+- **Source:** rejigged.app | **Posted:** 2026-12-25 | **By:** watersb1323
+- **Community:** 96 points, 27 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51051252
+- **Link:** https://rejigged.app/
+
 
 ## Productivity
 
