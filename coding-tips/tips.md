@@ -2766,6 +2766,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51004152
 - **Link:** https://news.ycombinator.com/item?id=51004152
 
+**Added 2027-01-02**
+
+### [Ask HN: Do you notice any change in the quality of software around you?](https://news.ycombinator.com/item?id=50934336)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-17 | **By:** vld_chk
+- **Community:** 73 points, 117 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=50934336
+- **Link:** https://news.ycombinator.com/item?id=50934336
+
 
 ## Productivity
 
