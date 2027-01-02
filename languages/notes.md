@@ -1899,6 +1899,16 @@ Top community posts, organized by programming language.
 - **Discussion:** https://news.ycombinator.com/item?id=51025030
 - **Link:** https://news.ycombinator.com/item?id=51025030
 
+**Added 2027-01-02**
+
+### [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep)
+- **Stats:** 433 stars | 21 forks | 4 open issues
+- **Language:** Swift | **Created:** 2026-12-13 | **License:** GPL-3.0
+- **Topics:** none listed
+- **What it is:** A free Mac cleaner and storage monitor
+- **Growth:** averaging ~21 stars/day since launch.
+- **Link:** https://github.com/Lunarion31/Sweep
+
 
 ## Python
 
