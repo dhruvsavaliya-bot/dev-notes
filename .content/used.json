@@ -2161,6 +2161,7 @@
     "https://huggingface.co/HuggingFaceH4/zephyr-7b-beta",
     "https://huggingface.co/IFM/PAN2",
     "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+    "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
     "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "https://huggingface.co/Jackrong/Qwopus3.8-27B-Coder-Flash-GGUF",
@@ -4927,12 +4928,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Models & Datasets",
-      "title": "basis-ai/basis-global-emotions",
-      "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Lobsters Picks",
       "title": "Spooky False Sharing at a Distance",
       "url": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
@@ -4984,6 +4979,12 @@
       "subcat": "Hacker News Picks",
       "title": "Ask HN: What career will you switch to when AI...",
       "url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Models & Datasets",
+      "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
     }
   ]
 }
