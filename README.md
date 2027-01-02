@@ -4,25 +4,25 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3522 entries and counting** · Last updated: 2027-01-02
+**3523 entries and counting** · Last updated: 2027-01-02
 
 ## Categories
 
 | Section | Entries |
 |---|---|
 | [Trending Projects](trending-projects/projects.md) | 727 |
-| [AI / LLM Notes](ai/notes.md) | 726 |
+| [AI / LLM Notes](ai/notes.md) | 727 |
 | [Reading List](articles/reading-list.md) | 727 |
 | [Coding Tips](coding-tips/tips.md) | 727 |
 | [Language Notes](languages/notes.md) | 615 |
 
 ## Latest additions
 
+- **2027-01-02** · *Models & Datasets* — [codepawl/rocketbox-avatars-glb](https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb)
 - **2027-01-02** · *JavaScript* — [The Contract Is the DRM, or, That One Time I Was an...](https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert)
 - **2027-01-02** · *Backend & Infrastructure* — [trivedinatalie/spitfire-audio-ola](https://github.com/trivedinatalie/spitfire-audio-ola)
 - **2027-01-02** · *Hacker News Picks* — [The Mind of a DeepSeek Engineer](https://news.ycombinator.com/item?id=51093131)
 - **2027-01-02** · *Show & Ask HN* — [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916)
-- **2027-01-02** · *Rust* — [Rusts LLM policy doesnt work](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work)
 
 ## How it works
 

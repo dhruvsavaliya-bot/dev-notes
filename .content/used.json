@@ -2322,6 +2322,7 @@
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
     "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
     "https://huggingface.co/datasets/codepawl/abo-glb",
+    "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
     "https://huggingface.co/datasets/codepawl/simready-glb",
     "https://huggingface.co/datasets/collinear-ai/cwe-bench",
     "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
@@ -4941,12 +4942,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Models & Datasets",
-      "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Web & Frontend",
       "title": "SarthakRawat-1/sketchbook-ui",
       "url": "https://github.com/SarthakRawat-1/sketchbook-ui"
@@ -4998,6 +4993,12 @@
       "subcat": "JavaScript",
       "title": "The Contract Is the DRM, or, That One Time I Was an...",
       "url": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Models & Datasets",
+      "title": "codepawl/rocketbox-avatars-glb",
+      "url": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb"
     }
   ]
 }

@@ -2851,6 +2851,15 @@ The best recent AI engineering content, organized by area.
 - **What it is:** a model on the Hugging Face Hub with real community pull -- useful when you need something that already works.
 - **Link:** https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF
 
+**Added 2027-01-02**
+
+### [codepawl/rocketbox-avatars-glb](https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb)
+- **Stats:** 55 likes | 205,309 downloads
+- **Kind:** Hugging Face dataset | **Task:** n/a | **Created:** 2026-11-14
+- **Tags:** 3d, glb, gltf, avatars, characters, rigged
+- **What it is:** a dataset on the Hugging Face Hub with real community pull -- useful when you need something that already works.
+- **Link:** https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb
+
 
 ## LLMs
 
