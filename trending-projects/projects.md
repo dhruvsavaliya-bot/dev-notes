@@ -2870,6 +2870,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~3 stars/day since launch.
 - **Link:** https://github.com/ppxb/miyabi
 
+**Added 2027-01-02**
+
+### [SarthakRawat-1/sketchbook-ui](https://github.com/SarthakRawat-1/sketchbook-ui)
+- **Stats:** 338 stars | 33 forks | 69 open issues
+- **Language:** TypeScript | **Created:** 2026-03-04 | **License:** MIT
+- **Topics:** component-library, frontend, hand-drawn, open-source, react, react-components
+- **What it is:** UI library that looks like it was drawn by hand
+- **Growth:** averaging ~1 stars/day since launch.
+- **Link:** https://github.com/SarthakRawat-1/sketchbook-ui
+
 
 ## Developer Tools
 

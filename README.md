@@ -4,13 +4,13 @@ Auto-curated developer knowledge base — fresh content lands **every hour,
 around the clock**, from GitHub, Hacker News, Lobsters, dev.to, arXiv and
 the Hugging Face Hub.
 
-**3513 entries and counting** · Last updated: 2027-01-02
+**3514 entries and counting** · Last updated: 2027-01-02
 
 ## Categories
 
 | Section | Entries |
 |---|---|
-| [Trending Projects](trending-projects/projects.md) | 725 |
+| [Trending Projects](trending-projects/projects.md) | 726 |
 | [AI / LLM Notes](ai/notes.md) | 726 |
 | [Reading List](articles/reading-list.md) | 725 |
 | [Coding Tips](coding-tips/tips.md) | 725 |
@@ -18,11 +18,11 @@ the Hugging Face Hub.
 
 ## Latest additions
 
+- **2027-01-02** · *Web & Frontend* — [SarthakRawat-1/sketchbook-ui](https://github.com/SarthakRawat-1/sketchbook-ui)
 - **2027-01-02** · *Models & Datasets* — [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF)
 - **2027-01-02** · *Hacker News Picks* — [Ask HN: What career will you switch to when AI...](https://news.ycombinator.com/item?id=51146328)
 - **2027-01-02** · *Show & Ask HN* — [Astra refuses to write code](https://news.ycombinator.com/item?id=51004152)
 - **2027-01-02** · *AI & Machine Learning* — [millionco/react-doctor](https://github.com/millionco/react-doctor)
-- **2027-01-02** · *Ruby* — [Ruby 4.1 changes](https://lobste.rs/s/leains/ruby_4_1_changes)
 
 ## How it works
 

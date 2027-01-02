@@ -1244,6 +1244,7 @@
     "https://github.com/SaarthurR/atticus-mac",
     "https://github.com/Saffsanity/sill",
     "https://github.com/Sahir619/fable-method",
+    "https://github.com/SarthakRawat-1/sketchbook-ui",
     "https://github.com/ScottPlot/ScottPlot",
     "https://github.com/SenteLabsAI/OpenExecutive",
     "https://github.com/Sentient-OS-Labs/sentient-os",
@@ -4928,12 +4929,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "Lobsters Picks",
-      "title": "Spooky False Sharing at a Distance",
-      "url": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Web & Frontend",
       "title": "ppxb/miyabi",
       "url": "https://github.com/ppxb/miyabi"
@@ -4985,6 +4980,12 @@
       "subcat": "Models & Datasets",
       "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Web & Frontend",
+      "title": "SarthakRawat-1/sketchbook-ui",
+      "url": "https://github.com/SarthakRawat-1/sketchbook-ui"
     }
   ]
 }
