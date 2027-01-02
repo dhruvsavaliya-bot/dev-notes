@@ -3185,6 +3185,7 @@
     "https://lobste.rs/s/yxnovw/end_end_encrypted_relays_for_ocapn",
     "https://lobste.rs/s/yxuvie/alpinebsd",
     "https://lobste.rs/s/yxvn7j/fixing_webkit_bug_see_if_promises_are_made",
+    "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert",
     "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves",
     "https://lobste.rs/s/z4rhlt/redict_is_deprecated",
     "https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0",
@@ -4934,15 +4935,10 @@
     "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
     "https://zoey-on-github.github.io/blog/macgcc.html",
     "https://zserge.com/posts/worst-htmx-ever/",
-    "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
+    "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/",
+    "https://zyghost.com/articles/expert-witness.html"
   ],
   "recent": [
-    {
-      "date": "2027-01-02",
-      "subcat": "Hacker News Picks",
-      "title": "Ask HN: What career will you switch to when AI...",
-      "url": "https://news.ycombinator.com/item?id=51146328"
-    },
     {
       "date": "2027-01-02",
       "subcat": "Models & Datasets",
@@ -4996,6 +4992,12 @@
       "subcat": "Backend & Infrastructure",
       "title": "trivedinatalie/spitfire-audio-ola",
       "url": "https://github.com/trivedinatalie/spitfire-audio-ola"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "JavaScript",
+      "title": "The Contract Is the DRM, or, That One Time I Was an...",
+      "url": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert"
     }
   ]
 }

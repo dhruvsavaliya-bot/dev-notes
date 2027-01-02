@@ -205,6 +205,16 @@ Top community posts, organized by programming language.
 - **Summary:** 7000+ dev developers shared their thoughts about AI in the recent State of Web Dev AI survey.
 - **Link:** https://dev.to/sachagreif/the-most-concerning-ai-risk-of-2026-3m0d
 
+**Added 2027-01-02**
+
+### [The Contract Is the DRM, or, That One Time I Was an Expert Witness](https://zyghost.com/articles/expert-witness.html)
+- **Source:** zyghost.com | **Posted:** 2026-12-31 | **By:** schell
+- **Community:** 16 score, 8 comments on Lobsters
+- **Tags:** compilers, javascript, law
+- **Summary:** No summary provided.
+- **Discussion:** https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert
+- **Link:** https://zyghost.com/articles/expert-witness.html
+
 
 ## Rust
 
