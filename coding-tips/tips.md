@@ -2757,6 +2757,15 @@ Keep in mind it’s OK to do nothing at all, too.
 - **Discussion:** https://news.ycombinator.com/item?id=51130763
 - **Link:** https://news.ycombinator.com/item?id=51130763
 
+**Added 2027-01-02**
+
+### [Astra refuses to write code](https://news.ycombinator.com/item?id=51004152)
+- **Source:** news.ycombinator.com | **Posted:** 2026-12-22 | **By:** 8lamaster8
+- **Community:** 369 points, 168 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51004152
+- **Link:** https://news.ycombinator.com/item?id=51004152
+
 
 ## Productivity
 

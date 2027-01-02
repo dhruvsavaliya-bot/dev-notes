@@ -4252,6 +4252,7 @@
     "https://news.ycombinator.com/item?id=51002896",
     "https://news.ycombinator.com/item?id=51002983",
     "https://news.ycombinator.com/item?id=51004044",
+    "https://news.ycombinator.com/item?id=51004152",
     "https://news.ycombinator.com/item?id=51006486",
     "https://news.ycombinator.com/item?id=51006898",
     "https://news.ycombinator.com/item?id=51008021",
@@ -4925,12 +4926,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Hacker News Picks",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://news.ycombinator.com/item?id=51130170"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "AI & Machine Learning",
       "title": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea"
@@ -4982,6 +4977,12 @@
       "subcat": "AI & Machine Learning",
       "title": "millionco/react-doctor",
       "url": "https://github.com/millionco/react-doctor"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Show & Ask HN",
+      "title": "Astra refuses to write code",
+      "url": "https://news.ycombinator.com/item?id=51004152"
     }
   ]
 }
