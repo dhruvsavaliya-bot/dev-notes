@@ -1299,6 +1299,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51130170
 - **Link:** https://github.com/DavidBellamy/claude-sift-beacon-evidence
 
+**Added 2027-01-02**
+
+### [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328)
+- **Source:** news.ycombinator.com | **Posted:** 2027-01-01 | **By:** DGAP
+- **Community:** 486 points, 983 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51146328
+- **Link:** https://news.ycombinator.com/item?id=51146328
+
 
 ## Lobsters Picks
 
