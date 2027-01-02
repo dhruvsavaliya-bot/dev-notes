@@ -1494,6 +1494,16 @@ Fast-growing open-source repos, organized by domain.
 - **Growth:** averaging ~135 stars/day since launch.
 - **Link:** https://github.com/shinyobjectz/raea
 
+**Added 2027-01-02**
+
+### [millionco/react-doctor](https://github.com/millionco/react-doctor)
+- **Stats:** 15,388 stars | 508 forks | 541 open issues
+- **Language:** TypeScript | **Created:** 2026-02-13 | **License:** NOASSERTION
+- **Topics:** agents, code-review, doctor, react, skill
+- **What it is:** Your agent writes bad React. This catches it
+- **Growth:** averaging ~47 stars/day since launch.
+- **Link:** https://github.com/millionco/react-doctor
+
 
 ## Other Cool Projects
 

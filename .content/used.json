@@ -1721,6 +1721,7 @@
     "https://github.com/mikehasa/golive-skill",
     "https://github.com/mikroverk/esp32sim",
     "https://github.com/milind-soni/OpenMausBot",
+    "https://github.com/millionco/react-doctor",
     "https://github.com/miqdadbadjuber/anti-slop",
     "https://github.com/missuo/kumone",
     "https://github.com/miumiupy98-art/miuread-koreader",
@@ -4924,12 +4925,6 @@
   "recent": [
     {
       "date": "2027-01-01",
-      "subcat": "Java",
-      "title": "Project Skymetal: Incrementally Porting Bazel from...",
-      "url": "https://news.ycombinator.com/item?id=51052680"
-    },
-    {
-      "date": "2027-01-01",
       "subcat": "Hacker News Picks",
       "title": "Claude Sift Beacon Evidence",
       "url": "https://news.ycombinator.com/item?id=51130170"
@@ -4981,6 +4976,12 @@
       "subcat": "Ruby",
       "title": "Ruby 4.1 changes",
       "url": "https://lobste.rs/s/leains/ruby_4_1_changes"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "AI & Machine Learning",
+      "title": "millionco/react-doctor",
+      "url": "https://github.com/millionco/react-doctor"
     }
   ]
 }
