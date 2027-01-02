@@ -4298,6 +4298,7 @@
     "https://news.ycombinator.com/item?id=51080837",
     "https://news.ycombinator.com/item?id=51083345",
     "https://news.ycombinator.com/item?id=51090202",
+    "https://news.ycombinator.com/item?id=51093131",
     "https://news.ycombinator.com/item?id=51093184",
     "https://news.ycombinator.com/item?id=51098368",
     "https://news.ycombinator.com/item?id=51103500",
@@ -4717,6 +4718,7 @@
     "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
     "https://www.foldableflight.com",
     "https://www.forester-notes.org/K9UX/",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "https://www.freebsd.org/releases/15.2R/relnotes/",
     "https://www.freebsd.org/status/report-2023-04-2023-06/",
     "https://www.friedgil.com/vpvnp/",
@@ -4936,12 +4938,6 @@
   "recent": [
     {
       "date": "2027-01-02",
-      "subcat": "AI & Machine Learning",
-      "title": "millionco/react-doctor",
-      "url": "https://github.com/millionco/react-doctor"
-    },
-    {
-      "date": "2027-01-02",
       "subcat": "Show & Ask HN",
       "title": "Astra refuses to write code",
       "url": "https://news.ycombinator.com/item?id=51004152"
@@ -4993,6 +4989,12 @@
       "subcat": "Show & Ask HN",
       "title": "4chan has now banned real pornography site-wide",
       "url": "https://news.ycombinator.com/item?id=51131916"
+    },
+    {
+      "date": "2027-01-02",
+      "subcat": "Hacker News Picks",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://news.ycombinator.com/item?id=51093131"
     }
   ]
 }

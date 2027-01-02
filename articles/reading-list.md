@@ -1317,6 +1317,15 @@ The week's best dev articles, organized by field.
 - **Discussion:** https://news.ycombinator.com/item?id=51122560
 - **Link:** https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/
 
+**Added 2027-01-02**
+
+### [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+- **Source:** www.fredgao.com | **Posted:** 2026-12-28 | **By:** airhangerf15
+- **Community:** 914 points, 431 comments on Hacker News
+- **Why it's here:** it cleared the Hacker News points bar, the most competitive dev content filter on the internet.
+- **Discussion:** https://news.ycombinator.com/item?id=51093131
+- **Link:** https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+
 
 ## Lobsters Picks
 
